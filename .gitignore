@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+.vercel/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+test-results/
+playwright-report/
+# Private working files: names, phone numbers, unedited chats
+private/
+
+# Local Claude Code settings
+.claude/settings.local.json

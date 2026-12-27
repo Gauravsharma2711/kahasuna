@@ -1,0 +1,40 @@
+# Kahasuna
+
+**You said it. Did they write it down?**
+
+Kahasuna (from *kaha*, "said", and *suna*, "heard") checks whether the important facts in your complaint survived when someone else wrote them down. It then writes the correction for you.
+
+It is for anyone in India with an unresolved complaint handled by chat, email or ticket.
+
+> **Status: early draft.** The research has not run yet and the app is not built yet. There are no results to show. This page will be updated when there are.
+
+## What is here
+
+| Part | What it does | Where |
+| --- | --- | --- |
+| Research | Tests how many key facts survive three handoffs, between people and between AI tools | [`research/`](research/) |
+| App | Finds four key facts in a complaint, checks the company's reply for them and writes the correction | `app/` (not built yet) |
+| Plans and rules | How the test works and how the app will be built | [`docs/`](docs/) |
+
+The four key facts are the amount, the promised date, the reference number and the request.
+
+The test rules are in [`docs/RESEARCH_PROTOCOL.md`](docs/RESEARCH_PROTOCOL.md). They are fixed before the first test runs.
+
+## Run the research code
+
+You need Python 3.12.
+
+```powershell
+py -3.12 -m venv .venv
+.venv\Scripts\python -m pip install -r research/requirements.txt
+```
+
+## Being open
+
+- This is a solo entry for IRYS Prove & Build on Hack2skill.
+- AI writes the code. AI also helps write the complaints, score the notes and draft the report.
+- All complaints, people and companies in the test are made up.
+
+## Licence
+
+[MIT](LICENSE)
