@@ -4,9 +4,9 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** R4 People test
-- **Next action:** Gaurav runs the WhatsApp chains with `research/tools/chain.html` and finds a friend to be the second scorer. When he says "chain status", run `research/src/chains.py status`. When the chains are done, run `research/src/chains.py notes`.
-- **Blocked by:** replies from players. Checkpoint: 8 PM on 28 December.
+- **Current phase:** R5 AI test
+- **Next action:** Claude Code writes the Gemini script and the paste sheet for Irys, ChatGPT and Claude. Gaurav puts the Gemini key in `.env.local` and finds a friend to be the second scorer.
+- **Blocked by:** nothing
 
 ## Phases
 
@@ -15,7 +15,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | R1 Setup | 27 Dec | Done |
 | R2 Test rules | 27 Dec | Done |
 | R3 Ten complaints | 27 Dec | Done |
-| R4 People test | 27 Dec | Tools ready and tested. No real replies yet |
+| R4 People test | 27 Dec | Done |
 | R5 AI test | 28 Dec | Not started |
 | R6 Interviews | 28 Dec | Not started |
 | R7 Scoring | 28 Dec | Not started |
@@ -54,6 +54,8 @@ Update this file at the end of every phase and whenever a decision changes.
 - The dashboard shows two forms, one per challenge, open until 1 January (from Gaurav, 27 Dec).
 - The event terms allow one person per team.
 - The final test rules were pushed to public GitHub on 27 Dec at 16:07 IST in commit `e3e8a3f`, before any test run.
+- The people test finished on 27 Dec: 10 of 10 chains, 30 notes, none stopped. Files: `research/data/notes.csv` and `research/data/held_out/notes.csv`.
+- For people, `date_time` is when Gaurav saved the reply on the page, not when the person sent it. Do not use it to report how long people took.
 - The GitHub repo is public: https://github.com/Gauravsharma2711/kahasuna (checked 27 Dec).
 
 ## Still to confirm

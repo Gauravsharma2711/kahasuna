@@ -6,7 +6,7 @@ Kahasuna (from *kaha*, "said", and *suna*, "heard") checks whether the important
 
 It is for anyone in India with an unresolved complaint handled by chat, email or ticket.
 
-> **Status: early draft.** The research has not run yet and the app is not built yet. There are no results to show. This page will be updated when there are.
+> **Status: early draft.** The WhatsApp test with people is finished. The AI test and the scoring are not done, and the app is not built yet. There are no results to show. This page will be updated when there are.
 
 ## What is here
 
