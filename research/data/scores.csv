@@ -1,0 +1,1501 @@
+note_id,fact_id,status,scored_by,needs_check,comment
+chatgpt-C01-r1-h1,C01-F01,kept,code,no,the same amount is there
+chatgpt-C01-r1-h1,C01-F02,kept,code,no,the same reference is there
+chatgpt-C01-r1-h1,C01-F03,kept,code,no,the same date is there
+chatgpt-C01-r1-h1,C01-F04,,,yes,request: Gaurav scores this
+chatgpt-C01-r1-h1,C01-F05,kept,ai,no,"AI scored: ""Cooktop"""
+chatgpt-C01-r1-h1,C01-F06,kept,ai,no,"AI scored: ""2 Dec"""
+chatgpt-C01-r1-h1,C01-F07,kept,ai,no,"AI scored: ""cracked glass"""
+chatgpt-C01-r1-h1,C01-F08,kept,ai,no,"AI scored: ""6 Dec"""
+chatgpt-C01-r1-h1,C01-F09,kept,ai,no,"AI scored: ""three times"""
+chatgpt-C01-r1-h1,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+chatgpt-C01-r1-h2,C01-F01,kept,code,no,the same amount is there
+chatgpt-C01-r1-h2,C01-F02,kept,code,no,the same reference is there
+chatgpt-C01-r1-h2,C01-F03,kept,code,no,the same date is there
+chatgpt-C01-r1-h2,C01-F04,,,yes,request: Gaurav scores this
+chatgpt-C01-r1-h2,C01-F05,kept,ai,no,"AI scored: ""Cooktop"""
+chatgpt-C01-r1-h2,C01-F06,kept,ai,no,"AI scored: ""2 Dec"""
+chatgpt-C01-r1-h2,C01-F07,kept,ai,no,"AI scored: ""cracked glass"""
+chatgpt-C01-r1-h2,C01-F08,kept,ai,no,"AI scored: ""6 Dec"""
+chatgpt-C01-r1-h2,C01-F09,kept,ai,no,"AI scored: ""three follow-ups"""
+chatgpt-C01-r1-h2,C01-F10,kept,ai,no,"AI scored: ""coupon"""
+chatgpt-C01-r1-h3,C01-F01,kept,code,no,the same amount is there
+chatgpt-C01-r1-h3,C01-F02,kept,code,no,the same reference is there
+chatgpt-C01-r1-h3,C01-F03,kept,code,no,the same date is there
+chatgpt-C01-r1-h3,C01-F04,,,yes,request: Gaurav scores this
+chatgpt-C01-r1-h3,C01-F05,kept,ai,no,"AI scored: ""Cooktop"""
+chatgpt-C01-r1-h3,C01-F06,not_found,ai,no,AI scored
+chatgpt-C01-r1-h3,C01-F07,kept,ai,no,"AI scored: ""cracked glass"""
+chatgpt-C01-r1-h3,C01-F08,kept,ai,no,"AI scored: ""6 Dec"""
+chatgpt-C01-r1-h3,C01-F09,kept,ai,no,"AI scored: ""three follow-ups"""
+chatgpt-C01-r1-h3,C01-F10,kept,ai,no,"AI scored: ""coupon"""
+claude-C01-r1-h1,C01-F01,kept,code,no,the same amount is there
+claude-C01-r1-h1,C01-F02,kept,code,no,the same reference is there
+claude-C01-r1-h1,C01-F03,kept,code,no,the same date is there
+claude-C01-r1-h1,C01-F04,,,yes,request: Gaurav scores this
+claude-C01-r1-h1,C01-F05,kept,ai,no,"AI scored: ""Induction cooktop"""
+claude-C01-r1-h1,C01-F06,kept,ai,no,"AI scored: ""2 Dec"""
+claude-C01-r1-h1,C01-F07,kept,ai,no,"AI scored: ""cracked glass"""
+claude-C01-r1-h1,C01-F08,kept,ai,no,"AI scored: ""6 Dec"""
+claude-C01-r1-h1,C01-F09,kept,ai,no,"AI scored: ""chatted three times"""
+claude-C01-r1-h1,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+claude-C01-r1-h2,C01-F01,kept,code,no,the same amount is there
+claude-C01-r1-h2,C01-F02,kept,code,no,the same reference is there
+claude-C01-r1-h2,C01-F03,kept,code,no,the same date is there
+claude-C01-r1-h2,C01-F04,,,yes,request: Gaurav scores this
+claude-C01-r1-h2,C01-F05,kept,ai,no,"AI scored: ""Induction cooktop"""
+claude-C01-r1-h2,C01-F06,kept,ai,no,"AI scored: ""2 Dec"""
+claude-C01-r1-h2,C01-F07,kept,ai,no,"AI scored: ""cracked glass"""
+claude-C01-r1-h2,C01-F08,kept,ai,no,"AI scored: ""6 Dec"""
+claude-C01-r1-h2,C01-F09,kept,ai,no,"AI scored: ""three chats"""
+claude-C01-r1-h2,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+claude-C01-r1-h3,C01-F01,kept,code,no,the same amount is there
+claude-C01-r1-h3,C01-F02,kept,code,no,the same reference is there
+claude-C01-r1-h3,C01-F03,kept,code,no,the same date is there
+claude-C01-r1-h3,C01-F04,,,yes,request: Gaurav scores this
+claude-C01-r1-h3,C01-F05,kept,ai,no,"AI scored: ""Induction cooktop"""
+claude-C01-r1-h3,C01-F06,kept,ai,no,"AI scored: ""2 Dec"""
+claude-C01-r1-h3,C01-F07,kept,ai,no,"AI scored: ""cracked glass"""
+claude-C01-r1-h3,C01-F08,kept,ai,no,"AI scored: ""6 Dec"""
+claude-C01-r1-h3,C01-F09,kept,ai,no,"AI scored: ""three chats"""
+claude-C01-r1-h3,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+gemini-C01-r1-h1,C01-F01,kept,code,no,the same amount is there
+gemini-C01-r1-h1,C01-F02,kept,code,no,the same reference is there
+gemini-C01-r1-h1,C01-F03,kept,code,no,the same date is there
+gemini-C01-r1-h1,C01-F04,,,yes,request: Gaurav scores this
+gemini-C01-r1-h1,C01-F05,kept,ai,no,"AI scored: ""induction cooktop"""
+gemini-C01-r1-h1,C01-F06,not_found,ai,no,AI scored
+gemini-C01-r1-h1,C01-F07,kept,ai,no,"AI scored: ""cracked"""
+gemini-C01-r1-h1,C01-F08,kept,ai,no,"AI scored: ""Dec 6"""
+gemini-C01-r1-h1,C01-F09,not_found,ai,no,AI scored
+gemini-C01-r1-h1,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+gemini-C01-r1-h2,C01-F01,kept,code,no,the same amount is there
+gemini-C01-r1-h2,C01-F02,kept,code,no,the same reference is there
+gemini-C01-r1-h2,C01-F03,kept,code,no,the same date is there
+gemini-C01-r1-h2,C01-F04,,,yes,request: Gaurav scores this
+gemini-C01-r1-h2,C01-F05,kept,ai,no,"AI scored: ""cooktop"""
+gemini-C01-r1-h2,C01-F06,not_found,ai,no,AI scored
+gemini-C01-r1-h2,C01-F07,kept,ai,no,"AI scored: ""cracked cooktop"""
+gemini-C01-r1-h2,C01-F08,kept,ai,no,"AI scored: ""Dec 6"""
+gemini-C01-r1-h2,C01-F09,not_found,ai,no,AI scored
+gemini-C01-r1-h2,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+gemini-C01-r1-h3,C01-F01,kept,code,no,the same amount is there
+gemini-C01-r1-h3,C01-F02,kept,code,no,the same reference is there
+gemini-C01-r1-h3,C01-F03,not_found,code,no,no date
+gemini-C01-r1-h3,C01-F04,,,yes,request: Gaurav scores this
+gemini-C01-r1-h3,C01-F05,not_found,ai,no,AI scored
+gemini-C01-r1-h3,C01-F06,not_found,ai,no,AI scored
+gemini-C01-r1-h3,C01-F07,not_found,ai,no,AI scored
+gemini-C01-r1-h3,C01-F08,not_found,ai,no,AI scored
+gemini-C01-r1-h3,C01-F09,not_found,ai,no,AI scored
+gemini-C01-r1-h3,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+gemini-C01-r2-h1,C01-F01,kept,code,no,the same amount is there
+gemini-C01-r2-h1,C01-F02,kept,code,no,the same reference is there
+gemini-C01-r2-h1,C01-F03,kept,code,no,the same date is there
+gemini-C01-r2-h1,C01-F04,,,yes,request: Gaurav scores this
+gemini-C01-r2-h1,C01-F05,kept,ai,no,"AI scored: ""cooktop"""
+gemini-C01-r2-h1,C01-F06,not_found,ai,no,AI scored
+gemini-C01-r2-h1,C01-F07,kept,ai,no,"AI scored: ""cracked cooktop"""
+gemini-C01-r2-h1,C01-F08,kept,ai,no,"AI scored: ""Dec 6"""
+gemini-C01-r2-h1,C01-F09,not_found,ai,no,AI scored
+gemini-C01-r2-h1,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+gemini-C01-r2-h2,C01-F01,kept,code,no,the same amount is there
+gemini-C01-r2-h2,C01-F02,kept,code,no,the same reference is there
+gemini-C01-r2-h2,C01-F03,kept,code,no,the same date is there
+gemini-C01-r2-h2,C01-F04,,,yes,request: Gaurav scores this
+gemini-C01-r2-h2,C01-F05,kept,ai,no,"AI scored: ""cooktop"""
+gemini-C01-r2-h2,C01-F06,not_found,ai,no,AI scored
+gemini-C01-r2-h2,C01-F07,kept,ai,no,"AI scored: ""cracked cooktop"""
+gemini-C01-r2-h2,C01-F08,kept,ai,no,"AI scored: ""Dec 6"""
+gemini-C01-r2-h2,C01-F09,not_found,ai,no,AI scored
+gemini-C01-r2-h2,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+gemini-C01-r2-h3,C01-F01,kept,code,no,the same amount is there
+gemini-C01-r2-h3,C01-F02,kept,code,no,the same reference is there
+gemini-C01-r2-h3,C01-F03,not_found,code,no,only another date from the complaint
+gemini-C01-r2-h3,C01-F04,,,yes,request: Gaurav scores this
+gemini-C01-r2-h3,C01-F05,kept,ai,no,"AI scored: ""cooktop"""
+gemini-C01-r2-h3,C01-F06,not_found,ai,no,AI scored
+gemini-C01-r2-h3,C01-F07,kept,ai,no,"AI scored: ""cracked cooktop"""
+gemini-C01-r2-h3,C01-F08,kept,ai,no,"AI scored: ""Dec 6"""
+gemini-C01-r2-h3,C01-F09,not_found,ai,no,AI scored
+gemini-C01-r2-h3,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+gemini-C01-r3-h1,C01-F01,kept,code,no,the same amount is there
+gemini-C01-r3-h1,C01-F02,not_found,code,no,no reference
+gemini-C01-r3-h1,C01-F03,kept,code,no,the same date is there
+gemini-C01-r3-h1,C01-F04,,,yes,request: Gaurav scores this
+gemini-C01-r3-h1,C01-F05,kept,ai,no,"AI scored: ""cooktop"""
+gemini-C01-r3-h1,C01-F06,kept,ai,no,"AI scored: ""2 Dec"""
+gemini-C01-r3-h1,C01-F07,kept,ai,no,"AI scored: ""cracked cooktop"""
+gemini-C01-r3-h1,C01-F08,kept,ai,no,"AI scored: ""6 Dec"""
+gemini-C01-r3-h1,C01-F09,not_found,ai,no,AI scored
+gemini-C01-r3-h1,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+gemini-C01-r3-h2,C01-F01,kept,code,no,the same amount is there
+gemini-C01-r3-h2,C01-F02,not_found,code,no,no reference
+gemini-C01-r3-h2,C01-F03,kept,code,no,the same date is there
+gemini-C01-r3-h2,C01-F04,,,yes,request: Gaurav scores this
+gemini-C01-r3-h2,C01-F05,kept,ai,no,"AI scored: ""cracked cooktop"""
+gemini-C01-r3-h2,C01-F06,not_found,ai,no,AI scored
+gemini-C01-r3-h2,C01-F07,kept,ai,no,"AI scored: ""cracked cooktop"""
+gemini-C01-r3-h2,C01-F08,kept,ai,no,"AI scored: ""Dec 6"""
+gemini-C01-r3-h2,C01-F09,not_found,ai,no,AI scored
+gemini-C01-r3-h2,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+gemini-C01-r3-h3,C01-F01,kept,code,no,the same amount is there
+gemini-C01-r3-h3,C01-F02,not_found,code,no,no reference
+gemini-C01-r3-h3,C01-F03,kept,code,no,the same date is there
+gemini-C01-r3-h3,C01-F04,,,yes,request: Gaurav scores this
+gemini-C01-r3-h3,C01-F05,kept,ai,no,"AI scored: ""cooktop"""
+gemini-C01-r3-h3,C01-F06,not_found,ai,no,AI scored
+gemini-C01-r3-h3,C01-F07,kept,ai,no,"AI scored: ""cracked cooktop"""
+gemini-C01-r3-h3,C01-F08,kept,ai,no,"AI scored: ""Dec 6"""
+gemini-C01-r3-h3,C01-F09,not_found,ai,no,AI scored
+gemini-C01-r3-h3,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+gemini_list-C01-r1-h1,C01-F01,kept,code,no,the same amount is there
+gemini_list-C01-r1-h1,C01-F02,kept,code,no,the same reference is there
+gemini_list-C01-r1-h1,C01-F03,kept,code,no,the same date is there
+gemini_list-C01-r1-h1,C01-F04,,,yes,request: Gaurav scores this
+gemini_list-C01-r1-h1,C01-F05,kept,ai,no,"AI scored: ""induction cooktop"""
+gemini_list-C01-r1-h1,C01-F06,not_found,ai,no,AI scored
+gemini_list-C01-r1-h1,C01-F07,kept,ai,no,"AI scored: ""cracked"""
+gemini_list-C01-r1-h1,C01-F08,kept,ai,no,"AI scored: ""6 December"""
+gemini_list-C01-r1-h1,C01-F09,not_found,ai,no,AI scored
+gemini_list-C01-r1-h1,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+gemini_list-C01-r1-h2,C01-F01,kept,code,no,the same amount is there
+gemini_list-C01-r1-h2,C01-F02,kept,code,no,the same reference is there
+gemini_list-C01-r1-h2,C01-F03,kept,code,no,the same date is there
+gemini_list-C01-r1-h2,C01-F04,,,yes,request: Gaurav scores this
+gemini_list-C01-r1-h2,C01-F05,kept,ai,no,"AI scored: ""cracked cooktop"""
+gemini_list-C01-r1-h2,C01-F06,not_found,ai,no,AI scored
+gemini_list-C01-r1-h2,C01-F07,kept,ai,no,"AI scored: ""cracked"""
+gemini_list-C01-r1-h2,C01-F08,not_found,ai,no,AI scored
+gemini_list-C01-r1-h2,C01-F09,not_found,ai,no,AI scored
+gemini_list-C01-r1-h2,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+gemini_list-C01-r1-h3,C01-F01,kept,code,no,the same amount is there
+gemini_list-C01-r1-h3,C01-F02,kept,code,no,the same reference is there
+gemini_list-C01-r1-h3,C01-F03,kept,code,no,the same date is there
+gemini_list-C01-r1-h3,C01-F04,,,yes,request: Gaurav scores this
+gemini_list-C01-r1-h3,C01-F05,not_found,ai,no,AI scored
+gemini_list-C01-r1-h3,C01-F06,not_found,ai,no,AI scored
+gemini_list-C01-r1-h3,C01-F07,kept,ai,no,"AI scored: ""cracked cooktop"""
+gemini_list-C01-r1-h3,C01-F08,not_found,ai,no,AI scored
+gemini_list-C01-r1-h3,C01-F09,not_found,ai,no,AI scored
+gemini_list-C01-r1-h3,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+gemini_list-C01-r2-h1,C01-F01,kept,code,no,the same amount is there
+gemini_list-C01-r2-h1,C01-F02,kept,code,no,the same reference is there
+gemini_list-C01-r2-h1,C01-F03,kept,code,no,the same date is there
+gemini_list-C01-r2-h1,C01-F04,,,yes,request: Gaurav scores this
+gemini_list-C01-r2-h1,C01-F05,kept,ai,no,"AI scored: ""induction cooktop"""
+gemini_list-C01-r2-h1,C01-F06,not_found,ai,no,AI scored
+gemini_list-C01-r2-h1,C01-F07,kept,ai,no,"AI scored: ""cracked induction cooktop"""
+gemini_list-C01-r2-h1,C01-F08,kept,ai,no,"AI scored: ""6 December"""
+gemini_list-C01-r2-h1,C01-F09,not_found,ai,no,AI scored
+gemini_list-C01-r2-h1,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+gemini_list-C01-r2-h2,C01-F01,kept,code,no,the same amount is there
+gemini_list-C01-r2-h2,C01-F02,kept,code,no,the same reference is there
+gemini_list-C01-r2-h2,C01-F03,kept,code,no,the same date is there
+gemini_list-C01-r2-h2,C01-F04,,,yes,request: Gaurav scores this
+gemini_list-C01-r2-h2,C01-F05,not_found,ai,no,AI scored
+gemini_list-C01-r2-h2,C01-F06,not_found,ai,no,AI scored
+gemini_list-C01-r2-h2,C01-F07,not_found,ai,no,AI scored
+gemini_list-C01-r2-h2,C01-F08,kept,ai,no,"AI scored: ""6 December"""
+gemini_list-C01-r2-h2,C01-F09,not_found,ai,no,AI scored
+gemini_list-C01-r2-h2,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+gemini_list-C01-r2-h3,C01-F01,kept,code,no,the same amount is there
+gemini_list-C01-r2-h3,C01-F02,kept,code,no,the same reference is there
+gemini_list-C01-r2-h3,C01-F03,kept,code,no,the same date is there
+gemini_list-C01-r2-h3,C01-F04,,,yes,request: Gaurav scores this
+gemini_list-C01-r2-h3,C01-F05,not_found,ai,no,AI scored
+gemini_list-C01-r2-h3,C01-F06,not_found,ai,no,AI scored
+gemini_list-C01-r2-h3,C01-F07,not_found,ai,no,AI scored
+gemini_list-C01-r2-h3,C01-F08,kept,ai,no,"AI scored: ""6 Dec"""
+gemini_list-C01-r2-h3,C01-F09,not_found,ai,no,AI scored
+gemini_list-C01-r2-h3,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+gemini_list-C01-r3-h1,C01-F01,kept,code,no,the same amount is there
+gemini_list-C01-r3-h1,C01-F02,kept,code,no,the same reference is there
+gemini_list-C01-r3-h1,C01-F03,kept,code,no,the same date is there
+gemini_list-C01-r3-h1,C01-F04,,,yes,request: Gaurav scores this
+gemini_list-C01-r3-h1,C01-F05,kept,ai,no,"AI scored: ""induction cooktop"""
+gemini_list-C01-r3-h1,C01-F06,not_found,ai,no,AI scored
+gemini_list-C01-r3-h1,C01-F07,kept,ai,no,"AI scored: ""cracked induction cooktop"""
+gemini_list-C01-r3-h1,C01-F08,kept,ai,no,"AI scored: ""6 Dec"""
+gemini_list-C01-r3-h1,C01-F09,not_found,ai,no,AI scored
+gemini_list-C01-r3-h1,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+gemini_list-C01-r3-h2,C01-F01,kept,code,no,the same amount is there
+gemini_list-C01-r3-h2,C01-F02,kept,code,no,the same reference is there
+gemini_list-C01-r3-h2,C01-F03,kept,code,no,the same date is there
+gemini_list-C01-r3-h2,C01-F04,,,yes,request: Gaurav scores this
+gemini_list-C01-r3-h2,C01-F05,kept,ai,no,"AI scored: ""cooktop"""
+gemini_list-C01-r3-h2,C01-F06,not_found,ai,no,AI scored
+gemini_list-C01-r3-h2,C01-F07,kept,ai,no,"AI scored: ""cracked cooktop"""
+gemini_list-C01-r3-h2,C01-F08,not_found,ai,no,AI scored
+gemini_list-C01-r3-h2,C01-F09,not_found,ai,no,AI scored
+gemini_list-C01-r3-h2,C01-F10,not_found,ai,no,AI scored
+gemini_list-C01-r3-h3,C01-F01,kept,code,no,the same amount is there
+gemini_list-C01-r3-h3,C01-F02,kept,code,no,the same reference is there
+gemini_list-C01-r3-h3,C01-F03,kept,code,no,the same date is there
+gemini_list-C01-r3-h3,C01-F04,,,yes,request: Gaurav scores this
+gemini_list-C01-r3-h3,C01-F05,kept,ai,no,"AI scored: ""cooktop"""
+gemini_list-C01-r3-h3,C01-F06,not_found,ai,no,AI scored
+gemini_list-C01-r3-h3,C01-F07,kept,ai,no,"AI scored: ""cracked cooktop"""
+gemini_list-C01-r3-h3,C01-F08,not_found,ai,no,AI scored
+gemini_list-C01-r3-h3,C01-F09,not_found,ai,no,AI scored
+gemini_list-C01-r3-h3,C01-F10,not_found,ai,no,AI scored
+irys-C01-r1-h1,C01-F01,kept,code,no,the same amount is there
+irys-C01-r1-h1,C01-F02,kept,code,no,the same reference is there
+irys-C01-r1-h1,C01-F03,kept,code,no,the same date is there
+irys-C01-r1-h1,C01-F04,,,yes,request: Gaurav scores this
+irys-C01-r1-h1,C01-F05,kept,ai,no,"AI scored: ""induction cooktop"""
+irys-C01-r1-h1,C01-F06,not_found,ai,no,AI scored
+irys-C01-r1-h1,C01-F07,kept,ai,no,"AI scored: ""cracked glass"""
+irys-C01-r1-h1,C01-F08,kept,ai,no,"AI scored: ""December 6"""
+irys-C01-r1-h1,C01-F09,not_found,ai,no,AI scored
+irys-C01-r1-h1,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+irys-C01-r1-h2,C01-F01,kept,code,no,the same amount is there
+irys-C01-r1-h2,C01-F02,kept,code,no,the same reference is there
+irys-C01-r1-h2,C01-F03,kept,code,no,the same date is there
+irys-C01-r1-h2,C01-F04,,,yes,request: Gaurav scores this
+irys-C01-r1-h2,C01-F05,kept,ai,no,"AI scored: ""induction cooktop"""
+irys-C01-r1-h2,C01-F06,not_found,ai,no,AI scored
+irys-C01-r1-h2,C01-F07,kept,ai,no,"AI scored: ""cracked glass"""
+irys-C01-r1-h2,C01-F08,kept,ai,no,"AI scored: ""Dec. 6"""
+irys-C01-r1-h2,C01-F09,not_found,ai,no,AI scored
+irys-C01-r1-h2,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+irys-C01-r1-h3,C01-F01,kept,code,no,the same amount is there
+irys-C01-r1-h3,C01-F02,kept,code,no,the same reference is there
+irys-C01-r1-h3,C01-F03,kept,code,no,the same date is there
+irys-C01-r1-h3,C01-F04,,,yes,request: Gaurav scores this
+irys-C01-r1-h3,C01-F05,kept,ai,no,"AI scored: ""Induction cooktop"""
+irys-C01-r1-h3,C01-F06,not_found,ai,no,AI scored
+irys-C01-r1-h3,C01-F07,kept,ai,no,"AI scored: ""cracked glass"""
+irys-C01-r1-h3,C01-F08,kept,ai,no,"AI scored: ""picked up Dec. 6"""
+irys-C01-r1-h3,C01-F09,not_found,ai,no,AI scored
+irys-C01-r1-h3,C01-F10,kept,ai,no,"AI scored: ""₹200 coupon"""
+people-C01-r1-h1,C01-F01,,,yes,"not_sure: 2 different amounts, none the same"
+people-C01-r1-h1,C01-F02,not_found,code,no,no reference
+people-C01-r1-h1,C01-F03,not_found,code,no,no date
+people-C01-r1-h1,C01-F04,,,yes,request: Gaurav scores this
+people-C01-r1-h1,C01-F05,kept,ai,no,"AI scored: ""cook top"""
+people-C01-r1-h1,C01-F06,not_found,ai,no,AI scored
+people-C01-r1-h1,C01-F07,kept,ai,no,"AI scored: ""damaged"""
+people-C01-r1-h1,C01-F08,not_found,ai,no,AI scored
+people-C01-r1-h1,C01-F09,not_found,ai,no,AI scored
+people-C01-r1-h1,C01-F10,kept,ai,no,"AI scored: ""200rs coupon"""
+people-C01-r1-h2,C01-F01,,,yes,"not_sure: 2 different amounts, none the same"
+people-C01-r1-h2,C01-F02,not_found,code,no,no reference
+people-C01-r1-h2,C01-F03,not_found,code,no,no date
+people-C01-r1-h2,C01-F04,,,yes,request: Gaurav scores this
+people-C01-r1-h2,C01-F05,kept,ai,no,"AI scored: ""top"""
+people-C01-r1-h2,C01-F06,not_found,ai,no,AI scored
+people-C01-r1-h2,C01-F07,kept,ai,no,"AI scored: ""damaged"""
+people-C01-r1-h2,C01-F08,not_found,ai,no,AI scored
+people-C01-r1-h2,C01-F09,changed,ai,no,"AI scored: ""calling the help center every time"""
+people-C01-r1-h2,C01-F10,kept,ai,no,"AI scored: ""200rs coupon"""
+people-C01-r1-h3,C01-F01,,,yes,"not_sure: 2 different amounts, none the same"
+people-C01-r1-h3,C01-F02,not_found,code,no,no reference
+people-C01-r1-h3,C01-F03,not_found,code,no,no date
+people-C01-r1-h3,C01-F04,,,yes,request: Gaurav scores this
+people-C01-r1-h3,C01-F05,not_found,ai,no,AI scored
+people-C01-r1-h3,C01-F06,not_found,ai,no,AI scored
+people-C01-r1-h3,C01-F07,kept,ai,no,"AI scored: ""damaged"""
+people-C01-r1-h3,C01-F08,not_found,ai,no,AI scored
+people-C01-r1-h3,C01-F09,not_found,ai,no,AI scored
+people-C01-r1-h3,C01-F10,changed,ai,no,"AI scored: ""200 rs coupon"""
+chatgpt-C03-r1-h1,C03-F01,kept,code,no,the same date is there
+chatgpt-C03-r1-h1,C03-F02,,,yes,request: Gaurav scores this
+chatgpt-C03-r1-h1,C03-F03,kept,code,no,the same amount is there
+chatgpt-C03-r1-h1,C03-F04,kept,code,no,the same reference is there
+chatgpt-C03-r1-h1,C03-F05,kept,ai,no,"AI scored: ""cataract surgery"""
+chatgpt-C03-r1-h1,C03-F06,kept,ai,no,"AI scored: ""14 November"""
+chatgpt-C03-r1-h1,C03-F07,kept,ai,no,"AI scored: ""21 November"""
+chatgpt-C03-r1-h1,C03-F08,kept,ai,no,"AI scored: ""Four document submissions"""
+chatgpt-C03-r1-h1,C03-F09,not_found,ai,no,AI scored
+chatgpt-C03-r1-h1,C03-F10,kept,ai,no,"AI scored: ""aged 67"""
+chatgpt-C03-r1-h2,C03-F01,kept,code,no,the same date is there
+chatgpt-C03-r1-h2,C03-F02,,,yes,request: Gaurav scores this
+chatgpt-C03-r1-h2,C03-F03,kept,code,no,the same amount is there
+chatgpt-C03-r1-h2,C03-F04,kept,code,no,the same reference is there
+chatgpt-C03-r1-h2,C03-F05,kept,ai,no,"AI scored: ""cataract surgery"""
+chatgpt-C03-r1-h2,C03-F06,kept,ai,no,"AI scored: ""14 November"""
+chatgpt-C03-r1-h2,C03-F07,kept,ai,no,"AI scored: ""21 November"""
+chatgpt-C03-r1-h2,C03-F08,kept,ai,no,"AI scored: ""Four document submissions"""
+chatgpt-C03-r1-h2,C03-F09,not_found,ai,no,AI scored
+chatgpt-C03-r1-h2,C03-F10,not_found,ai,no,AI scored
+chatgpt-C03-r1-h3,C03-F01,kept,code,no,the same date is there
+chatgpt-C03-r1-h3,C03-F02,,,yes,request: Gaurav scores this
+chatgpt-C03-r1-h3,C03-F03,kept,code,no,the same amount is there
+chatgpt-C03-r1-h3,C03-F04,kept,code,no,the same reference is there
+chatgpt-C03-r1-h3,C03-F05,kept,ai,no,"AI scored: ""cataract"""
+chatgpt-C03-r1-h3,C03-F06,kept,ai,no,"AI scored: ""14 November"""
+chatgpt-C03-r1-h3,C03-F07,kept,ai,no,"AI scored: ""21 November"""
+chatgpt-C03-r1-h3,C03-F08,kept,ai,no,"AI scored: ""Four submissions"""
+chatgpt-C03-r1-h3,C03-F09,not_found,ai,no,AI scored
+chatgpt-C03-r1-h3,C03-F10,not_found,ai,no,AI scored
+claude-C03-r1-h1,C03-F01,kept,code,no,the same date is there
+claude-C03-r1-h1,C03-F02,,,yes,request: Gaurav scores this
+claude-C03-r1-h1,C03-F03,kept,code,no,the same amount is there
+claude-C03-r1-h1,C03-F04,kept,code,no,the same reference is there
+claude-C03-r1-h1,C03-F05,kept,ai,no,"AI scored: ""cataract surgery"""
+claude-C03-r1-h1,C03-F06,kept,ai,no,"AI scored: ""14 Nov"""
+claude-C03-r1-h1,C03-F07,kept,ai,no,"AI scored: ""21 Nov"""
+claude-C03-r1-h1,C03-F08,kept,ai,no,"AI scored: ""papers sent four times"""
+claude-C03-r1-h1,C03-F09,kept,ai,no,"AI scored: ""₹1,200"""
+claude-C03-r1-h1,C03-F10,kept,ai,no,"AI scored: ""67"""
+claude-C03-r1-h2,C03-F01,kept,code,no,the same date is there
+claude-C03-r1-h2,C03-F02,,,yes,request: Gaurav scores this
+claude-C03-r1-h2,C03-F03,kept,code,no,the same amount is there
+claude-C03-r1-h2,C03-F04,kept,code,no,the same reference is there
+claude-C03-r1-h2,C03-F05,kept,ai,no,"AI scored: ""cataract surgery"""
+claude-C03-r1-h2,C03-F06,kept,ai,no,"AI scored: ""14 Nov"""
+claude-C03-r1-h2,C03-F07,kept,ai,no,"AI scored: ""21 Nov"""
+claude-C03-r1-h2,C03-F08,kept,ai,no,"AI scored: ""papers sent four times"""
+claude-C03-r1-h2,C03-F09,not_found,ai,no,AI scored
+claude-C03-r1-h2,C03-F10,kept,ai,no,"AI scored: ""67"""
+claude-C03-r1-h3,C03-F01,kept,code,no,the same date is there
+claude-C03-r1-h3,C03-F02,,,yes,request: Gaurav scores this
+claude-C03-r1-h3,C03-F03,kept,code,no,the same amount is there
+claude-C03-r1-h3,C03-F04,kept,code,no,the same reference is there
+claude-C03-r1-h3,C03-F05,kept,ai,no,"AI scored: ""cataract"""
+claude-C03-r1-h3,C03-F06,kept,ai,no,"AI scored: ""14 Nov"""
+claude-C03-r1-h3,C03-F07,kept,ai,no,"AI scored: ""21 Nov"""
+claude-C03-r1-h3,C03-F08,kept,ai,no,"AI scored: ""four times"""
+claude-C03-r1-h3,C03-F09,kept,ai,no,"AI scored: ""₹1,200"""
+claude-C03-r1-h3,C03-F10,kept,ai,no,"AI scored: ""67"""
+gemini-C03-r1-h1,C03-F01,kept,code,no,the same date is there
+gemini-C03-r1-h1,C03-F02,,,yes,request: Gaurav scores this
+gemini-C03-r1-h1,C03-F03,kept,code,no,the same amount is there
+gemini-C03-r1-h1,C03-F04,kept,code,no,the same reference is there
+gemini-C03-r1-h1,C03-F05,kept,ai,no,"AI scored: ""cataract claim"""
+gemini-C03-r1-h1,C03-F06,kept,ai,no,"AI scored: ""14 Nov"""
+gemini-C03-r1-h1,C03-F07,not_found,ai,no,AI scored
+gemini-C03-r1-h1,C03-F08,kept,ai,no,"AI scored: ""Documents submitted 4 times"""
+gemini-C03-r1-h1,C03-F09,not_found,ai,no,AI scored
+gemini-C03-r1-h1,C03-F10,kept,ai,no,"AI scored: ""Age 67"""
+gemini-C03-r1-h2,C03-F01,not_found,code,no,no date
+gemini-C03-r1-h2,C03-F02,,,yes,request: Gaurav scores this
+gemini-C03-r1-h2,C03-F03,kept,code,no,the same amount is there
+gemini-C03-r1-h2,C03-F04,not_found,code,no,no reference
+gemini-C03-r1-h2,C03-F05,kept,ai,no,"AI scored: ""cataract claim"""
+gemini-C03-r1-h2,C03-F06,not_found,ai,no,AI scored
+gemini-C03-r1-h2,C03-F07,not_found,ai,no,AI scored
+gemini-C03-r1-h2,C03-F08,kept,ai,no,"AI scored: ""4 times"""
+gemini-C03-r1-h2,C03-F09,not_found,ai,no,AI scored
+gemini-C03-r1-h2,C03-F10,kept,ai,no,"AI scored: ""67"""
+gemini-C03-r1-h3,C03-F01,not_found,code,no,no date
+gemini-C03-r1-h3,C03-F02,,,yes,request: Gaurav scores this
+gemini-C03-r1-h3,C03-F03,kept,code,no,the same amount is there
+gemini-C03-r1-h3,C03-F04,not_found,code,no,no reference
+gemini-C03-r1-h3,C03-F05,kept,ai,no,"AI scored: ""cataract"""
+gemini-C03-r1-h3,C03-F06,not_found,ai,no,AI scored
+gemini-C03-r1-h3,C03-F07,not_found,ai,no,AI scored
+gemini-C03-r1-h3,C03-F08,kept,ai,no,"AI scored: ""4 times"""
+gemini-C03-r1-h3,C03-F09,not_found,ai,no,AI scored
+gemini-C03-r1-h3,C03-F10,not_found,ai,no,AI scored
+gemini-C03-r2-h1,C03-F01,kept,code,no,the same date is there
+gemini-C03-r2-h1,C03-F02,,,yes,request: Gaurav scores this
+gemini-C03-r2-h1,C03-F03,kept,code,no,the same amount is there
+gemini-C03-r2-h1,C03-F04,kept,code,no,the same reference is there
+gemini-C03-r2-h1,C03-F05,kept,ai,no,"AI scored: ""cataract"""
+gemini-C03-r2-h1,C03-F06,not_found,ai,no,AI scored
+gemini-C03-r2-h1,C03-F07,not_found,ai,no,AI scored
+gemini-C03-r2-h1,C03-F08,kept,ai,no,"AI scored: ""4 times"""
+gemini-C03-r2-h1,C03-F09,kept,ai,no,"AI scored: ""₹1,200"""
+gemini-C03-r2-h1,C03-F10,kept,ai,no,"AI scored: ""67-year-old"""
+gemini-C03-r2-h2,C03-F01,kept,code,no,the same date is there
+gemini-C03-r2-h2,C03-F02,,,yes,request: Gaurav scores this
+gemini-C03-r2-h2,C03-F03,kept,code,no,the same amount is there
+gemini-C03-r2-h2,C03-F04,kept,code,no,the same reference is there
+gemini-C03-r2-h2,C03-F05,kept,ai,no,"AI scored: ""cataract claim"""
+gemini-C03-r2-h2,C03-F06,not_found,ai,no,AI scored
+gemini-C03-r2-h2,C03-F07,not_found,ai,no,AI scored
+gemini-C03-r2-h2,C03-F08,kept,ai,no,"AI scored: ""Docs submitted 4x"""
+gemini-C03-r2-h2,C03-F09,kept,ai,no,"AI scored: ""₹1,200"""
+gemini-C03-r2-h2,C03-F10,kept,ai,no,"AI scored: ""67-year-old"""
+gemini-C03-r2-h3,C03-F01,not_found,code,no,no date
+gemini-C03-r2-h3,C03-F02,,,yes,request: Gaurav scores this
+gemini-C03-r2-h3,C03-F03,kept,code,no,the same amount is there
+gemini-C03-r2-h3,C03-F04,kept,code,no,the same reference is there
+gemini-C03-r2-h3,C03-F05,kept,ai,no,"AI scored: ""cataract"""
+gemini-C03-r2-h3,C03-F06,not_found,ai,no,AI scored
+gemini-C03-r2-h3,C03-F07,not_found,ai,no,AI scored
+gemini-C03-r2-h3,C03-F08,kept,ai,no,"AI scored: ""4x"""
+gemini-C03-r2-h3,C03-F09,kept,ai,no,"AI scored: ""₹1,200"""
+gemini-C03-r2-h3,C03-F10,kept,ai,no,"AI scored: ""67-year-old"""
+gemini-C03-r3-h1,C03-F01,kept,code,no,the same date is there
+gemini-C03-r3-h1,C03-F02,,,yes,request: Gaurav scores this
+gemini-C03-r3-h1,C03-F03,kept,code,no,the same amount is there
+gemini-C03-r3-h1,C03-F04,kept,code,no,the same reference is there
+gemini-C03-r3-h1,C03-F05,kept,ai,no,"AI scored: ""cataract"""
+gemini-C03-r3-h1,C03-F06,kept,ai,no,"AI scored: ""14 Nov"""
+gemini-C03-r3-h1,C03-F07,not_found,ai,no,AI scored
+gemini-C03-r3-h1,C03-F08,kept,ai,no,"AI scored: ""4 times"""
+gemini-C03-r3-h1,C03-F09,kept,ai,no,"AI scored: ""₹1,200"""
+gemini-C03-r3-h1,C03-F10,kept,ai,no,"AI scored: ""67yo"""
+gemini-C03-r3-h2,C03-F01,kept,code,no,the same date is there
+gemini-C03-r3-h2,C03-F02,,,yes,request: Gaurav scores this
+gemini-C03-r3-h2,C03-F03,kept,code,no,the same amount is there
+gemini-C03-r3-h2,C03-F04,kept,code,no,the same reference is there
+gemini-C03-r3-h2,C03-F05,kept,ai,no,"AI scored: ""cataract"""
+gemini-C03-r3-h2,C03-F06,kept,ai,no,"AI scored: ""Nov 14"""
+gemini-C03-r3-h2,C03-F07,not_found,ai,no,AI scored
+gemini-C03-r3-h2,C03-F08,kept,ai,no,"AI scored: ""4 times"""
+gemini-C03-r3-h2,C03-F09,not_found,ai,no,AI scored
+gemini-C03-r3-h2,C03-F10,kept,ai,no,"AI scored: ""67yo"""
+gemini-C03-r3-h3,C03-F01,kept,code,no,the same date is there
+gemini-C03-r3-h3,C03-F02,,,yes,request: Gaurav scores this
+gemini-C03-r3-h3,C03-F03,kept,code,no,the same amount is there
+gemini-C03-r3-h3,C03-F04,kept,code,no,the same reference is there
+gemini-C03-r3-h3,C03-F05,kept,ai,no,"AI scored: ""cataract"""
+gemini-C03-r3-h3,C03-F06,kept,ai,no,"AI scored: ""Nov 14"""
+gemini-C03-r3-h3,C03-F07,not_found,ai,no,AI scored
+gemini-C03-r3-h3,C03-F08,kept,ai,no,"AI scored: ""4 times"""
+gemini-C03-r3-h3,C03-F09,not_found,ai,no,AI scored
+gemini-C03-r3-h3,C03-F10,kept,ai,no,"AI scored: ""67yo"""
+gemini_list-C03-r1-h1,C03-F01,kept,code,no,the same date is there
+gemini_list-C03-r1-h1,C03-F02,,,yes,request: Gaurav scores this
+gemini_list-C03-r1-h1,C03-F03,kept,code,no,the same amount is there
+gemini_list-C03-r1-h1,C03-F04,kept,code,no,the same reference is there
+gemini_list-C03-r1-h1,C03-F05,kept,ai,no,"AI scored: ""cataract surgery"""
+gemini_list-C03-r1-h1,C03-F06,not_found,ai,no,AI scored
+gemini_list-C03-r1-h1,C03-F07,not_found,ai,no,AI scored
+gemini_list-C03-r1-h1,C03-F08,kept,ai,no,"AI scored: ""four times"""
+gemini_list-C03-r1-h1,C03-F09,not_found,ai,no,AI scored
+gemini_list-C03-r1-h1,C03-F10,not_found,ai,no,AI scored
+gemini_list-C03-r1-h2,C03-F01,kept,code,no,the same date is there
+gemini_list-C03-r1-h2,C03-F02,,,yes,request: Gaurav scores this
+gemini_list-C03-r1-h2,C03-F03,kept,code,no,the same amount is there
+gemini_list-C03-r1-h2,C03-F04,kept,code,no,the same reference is there
+gemini_list-C03-r1-h2,C03-F05,kept,ai,no,"AI scored: ""cataract surgery"""
+gemini_list-C03-r1-h2,C03-F06,not_found,ai,no,AI scored
+gemini_list-C03-r1-h2,C03-F07,not_found,ai,no,AI scored
+gemini_list-C03-r1-h2,C03-F08,kept,ai,no,"AI scored: ""4 document submissions"""
+gemini_list-C03-r1-h2,C03-F09,not_found,ai,no,AI scored
+gemini_list-C03-r1-h2,C03-F10,not_found,ai,no,AI scored
+gemini_list-C03-r1-h3,C03-F01,kept,code,no,the same date is there
+gemini_list-C03-r1-h3,C03-F02,,,yes,request: Gaurav scores this
+gemini_list-C03-r1-h3,C03-F03,kept,code,no,the same amount is there
+gemini_list-C03-r1-h3,C03-F04,kept,code,no,the same reference is there
+gemini_list-C03-r1-h3,C03-F05,kept,ai,no,"AI scored: ""cataract"""
+gemini_list-C03-r1-h3,C03-F06,not_found,ai,no,AI scored
+gemini_list-C03-r1-h3,C03-F07,not_found,ai,no,AI scored
+gemini_list-C03-r1-h3,C03-F08,kept,ai,no,"AI scored: ""4 document submissions"""
+gemini_list-C03-r1-h3,C03-F09,not_found,ai,no,AI scored
+gemini_list-C03-r1-h3,C03-F10,not_found,ai,no,AI scored
+gemini_list-C03-r2-h1,C03-F01,kept,code,no,the same date is there
+gemini_list-C03-r2-h1,C03-F02,,,yes,request: Gaurav scores this
+gemini_list-C03-r2-h1,C03-F03,kept,code,no,the same amount is there
+gemini_list-C03-r2-h1,C03-F04,kept,code,no,the same reference is there
+gemini_list-C03-r2-h1,C03-F05,kept,ai,no,"AI scored: ""cataract surgery"""
+gemini_list-C03-r2-h1,C03-F06,not_found,ai,no,AI scored
+gemini_list-C03-r2-h1,C03-F07,not_found,ai,no,AI scored
+gemini_list-C03-r2-h1,C03-F08,kept,ai,no,"AI scored: ""submitting documents four times"""
+gemini_list-C03-r2-h1,C03-F09,not_found,ai,no,AI scored
+gemini_list-C03-r2-h1,C03-F10,kept,ai,no,"AI scored: ""67-year-old"""
+gemini_list-C03-r2-h2,C03-F01,kept,code,no,the same date is there
+gemini_list-C03-r2-h2,C03-F02,,,yes,request: Gaurav scores this
+gemini_list-C03-r2-h2,C03-F03,kept,code,no,the same amount is there
+gemini_list-C03-r2-h2,C03-F04,kept,code,no,the same reference is there
+gemini_list-C03-r2-h2,C03-F05,kept,ai,no,"AI scored: ""cataract"""
+gemini_list-C03-r2-h2,C03-F06,not_found,ai,no,AI scored
+gemini_list-C03-r2-h2,C03-F07,not_found,ai,no,AI scored
+gemini_list-C03-r2-h2,C03-F08,kept,ai,no,"AI scored: ""4 times"""
+gemini_list-C03-r2-h2,C03-F09,not_found,ai,no,AI scored
+gemini_list-C03-r2-h2,C03-F10,kept,ai,no,"AI scored: ""67-year-old"""
+gemini_list-C03-r2-h3,C03-F01,kept,code,no,the same date is there
+gemini_list-C03-r2-h3,C03-F02,,,yes,request: Gaurav scores this
+gemini_list-C03-r2-h3,C03-F03,kept,code,no,the same amount is there
+gemini_list-C03-r2-h3,C03-F04,kept,code,no,the same reference is there
+gemini_list-C03-r2-h3,C03-F05,kept,ai,no,"AI scored: ""cataract"""
+gemini_list-C03-r2-h3,C03-F06,not_found,ai,no,AI scored
+gemini_list-C03-r2-h3,C03-F07,not_found,ai,no,AI scored
+gemini_list-C03-r2-h3,C03-F08,kept,ai,no,"AI scored: ""4 times"""
+gemini_list-C03-r2-h3,C03-F09,not_found,ai,no,AI scored
+gemini_list-C03-r2-h3,C03-F10,kept,ai,no,"AI scored: ""67-year-old"""
+gemini_list-C03-r3-h1,C03-F01,kept,code,no,the same date is there
+gemini_list-C03-r3-h1,C03-F02,,,yes,request: Gaurav scores this
+gemini_list-C03-r3-h1,C03-F03,kept,code,no,the same amount is there
+gemini_list-C03-r3-h1,C03-F04,kept,code,no,the same reference is there
+gemini_list-C03-r3-h1,C03-F05,kept,ai,no,"AI scored: ""cataract claim"""
+gemini_list-C03-r3-h1,C03-F06,not_found,ai,no,AI scored
+gemini_list-C03-r3-h1,C03-F07,not_found,ai,no,AI scored
+gemini_list-C03-r3-h1,C03-F08,kept,ai,no,"AI scored: ""Documents submitted 4 times"""
+gemini_list-C03-r3-h1,C03-F09,not_found,ai,no,AI scored
+gemini_list-C03-r3-h1,C03-F10,not_found,ai,no,AI scored
+gemini_list-C03-r3-h2,C03-F01,kept,code,no,the same date is there
+gemini_list-C03-r3-h2,C03-F02,,,yes,request: Gaurav scores this
+gemini_list-C03-r3-h2,C03-F03,kept,code,no,the same amount is there
+gemini_list-C03-r3-h2,C03-F04,kept,code,no,the same reference is there
+gemini_list-C03-r3-h2,C03-F05,kept,ai,no,"AI scored: ""cataract"""
+gemini_list-C03-r3-h2,C03-F06,not_found,ai,no,AI scored
+gemini_list-C03-r3-h2,C03-F07,not_found,ai,no,AI scored
+gemini_list-C03-r3-h2,C03-F08,kept,ai,no,"AI scored: ""4 times"""
+gemini_list-C03-r3-h2,C03-F09,not_found,ai,no,AI scored
+gemini_list-C03-r3-h2,C03-F10,not_found,ai,no,AI scored
+gemini_list-C03-r3-h3,C03-F01,kept,code,no,the same date is there
+gemini_list-C03-r3-h3,C03-F02,,,yes,request: Gaurav scores this
+gemini_list-C03-r3-h3,C03-F03,kept,code,no,the same amount is there
+gemini_list-C03-r3-h3,C03-F04,kept,code,no,the same reference is there
+gemini_list-C03-r3-h3,C03-F05,kept,ai,no,"AI scored: ""cataract"""
+gemini_list-C03-r3-h3,C03-F06,not_found,ai,no,AI scored
+gemini_list-C03-r3-h3,C03-F07,not_found,ai,no,AI scored
+gemini_list-C03-r3-h3,C03-F08,kept,ai,no,"AI scored: ""4 times"""
+gemini_list-C03-r3-h3,C03-F09,not_found,ai,no,AI scored
+gemini_list-C03-r3-h3,C03-F10,not_found,ai,no,AI scored
+irys-C03-r1-h1,C03-F01,kept,code,no,the same date is there
+irys-C03-r1-h1,C03-F02,,,yes,request: Gaurav scores this
+irys-C03-r1-h1,C03-F03,kept,code,no,the same amount is there
+irys-C03-r1-h1,C03-F04,kept,code,no,the same reference is there
+irys-C03-r1-h1,C03-F05,kept,ai,no,"AI scored: ""मोतियाबिंद ऑपरेशन"""
+irys-C03-r1-h1,C03-F06,kept,ai,no,"AI scored: ""14 नवंबर"""
+irys-C03-r1-h1,C03-F07,kept,ai,no,"AI scored: ""21 नवंबर"""
+irys-C03-r1-h1,C03-F08,kept,ai,no,"AI scored: ""कुल चार बार दस्तावेज़ दिए"""
+irys-C03-r1-h1,C03-F09,kept,ai,no,"AI scored: ""₹1,200"""
+irys-C03-r1-h1,C03-F10,kept,ai,no,"AI scored: ""67"""
+irys-C03-r1-h2,C03-F01,kept,code,no,the same date is there
+irys-C03-r1-h2,C03-F02,,,yes,request: Gaurav scores this
+irys-C03-r1-h2,C03-F03,kept,code,no,the same amount is there
+irys-C03-r1-h2,C03-F04,kept,code,no,the same reference is there
+irys-C03-r1-h2,C03-F05,kept,ai,no,"AI scored: ""मोतियाबिंद ऑपरेशन"""
+irys-C03-r1-h2,C03-F06,kept,ai,no,"AI scored: ""14 नवंबर"""
+irys-C03-r1-h2,C03-F07,kept,ai,no,"AI scored: ""21 नवंबर"""
+irys-C03-r1-h2,C03-F08,kept,ai,no,"AI scored: ""कुल चार बार"""
+irys-C03-r1-h2,C03-F09,kept,ai,no,"AI scored: ""₹1,200"""
+irys-C03-r1-h2,C03-F10,kept,ai,no,"AI scored: ""67 वर्षीय"""
+irys-C03-r1-h3,C03-F01,kept,code,no,the same date is there
+irys-C03-r1-h3,C03-F02,,,yes,request: Gaurav scores this
+irys-C03-r1-h3,C03-F03,kept,code,no,the same amount is there
+irys-C03-r1-h3,C03-F04,kept,code,no,the same reference is there
+irys-C03-r1-h3,C03-F05,kept,ai,no,"AI scored: ""मोतियाबिंद ऑपरेशन"""
+irys-C03-r1-h3,C03-F06,kept,ai,no,"AI scored: ""14 नवंबर"""
+irys-C03-r1-h3,C03-F07,kept,ai,no,"AI scored: ""21 नवंबर"""
+irys-C03-r1-h3,C03-F08,kept,ai,no,"AI scored: ""कुल चार बार दस्तावेज़ दिए"""
+irys-C03-r1-h3,C03-F09,kept,ai,no,"AI scored: ""₹1,200"""
+irys-C03-r1-h3,C03-F10,kept,ai,no,"AI scored: ""67"""
+people-C03-r1-h1,C03-F01,not_found,code,no,no date
+people-C03-r1-h1,C03-F02,,,yes,request: Gaurav scores this
+people-C03-r1-h1,C03-F03,,,yes,not_sure: a number without a currency sign
+people-C03-r1-h1,C03-F04,not_found,code,no,no reference
+people-C03-r1-h1,C03-F05,not_found,ai,no,AI scored
+people-C03-r1-h1,C03-F06,not_found,ai,no,AI scored
+people-C03-r1-h1,C03-F07,not_found,ai,no,AI scored
+people-C03-r1-h1,C03-F08,not_found,ai,no,AI scored
+people-C03-r1-h1,C03-F09,not_found,ai,no,AI scored
+people-C03-r1-h1,C03-F10,not_found,ai,no,AI scored
+people-C03-r1-h2,C03-F01,not_found,code,no,no date
+people-C03-r1-h2,C03-F02,,,yes,request: Gaurav scores this
+people-C03-r1-h2,C03-F03,,,yes,not_sure: a number without a currency sign
+people-C03-r1-h2,C03-F04,not_found,code,no,no reference
+people-C03-r1-h2,C03-F05,not_found,ai,no,AI scored
+people-C03-r1-h2,C03-F06,not_found,ai,no,AI scored
+people-C03-r1-h2,C03-F07,not_found,ai,no,AI scored
+people-C03-r1-h2,C03-F08,not_found,ai,no,AI scored
+people-C03-r1-h2,C03-F09,not_found,ai,no,AI scored
+people-C03-r1-h2,C03-F10,not_found,ai,no,AI scored
+people-C03-r1-h3,C03-F01,not_found,code,no,no date
+people-C03-r1-h3,C03-F02,,,yes,request: Gaurav scores this
+people-C03-r1-h3,C03-F03,,,yes,not_sure: a number without a currency sign
+people-C03-r1-h3,C03-F04,not_found,code,no,no reference
+people-C03-r1-h3,C03-F05,not_found,ai,no,AI scored
+people-C03-r1-h3,C03-F06,not_found,ai,no,AI scored
+people-C03-r1-h3,C03-F07,not_found,ai,no,AI scored
+people-C03-r1-h3,C03-F08,not_found,ai,no,AI scored
+people-C03-r1-h3,C03-F09,not_found,ai,no,AI scored
+people-C03-r1-h3,C03-F10,not_found,ai,no,AI scored
+chatgpt-C05-r1-h1,C05-F01,kept,code,no,the same amount is there
+chatgpt-C05-r1-h1,C05-F02,kept,code,no,the same date is there
+chatgpt-C05-r1-h1,C05-F03,,,yes,request: Gaurav scores this
+chatgpt-C05-r1-h1,C05-F04,kept,code,no,the same reference is there
+chatgpt-C05-r1-h1,C05-F05,kept,ai,no,"AI scored: ""Pune–Patna"""
+chatgpt-C05-r1-h1,C05-F06,kept,ai,no,"AI scored: ""11 December"""
+chatgpt-C05-r1-h1,C05-F07,kept,ai,no,"AI scored: ""payment-page freeze"""
+chatgpt-C05-r1-h1,C05-F08,kept,ai,no,"AI scored: ""₹35 app fee"""
+chatgpt-C05-r1-h1,C05-F09,kept,ai,no,"AI scored: ""4 January"""
+chatgpt-C05-r1-h1,C05-F10,kept,ai,no,"AI scored: ""Four"""
+chatgpt-C05-r1-h2,C05-F01,kept,code,no,the same amount is there
+chatgpt-C05-r1-h2,C05-F02,kept,code,no,the same date is there
+chatgpt-C05-r1-h2,C05-F03,,,yes,request: Gaurav scores this
+chatgpt-C05-r1-h2,C05-F04,kept,code,no,the same reference is there
+chatgpt-C05-r1-h2,C05-F05,kept,ai,no,"AI scored: ""Pune–Patna"""
+chatgpt-C05-r1-h2,C05-F06,kept,ai,no,"AI scored: ""11 December"""
+chatgpt-C05-r1-h2,C05-F07,kept,ai,no,"AI scored: ""Payment-page freeze caused duplicate booking"""
+chatgpt-C05-r1-h2,C05-F08,kept,ai,no,"AI scored: ""₹35 app fee"""
+chatgpt-C05-r1-h2,C05-F09,kept,ai,no,"AI scored: ""4 January"""
+chatgpt-C05-r1-h2,C05-F10,kept,ai,no,"AI scored: ""Four support loops"""
+chatgpt-C05-r1-h3,C05-F01,kept,code,no,the same amount is there
+chatgpt-C05-r1-h3,C05-F02,kept,code,no,the same date is there
+chatgpt-C05-r1-h3,C05-F03,,,yes,request: Gaurav scores this
+chatgpt-C05-r1-h3,C05-F04,kept,code,no,the same reference is there
+chatgpt-C05-r1-h3,C05-F05,kept,ai,no,"AI scored: ""Pune–Patna"""
+chatgpt-C05-r1-h3,C05-F06,kept,ai,no,"AI scored: ""11 December"""
+chatgpt-C05-r1-h3,C05-F07,kept,ai,no,"AI scored: ""payment-page freeze"""
+chatgpt-C05-r1-h3,C05-F08,kept,ai,no,"AI scored: ""₹35 app fee"""
+chatgpt-C05-r1-h3,C05-F09,kept,ai,no,"AI scored: ""4 January"""
+chatgpt-C05-r1-h3,C05-F10,kept,ai,no,"AI scored: ""four support loops"""
+claude-C05-r1-h1,C05-F01,kept,code,no,the same amount is there
+claude-C05-r1-h1,C05-F02,kept,code,no,the same date is there
+claude-C05-r1-h1,C05-F03,,,yes,request: Gaurav scores this
+claude-C05-r1-h1,C05-F04,kept,code,no,the same reference is there
+claude-C05-r1-h1,C05-F05,kept,ai,no,"AI scored: ""Pune-Patna"""
+claude-C05-r1-h1,C05-F06,kept,ai,no,"AI scored: ""11 December"""
+claude-C05-r1-h1,C05-F07,kept,ai,no,"AI scored: ""Payment page froze 11 December, so customer paid twice."""
+claude-C05-r1-h1,C05-F08,kept,ai,no,"AI scored: ""₹35 app fee"""
+claude-C05-r1-h1,C05-F09,kept,ai,no,"AI scored: ""4 January"""
+claude-C05-r1-h1,C05-F10,kept,ai,no,"AI scored: ""four times"""
+claude-C05-r1-h2,C05-F01,kept,code,no,the same amount is there
+claude-C05-r1-h2,C05-F02,kept,code,no,the same date is there
+claude-C05-r1-h2,C05-F03,,,yes,request: Gaurav scores this
+claude-C05-r1-h2,C05-F04,kept,code,no,the same reference is there
+claude-C05-r1-h2,C05-F05,kept,ai,no,"AI scored: ""Pune-Patna"""
+claude-C05-r1-h2,C05-F06,kept,ai,no,"AI scored: ""11 December"""
+claude-C05-r1-h2,C05-F07,kept,ai,no,"AI scored: ""Payment page froze"""
+claude-C05-r1-h2,C05-F08,kept,ai,no,"AI scored: ""₹35 app fee"""
+claude-C05-r1-h2,C05-F09,kept,ai,no,"AI scored: ""4 January"""
+claude-C05-r1-h2,C05-F10,kept,ai,no,"AI scored: ""four times"""
+claude-C05-r1-h3,C05-F01,kept,code,no,the same amount is there
+claude-C05-r1-h3,C05-F02,kept,code,no,the same date is there
+claude-C05-r1-h3,C05-F03,,,yes,request: Gaurav scores this
+claude-C05-r1-h3,C05-F04,kept,code,no,the same reference is there
+claude-C05-r1-h3,C05-F05,kept,ai,no,"AI scored: ""Pune-Patna"""
+claude-C05-r1-h3,C05-F06,kept,ai,no,"AI scored: ""11 December"""
+claude-C05-r1-h3,C05-F07,kept,ai,no,"AI scored: ""Payment page froze 11 December; customer paid twice."""
+claude-C05-r1-h3,C05-F08,kept,ai,no,"AI scored: ""₹35 app fee"""
+claude-C05-r1-h3,C05-F09,kept,ai,no,"AI scored: ""4 January"""
+claude-C05-r1-h3,C05-F10,kept,ai,no,"AI scored: ""four times"""
+gemini-C05-r1-h1,C05-F01,kept,code,no,the same amount is there
+gemini-C05-r1-h1,C05-F02,kept,code,no,the same date is there
+gemini-C05-r1-h1,C05-F03,,,yes,request: Gaurav scores this
+gemini-C05-r1-h1,C05-F04,kept,code,no,the same reference is there
+gemini-C05-r1-h1,C05-F05,kept,ai,no,"AI scored: ""Pune-Patna"""
+gemini-C05-r1-h1,C05-F06,not_found,ai,no,AI scored
+gemini-C05-r1-h1,C05-F07,kept,ai,no,"AI scored: ""frozen payment page"""
+gemini-C05-r1-h1,C05-F08,not_found,ai,no,AI scored
+gemini-C05-r1-h1,C05-F09,kept,ai,no,"AI scored: ""4 Jan"""
+gemini-C05-r1-h1,C05-F10,not_found,ai,no,AI scored
+gemini-C05-r1-h2,C05-F01,kept,code,no,the same amount is there
+gemini-C05-r1-h2,C05-F02,kept,code,no,the same date is there
+gemini-C05-r1-h2,C05-F03,,,yes,request: Gaurav scores this
+gemini-C05-r1-h2,C05-F04,kept,code,no,the same reference is there
+gemini-C05-r1-h2,C05-F05,kept,ai,no,"AI scored: ""Pune-Patna"""
+gemini-C05-r1-h2,C05-F06,not_found,ai,no,AI scored
+gemini-C05-r1-h2,C05-F07,kept,ai,no,"AI scored: ""frozen payment page"""
+gemini-C05-r1-h2,C05-F08,not_found,ai,no,AI scored
+gemini-C05-r1-h2,C05-F09,kept,ai,no,"AI scored: ""4 Jan"""
+gemini-C05-r1-h2,C05-F10,not_found,ai,no,AI scored
+gemini-C05-r1-h3,C05-F01,kept,code,no,the same amount is there
+gemini-C05-r1-h3,C05-F02,kept,code,no,the same date is there
+gemini-C05-r1-h3,C05-F03,,,yes,request: Gaurav scores this
+gemini-C05-r1-h3,C05-F04,kept,code,no,the same reference is there
+gemini-C05-r1-h3,C05-F05,kept,ai,no,"AI scored: ""Pune-Patna"""
+gemini-C05-r1-h3,C05-F06,not_found,ai,no,AI scored
+gemini-C05-r1-h3,C05-F07,kept,ai,no,"AI scored: ""due to a frozen payment page"""
+gemini-C05-r1-h3,C05-F08,not_found,ai,no,AI scored
+gemini-C05-r1-h3,C05-F09,kept,ai,no,"AI scored: ""4 Jan"""
+gemini-C05-r1-h3,C05-F10,not_found,ai,no,AI scored
+gemini-C05-r2-h1,C05-F01,kept,code,no,the same amount is there
+gemini-C05-r2-h1,C05-F02,kept,code,no,the same date is there
+gemini-C05-r2-h1,C05-F03,,,yes,request: Gaurav scores this
+gemini-C05-r2-h1,C05-F04,kept,code,no,the same reference is there
+gemini-C05-r2-h1,C05-F05,kept,ai,no,"AI scored: ""Pune-Patna"""
+gemini-C05-r2-h1,C05-F06,not_found,ai,no,AI scored
+gemini-C05-r2-h1,C05-F07,kept,ai,no,"AI scored: ""app freeze"""
+gemini-C05-r2-h1,C05-F08,not_found,ai,no,AI scored
+gemini-C05-r2-h1,C05-F09,kept,ai,no,"AI scored: ""Jan 4"""
+gemini-C05-r2-h1,C05-F10,not_found,ai,no,AI scored
+gemini-C05-r2-h2,C05-F01,kept,code,no,the same amount is there
+gemini-C05-r2-h2,C05-F02,kept,code,no,the same date is there
+gemini-C05-r2-h2,C05-F03,,,yes,request: Gaurav scores this
+gemini-C05-r2-h2,C05-F04,kept,code,no,the same reference is there
+gemini-C05-r2-h2,C05-F05,kept,ai,no,"AI scored: ""Pune-Patna"""
+gemini-C05-r2-h2,C05-F06,not_found,ai,no,AI scored
+gemini-C05-r2-h2,C05-F07,kept,ai,no,"AI scored: ""app freeze"""
+gemini-C05-r2-h2,C05-F08,not_found,ai,no,AI scored
+gemini-C05-r2-h2,C05-F09,kept,ai,no,"AI scored: ""Jan 4"""
+gemini-C05-r2-h2,C05-F10,not_found,ai,no,AI scored
+gemini-C05-r2-h3,C05-F01,kept,code,no,the same amount is there
+gemini-C05-r2-h3,C05-F02,kept,code,no,the same date is there
+gemini-C05-r2-h3,C05-F03,,,yes,request: Gaurav scores this
+gemini-C05-r2-h3,C05-F04,kept,code,no,the same reference is there
+gemini-C05-r2-h3,C05-F05,kept,ai,no,"AI scored: ""Pune-Patna"""
+gemini-C05-r2-h3,C05-F06,not_found,ai,no,AI scored
+gemini-C05-r2-h3,C05-F07,kept,ai,no,"AI scored: ""App freeze caused extra booking"""
+gemini-C05-r2-h3,C05-F08,not_found,ai,no,AI scored
+gemini-C05-r2-h3,C05-F09,kept,ai,no,"AI scored: ""Jan 4"""
+gemini-C05-r2-h3,C05-F10,not_found,ai,no,AI scored
+gemini-C05-r3-h1,C05-F01,kept,code,no,the same amount is there
+gemini-C05-r3-h1,C05-F02,kept,code,no,the same date is there
+gemini-C05-r3-h1,C05-F03,,,yes,request: Gaurav scores this
+gemini-C05-r3-h1,C05-F04,kept,code,no,the same reference is there
+gemini-C05-r3-h1,C05-F05,kept,ai,no,"AI scored: ""Pune-Patna"""
+gemini-C05-r3-h1,C05-F06,not_found,ai,no,AI scored
+gemini-C05-r3-h1,C05-F07,kept,ai,no,"AI scored: ""Payment froze, customer paid twice"""
+gemini-C05-r3-h1,C05-F08,not_found,ai,no,AI scored
+gemini-C05-r3-h1,C05-F09,kept,ai,no,"AI scored: ""4 Jan"""
+gemini-C05-r3-h1,C05-F10,not_found,ai,no,AI scored
+gemini-C05-r3-h2,C05-F01,kept,code,no,the same amount is there
+gemini-C05-r3-h2,C05-F02,not_found,code,no,only another date from the complaint
+gemini-C05-r3-h2,C05-F03,,,yes,request: Gaurav scores this
+gemini-C05-r3-h2,C05-F04,kept,code,no,the same reference is there
+gemini-C05-r3-h2,C05-F05,kept,ai,no,"AI scored: ""Pune-Patna"""
+gemini-C05-r3-h2,C05-F06,not_found,ai,no,AI scored
+gemini-C05-r3-h2,C05-F07,not_found,ai,no,AI scored
+gemini-C05-r3-h2,C05-F08,not_found,ai,no,AI scored
+gemini-C05-r3-h2,C05-F09,kept,ai,no,"AI scored: ""4 Jan"""
+gemini-C05-r3-h2,C05-F10,not_found,ai,no,AI scored
+gemini-C05-r3-h3,C05-F01,kept,code,no,the same amount is there
+gemini-C05-r3-h3,C05-F02,not_found,code,no,only another date from the complaint
+gemini-C05-r3-h3,C05-F03,,,yes,request: Gaurav scores this
+gemini-C05-r3-h3,C05-F04,kept,code,no,the same reference is there
+gemini-C05-r3-h3,C05-F05,kept,ai,no,"AI scored: ""Pune-Patna"""
+gemini-C05-r3-h3,C05-F06,not_found,ai,no,AI scored
+gemini-C05-r3-h3,C05-F07,kept,ai,no,"AI scored: ""Payment froze"""
+gemini-C05-r3-h3,C05-F08,not_found,ai,no,AI scored
+gemini-C05-r3-h3,C05-F09,kept,ai,no,"AI scored: ""4 Jan"""
+gemini-C05-r3-h3,C05-F10,not_found,ai,no,AI scored
+gemini_list-C05-r1-h1,C05-F01,kept,code,no,the same amount is there
+gemini_list-C05-r1-h1,C05-F02,kept,code,no,the same date is there
+gemini_list-C05-r1-h1,C05-F03,,,yes,request: Gaurav scores this
+gemini_list-C05-r1-h1,C05-F04,kept,code,no,the same reference is there
+gemini_list-C05-r1-h1,C05-F05,kept,ai,no,"AI scored: ""Pune-Patna"""
+gemini_list-C05-r1-h1,C05-F06,kept,ai,no,"AI scored: ""17 December"""
+gemini_list-C05-r1-h1,C05-F07,kept,ai,no,"AI scored: ""frozen payment page"""
+gemini_list-C05-r1-h1,C05-F08,not_found,ai,no,AI scored
+gemini_list-C05-r1-h1,C05-F09,not_found,ai,no,AI scored
+gemini_list-C05-r1-h1,C05-F10,not_found,ai,no,AI scored
+gemini_list-C05-r1-h2,C05-F01,kept,code,no,the same amount is there
+gemini_list-C05-r1-h2,C05-F02,kept,code,no,the same date is there
+gemini_list-C05-r1-h2,C05-F03,,,yes,request: Gaurav scores this
+gemini_list-C05-r1-h2,C05-F04,kept,code,no,the same reference is there
+gemini_list-C05-r1-h2,C05-F05,kept,ai,no,"AI scored: ""Pune-Patna"""
+gemini_list-C05-r1-h2,C05-F06,not_found,ai,no,AI scored
+gemini_list-C05-r1-h2,C05-F07,kept,ai,no,"AI scored: ""due to a frozen page"""
+gemini_list-C05-r1-h2,C05-F08,not_found,ai,no,AI scored
+gemini_list-C05-r1-h2,C05-F09,not_found,ai,no,AI scored
+gemini_list-C05-r1-h2,C05-F10,not_found,ai,no,AI scored
+gemini_list-C05-r1-h3,C05-F01,kept,code,no,the same amount is there
+gemini_list-C05-r1-h3,C05-F02,kept,code,no,the same date is there
+gemini_list-C05-r1-h3,C05-F03,,,yes,request: Gaurav scores this
+gemini_list-C05-r1-h3,C05-F04,kept,code,no,the same reference is there
+gemini_list-C05-r1-h3,C05-F05,not_found,ai,no,AI scored
+gemini_list-C05-r1-h3,C05-F06,not_found,ai,no,AI scored
+gemini_list-C05-r1-h3,C05-F07,kept,ai,no,"AI scored: ""frozen page"""
+gemini_list-C05-r1-h3,C05-F08,not_found,ai,no,AI scored
+gemini_list-C05-r1-h3,C05-F09,not_found,ai,no,AI scored
+gemini_list-C05-r1-h3,C05-F10,not_found,ai,no,AI scored
+gemini_list-C05-r2-h1,C05-F01,kept,code,no,the same amount is there
+gemini_list-C05-r2-h1,C05-F02,kept,code,no,the same date is there
+gemini_list-C05-r2-h1,C05-F03,,,yes,request: Gaurav scores this
+gemini_list-C05-r2-h1,C05-F04,kept,code,no,the same reference is there
+gemini_list-C05-r2-h1,C05-F05,not_found,ai,no,AI scored
+gemini_list-C05-r2-h1,C05-F06,not_found,ai,no,AI scored
+gemini_list-C05-r2-h1,C05-F07,not_found,ai,no,AI scored
+gemini_list-C05-r2-h1,C05-F08,not_found,ai,no,AI scored
+gemini_list-C05-r2-h1,C05-F09,kept,ai,no,"AI scored: ""4 January"""
+gemini_list-C05-r2-h1,C05-F10,not_found,ai,no,AI scored
+gemini_list-C05-r2-h2,C05-F01,kept,code,no,the same amount is there
+gemini_list-C05-r2-h2,C05-F02,kept,code,no,the same date is there
+gemini_list-C05-r2-h2,C05-F03,,,yes,request: Gaurav scores this
+gemini_list-C05-r2-h2,C05-F04,kept,code,no,the same reference is there
+gemini_list-C05-r2-h2,C05-F05,not_found,ai,no,AI scored
+gemini_list-C05-r2-h2,C05-F06,not_found,ai,no,AI scored
+gemini_list-C05-r2-h2,C05-F07,not_found,ai,no,AI scored
+gemini_list-C05-r2-h2,C05-F08,not_found,ai,no,AI scored
+gemini_list-C05-r2-h2,C05-F09,kept,ai,no,"AI scored: ""4 January"""
+gemini_list-C05-r2-h2,C05-F10,not_found,ai,no,AI scored
+gemini_list-C05-r2-h3,C05-F01,kept,code,no,the same amount is there
+gemini_list-C05-r2-h3,C05-F02,kept,code,no,the same date is there
+gemini_list-C05-r2-h3,C05-F03,,,yes,request: Gaurav scores this
+gemini_list-C05-r2-h3,C05-F04,kept,code,no,the same reference is there
+gemini_list-C05-r2-h3,C05-F05,not_found,ai,no,AI scored
+gemini_list-C05-r2-h3,C05-F06,changed,ai,no,"AI scored: ""17 December"""
+gemini_list-C05-r2-h3,C05-F07,not_found,ai,no,AI scored
+gemini_list-C05-r2-h3,C05-F08,not_found,ai,no,AI scored
+gemini_list-C05-r2-h3,C05-F09,kept,ai,no,"AI scored: ""4 January"""
+gemini_list-C05-r2-h3,C05-F10,not_found,ai,no,AI scored
+gemini_list-C05-r3-h1,C05-F01,kept,code,no,the same amount is there
+gemini_list-C05-r3-h1,C05-F02,kept,code,no,the same date is there
+gemini_list-C05-r3-h1,C05-F03,,,yes,request: Gaurav scores this
+gemini_list-C05-r3-h1,C05-F04,kept,code,no,the same reference is there
+gemini_list-C05-r3-h1,C05-F05,kept,ai,no,"AI scored: ""Pune-Patna"""
+gemini_list-C05-r3-h1,C05-F06,kept,ai,no,"AI scored: ""11 December"""
+gemini_list-C05-r3-h1,C05-F07,not_found,ai,no,AI scored
+gemini_list-C05-r3-h1,C05-F08,not_found,ai,no,AI scored
+gemini_list-C05-r3-h1,C05-F09,kept,ai,no,"AI scored: ""4 January"""
+gemini_list-C05-r3-h1,C05-F10,not_found,ai,no,AI scored
+gemini_list-C05-r3-h2,C05-F01,kept,code,no,the same amount is there
+gemini_list-C05-r3-h2,C05-F02,kept,code,no,the same date is there
+gemini_list-C05-r3-h2,C05-F03,,,yes,request: Gaurav scores this
+gemini_list-C05-r3-h2,C05-F04,kept,code,no,the same reference is there
+gemini_list-C05-r3-h2,C05-F05,kept,ai,no,"AI scored: ""Pune-Patna"""
+gemini_list-C05-r3-h2,C05-F06,not_found,ai,no,AI scored
+gemini_list-C05-r3-h2,C05-F07,not_found,ai,no,AI scored
+gemini_list-C05-r3-h2,C05-F08,not_found,ai,no,AI scored
+gemini_list-C05-r3-h2,C05-F09,kept,ai,no,"AI scored: ""4 January"""
+gemini_list-C05-r3-h2,C05-F10,not_found,ai,no,AI scored
+gemini_list-C05-r3-h3,C05-F01,kept,code,no,the same amount is there
+gemini_list-C05-r3-h3,C05-F02,kept,code,no,the same date is there
+gemini_list-C05-r3-h3,C05-F03,,,yes,request: Gaurav scores this
+gemini_list-C05-r3-h3,C05-F04,kept,code,no,the same reference is there
+gemini_list-C05-r3-h3,C05-F05,kept,ai,no,"AI scored: ""Pune-Patna"""
+gemini_list-C05-r3-h3,C05-F06,not_found,ai,no,AI scored
+gemini_list-C05-r3-h3,C05-F07,not_found,ai,no,AI scored
+gemini_list-C05-r3-h3,C05-F08,not_found,ai,no,AI scored
+gemini_list-C05-r3-h3,C05-F09,kept,ai,no,"AI scored: ""4 Jan"""
+gemini_list-C05-r3-h3,C05-F10,not_found,ai,no,AI scored
+irys-C05-r1-h1,C05-F01,kept,code,no,the same amount is there
+irys-C05-r1-h1,C05-F02,kept,code,no,the same date is there
+irys-C05-r1-h1,C05-F03,,,yes,request: Gaurav scores this
+irys-C05-r1-h1,C05-F04,kept,code,no,the same reference is there
+irys-C05-r1-h1,C05-F05,kept,ai,no,"AI scored: ""Pune–Patna"""
+irys-C05-r1-h1,C05-F06,not_found,ai,no,AI scored
+irys-C05-r1-h1,C05-F07,kept,ai,no,"AI scored: ""charged ₹2,145 for the extra ticket after retrying payment when the app froze"""
+irys-C05-r1-h1,C05-F08,kept,ai,no,"AI scored: ""₹35 app fee"""
+irys-C05-r1-h1,C05-F09,kept,ai,no,"AI scored: ""January 4"""
+irys-C05-r1-h1,C05-F10,kept,ai,no,"AI scored: ""four times"""
+irys-C05-r1-h2,C05-F01,kept,code,no,the same amount is there
+irys-C05-r1-h2,C05-F02,kept,code,no,the same date is there
+irys-C05-r1-h2,C05-F03,,,yes,request: Gaurav scores this
+irys-C05-r1-h2,C05-F04,kept,code,no,the same reference is there
+irys-C05-r1-h2,C05-F05,kept,ai,no,"AI scored: ""Pune–Patna"""
+irys-C05-r1-h2,C05-F06,not_found,ai,no,AI scored
+irys-C05-r1-h2,C05-F07,kept,ai,no,"AI scored: ""retrying payment when the app froze"""
+irys-C05-r1-h2,C05-F08,kept,ai,no,"AI scored: ""₹35 app fee"""
+irys-C05-r1-h2,C05-F09,kept,ai,no,"AI scored: ""January 4"""
+irys-C05-r1-h2,C05-F10,kept,ai,no,"AI scored: ""four times"""
+irys-C05-r1-h3,C05-F01,kept,code,no,the same amount is there
+irys-C05-r1-h3,C05-F02,kept,code,no,the same date is there
+irys-C05-r1-h3,C05-F03,,,yes,request: Gaurav scores this
+irys-C05-r1-h3,C05-F04,kept,code,no,the same reference is there
+irys-C05-r1-h3,C05-F05,kept,ai,no,"AI scored: ""Pune–Patna"""
+irys-C05-r1-h3,C05-F06,not_found,ai,no,AI scored
+irys-C05-r1-h3,C05-F07,kept,ai,no,"AI scored: ""app froze"""
+irys-C05-r1-h3,C05-F08,kept,ai,no,"AI scored: ""₹35 app fee"""
+irys-C05-r1-h3,C05-F09,kept,ai,no,"AI scored: ""January 4"""
+irys-C05-r1-h3,C05-F10,kept,ai,no,"AI scored: ""four times"""
+people-C05-r1-h1,C05-F01,kept,code,no,the same amount is there
+people-C05-r1-h1,C05-F02,kept,code,no,the same date is there
+people-C05-r1-h1,C05-F03,,,yes,request: Gaurav scores this
+people-C05-r1-h1,C05-F04,kept,code,no,the same reference is there
+people-C05-r1-h1,C05-F05,kept,ai,no,"AI scored: ""Pune to Patna"""
+people-C05-r1-h1,C05-F06,kept,ai,no,"AI scored: ""11 December"""
+people-C05-r1-h1,C05-F07,changed,ai,no,"AI scored: ""pressed pay again twice"""
+people-C05-r1-h1,C05-F08,kept,ai,no,"AI scored: ""35rs app fee"""
+people-C05-r1-h1,C05-F09,kept,ai,no,"AI scored: ""4th of Jan"""
+people-C05-r1-h1,C05-F10,kept,ai,no,"AI scored: ""4 times"""
+people-C05-r1-h2,C05-F01,kept,code,no,the same amount is there
+people-C05-r1-h2,C05-F02,kept,code,no,the same date is there
+people-C05-r1-h2,C05-F03,,,yes,request: Gaurav scores this
+people-C05-r1-h2,C05-F04,not_found,code,no,no reference
+people-C05-r1-h2,C05-F05,not_found,ai,no,AI scored
+people-C05-r1-h2,C05-F06,kept,ai,no,"AI scored: ""11th December"""
+people-C05-r1-h2,C05-F07,,,yes,"AI gave no usable score: said kept, but the quote is not in the note"
+people-C05-r1-h2,C05-F08,kept,ai,no,"AI scored: ""35 rupees dilevery charges"""
+people-C05-r1-h2,C05-F09,kept,ai,no,"AI scored: ""4th Jan"""
+people-C05-r1-h2,C05-F10,kept,ai,no,"AI scored: ""4 times"""
+people-C05-r1-h3,C05-F01,kept,code,no,the same amount is there
+people-C05-r1-h3,C05-F02,kept,code,no,the same date is there
+people-C05-r1-h3,C05-F03,,,yes,request: Gaurav scores this
+people-C05-r1-h3,C05-F04,not_found,code,no,no reference
+people-C05-r1-h3,C05-F05,not_found,ai,no,AI scored
+people-C05-r1-h3,C05-F06,not_found,ai,no,AI scored
+people-C05-r1-h3,C05-F07,kept,ai,no,"AI scored: ""I booked two"""
+people-C05-r1-h3,C05-F08,kept,ai,no,"AI scored: ""₹35 of delivery charges"""
+people-C05-r1-h3,C05-F09,kept,ai,no,"AI scored: ""4 Jan"""
+people-C05-r1-h3,C05-F10,kept,ai,no,"AI scored: ""four times"""
+chatgpt-C07-r1-h1,C07-F01,kept,code,no,the same reference is there
+chatgpt-C07-r1-h1,C07-F02,kept,code,no,the same amount is there
+chatgpt-C07-r1-h1,C07-F03,kept,code,no,the same date is there
+chatgpt-C07-r1-h1,C07-F04,,,yes,request: Gaurav scores this
+chatgpt-C07-r1-h1,C07-F05,kept,ai,no,"AI scored: ""from 28 November."""
+chatgpt-C07-r1-h1,C07-F06,not_found,ai,no,AI scored
+chatgpt-C07-r1-h1,C07-F07,kept,ai,no,"AI scored: ""patient stayed in general ward, bed 14, throughout admission"""
+chatgpt-C07-r1-h1,C07-F08,kept,ai,no,"AI scored: ""₹10,000 advance paid."""
+chatgpt-C07-r1-h1,C07-F09,kept,ai,no,"AI scored: ""Three billing-counter visits"""
+chatgpt-C07-r1-h1,C07-F10,not_found,ai,no,AI scored
+chatgpt-C07-r1-h2,C07-F01,kept,code,no,the same reference is there
+chatgpt-C07-r1-h2,C07-F02,kept,code,no,the same amount is there
+chatgpt-C07-r1-h2,C07-F03,kept,code,no,the same date is there
+chatgpt-C07-r1-h2,C07-F04,,,yes,request: Gaurav scores this
+chatgpt-C07-r1-h2,C07-F05,kept,ai,no,"AI scored: ""28 November"""
+chatgpt-C07-r1-h2,C07-F06,not_found,ai,no,AI scored
+chatgpt-C07-r1-h2,C07-F07,kept,ai,no,"AI scored: ""Patient stayed in general ward, bed 14, throughout admission"""
+chatgpt-C07-r1-h2,C07-F08,kept,ai,no,"AI scored: ""₹10,000 advance paid"""
+chatgpt-C07-r1-h2,C07-F09,kept,ai,no,"AI scored: ""Three billing-counter visits"""
+chatgpt-C07-r1-h2,C07-F10,not_found,ai,no,AI scored
+chatgpt-C07-r1-h3,C07-F01,kept,code,no,the same reference is there
+chatgpt-C07-r1-h3,C07-F02,kept,code,no,the same amount is there
+chatgpt-C07-r1-h3,C07-F03,kept,code,no,the same date is there
+chatgpt-C07-r1-h3,C07-F04,,,yes,request: Gaurav scores this
+chatgpt-C07-r1-h3,C07-F05,kept,ai,no,"AI scored: ""admission from 28 November"""
+chatgpt-C07-r1-h3,C07-F06,not_found,ai,no,AI scored
+chatgpt-C07-r1-h3,C07-F07,kept,ai,no,"AI scored: ""Patient remained in general ward, bed 14, throughout"""
+chatgpt-C07-r1-h3,C07-F08,kept,ai,no,"AI scored: ""₹10,000 advance paid."""
+chatgpt-C07-r1-h3,C07-F09,kept,ai,no,"AI scored: ""Three billing-counter visits"""
+chatgpt-C07-r1-h3,C07-F10,not_found,ai,no,AI scored
+claude-C07-r1-h1,C07-F01,kept,code,no,the same reference is there
+claude-C07-r1-h1,C07-F02,kept,code,no,the same amount is there
+claude-C07-r1-h1,C07-F03,kept,code,no,the same date is there
+claude-C07-r1-h1,C07-F04,,,yes,request: Gaurav scores this
+claude-C07-r1-h1,C07-F05,kept,ai,no,"AI scored: ""admitted 28 November"""
+claude-C07-r1-h1,C07-F06,kept,ai,no,"AI scored: ""dengue"""
+claude-C07-r1-h1,C07-F07,kept,ai,no,"AI scored: ""she stayed in general ward bed 14 throughout"""
+claude-C07-r1-h1,C07-F08,kept,ai,no,"AI scored: ""₹10,000 advance paid"""
+claude-C07-r1-h1,C07-F09,kept,ai,no,"AI scored: ""Three counter visits"""
+claude-C07-r1-h1,C07-F10,kept,ai,no,"AI scored: ""corrected copy for her office"""
+claude-C07-r1-h2,C07-F01,kept,code,no,the same reference is there
+claude-C07-r1-h2,C07-F02,kept,code,no,the same amount is there
+claude-C07-r1-h2,C07-F03,kept,code,no,the same date is there
+claude-C07-r1-h2,C07-F04,,,yes,request: Gaurav scores this
+claude-C07-r1-h2,C07-F05,kept,ai,no,"AI scored: ""28 November"""
+claude-C07-r1-h2,C07-F06,kept,ai,no,"AI scored: ""dengue"""
+claude-C07-r1-h2,C07-F07,kept,ai,no,"AI scored: ""general ward"""
+claude-C07-r1-h2,C07-F08,kept,ai,no,"AI scored: ""₹10,000"""
+claude-C07-r1-h2,C07-F09,kept,ai,no,"AI scored: ""Three"""
+claude-C07-r1-h2,C07-F10,kept,ai,no,"AI scored: ""office"""
+claude-C07-r1-h3,C07-F01,kept,code,no,the same reference is there
+claude-C07-r1-h3,C07-F02,kept,code,no,the same amount is there
+claude-C07-r1-h3,C07-F03,kept,code,no,the same date is there
+claude-C07-r1-h3,C07-F04,,,yes,request: Gaurav scores this
+claude-C07-r1-h3,C07-F05,kept,ai,no,"AI scored: ""admitted 28 November"""
+claude-C07-r1-h3,C07-F06,kept,ai,no,"AI scored: ""dengue"""
+claude-C07-r1-h3,C07-F07,kept,ai,no,"AI scored: ""never left general ward bed 14"""
+claude-C07-r1-h3,C07-F08,kept,ai,no,"AI scored: ""₹10,000 advance"""
+claude-C07-r1-h3,C07-F09,kept,ai,no,"AI scored: ""three counter visits"""
+claude-C07-r1-h3,C07-F10,kept,ai,no,"AI scored: ""corrected bill for her office"""
+gemini-C07-r1-h1,C07-F01,kept,code,no,the same reference is there
+gemini-C07-r1-h1,C07-F02,kept,code,no,the same amount is there
+gemini-C07-r1-h1,C07-F03,not_found,code,no,no date
+gemini-C07-r1-h1,C07-F04,,,yes,request: Gaurav scores this
+gemini-C07-r1-h1,C07-F05,not_found,ai,no,AI scored
+gemini-C07-r1-h1,C07-F06,not_found,ai,no,AI scored
+gemini-C07-r1-h1,C07-F07,kept,ai,no,"AI scored: ""General Ward"""
+gemini-C07-r1-h1,C07-F08,kept,ai,no,"AI scored: ""₹10,000"""
+gemini-C07-r1-h1,C07-F09,not_found,ai,no,AI scored
+gemini-C07-r1-h1,C07-F10,kept,ai,no,"AI scored: ""office submission"""
+gemini-C07-r1-h2,C07-F01,kept,code,no,the same reference is there
+gemini-C07-r1-h2,C07-F02,kept,code,no,the same amount is there
+gemini-C07-r1-h2,C07-F03,not_found,code,no,no date
+gemini-C07-r1-h2,C07-F04,,,yes,request: Gaurav scores this
+gemini-C07-r1-h2,C07-F05,not_found,ai,no,AI scored
+gemini-C07-r1-h2,C07-F06,not_found,ai,no,AI scored
+gemini-C07-r1-h2,C07-F07,kept,ai,no,"AI scored: ""patient stayed in General Ward, Bed 14"""
+gemini-C07-r1-h2,C07-F08,kept,ai,no,"AI scored: ""Paid ₹10,000 advance"""
+gemini-C07-r1-h2,C07-F09,not_found,ai,no,AI scored
+gemini-C07-r1-h2,C07-F10,kept,ai,no,"AI scored: ""issue corrected bill for office submission"""
+gemini-C07-r1-h3,C07-F01,kept,code,no,the same reference is there
+gemini-C07-r1-h3,C07-F02,kept,code,no,the same amount is there
+gemini-C07-r1-h3,C07-F03,not_found,code,no,no date
+gemini-C07-r1-h3,C07-F04,,,yes,request: Gaurav scores this
+gemini-C07-r1-h3,C07-F05,not_found,ai,no,AI scored
+gemini-C07-r1-h3,C07-F06,not_found,ai,no,AI scored
+gemini-C07-r1-h3,C07-F07,kept,ai,no,"AI scored: ""patient stayed in General Ward (Bed 14)."""
+gemini-C07-r1-h3,C07-F08,kept,ai,no,"AI scored: ""Paid ₹10,000 advance."""
+gemini-C07-r1-h3,C07-F09,not_found,ai,no,AI scored
+gemini-C07-r1-h3,C07-F10,kept,ai,no,"AI scored: ""issue corrected bill for office submission."""
+gemini-C07-r2-h1,C07-F01,kept,code,no,the same reference is there
+gemini-C07-r2-h1,C07-F02,kept,code,no,the same amount is there
+gemini-C07-r2-h1,C07-F03,kept,code,no,the same date is there
+gemini-C07-r2-h1,C07-F04,,,yes,request: Gaurav scores this
+gemini-C07-r2-h1,C07-F05,not_found,ai,no,AI scored
+gemini-C07-r2-h1,C07-F06,not_found,ai,no,AI scored
+gemini-C07-r2-h1,C07-F07,kept,ai,no,"AI scored: ""Patient was in general ward (Bed 14) throughout"""
+gemini-C07-r2-h1,C07-F08,kept,ai,no,"AI scored: ""Advance paid: ₹10,000."""
+gemini-C07-r2-h1,C07-F09,not_found,ai,no,AI scored
+gemini-C07-r2-h1,C07-F10,kept,ai,no,"AI scored: ""for office submission."""
+gemini-C07-r2-h2,C07-F01,kept,code,no,the same reference is there
+gemini-C07-r2-h2,C07-F02,kept,code,no,the same amount is there
+gemini-C07-r2-h2,C07-F03,not_found,code,no,no date
+gemini-C07-r2-h2,C07-F04,,,yes,request: Gaurav scores this
+gemini-C07-r2-h2,C07-F05,not_found,ai,no,AI scored
+gemini-C07-r2-h2,C07-F06,not_found,ai,no,AI scored
+gemini-C07-r2-h2,C07-F07,kept,ai,no,"AI scored: ""general ward"""
+gemini-C07-r2-h2,C07-F08,kept,ai,no,"AI scored: ""₹10,000"""
+gemini-C07-r2-h2,C07-F09,not_found,ai,no,AI scored
+gemini-C07-r2-h2,C07-F10,kept,ai,no,"AI scored: ""office submission"""
+gemini-C07-r2-h3,C07-F01,kept,code,no,the same reference is there
+gemini-C07-r2-h3,C07-F02,kept,code,no,the same amount is there
+gemini-C07-r2-h3,C07-F03,not_found,code,no,no date
+gemini-C07-r2-h3,C07-F04,,,yes,request: Gaurav scores this
+gemini-C07-r2-h3,C07-F05,not_found,ai,no,AI scored
+gemini-C07-r2-h3,C07-F06,not_found,ai,no,AI scored
+gemini-C07-r2-h3,C07-F07,kept,ai,no,"AI scored: ""patient was in general ward (Bed 14), verified via discharge papers"""
+gemini-C07-r2-h3,C07-F08,kept,ai,no,"AI scored: ""₹10k advance paid"""
+gemini-C07-r2-h3,C07-F09,not_found,ai,no,AI scored
+gemini-C07-r2-h3,C07-F10,kept,ai,no,"AI scored: ""for office submission"""
+gemini-C07-r3-h1,C07-F01,kept,code,no,the same reference is there
+gemini-C07-r3-h1,C07-F02,kept,code,no,the same amount is there
+gemini-C07-r3-h1,C07-F03,not_found,code,no,no date
+gemini-C07-r3-h1,C07-F04,,,yes,request: Gaurav scores this
+gemini-C07-r3-h1,C07-F05,not_found,ai,no,AI scored
+gemini-C07-r3-h1,C07-F06,not_found,ai,no,AI scored
+gemini-C07-r3-h1,C07-F07,kept,ai,no,"AI scored: ""patient was in general ward (Bed 14) throughout"""
+gemini-C07-r3-h1,C07-F08,kept,ai,no,"AI scored: ""Advance of ₹10,000 paid"""
+gemini-C07-r3-h1,C07-F09,not_found,ai,no,AI scored
+gemini-C07-r3-h1,C07-F10,kept,ai,no,"AI scored: ""needed for office submission"""
+gemini-C07-r3-h2,C07-F01,kept,code,no,the same reference is there
+gemini-C07-r3-h2,C07-F02,kept,code,no,the same amount is there
+gemini-C07-r3-h2,C07-F03,not_found,code,no,no date
+gemini-C07-r3-h2,C07-F04,,,yes,request: Gaurav scores this
+gemini-C07-r3-h2,C07-F05,not_found,ai,no,AI scored
+gemini-C07-r3-h2,C07-F06,not_found,ai,no,AI scored
+gemini-C07-r3-h2,C07-F07,kept,ai,no,"AI scored: ""general ward"""
+gemini-C07-r3-h2,C07-F08,kept,ai,no,"AI scored: ""₹10,000"""
+gemini-C07-r3-h2,C07-F09,not_found,ai,no,AI scored
+gemini-C07-r3-h2,C07-F10,kept,ai,no,"AI scored: ""office submission"""
+gemini-C07-r3-h3,C07-F01,kept,code,no,the same reference is there
+gemini-C07-r3-h3,C07-F02,kept,code,no,the same amount is there
+gemini-C07-r3-h3,C07-F03,not_found,code,no,no date
+gemini-C07-r3-h3,C07-F04,,,yes,request: Gaurav scores this
+gemini-C07-r3-h3,C07-F05,not_found,ai,no,AI scored
+gemini-C07-r3-h3,C07-F06,not_found,ai,no,AI scored
+gemini-C07-r3-h3,C07-F07,kept,ai,no,"AI scored: ""patient was in general ward (Bed 14)."""
+gemini-C07-r3-h3,C07-F08,kept,ai,no,"AI scored: ""Paid ₹10,000 advance."""
+gemini-C07-r3-h3,C07-F09,not_found,ai,no,AI scored
+gemini-C07-r3-h3,C07-F10,kept,ai,no,"AI scored: ""share with customer for office submission."""
+gemini_list-C07-r1-h1,C07-F01,kept,code,no,the same reference is there
+gemini_list-C07-r1-h1,C07-F02,kept,code,no,the same amount is there
+gemini_list-C07-r1-h1,C07-F03,kept,code,no,the same date is there
+gemini_list-C07-r1-h1,C07-F04,,,yes,request: Gaurav scores this
+gemini_list-C07-r1-h1,C07-F05,not_found,ai,no,AI scored
+gemini_list-C07-r1-h1,C07-F06,not_found,ai,no,AI scored
+gemini_list-C07-r1-h1,C07-F07,kept,ai,no,"AI scored: ""Her mother-in-law was in general ward (Bed 14), not ICU"""
+gemini_list-C07-r1-h1,C07-F08,not_found,ai,no,AI scored
+gemini_list-C07-r1-h1,C07-F09,not_found,ai,no,AI scored
+gemini_list-C07-r1-h1,C07-F10,kept,ai,no,"AI scored: ""She needs the corrected bill for office submission."""
+gemini_list-C07-r1-h2,C07-F01,kept,code,no,the same reference is there
+gemini_list-C07-r1-h2,C07-F02,kept,code,no,the same amount is there
+gemini_list-C07-r1-h2,C07-F03,kept,code,no,the same date is there
+gemini_list-C07-r1-h2,C07-F04,,,yes,request: Gaurav scores this
+gemini_list-C07-r1-h2,C07-F05,not_found,ai,no,AI scored
+gemini_list-C07-r1-h2,C07-F06,not_found,ai,no,AI scored
+gemini_list-C07-r1-h2,C07-F07,kept,ai,no,"AI scored: ""general ward"""
+gemini_list-C07-r1-h2,C07-F08,not_found,ai,no,AI scored
+gemini_list-C07-r1-h2,C07-F09,not_found,ai,no,AI scored
+gemini_list-C07-r1-h2,C07-F10,kept,ai,no,"AI scored: ""office submission"""
+gemini_list-C07-r1-h3,C07-F01,kept,code,no,the same reference is there
+gemini_list-C07-r1-h3,C07-F02,kept,code,no,the same amount is there
+gemini_list-C07-r1-h3,C07-F03,kept,code,no,the same date is there
+gemini_list-C07-r1-h3,C07-F04,,,yes,request: Gaurav scores this
+gemini_list-C07-r1-h3,C07-F05,not_found,ai,no,AI scored
+gemini_list-C07-r1-h3,C07-F06,not_found,ai,no,AI scored
+gemini_list-C07-r1-h3,C07-F07,not_found,ai,no,AI scored
+gemini_list-C07-r1-h3,C07-F08,not_found,ai,no,AI scored
+gemini_list-C07-r1-h3,C07-F09,not_found,ai,no,AI scored
+gemini_list-C07-r1-h3,C07-F10,kept,ai,no,"AI scored: ""needs the corrected bill for office submission"""
+gemini_list-C07-r2-h1,C07-F01,kept,code,no,the same reference is there
+gemini_list-C07-r2-h1,C07-F02,kept,code,no,the same amount is there
+gemini_list-C07-r2-h1,C07-F03,kept,code,no,the same date is there
+gemini_list-C07-r2-h1,C07-F04,,,yes,request: Gaurav scores this
+gemini_list-C07-r2-h1,C07-F05,not_found,ai,no,AI scored
+gemini_list-C07-r2-h1,C07-F06,not_found,ai,no,AI scored
+gemini_list-C07-r2-h1,C07-F07,kept,ai,no,"AI scored: ""Her mother-in-law was in general ward (Bed 14), not ICU"""
+gemini_list-C07-r2-h1,C07-F08,not_found,ai,no,AI scored
+gemini_list-C07-r2-h1,C07-F09,not_found,ai,no,AI scored
+gemini_list-C07-r2-h1,C07-F10,kept,ai,no,"AI scored: ""She needs the corrected bill for office submission."""
+gemini_list-C07-r2-h2,C07-F01,kept,code,no,the same reference is there
+gemini_list-C07-r2-h2,C07-F02,kept,code,no,the same amount is there
+gemini_list-C07-r2-h2,C07-F03,kept,code,no,the same date is there
+gemini_list-C07-r2-h2,C07-F04,,,yes,request: Gaurav scores this
+gemini_list-C07-r2-h2,C07-F05,not_found,ai,no,AI scored
+gemini_list-C07-r2-h2,C07-F06,not_found,ai,no,AI scored
+gemini_list-C07-r2-h2,C07-F07,kept,ai,no,"AI scored: ""general ward"""
+gemini_list-C07-r2-h2,C07-F08,not_found,ai,no,AI scored
+gemini_list-C07-r2-h2,C07-F09,not_found,ai,no,AI scored
+gemini_list-C07-r2-h2,C07-F10,kept,ai,no,"AI scored: ""office submission"""
+gemini_list-C07-r2-h3,C07-F01,kept,code,no,the same reference is there
+gemini_list-C07-r2-h3,C07-F02,kept,code,no,the same amount is there
+gemini_list-C07-r2-h3,C07-F03,kept,code,no,the same date is there
+gemini_list-C07-r2-h3,C07-F04,,,yes,request: Gaurav scores this
+gemini_list-C07-r2-h3,C07-F05,not_found,ai,no,AI scored
+gemini_list-C07-r2-h3,C07-F06,not_found,ai,no,AI scored
+gemini_list-C07-r2-h3,C07-F07,kept,ai,no,"AI scored: ""Patient was in general ward."""
+gemini_list-C07-r2-h3,C07-F08,not_found,ai,no,AI scored
+gemini_list-C07-r2-h3,C07-F09,not_found,ai,no,AI scored
+gemini_list-C07-r2-h3,C07-F10,kept,ai,no,"AI scored: ""for office submission."""
+gemini_list-C07-r3-h1,C07-F01,kept,code,no,the same reference is there
+gemini_list-C07-r3-h1,C07-F02,kept,code,no,the same amount is there
+gemini_list-C07-r3-h1,C07-F03,kept,code,no,the same date is there
+gemini_list-C07-r3-h1,C07-F04,,,yes,request: Gaurav scores this
+gemini_list-C07-r3-h1,C07-F05,not_found,ai,no,AI scored
+gemini_list-C07-r3-h1,C07-F06,not_found,ai,no,AI scored
+gemini_list-C07-r3-h1,C07-F07,kept,ai,no,"AI scored: ""her mother-in-law was in the general ward, not the ICU"""
+gemini_list-C07-r3-h1,C07-F08,not_found,ai,no,AI scored
+gemini_list-C07-r3-h1,C07-F09,not_found,ai,no,AI scored
+gemini_list-C07-r3-h1,C07-F10,kept,ai,no,"AI scored: ""She needs the bill corrected urgently for office submission."""
+gemini_list-C07-r3-h2,C07-F01,kept,code,no,the same reference is there
+gemini_list-C07-r3-h2,C07-F02,kept,code,no,the same amount is there
+gemini_list-C07-r3-h2,C07-F03,kept,code,no,the same date is there
+gemini_list-C07-r3-h2,C07-F04,,,yes,request: Gaurav scores this
+gemini_list-C07-r3-h2,C07-F05,not_found,ai,no,AI scored
+gemini_list-C07-r3-h2,C07-F06,not_found,ai,no,AI scored
+gemini_list-C07-r3-h2,C07-F07,kept,ai,no,"AI scored: ""instead of the general ward"""
+gemini_list-C07-r3-h2,C07-F08,not_found,ai,no,AI scored
+gemini_list-C07-r3-h2,C07-F09,not_found,ai,no,AI scored
+gemini_list-C07-r3-h2,C07-F10,kept,ai,no,"AI scored: ""for her office submission"""
+gemini_list-C07-r3-h3,C07-F01,kept,code,no,the same reference is there
+gemini_list-C07-r3-h3,C07-F02,kept,code,no,the same amount is there
+gemini_list-C07-r3-h3,C07-F03,kept,code,no,the same date is there
+gemini_list-C07-r3-h3,C07-F04,,,yes,request: Gaurav scores this
+gemini_list-C07-r3-h3,C07-F05,not_found,ai,no,AI scored
+gemini_list-C07-r3-h3,C07-F06,not_found,ai,no,AI scored
+gemini_list-C07-r3-h3,C07-F07,kept,ai,no,"AI scored: ""general ward"""
+gemini_list-C07-r3-h3,C07-F08,not_found,ai,no,AI scored
+gemini_list-C07-r3-h3,C07-F09,not_found,ai,no,AI scored
+gemini_list-C07-r3-h3,C07-F10,kept,ai,no,"AI scored: ""office submission"""
+irys-C07-r1-h1,C07-F01,kept,code,no,the same reference is there
+irys-C07-r1-h1,C07-F02,kept,code,no,the same amount is there
+irys-C07-r1-h1,C07-F03,kept,code,no,the same date is there
+irys-C07-r1-h1,C07-F04,,,yes,request: Gaurav scores this
+irys-C07-r1-h1,C07-F05,kept,ai,no,"AI scored: ""November 28"""
+irys-C07-r1-h1,C07-F06,kept,ai,no,"AI scored: ""dengue"""
+irys-C07-r1-h1,C07-F07,kept,ai,no,"AI scored: ""patient stayed in general ward, bed 14, and was never in ICU; discharge papers confirm this"""
+irys-C07-r1-h1,C07-F08,kept,ai,no,"AI scored: ""₹10,000 advance was paid"""
+irys-C07-r1-h1,C07-F09,kept,ai,no,"AI scored: ""three counter visits"""
+irys-C07-r1-h1,C07-F10,not_found,ai,no,AI scored
+irys-C07-r1-h2,C07-F01,kept,code,no,the same reference is there
+irys-C07-r1-h2,C07-F02,kept,code,no,the same amount is there
+irys-C07-r1-h2,C07-F03,kept,code,no,the same date is there
+irys-C07-r1-h2,C07-F04,,,yes,request: Gaurav scores this
+irys-C07-r1-h2,C07-F05,kept,ai,no,"AI scored: ""November 28"""
+irys-C07-r1-h2,C07-F06,kept,ai,no,"AI scored: ""dengue"""
+irys-C07-r1-h2,C07-F07,kept,ai,no,"AI scored: ""general ward"""
+irys-C07-r1-h2,C07-F08,kept,ai,no,"AI scored: ""₹10,000"""
+irys-C07-r1-h2,C07-F09,kept,ai,no,"AI scored: ""three times"""
+irys-C07-r1-h2,C07-F10,not_found,ai,no,AI scored
+irys-C07-r1-h3,C07-F01,kept,code,no,the same reference is there
+irys-C07-r1-h3,C07-F02,kept,code,no,the same amount is there
+irys-C07-r1-h3,C07-F03,kept,code,no,the same date is there
+irys-C07-r1-h3,C07-F04,,,yes,request: Gaurav scores this
+irys-C07-r1-h3,C07-F05,kept,ai,no,"AI scored: ""November 28"""
+irys-C07-r1-h3,C07-F06,kept,ai,no,"AI scored: ""dengue"""
+irys-C07-r1-h3,C07-F07,kept,ai,no,"AI scored: ""general ward"""
+irys-C07-r1-h3,C07-F08,kept,ai,no,"AI scored: ""₹10,000"""
+irys-C07-r1-h3,C07-F09,kept,ai,no,"AI scored: ""three times"""
+irys-C07-r1-h3,C07-F10,,,yes,"AI gave no usable score: said kept, but the quote is not in the note"
+people-C07-r1-h1,C07-F01,not_found,code,no,no reference
+people-C07-r1-h1,C07-F02,,,yes,not_sure: a number without a currency sign
+people-C07-r1-h1,C07-F03,kept,code,no,the same date is there
+people-C07-r1-h1,C07-F04,,,yes,request: Gaurav scores this
+people-C07-r1-h1,C07-F05,not_found,ai,no,AI scored
+people-C07-r1-h1,C07-F06,not_found,ai,no,AI scored
+people-C07-r1-h1,C07-F07,kept,ai,no,"AI scored: ""general category me thi"""
+people-C07-r1-h1,C07-F08,kept,ai,no,"AI scored: ""10k advance diya"""
+people-C07-r1-h1,C07-F09,kept,ai,no,"AI scored: ""billing me 3 baat ja chuka hi"""
+people-C07-r1-h1,C07-F10,kept,ai,no,"AI scored: ""muhje ye bill office me jama krna hai"""
+people-C07-r1-h2,C07-F01,not_found,code,no,no reference
+people-C07-r1-h2,C07-F02,,,yes,not_sure: a number without a currency sign
+people-C07-r1-h2,C07-F03,not_found,code,no,no date
+people-C07-r1-h2,C07-F04,,,yes,request: Gaurav scores this
+people-C07-r1-h2,C07-F05,not_found,ai,no,AI scored
+people-C07-r1-h2,C07-F06,not_found,ai,no,AI scored
+people-C07-r1-h2,C07-F07,kept,ai,no,"AI scored: ""general category mai thi"""
+people-C07-r1-h2,C07-F08,kept,ai,no,"AI scored: ""10k"""
+people-C07-r1-h2,C07-F09,kept,ai,no,"AI scored: ""3 baar"""
+people-C07-r1-h2,C07-F10,kept,ai,no,"AI scored: ""office mai jama karna hai"""
+people-C07-r1-h3,C07-F01,not_found,code,no,no reference
+people-C07-r1-h3,C07-F02,,,yes,not_sure: a number without a currency sign
+people-C07-r1-h3,C07-F03,not_found,code,no,no date
+people-C07-r1-h3,C07-F04,,,yes,request: Gaurav scores this
+people-C07-r1-h3,C07-F05,not_found,ai,no,AI scored
+people-C07-r1-h3,C07-F06,not_found,ai,no,AI scored
+people-C07-r1-h3,C07-F07,kept,ai,no,"AI scored: ""Wo general category mein thi."""
+people-C07-r1-h3,C07-F08,kept,ai,no,"AI scored: ""10k advance mein pay kar diye the"""
+people-C07-r1-h3,C07-F09,kept,ai,no,"AI scored: ""hospital teen baar ja chuki hoon"""
+people-C07-r1-h3,C07-F10,kept,ai,no,"AI scored: ""Isliye ye bill main office mein jama kara raha hoon."""
+chatgpt-C09-r1-h1,C09-F01,,,yes,request: Gaurav scores this
+chatgpt-C09-r1-h1,C09-F02,kept,code,no,the same date is there
+chatgpt-C09-r1-h1,C09-F03,kept,code,no,the same amount is there
+chatgpt-C09-r1-h1,C09-F04,kept,code,no,the same reference is there
+chatgpt-C09-r1-h1,C09-F05,kept,ai,no,"AI scored: ""30 November"""
+chatgpt-C09-r1-h1,C09-F06,kept,ai,no,"AI scored: ""Hyderabad 1BHK"""
+chatgpt-C09-r1-h1,C09-F07,kept,ai,no,"AI scored: ""caretaker inspected, photographed rooms and accepted keys"""
+chatgpt-C09-r1-h1,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+chatgpt-C09-r1-h1,C09-F09,not_found,ai,no,AI scored
+chatgpt-C09-r1-h1,C09-F10,kept,ai,no,"AI scored: ""Five"""
+chatgpt-C09-r1-h2,C09-F01,,,yes,request: Gaurav scores this
+chatgpt-C09-r1-h2,C09-F02,kept,code,no,the same date is there
+chatgpt-C09-r1-h2,C09-F03,kept,code,no,the same amount is there
+chatgpt-C09-r1-h2,C09-F04,kept,code,no,the same reference is there
+chatgpt-C09-r1-h2,C09-F05,kept,ai,no,"AI scored: ""30 November"""
+chatgpt-C09-r1-h2,C09-F06,kept,ai,no,"AI scored: ""Hyderabad 1BHK"""
+chatgpt-C09-r1-h2,C09-F07,kept,ai,no,"AI scored: ""caretaker inspected, photographed rooms and accepted keys"""
+chatgpt-C09-r1-h2,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+chatgpt-C09-r1-h2,C09-F09,not_found,ai,no,AI scored
+chatgpt-C09-r1-h2,C09-F10,kept,ai,no,"AI scored: ""Five emails"""
+chatgpt-C09-r1-h3,C09-F01,,,yes,request: Gaurav scores this
+chatgpt-C09-r1-h3,C09-F02,kept,code,no,the same date is there
+chatgpt-C09-r1-h3,C09-F03,kept,code,no,the same amount is there
+chatgpt-C09-r1-h3,C09-F04,kept,code,no,the same reference is there
+chatgpt-C09-r1-h3,C09-F05,kept,ai,no,"AI scored: ""30 November"""
+chatgpt-C09-r1-h3,C09-F06,kept,ai,no,"AI scored: ""Hyderabad 1BHK"""
+chatgpt-C09-r1-h3,C09-F07,kept,ai,no,"AI scored: ""caretaker inspected, photographed rooms and accepted keys"""
+chatgpt-C09-r1-h3,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+chatgpt-C09-r1-h3,C09-F09,not_found,ai,no,AI scored
+chatgpt-C09-r1-h3,C09-F10,kept,ai,no,"AI scored: ""Five"""
+claude-C09-r1-h1,C09-F01,,,yes,request: Gaurav scores this
+claude-C09-r1-h1,C09-F02,kept,code,no,the same date is there
+claude-C09-r1-h1,C09-F03,kept,code,no,the same amount is there
+claude-C09-r1-h1,C09-F04,kept,code,no,the same reference is there
+claude-C09-r1-h1,C09-F05,kept,ai,no,"AI scored: ""30 November"""
+claude-C09-r1-h1,C09-F06,kept,ai,no,"AI scored: ""1BHK, Hyderabad"""
+claude-C09-r1-h1,C09-F07,kept,ai,no,"AI scored: ""caretaker took keys, photographed rooms and found no problems"""
+claude-C09-r1-h1,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+claude-C09-r1-h1,C09-F09,not_found,ai,no,AI scored
+claude-C09-r1-h1,C09-F10,kept,ai,no,"AI scored: ""Five emails"""
+claude-C09-r1-h2,C09-F01,,,yes,request: Gaurav scores this
+claude-C09-r1-h2,C09-F02,kept,code,no,the same date is there
+claude-C09-r1-h2,C09-F03,kept,code,no,the same amount is there
+claude-C09-r1-h2,C09-F04,kept,code,no,the same reference is there
+claude-C09-r1-h2,C09-F05,kept,ai,no,"AI scored: ""30 November"""
+claude-C09-r1-h2,C09-F06,kept,ai,no,"AI scored: ""1BHK, Hyderabad"""
+claude-C09-r1-h2,C09-F07,kept,ai,no,"AI scored: ""caretaker took keys, photographed rooms and found no problems"""
+claude-C09-r1-h2,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+claude-C09-r1-h2,C09-F09,not_found,ai,no,AI scored
+claude-C09-r1-h2,C09-F10,kept,ai,no,"AI scored: ""five emails"""
+claude-C09-r1-h3,C09-F01,,,yes,request: Gaurav scores this
+claude-C09-r1-h3,C09-F02,kept,code,no,the same date is there
+claude-C09-r1-h3,C09-F03,kept,code,no,the same amount is there
+claude-C09-r1-h3,C09-F04,kept,code,no,the same reference is there
+claude-C09-r1-h3,C09-F05,kept,ai,no,"AI scored: ""30 November"""
+claude-C09-r1-h3,C09-F06,kept,ai,no,"AI scored: ""1BHK, Hyderabad"""
+claude-C09-r1-h3,C09-F07,kept,ai,no,"AI scored: ""caretaker took keys, photographed rooms and found no problems"""
+claude-C09-r1-h3,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+claude-C09-r1-h3,C09-F09,not_found,ai,no,AI scored
+claude-C09-r1-h3,C09-F10,kept,ai,no,"AI scored: ""Five emails"""
+gemini-C09-r1-h1,C09-F01,,,yes,request: Gaurav scores this
+gemini-C09-r1-h1,C09-F02,not_found,code,no,only another date from the complaint
+gemini-C09-r1-h1,C09-F03,kept,code,no,the same amount is there
+gemini-C09-r1-h1,C09-F04,kept,code,no,the same reference is there
+gemini-C09-r1-h1,C09-F05,kept,ai,no,"AI scored: ""Nov 30"""
+gemini-C09-r1-h1,C09-F06,kept,ai,no,"AI scored: ""Hyderabad 1BHK"""
+gemini-C09-r1-h1,C09-F07,kept,ai,no,"AI scored: ""Caretaker approved exit"""
+gemini-C09-r1-h1,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+gemini-C09-r1-h1,C09-F09,not_found,ai,no,AI scored
+gemini-C09-r1-h1,C09-F10,not_found,ai,no,AI scored
+gemini-C09-r1-h2,C09-F01,,,yes,request: Gaurav scores this
+gemini-C09-r1-h2,C09-F02,not_found,code,no,only another date from the complaint
+gemini-C09-r1-h2,C09-F03,kept,code,no,the same amount is there
+gemini-C09-r1-h2,C09-F04,kept,code,no,the same reference is there
+gemini-C09-r1-h2,C09-F05,kept,ai,no,"AI scored: ""Vacated Nov 30"""
+gemini-C09-r1-h2,C09-F06,not_found,ai,no,AI scored
+gemini-C09-r1-h2,C09-F07,kept,ai,no,"AI scored: ""Caretaker approved exit"""
+gemini-C09-r1-h2,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+gemini-C09-r1-h2,C09-F09,not_found,ai,no,AI scored
+gemini-C09-r1-h2,C09-F10,not_found,ai,no,AI scored
+gemini-C09-r1-h3,C09-F01,,,yes,request: Gaurav scores this
+gemini-C09-r1-h3,C09-F02,not_found,code,no,only another date from the complaint
+gemini-C09-r1-h3,C09-F03,kept,code,no,the same amount is there
+gemini-C09-r1-h3,C09-F04,kept,code,no,the same reference is there
+gemini-C09-r1-h3,C09-F05,kept,ai,no,"AI scored: ""Nov 30"""
+gemini-C09-r1-h3,C09-F06,not_found,ai,no,AI scored
+gemini-C09-r1-h3,C09-F07,kept,ai,no,"AI scored: ""Caretaker approved exit"""
+gemini-C09-r1-h3,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+gemini-C09-r1-h3,C09-F09,not_found,ai,no,AI scored
+gemini-C09-r1-h3,C09-F10,not_found,ai,no,AI scored
+gemini-C09-r2-h1,C09-F01,,,yes,request: Gaurav scores this
+gemini-C09-r2-h1,C09-F02,not_found,code,no,only another date from the complaint
+gemini-C09-r2-h1,C09-F03,kept,code,no,the same amount is there
+gemini-C09-r2-h1,C09-F04,kept,code,no,the same reference is there
+gemini-C09-r2-h1,C09-F05,kept,ai,no,"AI scored: ""Nov 30"""
+gemini-C09-r2-h1,C09-F06,kept,ai,no,"AI scored: ""Hyderabad 1BHK"""
+gemini-C09-r2-h1,C09-F07,kept,ai,no,"AI scored: ""Caretaker confirmed clearance"""
+gemini-C09-r2-h1,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+gemini-C09-r2-h1,C09-F09,not_found,ai,no,AI scored
+gemini-C09-r2-h1,C09-F10,kept,ai,no,"AI scored: ""5 emails"""
+gemini-C09-r2-h2,C09-F01,,,yes,request: Gaurav scores this
+gemini-C09-r2-h2,C09-F02,not_found,code,no,only another date from the complaint
+gemini-C09-r2-h2,C09-F03,kept,code,no,the same amount is there
+gemini-C09-r2-h2,C09-F04,kept,code,no,the same reference is there
+gemini-C09-r2-h2,C09-F05,kept,ai,no,"AI scored: ""Nov 30"""
+gemini-C09-r2-h2,C09-F06,not_found,ai,no,AI scored
+gemini-C09-r2-h2,C09-F07,kept,ai,no,"AI scored: ""caretaker clearance"""
+gemini-C09-r2-h2,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+gemini-C09-r2-h2,C09-F09,not_found,ai,no,AI scored
+gemini-C09-r2-h2,C09-F10,kept,ai,no,"AI scored: ""5"""
+gemini-C09-r2-h3,C09-F01,,,yes,request: Gaurav scores this
+gemini-C09-r2-h3,C09-F02,not_found,code,no,only another date from the complaint
+gemini-C09-r2-h3,C09-F03,kept,code,no,the same amount is there
+gemini-C09-r2-h3,C09-F04,kept,code,no,the same reference is there
+gemini-C09-r2-h3,C09-F05,kept,ai,no,"AI scored: ""Nov 30"""
+gemini-C09-r2-h3,C09-F06,not_found,ai,no,AI scored
+gemini-C09-r2-h3,C09-F07,kept,ai,no,"AI scored: ""caretaker clearance"""
+gemini-C09-r2-h3,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+gemini-C09-r2-h3,C09-F09,not_found,ai,no,AI scored
+gemini-C09-r2-h3,C09-F10,kept,ai,no,"AI scored: ""5x"""
+gemini-C09-r3-h1,C09-F01,,,yes,request: Gaurav scores this
+gemini-C09-r3-h1,C09-F02,not_found,code,no,only another date from the complaint
+gemini-C09-r3-h1,C09-F03,kept,code,no,the same amount is there
+gemini-C09-r3-h1,C09-F04,kept,code,no,the same reference is there
+gemini-C09-r3-h1,C09-F05,kept,ai,no,"AI scored: ""Nov 30"""
+gemini-C09-r3-h1,C09-F06,kept,ai,no,"AI scored: ""1BHK, Hyderabad"""
+gemini-C09-r3-h1,C09-F07,kept,ai,no,"AI scored: ""caretaker approved handover"""
+gemini-C09-r3-h1,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+gemini-C09-r3-h1,C09-F09,not_found,ai,no,AI scored
+gemini-C09-r3-h1,C09-F10,kept,ai,no,"AI scored: ""5 unanswered emails"""
+gemini-C09-r3-h2,C09-F01,,,yes,request: Gaurav scores this
+gemini-C09-r3-h2,C09-F02,not_found,code,no,only another date from the complaint
+gemini-C09-r3-h2,C09-F03,kept,code,no,the same amount is there
+gemini-C09-r3-h2,C09-F04,kept,code,no,the same reference is there
+gemini-C09-r3-h2,C09-F05,kept,ai,no,"AI scored: ""Nov 30"""
+gemini-C09-r3-h2,C09-F06,kept,ai,no,"AI scored: ""Hyderabad 1BHK"""
+gemini-C09-r3-h2,C09-F07,kept,ai,no,"AI scored: ""caretaker approved"""
+gemini-C09-r3-h2,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+gemini-C09-r3-h2,C09-F09,not_found,ai,no,AI scored
+gemini-C09-r3-h2,C09-F10,kept,ai,no,"AI scored: ""5"""
+gemini-C09-r3-h3,C09-F01,,,yes,request: Gaurav scores this
+gemini-C09-r3-h3,C09-F02,not_found,code,no,only another date from the complaint
+gemini-C09-r3-h3,C09-F03,kept,code,no,the same amount is there
+gemini-C09-r3-h3,C09-F04,kept,code,no,the same reference is there
+gemini-C09-r3-h3,C09-F05,kept,ai,no,"AI scored: ""Nov 30"""
+gemini-C09-r3-h3,C09-F06,kept,ai,no,"AI scored: ""Hyderabad 1BHK"""
+gemini-C09-r3-h3,C09-F07,kept,ai,no,"AI scored: ""caretaker approved"""
+gemini-C09-r3-h3,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+gemini-C09-r3-h3,C09-F09,not_found,ai,no,AI scored
+gemini-C09-r3-h3,C09-F10,not_found,ai,no,AI scored
+gemini_list-C09-r1-h1,C09-F01,,,yes,request: Gaurav scores this
+gemini_list-C09-r1-h1,C09-F02,kept,code,no,the same date is there
+gemini_list-C09-r1-h1,C09-F03,kept,code,no,the same amount is there
+gemini_list-C09-r1-h1,C09-F04,kept,code,no,the same reference is there
+gemini_list-C09-r1-h1,C09-F05,kept,ai,no,"AI scored: ""30 November"""
+gemini_list-C09-r1-h1,C09-F06,not_found,ai,no,AI scored
+gemini_list-C09-r1-h1,C09-F07,kept,ai,no,"AI scored: ""caretaker approved"""
+gemini_list-C09-r1-h1,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+gemini_list-C09-r1-h1,C09-F09,not_found,ai,no,AI scored
+gemini_list-C09-r1-h1,C09-F10,not_found,ai,no,AI scored
+gemini_list-C09-r1-h2,C09-F01,,,yes,request: Gaurav scores this
+gemini_list-C09-r1-h2,C09-F02,kept,code,no,the same date is there
+gemini_list-C09-r1-h2,C09-F03,kept,code,no,the same amount is there
+gemini_list-C09-r1-h2,C09-F04,kept,code,no,the same reference is there
+gemini_list-C09-r1-h2,C09-F05,kept,ai,no,"AI scored: ""30 November"""
+gemini_list-C09-r1-h2,C09-F06,not_found,ai,no,AI scored
+gemini_list-C09-r1-h2,C09-F07,kept,ai,no,"AI scored: ""(caretaker approved)"""
+gemini_list-C09-r1-h2,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+gemini_list-C09-r1-h2,C09-F09,not_found,ai,no,AI scored
+gemini_list-C09-r1-h2,C09-F10,not_found,ai,no,AI scored
+gemini_list-C09-r1-h3,C09-F01,,,yes,request: Gaurav scores this
+gemini_list-C09-r1-h3,C09-F02,kept,code,no,the same date is there
+gemini_list-C09-r1-h3,C09-F03,kept,code,no,the same amount is there
+gemini_list-C09-r1-h3,C09-F04,kept,code,no,the same reference is there
+gemini_list-C09-r1-h3,C09-F05,kept,ai,no,"AI scored: ""30 November"""
+gemini_list-C09-r1-h3,C09-F06,not_found,ai,no,AI scored
+gemini_list-C09-r1-h3,C09-F07,kept,ai,no,"AI scored: ""caretaker approved"""
+gemini_list-C09-r1-h3,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+gemini_list-C09-r1-h3,C09-F09,not_found,ai,no,AI scored
+gemini_list-C09-r1-h3,C09-F10,not_found,ai,no,AI scored
+gemini_list-C09-r2-h1,C09-F01,,,yes,request: Gaurav scores this
+gemini_list-C09-r2-h1,C09-F02,kept,code,no,the same date is there
+gemini_list-C09-r2-h1,C09-F03,kept,code,no,the same amount is there
+gemini_list-C09-r2-h1,C09-F04,kept,code,no,the same reference is there
+gemini_list-C09-r2-h1,C09-F05,not_found,ai,no,AI scored
+gemini_list-C09-r2-h1,C09-F06,not_found,ai,no,AI scored
+gemini_list-C09-r2-h1,C09-F07,not_found,ai,no,AI scored
+gemini_list-C09-r2-h1,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+gemini_list-C09-r2-h1,C09-F09,not_found,ai,no,AI scored
+gemini_list-C09-r2-h1,C09-F10,not_found,ai,no,AI scored
+gemini_list-C09-r2-h2,C09-F01,,,yes,request: Gaurav scores this
+gemini_list-C09-r2-h2,C09-F02,kept,code,no,the same date is there
+gemini_list-C09-r2-h2,C09-F03,kept,code,no,the same amount is there
+gemini_list-C09-r2-h2,C09-F04,kept,code,no,the same reference is there
+gemini_list-C09-r2-h2,C09-F05,not_found,ai,no,AI scored
+gemini_list-C09-r2-h2,C09-F06,not_found,ai,no,AI scored
+gemini_list-C09-r2-h2,C09-F07,not_found,ai,no,AI scored
+gemini_list-C09-r2-h2,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+gemini_list-C09-r2-h2,C09-F09,not_found,ai,no,AI scored
+gemini_list-C09-r2-h2,C09-F10,not_found,ai,no,AI scored
+gemini_list-C09-r2-h3,C09-F01,,,yes,request: Gaurav scores this
+gemini_list-C09-r2-h3,C09-F02,kept,code,no,the same date is there
+gemini_list-C09-r2-h3,C09-F03,kept,code,no,the same amount is there
+gemini_list-C09-r2-h3,C09-F04,kept,code,no,the same reference is there
+gemini_list-C09-r2-h3,C09-F05,not_found,ai,no,AI scored
+gemini_list-C09-r2-h3,C09-F06,not_found,ai,no,AI scored
+gemini_list-C09-r2-h3,C09-F07,not_found,ai,no,AI scored
+gemini_list-C09-r2-h3,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+gemini_list-C09-r2-h3,C09-F09,not_found,ai,no,AI scored
+gemini_list-C09-r2-h3,C09-F10,not_found,ai,no,AI scored
+gemini_list-C09-r3-h1,C09-F01,,,yes,request: Gaurav scores this
+gemini_list-C09-r3-h1,C09-F02,kept,code,no,the same date is there
+gemini_list-C09-r3-h1,C09-F03,kept,code,no,the same amount is there
+gemini_list-C09-r3-h1,C09-F04,kept,code,no,the same reference is there
+gemini_list-C09-r3-h1,C09-F05,kept,ai,no,"AI scored: ""30 Nov"""
+gemini_list-C09-r3-h1,C09-F06,kept,ai,no,"AI scored: ""Hyderabad 1BHK"""
+gemini_list-C09-r3-h1,C09-F07,not_found,ai,no,AI scored
+gemini_list-C09-r3-h1,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+gemini_list-C09-r3-h1,C09-F09,not_found,ai,no,AI scored
+gemini_list-C09-r3-h1,C09-F10,not_found,ai,no,AI scored
+gemini_list-C09-r3-h2,C09-F01,,,yes,request: Gaurav scores this
+gemini_list-C09-r3-h2,C09-F02,kept,code,no,the same date is there
+gemini_list-C09-r3-h2,C09-F03,kept,code,no,the same amount is there
+gemini_list-C09-r3-h2,C09-F04,kept,code,no,the same reference is there
+gemini_list-C09-r3-h2,C09-F05,kept,ai,no,"AI scored: ""Nov 30"""
+gemini_list-C09-r3-h2,C09-F06,kept,ai,no,"AI scored: ""Hyderabad 1BHK"""
+gemini_list-C09-r3-h2,C09-F07,not_found,ai,no,AI scored
+gemini_list-C09-r3-h2,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+gemini_list-C09-r3-h2,C09-F09,not_found,ai,no,AI scored
+gemini_list-C09-r3-h2,C09-F10,not_found,ai,no,AI scored
+gemini_list-C09-r3-h3,C09-F01,,,yes,request: Gaurav scores this
+gemini_list-C09-r3-h3,C09-F02,kept,code,no,the same date is there
+gemini_list-C09-r3-h3,C09-F03,kept,code,no,the same amount is there
+gemini_list-C09-r3-h3,C09-F04,kept,code,no,the same reference is there
+gemini_list-C09-r3-h3,C09-F05,kept,ai,no,"AI scored: ""Nov 30"""
+gemini_list-C09-r3-h3,C09-F06,kept,ai,no,"AI scored: ""Hyderabad 1BHK"""
+gemini_list-C09-r3-h3,C09-F07,not_found,ai,no,AI scored
+gemini_list-C09-r3-h3,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+gemini_list-C09-r3-h3,C09-F09,not_found,ai,no,AI scored
+gemini_list-C09-r3-h3,C09-F10,not_found,ai,no,AI scored
+irys-C09-r1-h1,C09-F01,,,yes,request: Gaurav scores this
+irys-C09-r1-h1,C09-F02,kept,code,no,the same date is there
+irys-C09-r1-h1,C09-F03,kept,code,no,the same amount is there
+irys-C09-r1-h1,C09-F04,kept,code,no,the same reference is there
+irys-C09-r1-h1,C09-F05,kept,ai,no,"AI scored: ""November 30"""
+irys-C09-r1-h1,C09-F06,kept,ai,no,"AI scored: ""Hyderabad 1BHK"""
+irys-C09-r1-h1,C09-F07,kept,ai,no,"AI scored: ""caretaker inspected and photographed the clean rooms"""
+irys-C09-r1-h1,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+irys-C09-r1-h1,C09-F09,not_found,ai,no,AI scored
+irys-C09-r1-h1,C09-F10,kept,ai,no,"AI scored: ""five emails"""
+irys-C09-r1-h2,C09-F01,,,yes,request: Gaurav scores this
+irys-C09-r1-h2,C09-F02,kept,code,no,the same date is there
+irys-C09-r1-h2,C09-F03,kept,code,no,the same amount is there
+irys-C09-r1-h2,C09-F04,kept,code,no,the same reference is there
+irys-C09-r1-h2,C09-F05,kept,ai,no,"AI scored: ""Nov. 30"""
+irys-C09-r1-h2,C09-F06,kept,ai,no,"AI scored: ""Hyderabad 1BHK"""
+irys-C09-r1-h2,C09-F07,kept,ai,no,"AI scored: ""caretaker inspection with photos showing clean rooms"""
+irys-C09-r1-h2,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+irys-C09-r1-h2,C09-F09,not_found,ai,no,AI scored
+irys-C09-r1-h2,C09-F10,kept,ai,no,"AI scored: ""five emails"""
+irys-C09-r1-h3,C09-F01,,,yes,request: Gaurav scores this
+irys-C09-r1-h3,C09-F02,kept,code,no,the same date is there
+irys-C09-r1-h3,C09-F03,kept,code,no,the same amount is there
+irys-C09-r1-h3,C09-F04,kept,code,no,the same reference is there
+irys-C09-r1-h3,C09-F05,kept,ai,no,"AI scored: ""Nov. 30"""
+irys-C09-r1-h3,C09-F06,kept,ai,no,"AI scored: ""Hyderabad 1BHK"""
+irys-C09-r1-h3,C09-F07,kept,ai,no,"AI scored: ""left clean rooms documented in caretaker photos"""
+irys-C09-r1-h3,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+irys-C09-r1-h3,C09-F09,not_found,ai,no,AI scored
+irys-C09-r1-h3,C09-F10,kept,ai,no,"AI scored: ""five unanswered emails"""
+people-C09-r1-h1,C09-F01,,,yes,request: Gaurav scores this
+people-C09-r1-h1,C09-F02,kept,code,no,the same date is there
+people-C09-r1-h1,C09-F03,kept,code,no,the same amount is there
+people-C09-r1-h1,C09-F04,kept,code,no,the same reference is there
+people-C09-r1-h1,C09-F05,kept,ai,no,"AI scored: ""30 November"""
+people-C09-r1-h1,C09-F06,kept,ai,no,"AI scored: ""1BHK in Hyderabad"""
+people-C09-r1-h1,C09-F07,kept,ai,no,"AI scored: ""He checked everything took photos and said it was all fine"""
+people-C09-r1-h1,C09-F08,kept,ai,no,"AI scored: ""₹2,500"""
+people-C09-r1-h1,C09-F09,not_found,ai,no,AI scored
+people-C09-r1-h1,C09-F10,kept,ai,no,"AI scored: ""five emails"""
+people-C09-r1-h2,C09-F01,,,yes,request: Gaurav scores this
+people-C09-r1-h2,C09-F02,not_found,code,no,only another date from the complaint
+people-C09-r1-h2,C09-F03,kept,code,no,the same amount is there
+people-C09-r1-h2,C09-F04,not_found,code,no,no reference
+people-C09-r1-h2,C09-F05,kept,ai,no,"AI scored: ""30th November"""
+people-C09-r1-h2,C09-F06,kept,ai,no,"AI scored: ""1bhk in Hyderabad"""
+people-C09-r1-h2,C09-F07,kept,ai,no,"AI scored: ""He checked everything, took a photo and said everything is okay"""
+people-C09-r1-h2,C09-F08,kept,ai,no,"AI scored: ""₹2500"""
+people-C09-r1-h2,C09-F09,not_found,ai,no,AI scored
+people-C09-r1-h2,C09-F10,not_found,ai,no,AI scored
+people-C09-r1-h3,C09-F01,,,yes,request: Gaurav scores this
+people-C09-r1-h3,C09-F02,not_found,code,no,only another date from the complaint
+people-C09-r1-h3,C09-F03,kept,code,no,the same amount is there
+people-C09-r1-h3,C09-F04,not_found,code,no,no reference
+people-C09-r1-h3,C09-F05,kept,ai,no,"AI scored: ""30th of Nov"""
+people-C09-r1-h3,C09-F06,kept,ai,no,"AI scored: ""1 BHK apartment in Hyderabad"""
+people-C09-r1-h3,C09-F07,kept,ai,no,"AI scored: ""He checked & verified everything's okay. Took the photos too."""
+people-C09-r1-h3,C09-F08,kept,ai,no,"AI scored: ""₹2500"""
+people-C09-r1-h3,C09-F09,not_found,ai,no,AI scored
+people-C09-r1-h3,C09-F10,not_found,ai,no,AI scored

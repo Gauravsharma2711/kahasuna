@@ -1,0 +1,10 @@
+note_id,type,value,written_as,needs_check,comment
+irys-C04-r1-h3,date,2026-12-01,December 1,no,
+people-C06-r1-h1,amount,650000,6500,yes,a number without a currency sign
+people-C06-r1-h2,amount,650000,6.5k,no,
+people-C06-r1-h3,amount,650000,6.5K,no,
+gemini-C08-r1-h2,amount,1985000,"₹19,850",no,
+gemini-C08-r1-h3,amount,1985000,"₹19,850",no,
+people-C08-r1-h1,amount,1800000,18000,yes,a number without a currency sign
+people-C08-r1-h2,amount,1800000,"18,000",yes,a number without a currency sign
+people-C08-r1-h3,amount,1800000,"18,000,",yes,a number without a currency sign

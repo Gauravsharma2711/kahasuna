@@ -1,0 +1,7 @@
+note_id,type,value,written_as,needs_check,comment
+people-C01-r1-h1,amount,300000,3000rs,no,
+people-C01-r1-h2,amount,300000,3k,no,
+people-C01-r1-h3,amount,300000,3000 rs,no,
+people-C03-r1-h1,amount,3840000,38400,yes,a number without a currency sign
+people-C03-r1-h2,amount,3840000,"38,400",yes,a number without a currency sign
+people-C03-r1-h3,amount,3840000,38400,yes,a number without a currency sign

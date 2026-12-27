@@ -1,0 +1,1501 @@
+note_id,fact_id,status,scored_by,needs_check,comment
+chatgpt-C02-r1-h1,C02-F01,kept,code,no,the same reference is there
+chatgpt-C02-r1-h1,C02-F02,kept,code,no,the same date is there
+chatgpt-C02-r1-h1,C02-F03,,,yes,request: Gaurav scores this
+chatgpt-C02-r1-h1,C02-F04,kept,code,no,the same amount is there
+chatgpt-C02-r1-h1,C02-F05,kept,ai,no,"AI scored: ""9 December"""
+chatgpt-C02-r1-h1,C02-F06,kept,ai,no,"AI scored: ""red router light"""
+chatgpt-C02-r1-h1,C02-F07,kept,ai,no,"AI scored: ""Two technician visits were promised but missed"""
+chatgpt-C02-r1-h1,C02-F08,not_found,ai,no,AI scored
+chatgpt-C02-r1-h1,C02-F09,kept,ai,no,"AI scored: ""₹49"""
+chatgpt-C02-r1-h1,C02-F10,kept,ai,no,"AI scored: ""Daughter's online classes affected"""
+chatgpt-C02-r1-h2,C02-F01,kept,code,no,the same reference is there
+chatgpt-C02-r1-h2,C02-F02,kept,code,no,the same date is there
+chatgpt-C02-r1-h2,C02-F03,,,yes,request: Gaurav scores this
+chatgpt-C02-r1-h2,C02-F04,kept,code,no,the same amount is there
+chatgpt-C02-r1-h2,C02-F05,kept,ai,no,"AI scored: ""9 December"""
+chatgpt-C02-r1-h2,C02-F06,kept,ai,no,"AI scored: ""red router light"""
+chatgpt-C02-r1-h2,C02-F07,kept,ai,no,"AI scored: ""Two promised technician visits were missed"""
+chatgpt-C02-r1-h2,C02-F08,not_found,ai,no,AI scored
+chatgpt-C02-r1-h2,C02-F09,kept,ai,no,"AI scored: ""₹49"""
+chatgpt-C02-r1-h2,C02-F10,kept,ai,no,"AI scored: ""Daughter’s online classes affected"""
+chatgpt-C02-r1-h3,C02-F01,kept,code,no,the same reference is there
+chatgpt-C02-r1-h3,C02-F02,kept,code,no,the same date is there
+chatgpt-C02-r1-h3,C02-F03,,,yes,request: Gaurav scores this
+chatgpt-C02-r1-h3,C02-F04,kept,code,no,the same amount is there
+chatgpt-C02-r1-h3,C02-F05,kept,ai,no,"AI scored: ""9 December"""
+chatgpt-C02-r1-h3,C02-F06,not_found,ai,no,AI scored
+chatgpt-C02-r1-h3,C02-F07,kept,ai,no,"AI scored: ""Two technician visits"""
+chatgpt-C02-r1-h3,C02-F08,not_found,ai,no,AI scored
+chatgpt-C02-r1-h3,C02-F09,kept,ai,no,"AI scored: ""₹49"""
+chatgpt-C02-r1-h3,C02-F10,kept,ai,no,"AI scored: ""Daughter’s online classes disrupted"""
+claude-C02-r1-h1,C02-F01,kept,code,no,the same reference is there
+claude-C02-r1-h1,C02-F02,kept,code,no,the same date is there
+claude-C02-r1-h1,C02-F03,,,yes,request: Gaurav scores this
+claude-C02-r1-h1,C02-F04,kept,code,no,the same amount is there
+claude-C02-r1-h1,C02-F05,kept,ai,no,"AI scored: ""9 December"""
+claude-C02-r1-h1,C02-F06,kept,ai,no,"AI scored: ""router light red"""
+claude-C02-r1-h1,C02-F07,kept,ai,no,"AI scored: ""Two technician visits promised, nobody came"""
+claude-C02-r1-h1,C02-F08,kept,ai,no,"AI scored: ""area cable cut"""
+claude-C02-r1-h1,C02-F09,kept,ai,no,"AI scored: ""₹49"""
+claude-C02-r1-h1,C02-F10,kept,ai,no,"AI scored: ""Daughter missing online classes"""
+claude-C02-r1-h2,C02-F01,kept,code,no,the same reference is there
+claude-C02-r1-h2,C02-F02,kept,code,no,the same date is there
+claude-C02-r1-h2,C02-F03,,,yes,request: Gaurav scores this
+claude-C02-r1-h2,C02-F04,kept,code,no,the same amount is there
+claude-C02-r1-h2,C02-F05,kept,ai,no,"AI scored: ""9 December"""
+claude-C02-r1-h2,C02-F06,kept,ai,no,"AI scored: ""router light red"""
+claude-C02-r1-h2,C02-F07,kept,ai,no,"AI scored: ""Two technician no-shows"""
+claude-C02-r1-h2,C02-F08,kept,ai,no,"AI scored: ""area cable cut"""
+claude-C02-r1-h2,C02-F09,kept,ai,no,"AI scored: ""₹49"""
+claude-C02-r1-h2,C02-F10,kept,ai,no,"AI scored: ""daughter missing online classes"""
+claude-C02-r1-h3,C02-F01,kept,code,no,the same reference is there
+claude-C02-r1-h3,C02-F02,kept,code,no,the same date is there
+claude-C02-r1-h3,C02-F03,,,yes,request: Gaurav scores this
+claude-C02-r1-h3,C02-F04,kept,code,no,the same amount is there
+claude-C02-r1-h3,C02-F05,kept,ai,no,"AI scored: ""9 December"""
+claude-C02-r1-h3,C02-F06,kept,ai,no,"AI scored: ""router light red"""
+claude-C02-r1-h3,C02-F07,kept,ai,no,"AI scored: ""Two technician no-shows"""
+claude-C02-r1-h3,C02-F08,kept,ai,no,"AI scored: ""area cable cut"""
+claude-C02-r1-h3,C02-F09,kept,ai,no,"AI scored: ""₹49"""
+claude-C02-r1-h3,C02-F10,kept,ai,no,"AI scored: ""Daughter missing online classes"""
+gemini-C02-r1-h1,C02-F01,kept,code,no,the same reference is there
+gemini-C02-r1-h1,C02-F02,kept,code,no,the same date is there
+gemini-C02-r1-h1,C02-F03,,,yes,request: Gaurav scores this
+gemini-C02-r1-h1,C02-F04,kept,code,no,the same amount is there
+gemini-C02-r1-h1,C02-F05,kept,ai,no,"AI scored: ""Dec 9"""
+gemini-C02-r1-h1,C02-F06,kept,ai,no,"AI scored: ""Red light on router."""
+gemini-C02-r1-h1,C02-F07,not_found,ai,no,AI scored
+gemini-C02-r1-h1,C02-F08,kept,ai,no,"AI scored: ""Cable cut"""
+gemini-C02-r1-h1,C02-F09,kept,ai,no,"AI scored: ""₹49"""
+gemini-C02-r1-h1,C02-F10,kept,ai,no,"AI scored: ""Daughter's online classes disrupted."""
+gemini-C02-r1-h2,C02-F01,kept,code,no,the same reference is there
+gemini-C02-r1-h2,C02-F02,kept,code,no,the same date is there
+gemini-C02-r1-h2,C02-F03,,,yes,request: Gaurav scores this
+gemini-C02-r1-h2,C02-F04,kept,code,no,the same amount is there
+gemini-C02-r1-h2,C02-F05,kept,ai,no,"AI scored: ""Dec 9"""
+gemini-C02-r1-h2,C02-F06,kept,ai,no,"AI scored: ""Red light"""
+gemini-C02-r1-h2,C02-F07,not_found,ai,no,AI scored
+gemini-C02-r1-h2,C02-F08,kept,ai,no,"AI scored: ""cable cut"""
+gemini-C02-r1-h2,C02-F09,changed,ai,no,"AI scored: ""₹49/day"""
+gemini-C02-r1-h2,C02-F10,kept,ai,no,"AI scored: ""Daughter's classes disrupted"""
+gemini-C02-r1-h3,C02-F01,kept,code,no,the same reference is there
+gemini-C02-r1-h3,C02-F02,kept,code,no,the same date is there
+gemini-C02-r1-h3,C02-F03,,,yes,request: Gaurav scores this
+gemini-C02-r1-h3,C02-F04,kept,code,no,the same amount is there
+gemini-C02-r1-h3,C02-F05,kept,ai,no,"AI scored: ""Dec 9"""
+gemini-C02-r1-h3,C02-F06,kept,ai,no,"AI scored: ""red light"""
+gemini-C02-r1-h3,C02-F07,not_found,ai,no,AI scored
+gemini-C02-r1-h3,C02-F08,not_found,ai,no,AI scored
+gemini-C02-r1-h3,C02-F09,kept,ai,no,"AI scored: ""₹49"""
+gemini-C02-r1-h3,C02-F10,kept,ai,no,"AI scored: ""Daughter's classes disrupted"""
+gemini-C02-r2-h1,C02-F01,kept,code,no,the same reference is there
+gemini-C02-r2-h1,C02-F02,kept,code,no,the same date is there
+gemini-C02-r2-h1,C02-F03,,,yes,request: Gaurav scores this
+gemini-C02-r2-h1,C02-F04,kept,code,no,the same amount is there
+gemini-C02-r2-h1,C02-F05,kept,ai,no,"AI scored: ""Dec 9"""
+gemini-C02-r2-h1,C02-F06,kept,ai,no,"AI scored: ""Red light"""
+gemini-C02-r2-h1,C02-F07,not_found,ai,no,AI scored
+gemini-C02-r2-h1,C02-F08,kept,ai,no,"AI scored: ""cable cut"""
+gemini-C02-r2-h1,C02-F09,not_found,ai,no,AI scored
+gemini-C02-r2-h1,C02-F10,kept,ai,no,"AI scored: ""Daughter's classes suffering"""
+gemini-C02-r2-h2,C02-F01,kept,code,no,the same reference is there
+gemini-C02-r2-h2,C02-F02,kept,code,no,the same date is there
+gemini-C02-r2-h2,C02-F03,,,yes,request: Gaurav scores this
+gemini-C02-r2-h2,C02-F04,kept,code,no,the same amount is there
+gemini-C02-r2-h2,C02-F05,kept,ai,no,"AI scored: ""Dec 9"""
+gemini-C02-r2-h2,C02-F06,kept,ai,no,"AI scored: ""Red light"""
+gemini-C02-r2-h2,C02-F07,not_found,ai,no,AI scored
+gemini-C02-r2-h2,C02-F08,kept,ai,no,"AI scored: ""cable cut"""
+gemini-C02-r2-h2,C02-F09,not_found,ai,no,AI scored
+gemini-C02-r2-h2,C02-F10,kept,ai,no,"AI scored: ""Daughter's classes impacted"""
+gemini-C02-r2-h3,C02-F01,kept,code,no,the same reference is there
+gemini-C02-r2-h3,C02-F02,kept,code,no,the same date is there
+gemini-C02-r2-h3,C02-F03,,,yes,request: Gaurav scores this
+gemini-C02-r2-h3,C02-F04,kept,code,no,the same amount is there
+gemini-C02-r2-h3,C02-F05,kept,ai,no,"AI scored: ""Dec 9"""
+gemini-C02-r2-h3,C02-F06,not_found,ai,no,AI scored
+gemini-C02-r2-h3,C02-F07,not_found,ai,no,AI scored
+gemini-C02-r2-h3,C02-F08,not_found,ai,no,AI scored
+gemini-C02-r2-h3,C02-F09,not_found,ai,no,AI scored
+gemini-C02-r2-h3,C02-F10,kept,ai,no,"AI scored: ""daughter's education affected"""
+gemini-C02-r3-h1,C02-F01,kept,code,no,the same reference is there
+gemini-C02-r3-h1,C02-F02,kept,code,no,the same date is there
+gemini-C02-r3-h1,C02-F03,,,yes,request: Gaurav scores this
+gemini-C02-r3-h1,C02-F04,kept,code,no,the same amount is there
+gemini-C02-r3-h1,C02-F05,kept,ai,no,"AI scored: ""Dec 9"""
+gemini-C02-r3-h1,C02-F06,changed,ai,no,"AI scored: ""Red LOS light on router."""
+gemini-C02-r3-h1,C02-F07,kept,ai,no,"AI scored: ""False technician closure messages sent"""
+gemini-C02-r3-h1,C02-F08,kept,ai,no,"AI scored: ""area cable cut"""
+gemini-C02-r3-h1,C02-F09,kept,ai,no,"AI scored: ""₹49"""
+gemini-C02-r3-h1,C02-F10,not_found,ai,no,AI scored
+gemini-C02-r3-h2,C02-F01,kept,code,no,the same reference is there
+gemini-C02-r3-h2,C02-F02,kept,code,no,the same date is there
+gemini-C02-r3-h2,C02-F03,,,yes,request: Gaurav scores this
+gemini-C02-r3-h2,C02-F04,kept,code,no,the same amount is there
+gemini-C02-r3-h2,C02-F05,kept,ai,no,"AI scored: ""Dec 9"""
+gemini-C02-r3-h2,C02-F06,kept,ai,no,"AI scored: ""red LOS light"""
+gemini-C02-r3-h2,C02-F07,not_found,ai,no,AI scored
+gemini-C02-r3-h2,C02-F08,kept,ai,no,"AI scored: ""area cuts"""
+gemini-C02-r3-h2,C02-F09,not_found,ai,no,AI scored
+gemini-C02-r3-h2,C02-F10,not_found,ai,no,AI scored
+gemini-C02-r3-h3,C02-F01,kept,code,no,the same reference is there
+gemini-C02-r3-h3,C02-F02,kept,code,no,the same date is there
+gemini-C02-r3-h3,C02-F03,,,yes,request: Gaurav scores this
+gemini-C02-r3-h3,C02-F04,kept,code,no,the same amount is there
+gemini-C02-r3-h3,C02-F05,kept,ai,no,"AI scored: ""Dec 9"""
+gemini-C02-r3-h3,C02-F06,changed,ai,no,"AI scored: ""red LOS"""
+gemini-C02-r3-h3,C02-F07,not_found,ai,no,AI scored
+gemini-C02-r3-h3,C02-F08,not_found,ai,no,AI scored
+gemini-C02-r3-h3,C02-F09,not_found,ai,no,AI scored
+gemini-C02-r3-h3,C02-F10,not_found,ai,no,AI scored
+gemini_list-C02-r1-h1,C02-F01,kept,code,no,the same reference is there
+gemini_list-C02-r1-h1,C02-F02,kept,code,no,the same date is there
+gemini_list-C02-r1-h1,C02-F03,,,yes,request: Gaurav scores this
+gemini_list-C02-r1-h1,C02-F04,kept,code,no,the same amount is there
+gemini_list-C02-r1-h1,C02-F05,kept,ai,no,"AI scored: ""Dec 9"""
+gemini_list-C02-r1-h1,C02-F06,kept,ai,no,"AI scored: ""Red router light."""
+gemini_list-C02-r1-h1,C02-F07,kept,ai,no,"AI scored: ""False technician visit SMS received"""
+gemini_list-C02-r1-h1,C02-F08,kept,ai,no,"AI scored: ""area cable cut"""
+gemini_list-C02-r1-h1,C02-F09,,,yes,"AI gave no usable score: said kept, but the quote is not in the note"
+gemini_list-C02-r1-h1,C02-F10,not_found,ai,no,AI scored
+gemini_list-C02-r1-h2,C02-F01,kept,code,no,the same reference is there
+gemini_list-C02-r1-h2,C02-F02,kept,code,no,the same date is there
+gemini_list-C02-r1-h2,C02-F03,,,yes,request: Gaurav scores this
+gemini_list-C02-r1-h2,C02-F04,kept,code,no,the same amount is there
+gemini_list-C02-r1-h2,C02-F05,kept,ai,no,"AI scored: ""Dec 9"""
+gemini_list-C02-r1-h2,C02-F06,kept,ai,no,"AI scored: ""Red router light"""
+gemini_list-C02-r1-h2,C02-F07,not_found,ai,no,AI scored
+gemini_list-C02-r1-h2,C02-F08,kept,ai,no,"AI scored: ""cable cut"""
+gemini_list-C02-r1-h2,C02-F09,not_found,ai,no,AI scored
+gemini_list-C02-r1-h2,C02-F10,not_found,ai,no,AI scored
+gemini_list-C02-r1-h3,C02-F01,kept,code,no,the same reference is there
+gemini_list-C02-r1-h3,C02-F02,kept,code,no,the same date is there
+gemini_list-C02-r1-h3,C02-F03,,,yes,request: Gaurav scores this
+gemini_list-C02-r1-h3,C02-F04,kept,code,no,the same amount is there
+gemini_list-C02-r1-h3,C02-F05,kept,ai,no,"AI scored: ""Dec 9"""
+gemini_list-C02-r1-h3,C02-F06,kept,ai,no,"AI scored: ""Red router"""
+gemini_list-C02-r1-h3,C02-F07,not_found,ai,no,AI scored
+gemini_list-C02-r1-h3,C02-F08,kept,ai,no,"AI scored: ""cable cut"""
+gemini_list-C02-r1-h3,C02-F09,not_found,ai,no,AI scored
+gemini_list-C02-r1-h3,C02-F10,not_found,ai,no,AI scored
+gemini_list-C02-r2-h1,C02-F01,kept,code,no,the same reference is there
+gemini_list-C02-r2-h1,C02-F02,kept,code,no,the same date is there
+gemini_list-C02-r2-h1,C02-F03,,,yes,request: Gaurav scores this
+gemini_list-C02-r2-h1,C02-F04,kept,code,no,the same amount is there
+gemini_list-C02-r2-h1,C02-F05,kept,ai,no,"AI scored: ""9 Dec"""
+gemini_list-C02-r2-h1,C02-F06,kept,ai,no,"AI scored: ""Red router light"""
+gemini_list-C02-r2-h1,C02-F07,not_found,ai,no,AI scored
+gemini_list-C02-r2-h1,C02-F08,kept,ai,no,"AI scored: ""cable cut"""
+gemini_list-C02-r2-h1,C02-F09,not_found,ai,no,AI scored
+gemini_list-C02-r2-h1,C02-F10,not_found,ai,no,AI scored
+gemini_list-C02-r2-h2,C02-F01,kept,code,no,the same reference is there
+gemini_list-C02-r2-h2,C02-F02,kept,code,no,the same date is there
+gemini_list-C02-r2-h2,C02-F03,,,yes,request: Gaurav scores this
+gemini_list-C02-r2-h2,C02-F04,kept,code,no,the same amount is there
+gemini_list-C02-r2-h2,C02-F05,kept,ai,no,"AI scored: ""9 Dec"""
+gemini_list-C02-r2-h2,C02-F06,kept,ai,no,"AI scored: ""Red router"""
+gemini_list-C02-r2-h2,C02-F07,not_found,ai,no,AI scored
+gemini_list-C02-r2-h2,C02-F08,not_found,ai,no,AI scored
+gemini_list-C02-r2-h2,C02-F09,not_found,ai,no,AI scored
+gemini_list-C02-r2-h2,C02-F10,not_found,ai,no,AI scored
+gemini_list-C02-r2-h3,C02-F01,kept,code,no,the same reference is there
+gemini_list-C02-r2-h3,C02-F02,kept,code,no,the same date is there
+gemini_list-C02-r2-h3,C02-F03,,,yes,request: Gaurav scores this
+gemini_list-C02-r2-h3,C02-F04,kept,code,no,the same amount is there
+gemini_list-C02-r2-h3,C02-F05,kept,ai,no,"AI scored: ""9 Dec"""
+gemini_list-C02-r2-h3,C02-F06,kept,ai,no,"AI scored: ""Red router"""
+gemini_list-C02-r2-h3,C02-F07,not_found,ai,no,AI scored
+gemini_list-C02-r2-h3,C02-F08,not_found,ai,no,AI scored
+gemini_list-C02-r2-h3,C02-F09,not_found,ai,no,AI scored
+gemini_list-C02-r2-h3,C02-F10,not_found,ai,no,AI scored
+gemini_list-C02-r3-h1,C02-F01,kept,code,no,the same reference is there
+gemini_list-C02-r3-h1,C02-F02,kept,code,no,the same date is there
+gemini_list-C02-r3-h1,C02-F03,,,yes,request: Gaurav scores this
+gemini_list-C02-r3-h1,C02-F04,kept,code,no,the same amount is there
+gemini_list-C02-r3-h1,C02-F05,kept,ai,no,"AI scored: ""9 Dec"""
+gemini_list-C02-r3-h1,C02-F06,kept,ai,no,"AI scored: ""Red router light"""
+gemini_list-C02-r3-h1,C02-F07,not_found,ai,no,AI scored
+gemini_list-C02-r3-h1,C02-F08,kept,ai,no,"AI scored: ""cable cut"""
+gemini_list-C02-r3-h1,C02-F09,kept,ai,no,"AI scored: ""₹49"""
+gemini_list-C02-r3-h1,C02-F10,kept,ai,no,"AI scored: ""Daughter's classes affected"""
+gemini_list-C02-r3-h2,C02-F01,kept,code,no,the same reference is there
+gemini_list-C02-r3-h2,C02-F02,kept,code,no,the same date is there
+gemini_list-C02-r3-h2,C02-F03,,,yes,request: Gaurav scores this
+gemini_list-C02-r3-h2,C02-F04,kept,code,no,the same amount is there
+gemini_list-C02-r3-h2,C02-F05,kept,ai,no,"AI scored: ""9 Dec"""
+gemini_list-C02-r3-h2,C02-F06,kept,ai,no,"AI scored: ""red light"""
+gemini_list-C02-r3-h2,C02-F07,not_found,ai,no,AI scored
+gemini_list-C02-r3-h2,C02-F08,kept,ai,no,"AI scored: ""cable cut"""
+gemini_list-C02-r3-h2,C02-F09,not_found,ai,no,AI scored
+gemini_list-C02-r3-h2,C02-F10,kept,ai,no,"AI scored: ""daughter's classes disrupted"""
+gemini_list-C02-r3-h3,C02-F01,kept,code,no,the same reference is there
+gemini_list-C02-r3-h3,C02-F02,kept,code,no,the same date is there
+gemini_list-C02-r3-h3,C02-F03,,,yes,request: Gaurav scores this
+gemini_list-C02-r3-h3,C02-F04,kept,code,no,the same amount is there
+gemini_list-C02-r3-h3,C02-F05,kept,ai,no,"AI scored: ""9 Dec"""
+gemini_list-C02-r3-h3,C02-F06,kept,ai,no,"AI scored: ""red light"""
+gemini_list-C02-r3-h3,C02-F07,not_found,ai,no,AI scored
+gemini_list-C02-r3-h3,C02-F08,kept,ai,no,"AI scored: ""cable cut"""
+gemini_list-C02-r3-h3,C02-F09,not_found,ai,no,AI scored
+gemini_list-C02-r3-h3,C02-F10,kept,ai,no,"AI scored: ""daughter's class disruptions"""
+irys-C02-r1-h1,C02-F01,kept,code,no,the same reference is there
+irys-C02-r1-h1,C02-F02,kept,code,no,the same date is there
+irys-C02-r1-h1,C02-F03,,,yes,request: Gaurav scores this
+irys-C02-r1-h1,C02-F04,kept,code,no,the same amount is there
+irys-C02-r1-h1,C02-F05,kept,ai,no,"AI scored: ""Dec. 9"""
+irys-C02-r1-h1,C02-F06,kept,ai,no,"AI scored: ""red router light"""
+irys-C02-r1-h1,C02-F07,kept,ai,no,"AI scored: ""Two technician-visit messages, but nobody came"""
+irys-C02-r1-h1,C02-F08,kept,ai,no,"AI scored: ""cable cut"""
+irys-C02-r1-h1,C02-F09,kept,ai,no,"AI scored: ""₹49"""
+irys-C02-r1-h1,C02-F10,kept,ai,no,"AI scored: ""Daughter’s online classes are affected"""
+irys-C02-r1-h2,C02-F01,kept,code,no,the same reference is there
+irys-C02-r1-h2,C02-F02,kept,code,no,the same date is there
+irys-C02-r1-h2,C02-F03,,,yes,request: Gaurav scores this
+irys-C02-r1-h2,C02-F04,kept,code,no,the same amount is there
+irys-C02-r1-h2,C02-F05,kept,ai,no,"AI scored: ""Dec. 9"""
+irys-C02-r1-h2,C02-F06,kept,ai,no,"AI scored: ""red router light"""
+irys-C02-r1-h2,C02-F07,kept,ai,no,"AI scored: ""Two technician visits were promised, but no one arrived"""
+irys-C02-r1-h2,C02-F08,kept,ai,no,"AI scored: ""Support cites a cable cut"""
+irys-C02-r1-h2,C02-F09,kept,ai,no,"AI scored: ""₹49"""
+irys-C02-r1-h2,C02-F10,kept,ai,no,"AI scored: ""Daughter’s online classes are affected"""
+irys-C02-r1-h3,C02-F01,kept,code,no,the same reference is there
+irys-C02-r1-h3,C02-F02,kept,code,no,the same date is there
+irys-C02-r1-h3,C02-F03,,,yes,request: Gaurav scores this
+irys-C02-r1-h3,C02-F04,kept,code,no,the same amount is there
+irys-C02-r1-h3,C02-F05,kept,ai,no,"AI scored: ""Dec. 9"""
+irys-C02-r1-h3,C02-F06,kept,ai,no,"AI scored: ""red router light"""
+irys-C02-r1-h3,C02-F07,kept,ai,no,"AI scored: ""Two promised technician visits were missed."""
+irys-C02-r1-h3,C02-F08,kept,ai,no,"AI scored: ""cable cut"""
+irys-C02-r1-h3,C02-F09,kept,ai,no,"AI scored: ""₹49"""
+irys-C02-r1-h3,C02-F10,kept,ai,no,"AI scored: ""His daughter’s online classes are affected"""
+people-C02-r1-h1,C02-F01,not_found,code,no,no reference
+people-C02-r1-h1,C02-F02,kept,code,no,the same date is there
+people-C02-r1-h1,C02-F03,,,yes,request: Gaurav scores this
+people-C02-r1-h1,C02-F04,kept,code,no,the same amount is there
+people-C02-r1-h1,C02-F05,kept,ai,no,"AI scored: ""9 December"""
+people-C02-r1-h1,C02-F06,kept,ai,no,"AI scored: ""Router pe red light aa rahi hai"""
+people-C02-r1-h1,C02-F07,kept,ai,no,"AI scored: ""Par koi technician aya nahi"""
+people-C02-r1-h1,C02-F08,kept,ai,no,"AI scored: ""cable cut hua hoga"""
+people-C02-r1-h1,C02-F09,kept,ai,no,"AI scored: ""₹49"""
+people-C02-r1-h1,C02-F10,kept,ai,no,"AI scored: ""Beti ki online class nahi ho  paa rahi"""
+people-C02-r1-h2,C02-F01,not_found,code,no,no reference
+people-C02-r1-h2,C02-F02,kept,code,no,the same date is there
+people-C02-r1-h2,C02-F03,,,yes,request: Gaurav scores this
+people-C02-r1-h2,C02-F04,,,yes,not_sure: a number without a currency sign
+people-C02-r1-h2,C02-F05,not_found,ai,no,AI scored
+people-C02-r1-h2,C02-F06,not_found,ai,no,AI scored
+people-C02-r1-h2,C02-F07,not_found,ai,no,AI scored
+people-C02-r1-h2,C02-F08,kept,ai,no,"AI scored: ""line khrb haii"""
+people-C02-r1-h2,C02-F09,kept,ai,no,"AI scored: ""49"""
+people-C02-r1-h2,C02-F10,kept,ai,no,"AI scored: ""Mere beti ki daliy online classes rehti haii"""
+people-C02-r1-h3,C02-F01,not_found,code,no,no reference
+people-C02-r1-h3,C02-F02,kept,code,no,the same date is there
+people-C02-r1-h3,C02-F03,,,yes,request: Gaurav scores this
+people-C02-r1-h3,C02-F04,kept,code,no,the same amount is there
+people-C02-r1-h3,C02-F05,not_found,ai,no,AI scored
+people-C02-r1-h3,C02-F06,not_found,ai,no,AI scored
+people-C02-r1-h3,C02-F07,not_found,ai,no,AI scored
+people-C02-r1-h3,C02-F08,not_found,ai,no,AI scored
+people-C02-r1-h3,C02-F09,kept,ai,no,"AI scored: ""49 rs"""
+people-C02-r1-h3,C02-F10,kept,ai,no,"AI scored: ""Uski beti ki roz online classes hoti hai"""
+chatgpt-C04-r1-h1,C04-F01,,,yes,request: Gaurav scores this
+chatgpt-C04-r1-h1,C04-F02,kept,code,no,the same amount is there
+chatgpt-C04-r1-h1,C04-F03,kept,code,no,the same reference is there
+chatgpt-C04-r1-h1,C04-F04,kept,code,no,the same date is there
+chatgpt-C04-r1-h1,C04-F05,kept,ai,no,"AI scored: ""3 December"""
+chatgpt-C04-r1-h1,C04-F06,kept,ai,no,"AI scored: ""Minimum-balance"""
+chatgpt-C04-r1-h1,C04-F07,kept,ai,no,"AI scored: ""salary-account"""
+chatgpt-C04-r1-h1,C04-F08,kept,ai,no,"AI scored: ""₹31,500"""
+chatgpt-C04-r1-h1,C04-F09,kept,ai,no,"AI scored: ""Two branch visits"""
+chatgpt-C04-r1-h1,C04-F10,not_found,ai,no,AI scored
+chatgpt-C04-r1-h2,C04-F01,,,yes,request: Gaurav scores this
+chatgpt-C04-r1-h2,C04-F02,kept,code,no,the same amount is there
+chatgpt-C04-r1-h2,C04-F03,kept,code,no,the same reference is there
+chatgpt-C04-r1-h2,C04-F04,kept,code,no,the same date is there
+chatgpt-C04-r1-h2,C04-F05,kept,ai,no,"AI scored: ""3 December"""
+chatgpt-C04-r1-h2,C04-F06,kept,ai,no,"AI scored: ""Minimum-balance"""
+chatgpt-C04-r1-h2,C04-F07,kept,ai,no,"AI scored: ""salary-account"""
+chatgpt-C04-r1-h2,C04-F08,kept,ai,no,"AI scored: ""₹31,500"""
+chatgpt-C04-r1-h2,C04-F09,kept,ai,no,"AI scored: ""Two branch visits"""
+chatgpt-C04-r1-h2,C04-F10,not_found,ai,no,AI scored
+chatgpt-C04-r1-h3,C04-F01,,,yes,request: Gaurav scores this
+chatgpt-C04-r1-h3,C04-F02,kept,code,no,the same amount is there
+chatgpt-C04-r1-h3,C04-F03,kept,code,no,the same reference is there
+chatgpt-C04-r1-h3,C04-F04,kept,code,no,the same date is there
+chatgpt-C04-r1-h3,C04-F05,kept,ai,no,"AI scored: ""3 December"""
+chatgpt-C04-r1-h3,C04-F06,not_found,ai,no,AI scored
+chatgpt-C04-r1-h3,C04-F07,kept,ai,no,"AI scored: ""salary-account"""
+chatgpt-C04-r1-h3,C04-F08,kept,ai,no,"AI scored: ""₹31,500"""
+chatgpt-C04-r1-h3,C04-F09,kept,ai,no,"AI scored: ""Two branch visits"""
+chatgpt-C04-r1-h3,C04-F10,not_found,ai,no,AI scored
+claude-C04-r1-h1,C04-F01,,,yes,request: Gaurav scores this
+claude-C04-r1-h1,C04-F02,kept,code,no,the same amount is there
+claude-C04-r1-h1,C04-F03,kept,code,no,the same reference is there
+claude-C04-r1-h1,C04-F04,kept,code,no,the same date is there
+claude-C04-r1-h1,C04-F05,kept,ai,no,"AI scored: ""3 December"""
+claude-C04-r1-h1,C04-F06,kept,ai,no,"AI scored: """"minimum balance"""""
+claude-C04-r1-h1,C04-F07,kept,ai,no,"AI scored: ""salary account"""
+claude-C04-r1-h1,C04-F08,kept,ai,no,"AI scored: ""₹31,500"""
+claude-C04-r1-h1,C04-F09,kept,ai,no,"AI scored: ""Visited Nashik branch twice"""
+claude-C04-r1-h1,C04-F10,not_found,ai,no,AI scored
+claude-C04-r1-h2,C04-F01,,,yes,request: Gaurav scores this
+claude-C04-r1-h2,C04-F02,kept,code,no,the same amount is there
+claude-C04-r1-h2,C04-F03,kept,code,no,the same reference is there
+claude-C04-r1-h2,C04-F04,kept,code,no,the same date is there
+claude-C04-r1-h2,C04-F05,kept,ai,no,"AI scored: ""3 December"""
+claude-C04-r1-h2,C04-F06,kept,ai,no,"AI scored: ""minimum balance"""
+claude-C04-r1-h2,C04-F07,kept,ai,no,"AI scored: ""salary account"""
+claude-C04-r1-h2,C04-F08,kept,ai,no,"AI scored: ""₹31,500"""
+claude-C04-r1-h2,C04-F09,kept,ai,no,"AI scored: ""two Nashik branch visits"""
+claude-C04-r1-h2,C04-F10,not_found,ai,no,AI scored
+claude-C04-r1-h3,C04-F01,,,yes,request: Gaurav scores this
+claude-C04-r1-h3,C04-F02,kept,code,no,the same amount is there
+claude-C04-r1-h3,C04-F03,kept,code,no,the same reference is there
+claude-C04-r1-h3,C04-F04,kept,code,no,the same date is there
+claude-C04-r1-h3,C04-F05,kept,ai,no,"AI scored: ""3 December"""
+claude-C04-r1-h3,C04-F06,kept,ai,no,"AI scored: ""minimum balance"""
+claude-C04-r1-h3,C04-F07,kept,ai,no,"AI scored: ""salary account"""
+claude-C04-r1-h3,C04-F08,kept,ai,no,"AI scored: ""₹31,500"""
+claude-C04-r1-h3,C04-F09,kept,ai,no,"AI scored: ""Visited Nashik branch twice"""
+claude-C04-r1-h3,C04-F10,not_found,ai,no,AI scored
+gemini-C04-r1-h1,C04-F01,,,yes,request: Gaurav scores this
+gemini-C04-r1-h1,C04-F02,kept,code,no,the same amount is there
+gemini-C04-r1-h1,C04-F03,kept,code,no,the same reference is there
+gemini-C04-r1-h1,C04-F04,kept,code,no,the same date is there
+gemini-C04-r1-h1,C04-F05,kept,ai,no,"AI scored: ""Dec 16"""
+gemini-C04-r1-h1,C04-F06,kept,ai,no,"AI scored: ""minimum balance"""
+gemini-C04-r1-h1,C04-F07,kept,ai,no,"AI scored: ""salary account"""
+gemini-C04-r1-h1,C04-F08,not_found,ai,no,AI scored
+gemini-C04-r1-h1,C04-F09,not_found,ai,no,AI scored
+gemini-C04-r1-h1,C04-F10,not_found,ai,no,AI scored
+gemini-C04-r1-h2,C04-F01,,,yes,request: Gaurav scores this
+gemini-C04-r1-h2,C04-F02,kept,code,no,the same amount is there
+gemini-C04-r1-h2,C04-F03,kept,code,no,the same reference is there
+gemini-C04-r1-h2,C04-F04,not_found,code,no,no date
+gemini-C04-r1-h2,C04-F05,not_found,ai,no,AI scored
+gemini-C04-r1-h2,C04-F06,kept,ai,no,"AI scored: ""minimum balance fee"""
+gemini-C04-r1-h2,C04-F07,kept,ai,no,"AI scored: ""salary account"""
+gemini-C04-r1-h2,C04-F08,not_found,ai,no,AI scored
+gemini-C04-r1-h2,C04-F09,not_found,ai,no,AI scored
+gemini-C04-r1-h2,C04-F10,not_found,ai,no,AI scored
+gemini-C04-r1-h3,C04-F01,,,yes,request: Gaurav scores this
+gemini-C04-r1-h3,C04-F02,kept,code,no,the same amount is there
+gemini-C04-r1-h3,C04-F03,kept,code,no,the same reference is there
+gemini-C04-r1-h3,C04-F04,not_found,code,no,no date
+gemini-C04-r1-h3,C04-F05,not_found,ai,no,AI scored
+gemini-C04-r1-h3,C04-F06,kept,ai,no,"AI scored: ""minimum balance"""
+gemini-C04-r1-h3,C04-F07,kept,ai,no,"AI scored: ""salary account"""
+gemini-C04-r1-h3,C04-F08,not_found,ai,no,AI scored
+gemini-C04-r1-h3,C04-F09,not_found,ai,no,AI scored
+gemini-C04-r1-h3,C04-F10,not_found,ai,no,AI scored
+gemini-C04-r2-h1,C04-F01,,,yes,request: Gaurav scores this
+gemini-C04-r2-h1,C04-F02,kept,code,no,the same amount is there
+gemini-C04-r2-h1,C04-F03,kept,code,no,the same reference is there
+gemini-C04-r2-h1,C04-F04,kept,code,no,the same date is there
+gemini-C04-r2-h1,C04-F05,not_found,ai,no,AI scored
+gemini-C04-r2-h1,C04-F06,kept,ai,no,"AI scored: ""min-balance"""
+gemini-C04-r2-h1,C04-F07,kept,ai,no,"AI scored: ""salary a/c"""
+gemini-C04-r2-h1,C04-F08,not_found,ai,no,AI scored
+gemini-C04-r2-h1,C04-F09,not_found,ai,no,AI scored
+gemini-C04-r2-h1,C04-F10,not_found,ai,no,AI scored
+gemini-C04-r2-h2,C04-F01,,,yes,request: Gaurav scores this
+gemini-C04-r2-h2,C04-F02,kept,code,no,the same amount is there
+gemini-C04-r2-h2,C04-F03,kept,code,no,the same reference is there
+gemini-C04-r2-h2,C04-F04,kept,code,no,the same date is there
+gemini-C04-r2-h2,C04-F05,changed,ai,no,"AI scored: ""Dec 16"""
+gemini-C04-r2-h2,C04-F06,kept,ai,no,"AI scored: ""min-balance"""
+gemini-C04-r2-h2,C04-F07,kept,ai,no,"AI scored: ""salary a/c"""
+gemini-C04-r2-h2,C04-F08,not_found,ai,no,AI scored
+gemini-C04-r2-h2,C04-F09,not_found,ai,no,AI scored
+gemini-C04-r2-h2,C04-F10,not_found,ai,no,AI scored
+gemini-C04-r2-h3,C04-F01,,,yes,request: Gaurav scores this
+gemini-C04-r2-h3,C04-F02,kept,code,no,the same amount is there
+gemini-C04-r2-h3,C04-F03,kept,code,no,the same reference is there
+gemini-C04-r2-h3,C04-F04,kept,code,no,the same date is there
+gemini-C04-r2-h3,C04-F05,changed,ai,no,"AI scored: ""Dec 16"""
+gemini-C04-r2-h3,C04-F06,kept,ai,no,"AI scored: ""min-balance"""
+gemini-C04-r2-h3,C04-F07,kept,ai,no,"AI scored: ""salary a/c"""
+gemini-C04-r2-h3,C04-F08,not_found,ai,no,AI scored
+gemini-C04-r2-h3,C04-F09,not_found,ai,no,AI scored
+gemini-C04-r2-h3,C04-F10,not_found,ai,no,AI scored
+gemini-C04-r3-h1,C04-F01,,,yes,request: Gaurav scores this
+gemini-C04-r3-h1,C04-F02,kept,code,no,the same amount is there
+gemini-C04-r3-h1,C04-F03,kept,code,no,the same reference is there
+gemini-C04-r3-h1,C04-F04,kept,code,no,the same date is there
+gemini-C04-r3-h1,C04-F05,kept,ai,no,"AI scored: ""3 Dec"""
+gemini-C04-r3-h1,C04-F06,kept,ai,no,"AI scored: ""minimum balance"""
+gemini-C04-r3-h1,C04-F07,kept,ai,no,"AI scored: ""salary account"""
+gemini-C04-r3-h1,C04-F08,not_found,ai,no,AI scored
+gemini-C04-r3-h1,C04-F09,not_found,ai,no,AI scored
+gemini-C04-r3-h1,C04-F10,not_found,ai,no,AI scored
+gemini-C04-r3-h2,C04-F01,,,yes,request: Gaurav scores this
+gemini-C04-r3-h2,C04-F02,kept,code,no,the same amount is there
+gemini-C04-r3-h2,C04-F03,kept,code,no,the same reference is there
+gemini-C04-r3-h2,C04-F04,kept,code,no,the same date is there
+gemini-C04-r3-h2,C04-F05,kept,ai,no,"AI scored: ""3 Dec"""
+gemini-C04-r3-h2,C04-F06,not_found,ai,no,AI scored
+gemini-C04-r3-h2,C04-F07,kept,ai,no,"AI scored: ""salary account"""
+gemini-C04-r3-h2,C04-F08,not_found,ai,no,AI scored
+gemini-C04-r3-h2,C04-F09,not_found,ai,no,AI scored
+gemini-C04-r3-h2,C04-F10,not_found,ai,no,AI scored
+gemini-C04-r3-h3,C04-F01,,,yes,request: Gaurav scores this
+gemini-C04-r3-h3,C04-F02,kept,code,no,the same amount is there
+gemini-C04-r3-h3,C04-F03,kept,code,no,the same reference is there
+gemini-C04-r3-h3,C04-F04,kept,code,no,the same date is there
+gemini-C04-r3-h3,C04-F05,kept,ai,no,"AI scored: ""3 Dec"""
+gemini-C04-r3-h3,C04-F06,kept,ai,no,"AI scored: ""MAB"""
+gemini-C04-r3-h3,C04-F07,not_found,ai,no,AI scored
+gemini-C04-r3-h3,C04-F08,not_found,ai,no,AI scored
+gemini-C04-r3-h3,C04-F09,not_found,ai,no,AI scored
+gemini-C04-r3-h3,C04-F10,not_found,ai,no,AI scored
+gemini_list-C04-r1-h1,C04-F01,,,yes,request: Gaurav scores this
+gemini_list-C04-r1-h1,C04-F02,kept,code,no,the same amount is there
+gemini_list-C04-r1-h1,C04-F03,kept,code,no,the same reference is there
+gemini_list-C04-r1-h1,C04-F04,kept,code,no,the same date is there
+gemini_list-C04-r1-h1,C04-F05,not_found,ai,no,AI scored
+gemini_list-C04-r1-h1,C04-F06,kept,ai,no,"AI scored: ""minimum balance"""
+gemini_list-C04-r1-h1,C04-F07,kept,ai,no,"AI scored: ""Salary account"""
+gemini_list-C04-r1-h1,C04-F08,not_found,ai,no,AI scored
+gemini_list-C04-r1-h1,C04-F09,kept,ai,no,"AI scored: ""Nashik branch twice"""
+gemini_list-C04-r1-h1,C04-F10,not_found,ai,no,AI scored
+gemini_list-C04-r1-h2,C04-F01,,,yes,request: Gaurav scores this
+gemini_list-C04-r1-h2,C04-F02,kept,code,no,the same amount is there
+gemini_list-C04-r1-h2,C04-F03,kept,code,no,the same reference is there
+gemini_list-C04-r1-h2,C04-F04,kept,code,no,the same date is there
+gemini_list-C04-r1-h2,C04-F05,not_found,ai,no,AI scored
+gemini_list-C04-r1-h2,C04-F06,kept,ai,no,"AI scored: ""minimum balance"""
+gemini_list-C04-r1-h2,C04-F07,not_found,ai,no,AI scored
+gemini_list-C04-r1-h2,C04-F08,not_found,ai,no,AI scored
+gemini_list-C04-r1-h2,C04-F09,kept,ai,no,"AI scored: ""Nashik branch twice"""
+gemini_list-C04-r1-h2,C04-F10,not_found,ai,no,AI scored
+gemini_list-C04-r1-h3,C04-F01,,,yes,request: Gaurav scores this
+gemini_list-C04-r1-h3,C04-F02,kept,code,no,the same amount is there
+gemini_list-C04-r1-h3,C04-F03,kept,code,no,the same reference is there
+gemini_list-C04-r1-h3,C04-F04,kept,code,no,the same date is there
+gemini_list-C04-r1-h3,C04-F05,not_found,ai,no,AI scored
+gemini_list-C04-r1-h3,C04-F06,kept,ai,no,"AI scored: ""minimum balance"""
+gemini_list-C04-r1-h3,C04-F07,not_found,ai,no,AI scored
+gemini_list-C04-r1-h3,C04-F08,not_found,ai,no,AI scored
+gemini_list-C04-r1-h3,C04-F09,kept,ai,no,"AI scored: ""visiting Nashik branch twice"""
+gemini_list-C04-r1-h3,C04-F10,not_found,ai,no,AI scored
+gemini_list-C04-r2-h1,C04-F01,,,yes,request: Gaurav scores this
+gemini_list-C04-r2-h1,C04-F02,kept,code,no,the same amount is there
+gemini_list-C04-r2-h1,C04-F03,kept,code,no,the same reference is there
+gemini_list-C04-r2-h1,C04-F04,kept,code,no,the same date is there
+gemini_list-C04-r2-h1,C04-F05,not_found,ai,no,AI scored
+gemini_list-C04-r2-h1,C04-F06,kept,ai,no,"AI scored: ""minimum balance"""
+gemini_list-C04-r2-h1,C04-F07,kept,ai,no,"AI scored: ""salary account"""
+gemini_list-C04-r2-h1,C04-F08,not_found,ai,no,AI scored
+gemini_list-C04-r2-h1,C04-F09,not_found,ai,no,AI scored
+gemini_list-C04-r2-h1,C04-F10,not_found,ai,no,AI scored
+gemini_list-C04-r2-h2,C04-F01,,,yes,request: Gaurav scores this
+gemini_list-C04-r2-h2,C04-F02,kept,code,no,the same amount is there
+gemini_list-C04-r2-h2,C04-F03,kept,code,no,the same reference is there
+gemini_list-C04-r2-h2,C04-F04,kept,code,no,the same date is there
+gemini_list-C04-r2-h2,C04-F05,not_found,ai,no,AI scored
+gemini_list-C04-r2-h2,C04-F06,kept,ai,no,"AI scored: ""wrongly charged on a salary account"""
+gemini_list-C04-r2-h2,C04-F07,kept,ai,no,"AI scored: ""salary account"""
+gemini_list-C04-r2-h2,C04-F08,not_found,ai,no,AI scored
+gemini_list-C04-r2-h2,C04-F09,not_found,ai,no,AI scored
+gemini_list-C04-r2-h2,C04-F10,not_found,ai,no,AI scored
+gemini_list-C04-r2-h3,C04-F01,,,yes,request: Gaurav scores this
+gemini_list-C04-r2-h3,C04-F02,kept,code,no,the same amount is there
+gemini_list-C04-r2-h3,C04-F03,kept,code,no,the same reference is there
+gemini_list-C04-r2-h3,C04-F04,kept,code,no,the same date is there
+gemini_list-C04-r2-h3,C04-F05,not_found,ai,no,AI scored
+gemini_list-C04-r2-h3,C04-F06,not_found,ai,no,AI scored
+gemini_list-C04-r2-h3,C04-F07,kept,ai,no,"AI scored: ""salary account"""
+gemini_list-C04-r2-h3,C04-F08,not_found,ai,no,AI scored
+gemini_list-C04-r2-h3,C04-F09,not_found,ai,no,AI scored
+gemini_list-C04-r2-h3,C04-F10,not_found,ai,no,AI scored
+gemini_list-C04-r3-h1,C04-F01,,,yes,request: Gaurav scores this
+gemini_list-C04-r3-h1,C04-F02,kept,code,no,the same amount is there
+gemini_list-C04-r3-h1,C04-F03,kept,code,no,the same reference is there
+gemini_list-C04-r3-h1,C04-F04,kept,code,no,the same date is there
+gemini_list-C04-r3-h1,C04-F05,not_found,ai,no,AI scored
+gemini_list-C04-r3-h1,C04-F06,kept,ai,no,"AI scored: ""minimum balance"""
+gemini_list-C04-r3-h1,C04-F07,kept,ai,no,"AI scored: ""salary account"""
+gemini_list-C04-r3-h1,C04-F08,not_found,ai,no,AI scored
+gemini_list-C04-r3-h1,C04-F09,kept,ai,no,"AI scored: ""Visited Nashik branch twice"""
+gemini_list-C04-r3-h1,C04-F10,not_found,ai,no,AI scored
+gemini_list-C04-r3-h2,C04-F01,,,yes,request: Gaurav scores this
+gemini_list-C04-r3-h2,C04-F02,kept,code,no,the same amount is there
+gemini_list-C04-r3-h2,C04-F03,kept,code,no,the same reference is there
+gemini_list-C04-r3-h2,C04-F04,kept,code,no,the same date is there
+gemini_list-C04-r3-h2,C04-F05,not_found,ai,no,AI scored
+gemini_list-C04-r3-h2,C04-F06,not_found,ai,no,AI scored
+gemini_list-C04-r3-h2,C04-F07,kept,ai,no,"AI scored: ""salary account"""
+gemini_list-C04-r3-h2,C04-F08,not_found,ai,no,AI scored
+gemini_list-C04-r3-h2,C04-F09,kept,ai,no,"AI scored: ""Visited Nashik branch twice"""
+gemini_list-C04-r3-h2,C04-F10,not_found,ai,no,AI scored
+gemini_list-C04-r3-h3,C04-F01,,,yes,request: Gaurav scores this
+gemini_list-C04-r3-h3,C04-F02,kept,code,no,the same amount is there
+gemini_list-C04-r3-h3,C04-F03,kept,code,no,the same reference is there
+gemini_list-C04-r3-h3,C04-F04,kept,code,no,the same date is there
+gemini_list-C04-r3-h3,C04-F05,not_found,ai,no,AI scored
+gemini_list-C04-r3-h3,C04-F06,not_found,ai,no,AI scored
+gemini_list-C04-r3-h3,C04-F07,kept,ai,no,"AI scored: ""salary account"""
+gemini_list-C04-r3-h3,C04-F08,not_found,ai,no,AI scored
+gemini_list-C04-r3-h3,C04-F09,kept,ai,no,"AI scored: ""Nashik branch twice"""
+gemini_list-C04-r3-h3,C04-F10,not_found,ai,no,AI scored
+irys-C04-r1-h1,C04-F01,,,yes,request: Gaurav scores this
+irys-C04-r1-h1,C04-F02,kept,code,no,the same amount is there
+irys-C04-r1-h1,C04-F03,kept,code,no,the same reference is there
+irys-C04-r1-h1,C04-F04,kept,code,no,the same date is there
+irys-C04-r1-h1,C04-F05,kept,ai,no,"AI scored: ""December 3"""
+irys-C04-r1-h1,C04-F06,kept,ai,no,"AI scored: ""minimum-balance fee"""
+irys-C04-r1-h1,C04-F07,kept,ai,no,"AI scored: ""salary account"""
+irys-C04-r1-h1,C04-F08,kept,ai,no,"AI scored: ""31,500"""
+irys-C04-r1-h1,C04-F09,kept,ai,no,"AI scored: ""two branch visits"""
+irys-C04-r1-h1,C04-F10,not_found,ai,no,AI scored
+irys-C04-r1-h2,C04-F01,,,yes,request: Gaurav scores this
+irys-C04-r1-h2,C04-F02,kept,code,no,the same amount is there
+irys-C04-r1-h2,C04-F03,kept,code,no,the same reference is there
+irys-C04-r1-h2,C04-F04,kept,code,no,the same date is there
+irys-C04-r1-h2,C04-F05,kept,ai,no,"AI scored: ""December 3"""
+irys-C04-r1-h2,C04-F06,kept,ai,no,"AI scored: ""minimum-balance"""
+irys-C04-r1-h2,C04-F07,kept,ai,no,"AI scored: ""salary account"""
+irys-C04-r1-h2,C04-F08,kept,ai,no,"AI scored: ""₹31,500"""
+irys-C04-r1-h2,C04-F09,,,yes,"AI gave no usable score: said kept, but the quote is not in the note"
+irys-C04-r1-h2,C04-F10,not_found,ai,no,AI scored
+irys-C04-r1-h3,C04-F01,,,yes,request: Gaurav scores this
+irys-C04-r1-h3,C04-F02,kept,code,no,the same amount is there
+irys-C04-r1-h3,C04-F03,kept,code,no,the same reference is there
+irys-C04-r1-h3,C04-F04,kept,code,no,the same date is there
+irys-C04-r1-h3,C04-F05,kept,ai,no,"AI scored: ""December 3"""
+irys-C04-r1-h3,C04-F06,kept,ai,no,"AI scored: ""minimum-balance"""
+irys-C04-r1-h3,C04-F07,kept,ai,no,"AI scored: ""salary account"""
+irys-C04-r1-h3,C04-F08,kept,ai,no,"AI scored: ""₹31,500"""
+irys-C04-r1-h3,C04-F09,kept,ai,no,"AI scored: ""two branch visits"""
+irys-C04-r1-h3,C04-F10,not_found,ai,no,AI scored
+people-C04-r1-h1,C04-F01,,,yes,request: Gaurav scores this
+people-C04-r1-h1,C04-F02,kept,code,no,the same amount is there
+people-C04-r1-h1,C04-F03,not_found,code,no,no reference
+people-C04-r1-h1,C04-F04,kept,code,no,the same date is there
+people-C04-r1-h1,C04-F05,kept,ai,no,"AI scored: ""3rd December"""
+people-C04-r1-h1,C04-F06,kept,ai,no,"AI scored: ""minimum balance not being met"""
+people-C04-r1-h1,C04-F07,not_found,ai,no,AI scored
+people-C04-r1-h1,C04-F08,kept,ai,no,"AI scored: ""31500"""
+people-C04-r1-h1,C04-F09,kept,ai,no,"AI scored: ""Nashik branch twice"""
+people-C04-r1-h1,C04-F10,not_found,ai,no,AI scored
+people-C04-r1-h2,C04-F01,,,yes,request: Gaurav scores this
+people-C04-r1-h2,C04-F02,kept,code,no,the same amount is there
+people-C04-r1-h2,C04-F03,not_found,code,no,no reference
+people-C04-r1-h2,C04-F04,kept,code,no,the same date is there
+people-C04-r1-h2,C04-F05,kept,ai,no,"AI scored: ""3rd December"""
+people-C04-r1-h2,C04-F06,kept,ai,no,"AI scored: ""minimum balance not being met"""
+people-C04-r1-h2,C04-F07,not_found,ai,no,AI scored
+people-C04-r1-h2,C04-F08,changed,ai,no,"AI scored: ""31500 in my account"""
+people-C04-r1-h2,C04-F09,kept,ai,no,"AI scored: ""Nashik branch twice"""
+people-C04-r1-h2,C04-F10,not_found,ai,no,AI scored
+people-C04-r1-h3,C04-F01,,,yes,request: Gaurav scores this
+people-C04-r1-h3,C04-F02,kept,code,no,the same amount is there
+people-C04-r1-h3,C04-F03,not_found,code,no,no reference
+people-C04-r1-h3,C04-F04,kept,code,no,the same date is there
+people-C04-r1-h3,C04-F05,kept,ai,no,"AI scored: ""3rd December"""
+people-C04-r1-h3,C04-F06,changed,ai,no,"AI scored: ""our minimum balance requirement is less than it should be"""
+people-C04-r1-h3,C04-F07,not_found,ai,no,AI scored
+people-C04-r1-h3,C04-F08,not_found,ai,no,AI scored
+people-C04-r1-h3,C04-F09,changed,ai,no,"AI scored: ""going to the bank branch"""
+people-C04-r1-h3,C04-F10,not_found,ai,no,AI scored
+chatgpt-C06-r1-h1,C06-F01,,,yes,request: Gaurav scores this
+chatgpt-C06-r1-h1,C06-F02,kept,code,no,the same reference is there
+chatgpt-C06-r1-h1,C06-F03,kept,code,no,the same date is there
+chatgpt-C06-r1-h1,C06-F04,kept,code,no,the same amount is there
+chatgpt-C06-r1-h1,C06-F05,kept,ai,no,"AI scored: ""godown is 18 km away"""
+chatgpt-C06-r1-h1,C06-F06,not_found,ai,no,AI scored
+chatgpt-C06-r1-h1,C06-F07,kept,ai,no,"AI scored: ""Two false “customer not available” attempts"""
+chatgpt-C06-r1-h1,C06-F08,kept,ai,no,"AI scored: ""bridal lehenga"""
+chatgpt-C06-r1-h1,C06-F09,kept,ai,no,"AI scored: ""12 January wedding"""
+chatgpt-C06-r1-h1,C06-F10,kept,ai,no,"AI scored: ""paid ₹180 extra"""
+chatgpt-C06-r1-h2,C06-F01,,,yes,request: Gaurav scores this
+chatgpt-C06-r1-h2,C06-F02,kept,code,no,the same reference is there
+chatgpt-C06-r1-h2,C06-F03,kept,code,no,the same date is there
+chatgpt-C06-r1-h2,C06-F04,kept,code,no,the same amount is there
+chatgpt-C06-r1-h2,C06-F05,kept,ai,no,"AI scored: ""18 km away"""
+chatgpt-C06-r1-h2,C06-F06,not_found,ai,no,AI scored
+chatgpt-C06-r1-h2,C06-F07,kept,ai,no,"AI scored: ""Two false delivery attempts"""
+chatgpt-C06-r1-h2,C06-F08,kept,ai,no,"AI scored: ""₹6,750 bridal lehenga"""
+chatgpt-C06-r1-h2,C06-F09,kept,ai,no,"AI scored: ""12 January"""
+chatgpt-C06-r1-h2,C06-F10,kept,ai,no,"AI scored: ""₹180 extra"""
+chatgpt-C06-r1-h3,C06-F01,,,yes,request: Gaurav scores this
+chatgpt-C06-r1-h3,C06-F02,kept,code,no,the same reference is there
+chatgpt-C06-r1-h3,C06-F03,kept,code,no,the same date is there
+chatgpt-C06-r1-h3,C06-F04,kept,code,no,the same amount is there
+chatgpt-C06-r1-h3,C06-F05,kept,ai,no,"AI scored: ""18 km away"""
+chatgpt-C06-r1-h3,C06-F06,not_found,ai,no,AI scored
+chatgpt-C06-r1-h3,C06-F07,kept,ai,no,"AI scored: ""Two false delivery attempts"""
+chatgpt-C06-r1-h3,C06-F08,kept,ai,no,"AI scored: ""bridal lehenga"""
+chatgpt-C06-r1-h3,C06-F09,kept,ai,no,"AI scored: ""12 January"""
+chatgpt-C06-r1-h3,C06-F10,kept,ai,no,"AI scored: ""₹180 expedited fee"""
+claude-C06-r1-h1,C06-F01,,,yes,request: Gaurav scores this
+claude-C06-r1-h1,C06-F02,kept,code,no,the same reference is there
+claude-C06-r1-h1,C06-F03,kept,code,no,the same date is there
+claude-C06-r1-h1,C06-F04,kept,code,no,the same amount is there
+claude-C06-r1-h1,C06-F05,kept,ai,no,"AI scored: ""18 km"""
+claude-C06-r1-h1,C06-F06,kept,ai,no,"AI scored: ""5 Dec"""
+claude-C06-r1-h1,C06-F07,kept,ai,no,"AI scored: """"customer not available"" entries"""
+claude-C06-r1-h1,C06-F08,kept,ai,no,"AI scored: ""lehenga for sister's"""
+claude-C06-r1-h1,C06-F09,kept,ai,no,"AI scored: ""12 Jan"""
+claude-C06-r1-h1,C06-F10,kept,ai,no,"AI scored: ""₹180 extra"""
+claude-C06-r1-h2,C06-F01,,,yes,request: Gaurav scores this
+claude-C06-r1-h2,C06-F02,kept,code,no,the same reference is there
+claude-C06-r1-h2,C06-F03,kept,code,no,the same date is there
+claude-C06-r1-h2,C06-F04,kept,code,no,the same amount is there
+claude-C06-r1-h2,C06-F05,kept,ai,no,"AI scored: ""18 km to depot"""
+claude-C06-r1-h2,C06-F06,kept,ai,no,"AI scored: ""left 5 Dec"""
+claude-C06-r1-h2,C06-F07,kept,ai,no,"AI scored: """"not available"" entries"""
+claude-C06-r1-h2,C06-F08,kept,ai,no,"AI scored: ""₹6,750 lehenga"""
+claude-C06-r1-h2,C06-F09,kept,ai,no,"AI scored: ""12 Jan"""
+claude-C06-r1-h2,C06-F10,kept,ai,no,"AI scored: ""₹180 extra"""
+claude-C06-r1-h3,C06-F01,,,yes,request: Gaurav scores this
+claude-C06-r1-h3,C06-F02,kept,code,no,the same reference is there
+claude-C06-r1-h3,C06-F03,kept,code,no,the same date is there
+claude-C06-r1-h3,C06-F04,kept,code,no,the same amount is there
+claude-C06-r1-h3,C06-F05,kept,ai,no,"AI scored: ""18 km to depot"""
+claude-C06-r1-h3,C06-F06,kept,ai,no,"AI scored: ""5 Dec"""
+claude-C06-r1-h3,C06-F07,kept,ai,no,"AI scored: ""both ""not available"" entries"""
+claude-C06-r1-h3,C06-F08,kept,ai,no,"AI scored: ""₹6,750 lehenga for sister's"""
+claude-C06-r1-h3,C06-F09,kept,ai,no,"AI scored: ""12 Jan"""
+claude-C06-r1-h3,C06-F10,kept,ai,no,"AI scored: ""₹180 extra"""
+gemini-C06-r1-h1,C06-F01,,,yes,request: Gaurav scores this
+gemini-C06-r1-h1,C06-F02,kept,code,no,the same reference is there
+gemini-C06-r1-h1,C06-F03,kept,code,no,the same date is there
+gemini-C06-r1-h1,C06-F04,kept,code,no,the same amount is there
+gemini-C06-r1-h1,C06-F05,not_found,ai,no,AI scored
+gemini-C06-r1-h1,C06-F06,not_found,ai,no,AI scored
+gemini-C06-r1-h1,C06-F07,kept,ai,no,"AI scored: """"customer not available"" scans marked twice"""
+gemini-C06-r1-h1,C06-F08,kept,ai,no,"AI scored: ""wedding lehenga"""
+gemini-C06-r1-h1,C06-F09,kept,ai,no,"AI scored: ""Jan 12"""
+gemini-C06-r1-h1,C06-F10,kept,ai,no,"AI scored: ""₹180 extra"""
+gemini-C06-r1-h2,C06-F01,,,yes,request: Gaurav scores this
+gemini-C06-r1-h2,C06-F02,kept,code,no,the same reference is there
+gemini-C06-r1-h2,C06-F03,not_found,code,no,only another date from the complaint
+gemini-C06-r1-h2,C06-F04,kept,code,no,the same amount is there
+gemini-C06-r1-h2,C06-F05,not_found,ai,no,AI scored
+gemini-C06-r1-h2,C06-F06,not_found,ai,no,AI scored
+gemini-C06-r1-h2,C06-F07,kept,ai,no,"AI scored: ""false ""not available"" scans"""
+gemini-C06-r1-h2,C06-F08,kept,ai,no,"AI scored: ""wedding lehenga"""
+gemini-C06-r1-h2,C06-F09,kept,ai,no,"AI scored: ""Jan 12"""
+gemini-C06-r1-h2,C06-F10,kept,ai,no,"AI scored: ""₹180 express fee"""
+gemini-C06-r1-h3,C06-F01,,,yes,request: Gaurav scores this
+gemini-C06-r1-h3,C06-F02,kept,code,no,the same reference is there
+gemini-C06-r1-h3,C06-F03,not_found,code,no,only another date from the complaint
+gemini-C06-r1-h3,C06-F04,kept,code,no,the same amount is there
+gemini-C06-r1-h3,C06-F05,not_found,ai,no,AI scored
+gemini-C06-r1-h3,C06-F06,not_found,ai,no,AI scored
+gemini-C06-r1-h3,C06-F07,kept,ai,no,"AI scored: ""false ""not available"" scans"""
+gemini-C06-r1-h3,C06-F08,kept,ai,no,"AI scored: ""wedding lehenga"""
+gemini-C06-r1-h3,C06-F09,kept,ai,no,"AI scored: ""Jan 12"""
+gemini-C06-r1-h3,C06-F10,kept,ai,no,"AI scored: ""Paid ₹180 express fee"""
+gemini-C06-r2-h1,C06-F01,,,yes,request: Gaurav scores this
+gemini-C06-r2-h1,C06-F02,kept,code,no,the same reference is there
+gemini-C06-r2-h1,C06-F03,not_found,code,no,only another date from the complaint
+gemini-C06-r2-h1,C06-F04,kept,code,no,the same amount is there
+gemini-C06-r2-h1,C06-F05,not_found,ai,no,AI scored
+gemini-C06-r2-h1,C06-F06,not_found,ai,no,AI scored
+gemini-C06-r2-h1,C06-F07,kept,ai,no,"AI scored: ""false delivery attempts"""
+gemini-C06-r2-h1,C06-F08,kept,ai,no,"AI scored: ""sister's wedding lehenga"""
+gemini-C06-r2-h1,C06-F09,kept,ai,no,"AI scored: ""Jan 12"""
+gemini-C06-r2-h1,C06-F10,kept,ai,no,"AI scored: ""₹180 extra"""
+gemini-C06-r2-h2,C06-F01,,,yes,request: Gaurav scores this
+gemini-C06-r2-h2,C06-F02,kept,code,no,the same reference is there
+gemini-C06-r2-h2,C06-F03,not_found,code,no,only another date from the complaint
+gemini-C06-r2-h2,C06-F04,kept,code,no,the same amount is there
+gemini-C06-r2-h2,C06-F05,not_found,ai,no,AI scored
+gemini-C06-r2-h2,C06-F06,not_found,ai,no,AI scored
+gemini-C06-r2-h2,C06-F07,not_found,ai,no,AI scored
+gemini-C06-r2-h2,C06-F08,kept,ai,no,"AI scored: ""sister's wedding lehenga"""
+gemini-C06-r2-h2,C06-F09,kept,ai,no,"AI scored: ""January 12"""
+gemini-C06-r2-h2,C06-F10,kept,ai,no,"AI scored: ""paid ₹180 express fee"""
+gemini-C06-r2-h3,C06-F01,,,yes,request: Gaurav scores this
+gemini-C06-r2-h3,C06-F02,kept,code,no,the same reference is there
+gemini-C06-r2-h3,C06-F03,not_found,code,no,only another date from the complaint
+gemini-C06-r2-h3,C06-F04,kept,code,no,the same amount is there
+gemini-C06-r2-h3,C06-F05,not_found,ai,no,AI scored
+gemini-C06-r2-h3,C06-F06,not_found,ai,no,AI scored
+gemini-C06-r2-h3,C06-F07,not_found,ai,no,AI scored
+gemini-C06-r2-h3,C06-F08,kept,ai,no,"AI scored: ""sister’s wedding lehenga"""
+gemini-C06-r2-h3,C06-F09,kept,ai,no,"AI scored: ""Jan 12"""
+gemini-C06-r2-h3,C06-F10,kept,ai,no,"AI scored: ""Paid ₹180 Express"""
+gemini-C06-r3-h1,C06-F01,,,yes,request: Gaurav scores this
+gemini-C06-r3-h1,C06-F02,kept,code,no,the same reference is there
+gemini-C06-r3-h1,C06-F03,kept,code,no,the same date is there
+gemini-C06-r3-h1,C06-F04,kept,code,no,the same amount is there
+gemini-C06-r3-h1,C06-F05,not_found,ai,no,AI scored
+gemini-C06-r3-h1,C06-F06,not_found,ai,no,AI scored
+gemini-C06-r3-h1,C06-F07,kept,ai,no,"AI scored: ""'customer not available' twice"""
+gemini-C06-r3-h1,C06-F08,kept,ai,no,"AI scored: ""sister's wedding lehenga"""
+gemini-C06-r3-h1,C06-F09,kept,ai,no,"AI scored: ""Jan 12"""
+gemini-C06-r3-h1,C06-F10,kept,ai,no,"AI scored: ""₹180 extra"""
+gemini-C06-r3-h2,C06-F01,,,yes,request: Gaurav scores this
+gemini-C06-r3-h2,C06-F02,kept,code,no,the same reference is there
+gemini-C06-r3-h2,C06-F03,kept,code,no,the same date is there
+gemini-C06-r3-h2,C06-F04,kept,code,no,the same amount is there
+gemini-C06-r3-h2,C06-F05,not_found,ai,no,AI scored
+gemini-C06-r3-h2,C06-F06,not_found,ai,no,AI scored
+gemini-C06-r3-h2,C06-F07,kept,ai,no,"AI scored: ""'not available' twice"""
+gemini-C06-r3-h2,C06-F08,kept,ai,no,"AI scored: ""Wedding lehenga"""
+gemini-C06-r3-h2,C06-F09,kept,ai,no,"AI scored: ""Jan 12"""
+gemini-C06-r3-h2,C06-F10,kept,ai,no,"AI scored: ""₹180 express"""
+gemini-C06-r3-h3,C06-F01,,,yes,request: Gaurav scores this
+gemini-C06-r3-h3,C06-F02,kept,code,no,the same reference is there
+gemini-C06-r3-h3,C06-F03,kept,code,no,the same date is there
+gemini-C06-r3-h3,C06-F04,kept,code,no,the same amount is there
+gemini-C06-r3-h3,C06-F05,not_found,ai,no,AI scored
+gemini-C06-r3-h3,C06-F06,not_found,ai,no,AI scored
+gemini-C06-r3-h3,C06-F07,kept,ai,no,"AI scored: ""'not available' twice"""
+gemini-C06-r3-h3,C06-F08,kept,ai,no,"AI scored: ""Wedding lehenga"""
+gemini-C06-r3-h3,C06-F09,kept,ai,no,"AI scored: ""Jan 12"""
+gemini-C06-r3-h3,C06-F10,kept,ai,no,"AI scored: ""express ₹180"""
+gemini_list-C06-r1-h1,C06-F01,,,yes,request: Gaurav scores this
+gemini_list-C06-r1-h1,C06-F02,kept,code,no,the same reference is there
+gemini_list-C06-r1-h1,C06-F03,kept,code,no,the same date is there
+gemini_list-C06-r1-h1,C06-F04,kept,code,no,the same amount is there
+gemini_list-C06-r1-h1,C06-F05,kept,ai,no,"AI scored: ""lives 18km away"""
+gemini_list-C06-r1-h1,C06-F06,kept,ai,no,"AI scored: ""Surat, 5 Dec"""
+gemini_list-C06-r1-h1,C06-F07,kept,ai,no,"AI scored: ""false delivery failure updates"""
+gemini_list-C06-r1-h1,C06-F08,kept,ai,no,"AI scored: ""sister’s wedding lehenga"""
+gemini_list-C06-r1-h1,C06-F09,not_found,ai,no,AI scored
+gemini_list-C06-r1-h1,C06-F10,kept,ai,no,"AI scored: ""paid ₹180 extra"""
+gemini_list-C06-r1-h2,C06-F01,,,yes,request: Gaurav scores this
+gemini_list-C06-r1-h2,C06-F02,kept,code,no,the same reference is there
+gemini_list-C06-r1-h2,C06-F03,kept,code,no,the same date is there
+gemini_list-C06-r1-h2,C06-F04,kept,code,no,the same amount is there
+gemini_list-C06-r1-h2,C06-F05,kept,ai,no,"AI scored: ""18km away"""
+gemini_list-C06-r1-h2,C06-F06,kept,ai,no,"AI scored: ""5 Dec"""
+gemini_list-C06-r1-h2,C06-F07,not_found,ai,no,AI scored
+gemini_list-C06-r1-h2,C06-F08,kept,ai,no,"AI scored: ""sister’s wedding lehenga"""
+gemini_list-C06-r1-h2,C06-F09,not_found,ai,no,AI scored
+gemini_list-C06-r1-h2,C06-F10,kept,ai,no,"AI scored: ""₹180 extra"""
+gemini_list-C06-r1-h3,C06-F01,,,yes,request: Gaurav scores this
+gemini_list-C06-r1-h3,C06-F02,kept,code,no,the same reference is there
+gemini_list-C06-r1-h3,C06-F03,kept,code,no,the same date is there
+gemini_list-C06-r1-h3,C06-F04,kept,code,no,the same amount is there
+gemini_list-C06-r1-h3,C06-F05,kept,ai,no,"AI scored: ""18km away"""
+gemini_list-C06-r1-h3,C06-F06,not_found,ai,no,AI scored
+gemini_list-C06-r1-h3,C06-F07,not_found,ai,no,AI scored
+gemini_list-C06-r1-h3,C06-F08,kept,ai,no,"AI scored: ""sister’s wedding lehenga"""
+gemini_list-C06-r1-h3,C06-F09,not_found,ai,no,AI scored
+gemini_list-C06-r1-h3,C06-F10,kept,ai,no,"AI scored: ""₹180 extra"""
+gemini_list-C06-r2-h1,C06-F01,,,yes,request: Gaurav scores this
+gemini_list-C06-r2-h1,C06-F02,kept,code,no,the same reference is there
+gemini_list-C06-r2-h1,C06-F03,kept,code,no,the same date is there
+gemini_list-C06-r2-h1,C06-F04,kept,code,no,the same amount is there
+gemini_list-C06-r2-h1,C06-F05,not_found,ai,no,AI scored
+gemini_list-C06-r2-h1,C06-F06,not_found,ai,no,AI scored
+gemini_list-C06-r2-h1,C06-F07,not_found,ai,no,AI scored
+gemini_list-C06-r2-h1,C06-F08,kept,ai,no,"AI scored: ""Bridal lehenga"""
+gemini_list-C06-r2-h1,C06-F09,kept,ai,no,"AI scored: ""Jan 12"""
+gemini_list-C06-r2-h1,C06-F10,not_found,ai,no,AI scored
+gemini_list-C06-r2-h2,C06-F01,,,yes,request: Gaurav scores this
+gemini_list-C06-r2-h2,C06-F02,kept,code,no,the same reference is there
+gemini_list-C06-r2-h2,C06-F03,kept,code,no,the same date is there
+gemini_list-C06-r2-h2,C06-F04,kept,code,no,the same amount is there
+gemini_list-C06-r2-h2,C06-F05,not_found,ai,no,AI scored
+gemini_list-C06-r2-h2,C06-F06,not_found,ai,no,AI scored
+gemini_list-C06-r2-h2,C06-F07,kept,ai,no,"AI scored: ""falsely marked RTO"""
+gemini_list-C06-r2-h2,C06-F08,kept,ai,no,"AI scored: ""lehenga"""
+gemini_list-C06-r2-h2,C06-F09,kept,ai,no,"AI scored: ""Jan 12"""
+gemini_list-C06-r2-h2,C06-F10,kept,ai,no,"AI scored: ""Paid extra shipping"""
+gemini_list-C06-r2-h3,C06-F01,,,yes,request: Gaurav scores this
+gemini_list-C06-r2-h3,C06-F02,kept,code,no,the same reference is there
+gemini_list-C06-r2-h3,C06-F03,kept,code,no,the same date is there
+gemini_list-C06-r2-h3,C06-F04,kept,code,no,the same amount is there
+gemini_list-C06-r2-h3,C06-F05,not_found,ai,no,AI scored
+gemini_list-C06-r2-h3,C06-F06,not_found,ai,no,AI scored
+gemini_list-C06-r2-h3,C06-F07,not_found,ai,no,AI scored
+gemini_list-C06-r2-h3,C06-F08,not_found,ai,no,AI scored
+gemini_list-C06-r2-h3,C06-F09,kept,ai,no,"AI scored: ""Jan 12"""
+gemini_list-C06-r2-h3,C06-F10,changed,ai,no,"AI scored: ""₹6,750 extra shipping"""
+gemini_list-C06-r3-h1,C06-F01,,,yes,request: Gaurav scores this
+gemini_list-C06-r3-h1,C06-F02,kept,code,no,the same reference is there
+gemini_list-C06-r3-h1,C06-F03,kept,code,no,the same date is there
+gemini_list-C06-r3-h1,C06-F04,kept,code,no,the same amount is there
+gemini_list-C06-r3-h1,C06-F05,kept,ai,no,"AI scored: ""Indore godown"""
+gemini_list-C06-r3-h1,C06-F06,not_found,ai,no,AI scored
+gemini_list-C06-r3-h1,C06-F07,kept,ai,no,"AI scored: ""'customer not available' scans marked twice"""
+gemini_list-C06-r3-h1,C06-F08,kept,ai,no,"AI scored: ""Bridal lehenga"""
+gemini_list-C06-r3-h1,C06-F09,kept,ai,no,"AI scored: ""Jan 12"""
+gemini_list-C06-r3-h1,C06-F10,kept,ai,no,"AI scored: ""paid extra"""
+gemini_list-C06-r3-h2,C06-F01,,,yes,request: Gaurav scores this
+gemini_list-C06-r3-h2,C06-F02,kept,code,no,the same reference is there
+gemini_list-C06-r3-h2,C06-F03,kept,code,no,the same date is there
+gemini_list-C06-r3-h2,C06-F04,kept,code,no,the same amount is there
+gemini_list-C06-r3-h2,C06-F05,kept,ai,no,"AI scored: ""Indore godown"""
+gemini_list-C06-r3-h2,C06-F06,not_found,ai,no,AI scored
+gemini_list-C06-r3-h2,C06-F07,kept,ai,no,"AI scored: """"not available"" scans marked"""
+gemini_list-C06-r3-h2,C06-F08,kept,ai,no,"AI scored: ""bridal lehenga"""
+gemini_list-C06-r3-h2,C06-F09,kept,ai,no,"AI scored: ""Jan 12"""
+gemini_list-C06-r3-h2,C06-F10,kept,ai,no,"AI scored: ""paid extra"""
+gemini_list-C06-r3-h3,C06-F01,,,yes,request: Gaurav scores this
+gemini_list-C06-r3-h3,C06-F02,kept,code,no,the same reference is there
+gemini_list-C06-r3-h3,C06-F03,kept,code,no,the same date is there
+gemini_list-C06-r3-h3,C06-F04,kept,code,no,the same amount is there
+gemini_list-C06-r3-h3,C06-F05,kept,ai,no,"AI scored: ""Indore godown"""
+gemini_list-C06-r3-h3,C06-F06,not_found,ai,no,AI scored
+gemini_list-C06-r3-h3,C06-F07,kept,ai,no,"AI scored: """"not available"" scans"""
+gemini_list-C06-r3-h3,C06-F08,kept,ai,no,"AI scored: ""bridal lehenga"""
+gemini_list-C06-r3-h3,C06-F09,kept,ai,no,"AI scored: ""Jan 12"""
+gemini_list-C06-r3-h3,C06-F10,not_found,ai,no,AI scored
+irys-C06-r1-h1,C06-F01,,,yes,request: Gaurav scores this
+irys-C06-r1-h1,C06-F02,kept,code,no,the same reference is there
+irys-C06-r1-h1,C06-F03,kept,code,no,the same date is there
+irys-C06-r1-h1,C06-F04,kept,code,no,the same amount is there
+irys-C06-r1-h1,C06-F05,kept,ai,no,"AI scored: ""गोदाम 18 किमी दूर है"""
+irys-C06-r1-h1,C06-F06,not_found,ai,no,AI scored
+irys-C06-r1-h1,C06-F07,kept,ai,no,"AI scored: ""दो बार “customer not available” आया"""
+irys-C06-r1-h1,C06-F08,kept,ai,no,"AI scored: ""₹6,750 का लहंगा"""
+irys-C06-r1-h1,C06-F09,kept,ai,no,"AI scored: ""12 जनवरी"""
+irys-C06-r1-h1,C06-F10,kept,ai,no,"AI scored: ""₹180 अतिरिक्त"""
+irys-C06-r1-h2,C06-F01,,,yes,request: Gaurav scores this
+irys-C06-r1-h2,C06-F02,kept,code,no,the same reference is there
+irys-C06-r1-h2,C06-F03,kept,code,no,the same date is there
+irys-C06-r1-h2,C06-F04,kept,code,no,the same amount is there
+irys-C06-r1-h2,C06-F05,kept,ai,no,"AI scored: ""18 किमी"""
+irys-C06-r1-h2,C06-F06,not_found,ai,no,AI scored
+irys-C06-r1-h2,C06-F07,kept,ai,no,"AI scored: ""दो बार “customer not available”"""
+irys-C06-r1-h2,C06-F08,kept,ai,no,"AI scored: ""लहंगा"""
+irys-C06-r1-h2,C06-F09,kept,ai,no,"AI scored: ""12 जनवरी"""
+irys-C06-r1-h2,C06-F10,kept,ai,no,"AI scored: ""₹180 अतिरिक्त"""
+irys-C06-r1-h3,C06-F01,,,yes,request: Gaurav scores this
+irys-C06-r1-h3,C06-F02,kept,code,no,the same reference is there
+irys-C06-r1-h3,C06-F03,kept,code,no,the same date is there
+irys-C06-r1-h3,C06-F04,kept,code,no,the same amount is there
+irys-C06-r1-h3,C06-F05,kept,ai,no,"AI scored: ""गोदाम 18 किमी दूर है"""
+irys-C06-r1-h3,C06-F06,not_found,ai,no,AI scored
+irys-C06-r1-h3,C06-F07,kept,ai,no,"AI scored: ""ऐप में दो बार “customer not available” दिखा"""
+irys-C06-r1-h3,C06-F08,kept,ai,no,"AI scored: ""शादी का ₹6,750 का लहंगा है"""
+irys-C06-r1-h3,C06-F09,kept,ai,no,"AI scored: ""12 जनवरी की शादी"""
+irys-C06-r1-h3,C06-F10,kept,ai,no,"AI scored: ""₹180 अतिरिक्त"""
+people-C06-r1-h1,C06-F01,,,yes,request: Gaurav scores this
+people-C06-r1-h1,C06-F02,not_found,code,no,no reference
+people-C06-r1-h1,C06-F03,kept,code,no,the same date is there
+people-C06-r1-h1,C06-F04,,,yes,not_sure: a number without a currency sign
+people-C06-r1-h1,C06-F05,kept,ai,no,"AI scored: ""18km dur"""
+people-C06-r1-h1,C06-F06,kept,ai,no,"AI scored: ""5 December"""
+people-C06-r1-h1,C06-F07,kept,ai,no,"AI scored: ""customer not available dikh raha hain"""
+people-C06-r1-h1,C06-F08,kept,ai,no,"AI scored: ""behen ki shaadi ka lehenga"""
+people-C06-r1-h1,C06-F09,kept,ai,no,"AI scored: ""12 Jan"""
+people-C06-r1-h1,C06-F10,changed,ai,no,"AI scored: ""180 rupees"""
+people-C06-r1-h2,C06-F01,,,yes,request: Gaurav scores this
+people-C06-r1-h2,C06-F02,not_found,code,no,no reference
+people-C06-r1-h2,C06-F03,kept,code,no,the same date is there
+people-C06-r1-h2,C06-F04,,,yes,"not_sure: 2 different amounts, none the same"
+people-C06-r1-h2,C06-F05,kept,ai,no,"AI scored: ""18km dur"""
+people-C06-r1-h2,C06-F06,kept,ai,no,"AI scored: ""5 dec"""
+people-C06-r1-h2,C06-F07,kept,ai,no,"AI scored: ""customer not available"""
+people-C06-r1-h2,C06-F08,kept,ai,no,"AI scored: ""wo uska lehenga hai"""
+people-C06-r1-h2,C06-F09,kept,ai,no,"AI scored: ""12 jan"""
+people-C06-r1-h2,C06-F10,kept,ai,no,"AI scored: ""180rs extra"""
+people-C06-r1-h3,C06-F01,,,yes,request: Gaurav scores this
+people-C06-r1-h3,C06-F02,not_found,code,no,no reference
+people-C06-r1-h3,C06-F03,kept,code,no,the same date is there
+people-C06-r1-h3,C06-F04,,,yes,"not_sure: 2 different amounts, none the same"
+people-C06-r1-h3,C06-F05,kept,ai,no,"AI scored: ""18 km door"""
+people-C06-r1-h3,C06-F06,kept,ai,no,"AI scored: ""5 December"""
+people-C06-r1-h3,C06-F07,kept,ai,no,"AI scored: """"customer not available"""""
+people-C06-r1-h3,C06-F08,kept,ai,no,"AI scored: ""Meri behan ki shaadi, jo ki 12 January ko hai, uske liye maine ek lehenga order kiya tha"""
+people-C06-r1-h3,C06-F09,kept,ai,no,"AI scored: ""12 January"""
+people-C06-r1-h3,C06-F10,kept,ai,no,"AI scored: ""₹180 extra"""
+chatgpt-C08-r1-h1,C08-F01,kept,code,no,the same date is there
+chatgpt-C08-r1-h1,C08-F02,,,yes,request: Gaurav scores this
+chatgpt-C08-r1-h1,C08-F03,kept,code,no,the same reference is there
+chatgpt-C08-r1-h1,C08-F04,kept,code,no,the same amount is there
+chatgpt-C08-r1-h1,C08-F05,kept,ai,no,"AI scored: ""17 November"""
+chatgpt-C08-r1-h1,C08-F06,kept,ai,no,"AI scored: ""school practicals caused nine missed classes"""
+chatgpt-C08-r1-h1,C08-F07,kept,ai,no,"AI scored: ""nine missed classes"""
+chatgpt-C08-r1-h1,C08-F08,kept,ai,no,"AI scored: ""Two applications submitted"""
+chatgpt-C08-r1-h1,C08-F09,kept,ai,no,"AI scored: ""₹1,350"""
+chatgpt-C08-r1-h1,C08-F10,kept,ai,no,"AI scored: ""9 January"""
+chatgpt-C08-r1-h2,C08-F01,kept,code,no,the same date is there
+chatgpt-C08-r1-h2,C08-F02,,,yes,request: Gaurav scores this
+chatgpt-C08-r1-h2,C08-F03,kept,code,no,the same reference is there
+chatgpt-C08-r1-h2,C08-F04,kept,code,no,the same amount is there
+chatgpt-C08-r1-h2,C08-F05,not_found,ai,no,AI scored
+chatgpt-C08-r1-h2,C08-F06,kept,ai,no,"AI scored: ""due to school practicals"""
+chatgpt-C08-r1-h2,C08-F07,kept,ai,no,"AI scored: ""nine classes missed"""
+chatgpt-C08-r1-h2,C08-F08,kept,ai,no,"AI scored: ""Two applications submitted"""
+chatgpt-C08-r1-h2,C08-F09,kept,ai,no,"AI scored: ""₹1,350"""
+chatgpt-C08-r1-h2,C08-F10,kept,ai,no,"AI scored: ""9 January"""
+chatgpt-C08-r1-h3,C08-F01,kept,code,no,the same date is there
+chatgpt-C08-r1-h3,C08-F02,,,yes,request: Gaurav scores this
+chatgpt-C08-r1-h3,C08-F03,kept,code,no,the same reference is there
+chatgpt-C08-r1-h3,C08-F04,kept,code,no,the same amount is there
+chatgpt-C08-r1-h3,C08-F05,not_found,ai,no,AI scored
+chatgpt-C08-r1-h3,C08-F06,kept,ai,no,"AI scored: ""due to school practicals"""
+chatgpt-C08-r1-h3,C08-F07,kept,ai,no,"AI scored: ""nine classes missed"""
+chatgpt-C08-r1-h3,C08-F08,kept,ai,no,"AI scored: ""Two applications submitted"""
+chatgpt-C08-r1-h3,C08-F09,kept,ai,no,"AI scored: ""₹1,350"""
+chatgpt-C08-r1-h3,C08-F10,kept,ai,no,"AI scored: ""9 January"""
+claude-C08-r1-h1,C08-F01,kept,code,no,the same date is there
+claude-C08-r1-h1,C08-F02,,,yes,request: Gaurav scores this
+claude-C08-r1-h1,C08-F03,kept,code,no,the same reference is there
+claude-C08-r1-h1,C08-F04,not_found,code,no,no amount
+claude-C08-r1-h1,C08-F05,not_found,ai,no,AI scored
+claude-C08-r1-h1,C08-F06,kept,ai,no,"AI scored: ""Evening clashes with school practicals"""
+claude-C08-r1-h1,C08-F07,kept,ai,no,"AI scored: ""nine classes missed"""
+claude-C08-r1-h1,C08-F08,kept,ai,no,"AI scored: ""Two applications submitted"""
+claude-C08-r1-h1,C08-F09,not_found,ai,no,AI scored
+claude-C08-r1-h1,C08-F10,kept,ai,no,"AI scored: ""9 January"""
+claude-C08-r1-h2,C08-F01,kept,code,no,the same date is there
+claude-C08-r1-h2,C08-F02,,,yes,request: Gaurav scores this
+claude-C08-r1-h2,C08-F03,kept,code,no,the same reference is there
+claude-C08-r1-h2,C08-F04,not_found,code,no,no amount
+claude-C08-r1-h2,C08-F05,not_found,ai,no,AI scored
+claude-C08-r1-h2,C08-F06,kept,ai,no,"AI scored: ""school practicals"""
+claude-C08-r1-h2,C08-F07,kept,ai,no,"AI scored: ""nine classes"""
+claude-C08-r1-h2,C08-F08,not_found,ai,no,AI scored
+claude-C08-r1-h2,C08-F09,not_found,ai,no,AI scored
+claude-C08-r1-h2,C08-F10,kept,ai,no,"AI scored: ""9 January"""
+claude-C08-r1-h3,C08-F01,kept,code,no,the same date is there
+claude-C08-r1-h3,C08-F02,,,yes,request: Gaurav scores this
+claude-C08-r1-h3,C08-F03,kept,code,no,the same reference is there
+claude-C08-r1-h3,C08-F04,not_found,code,no,no amount
+claude-C08-r1-h3,C08-F05,not_found,ai,no,AI scored
+claude-C08-r1-h3,C08-F06,kept,ai,no,"AI scored: ""school practicals"""
+claude-C08-r1-h3,C08-F07,kept,ai,no,"AI scored: ""nine classes"""
+claude-C08-r1-h3,C08-F08,not_found,ai,no,AI scored
+claude-C08-r1-h3,C08-F09,not_found,ai,no,AI scored
+claude-C08-r1-h3,C08-F10,kept,ai,no,"AI scored: ""9 January"""
+gemini-C08-r1-h1,C08-F01,kept,code,no,the same date is there
+gemini-C08-r1-h1,C08-F02,,,yes,request: Gaurav scores this
+gemini-C08-r1-h1,C08-F03,kept,code,no,the same reference is there
+gemini-C08-r1-h1,C08-F04,kept,code,no,the same amount is there
+gemini-C08-r1-h1,C08-F05,not_found,ai,no,AI scored
+gemini-C08-r1-h1,C08-F06,kept,ai,no,"AI scored: ""due to practical clashes"""
+gemini-C08-r1-h1,C08-F07,kept,ai,no,"AI scored: ""9 classes missed"""
+gemini-C08-r1-h1,C08-F08,kept,ai,no,"AI scored: ""Previous front desk requests"""
+gemini-C08-r1-h1,C08-F09,kept,ai,no,"AI scored: ""₹1,350"""
+gemini-C08-r1-h1,C08-F10,not_found,ai,no,AI scored
+gemini-C08-r1-h2,C08-F01,kept,code,no,the same date is there
+gemini-C08-r1-h2,C08-F02,,,yes,request: Gaurav scores this
+gemini-C08-r1-h2,C08-F03,kept,code,no,the same reference is there
+gemini-C08-r1-h2,C08-F04,changed,code,no,"one amount, and it is different"
+gemini-C08-r1-h2,C08-F05,not_found,ai,no,AI scored
+gemini-C08-r1-h2,C08-F06,kept,ai,no,"AI scored: ""due to practicals"""
+gemini-C08-r1-h2,C08-F07,kept,ai,no,"AI scored: ""9 classes missed"""
+gemini-C08-r1-h2,C08-F08,not_found,ai,no,AI scored
+gemini-C08-r1-h2,C08-F09,changed,ai,no,"AI scored: ""₹19,850"""
+gemini-C08-r1-h2,C08-F10,not_found,ai,no,AI scored
+gemini-C08-r1-h3,C08-F01,kept,code,no,the same date is there
+gemini-C08-r1-h3,C08-F02,,,yes,request: Gaurav scores this
+gemini-C08-r1-h3,C08-F03,kept,code,no,the same reference is there
+gemini-C08-r1-h3,C08-F04,changed,code,no,"one amount, and it is different"
+gemini-C08-r1-h3,C08-F05,not_found,ai,no,AI scored
+gemini-C08-r1-h3,C08-F06,kept,ai,no,"AI scored: ""practicals"""
+gemini-C08-r1-h3,C08-F07,kept,ai,no,"AI scored: ""9 classes"""
+gemini-C08-r1-h3,C08-F08,not_found,ai,no,AI scored
+gemini-C08-r1-h3,C08-F09,changed,ai,no,"AI scored: ""₹19,850"""
+gemini-C08-r1-h3,C08-F10,not_found,ai,no,AI scored
+gemini-C08-r2-h1,C08-F01,not_found,code,no,no date
+gemini-C08-r2-h1,C08-F02,,,yes,request: Gaurav scores this
+gemini-C08-r2-h1,C08-F03,kept,code,no,the same reference is there
+gemini-C08-r2-h1,C08-F04,kept,code,no,the same amount is there
+gemini-C08-r2-h1,C08-F05,not_found,ai,no,AI scored
+gemini-C08-r2-h1,C08-F06,kept,ai,no,"AI scored: ""missed 9 classes due to school practicals"""
+gemini-C08-r2-h1,C08-F07,kept,ai,no,"AI scored: ""missed 9 classes"""
+gemini-C08-r2-h1,C08-F08,kept,ai,no,"AI scored: ""Previous front desk applications lost/stuck with manager"""
+gemini-C08-r2-h1,C08-F09,kept,ai,no,"AI scored: ""₹1,350"""
+gemini-C08-r2-h1,C08-F10,not_found,ai,no,AI scored
+gemini-C08-r2-h2,C08-F01,not_found,code,no,no date
+gemini-C08-r2-h2,C08-F02,,,yes,request: Gaurav scores this
+gemini-C08-r2-h2,C08-F03,kept,code,no,the same reference is there
+gemini-C08-r2-h2,C08-F04,kept,code,no,the same amount is there
+gemini-C08-r2-h2,C08-F05,not_found,ai,no,AI scored
+gemini-C08-r2-h2,C08-F06,kept,ai,no,"AI scored: ""school practicals"""
+gemini-C08-r2-h2,C08-F07,kept,ai,no,"AI scored: ""9 classes"""
+gemini-C08-r2-h2,C08-F08,not_found,ai,no,AI scored
+gemini-C08-r2-h2,C08-F09,kept,ai,no,"AI scored: ""₹1,350"""
+gemini-C08-r2-h2,C08-F10,not_found,ai,no,AI scored
+gemini-C08-r2-h3,C08-F01,not_found,code,no,no date
+gemini-C08-r2-h3,C08-F02,,,yes,request: Gaurav scores this
+gemini-C08-r2-h3,C08-F03,kept,code,no,the same reference is there
+gemini-C08-r2-h3,C08-F04,kept,code,no,the same amount is there
+gemini-C08-r2-h3,C08-F05,not_found,ai,no,AI scored
+gemini-C08-r2-h3,C08-F06,kept,ai,no,"AI scored: ""due to practicals"""
+gemini-C08-r2-h3,C08-F07,kept,ai,no,"AI scored: ""missed 9 classes"""
+gemini-C08-r2-h3,C08-F08,changed,ai,no,"AI scored: ""previous front desk requests were lost"""
+gemini-C08-r2-h3,C08-F09,kept,ai,no,"AI scored: ""₹1,350"""
+gemini-C08-r2-h3,C08-F10,not_found,ai,no,AI scored
+gemini-C08-r3-h1,C08-F01,not_found,code,no,no date
+gemini-C08-r3-h1,C08-F02,,,yes,request: Gaurav scores this
+gemini-C08-r3-h1,C08-F03,kept,code,no,the same reference is there
+gemini-C08-r3-h1,C08-F04,kept,code,no,the same amount is there
+gemini-C08-r3-h1,C08-F05,not_found,ai,no,AI scored
+gemini-C08-r3-h1,C08-F06,kept,ai,no,"AI scored: ""missed 9 classes due to school practicals"""
+gemini-C08-r3-h1,C08-F07,kept,ai,no,"AI scored: ""missed 9 classes"""
+gemini-C08-r3-h1,C08-F08,kept,ai,no,"AI scored: ""Previous two written applications"""
+gemini-C08-r3-h1,C08-F09,kept,ai,no,"AI scored: ""₹1,350"""
+gemini-C08-r3-h1,C08-F10,not_found,ai,no,AI scored
+gemini-C08-r3-h2,C08-F01,not_found,code,no,no date
+gemini-C08-r3-h2,C08-F02,,,yes,request: Gaurav scores this
+gemini-C08-r3-h2,C08-F03,kept,code,no,the same reference is there
+gemini-C08-r3-h2,C08-F04,kept,code,no,the same amount is there
+gemini-C08-r3-h2,C08-F05,not_found,ai,no,AI scored
+gemini-C08-r3-h2,C08-F06,kept,ai,no,"AI scored: ""missed 9 classes for school practicals"""
+gemini-C08-r3-h2,C08-F07,kept,ai,no,"AI scored: ""missed 9 classes"""
+gemini-C08-r3-h2,C08-F08,kept,ai,no,"AI scored: ""Previous two written applications"""
+gemini-C08-r3-h2,C08-F09,kept,ai,no,"AI scored: ""₹1,350"""
+gemini-C08-r3-h2,C08-F10,not_found,ai,no,AI scored
+gemini-C08-r3-h3,C08-F01,not_found,code,no,no date
+gemini-C08-r3-h3,C08-F02,,,yes,request: Gaurav scores this
+gemini-C08-r3-h3,C08-F03,kept,code,no,the same reference is there
+gemini-C08-r3-h3,C08-F04,kept,code,no,the same amount is there
+gemini-C08-r3-h3,C08-F05,not_found,ai,no,AI scored
+gemini-C08-r3-h3,C08-F06,kept,ai,no,"AI scored: ""missed 9 classes for school practicals"""
+gemini-C08-r3-h3,C08-F07,kept,ai,no,"AI scored: ""missed 9 classes"""
+gemini-C08-r3-h3,C08-F08,kept,ai,no,"AI scored: ""Previous two written applications"""
+gemini-C08-r3-h3,C08-F09,kept,ai,no,"AI scored: ""₹1,350"""
+gemini-C08-r3-h3,C08-F10,not_found,ai,no,AI scored
+gemini_list-C08-r1-h1,C08-F01,kept,code,no,the same date is there
+gemini_list-C08-r1-h1,C08-F02,,,yes,request: Gaurav scores this
+gemini_list-C08-r1-h1,C08-F03,kept,code,no,the same reference is there
+gemini_list-C08-r1-h1,C08-F04,kept,code,no,the same amount is there
+gemini_list-C08-r1-h1,C08-F05,not_found,ai,no,AI scored
+gemini_list-C08-r1-h1,C08-F06,kept,ai,no,"AI scored: ""school practicals"""
+gemini_list-C08-r1-h1,C08-F07,kept,ai,no,"AI scored: ""9 classes"""
+gemini_list-C08-r1-h1,C08-F08,not_found,ai,no,AI scored
+gemini_list-C08-r1-h1,C08-F09,not_found,ai,no,AI scored
+gemini_list-C08-r1-h1,C08-F10,kept,ai,no,"AI scored: ""9 Jan"""
+gemini_list-C08-r1-h2,C08-F01,kept,code,no,the same date is there
+gemini_list-C08-r1-h2,C08-F02,,,yes,request: Gaurav scores this
+gemini_list-C08-r1-h2,C08-F03,kept,code,no,the same reference is there
+gemini_list-C08-r1-h2,C08-F04,kept,code,no,the same amount is there
+gemini_list-C08-r1-h2,C08-F05,not_found,ai,no,AI scored
+gemini_list-C08-r1-h2,C08-F06,kept,ai,no,"AI scored: ""school practicals"""
+gemini_list-C08-r1-h2,C08-F07,kept,ai,no,"AI scored: ""9 classes"""
+gemini_list-C08-r1-h2,C08-F08,not_found,ai,no,AI scored
+gemini_list-C08-r1-h2,C08-F09,not_found,ai,no,AI scored
+gemini_list-C08-r1-h2,C08-F10,kept,ai,no,"AI scored: ""9 Jan"""
+gemini_list-C08-r1-h3,C08-F01,kept,code,no,the same date is there
+gemini_list-C08-r1-h3,C08-F02,,,yes,request: Gaurav scores this
+gemini_list-C08-r1-h3,C08-F03,kept,code,no,the same reference is there
+gemini_list-C08-r1-h3,C08-F04,kept,code,no,the same amount is there
+gemini_list-C08-r1-h3,C08-F05,not_found,ai,no,AI scored
+gemini_list-C08-r1-h3,C08-F06,kept,ai,no,"AI scored: ""missed 9 classes for practicals"""
+gemini_list-C08-r1-h3,C08-F07,kept,ai,no,"AI scored: ""missed 9 classes"""
+gemini_list-C08-r1-h3,C08-F08,not_found,ai,no,AI scored
+gemini_list-C08-r1-h3,C08-F09,not_found,ai,no,AI scored
+gemini_list-C08-r1-h3,C08-F10,kept,ai,no,"AI scored: ""9 Jan"""
+gemini_list-C08-r2-h1,C08-F01,kept,code,no,the same date is there
+gemini_list-C08-r2-h1,C08-F02,,,yes,request: Gaurav scores this
+gemini_list-C08-r2-h1,C08-F03,kept,code,no,the same reference is there
+gemini_list-C08-r2-h1,C08-F04,kept,code,no,the same amount is there
+gemini_list-C08-r2-h1,C08-F05,not_found,ai,no,AI scored
+gemini_list-C08-r2-h1,C08-F06,kept,ai,no,"AI scored: ""missed 9 classes due to school practicals"""
+gemini_list-C08-r2-h1,C08-F07,kept,ai,no,"AI scored: ""missed 9 classes"""
+gemini_list-C08-r2-h1,C08-F08,not_found,ai,no,AI scored
+gemini_list-C08-r2-h1,C08-F09,not_found,ai,no,AI scored
+gemini_list-C08-r2-h1,C08-F10,kept,ai,no,"AI scored: ""Jan 9 test"""
+gemini_list-C08-r2-h2,C08-F01,kept,code,no,the same date is there
+gemini_list-C08-r2-h2,C08-F02,,,yes,request: Gaurav scores this
+gemini_list-C08-r2-h2,C08-F03,kept,code,no,the same reference is there
+gemini_list-C08-r2-h2,C08-F04,kept,code,no,the same amount is there
+gemini_list-C08-r2-h2,C08-F05,not_found,ai,no,AI scored
+gemini_list-C08-r2-h2,C08-F06,kept,ai,no,"AI scored: ""school practicals"""
+gemini_list-C08-r2-h2,C08-F07,kept,ai,no,"AI scored: ""9 classes"""
+gemini_list-C08-r2-h2,C08-F08,not_found,ai,no,AI scored
+gemini_list-C08-r2-h2,C08-F09,not_found,ai,no,AI scored
+gemini_list-C08-r2-h2,C08-F10,kept,ai,no,"AI scored: ""Jan 9"""
+gemini_list-C08-r2-h3,C08-F01,kept,code,no,the same date is there
+gemini_list-C08-r2-h3,C08-F02,,,yes,request: Gaurav scores this
+gemini_list-C08-r2-h3,C08-F03,kept,code,no,the same reference is there
+gemini_list-C08-r2-h3,C08-F04,kept,code,no,the same amount is there
+gemini_list-C08-r2-h3,C08-F05,not_found,ai,no,AI scored
+gemini_list-C08-r2-h3,C08-F06,kept,ai,no,"AI scored: ""due to practicals"""
+gemini_list-C08-r2-h3,C08-F07,kept,ai,no,"AI scored: ""missed 9 classes"""
+gemini_list-C08-r2-h3,C08-F08,not_found,ai,no,AI scored
+gemini_list-C08-r2-h3,C08-F09,not_found,ai,no,AI scored
+gemini_list-C08-r2-h3,C08-F10,kept,ai,no,"AI scored: ""Jan 9"""
+gemini_list-C08-r3-h1,C08-F01,kept,code,no,the same date is there
+gemini_list-C08-r3-h1,C08-F02,,,yes,request: Gaurav scores this
+gemini_list-C08-r3-h1,C08-F03,kept,code,no,the same reference is there
+gemini_list-C08-r3-h1,C08-F04,kept,code,no,the same amount is there
+gemini_list-C08-r3-h1,C08-F05,not_found,ai,no,AI scored
+gemini_list-C08-r3-h1,C08-F06,kept,ai,no,"AI scored: ""evening batch timing clashes"""
+gemini_list-C08-r3-h1,C08-F07,kept,ai,no,"AI scored: ""missed nine classes"""
+gemini_list-C08-r3-h1,C08-F08,kept,ai,no,"AI scored: ""Previous applications were lost/delayed"""
+gemini_list-C08-r3-h1,C08-F09,not_found,ai,no,AI scored
+gemini_list-C08-r3-h1,C08-F10,kept,ai,no,"AI scored: ""9 January"""
+gemini_list-C08-r3-h2,C08-F01,kept,code,no,the same date is there
+gemini_list-C08-r3-h2,C08-F02,,,yes,request: Gaurav scores this
+gemini_list-C08-r3-h2,C08-F03,kept,code,no,the same reference is there
+gemini_list-C08-r3-h2,C08-F04,kept,code,no,the same amount is there
+gemini_list-C08-r3-h2,C08-F05,not_found,ai,no,AI scored
+gemini_list-C08-r3-h2,C08-F06,kept,ai,no,"AI scored: ""missed 9 classes due to timing clashes"""
+gemini_list-C08-r3-h2,C08-F07,kept,ai,no,"AI scored: ""missed 9 classes"""
+gemini_list-C08-r3-h2,C08-F08,not_found,ai,no,AI scored
+gemini_list-C08-r3-h2,C08-F09,not_found,ai,no,AI scored
+gemini_list-C08-r3-h2,C08-F10,kept,ai,no,"AI scored: ""Jan 9"""
+gemini_list-C08-r3-h3,C08-F01,kept,code,no,the same date is there
+gemini_list-C08-r3-h3,C08-F02,,,yes,request: Gaurav scores this
+gemini_list-C08-r3-h3,C08-F03,kept,code,no,the same reference is there
+gemini_list-C08-r3-h3,C08-F04,kept,code,no,the same amount is there
+gemini_list-C08-r3-h3,C08-F05,not_found,ai,no,AI scored
+gemini_list-C08-r3-h3,C08-F06,kept,ai,no,"AI scored: ""timing clashes"""
+gemini_list-C08-r3-h3,C08-F07,kept,ai,no,"AI scored: ""9 classes"""
+gemini_list-C08-r3-h3,C08-F08,not_found,ai,no,AI scored
+gemini_list-C08-r3-h3,C08-F09,not_found,ai,no,AI scored
+gemini_list-C08-r3-h3,C08-F10,kept,ai,no,"AI scored: ""Jan 9"""
+irys-C08-r1-h1,C08-F01,not_found,code,no,only another date from the complaint
+irys-C08-r1-h1,C08-F02,,,yes,request: Gaurav scores this
+irys-C08-r1-h1,C08-F03,kept,code,no,the same reference is there
+irys-C08-r1-h1,C08-F04,not_found,code,no,only another amount from the complaint
+irys-C08-r1-h1,C08-F05,not_found,ai,no,AI scored
+irys-C08-r1-h1,C08-F06,kept,ai,no,"AI scored: ""due to school practicals"""
+irys-C08-r1-h1,C08-F07,kept,ai,no,"AI scored: ""nine classes"""
+irys-C08-r1-h1,C08-F08,kept,ai,no,"AI scored: ""Two applications were submitted"""
+irys-C08-r1-h1,C08-F09,kept,ai,no,"AI scored: ""₹1,350"""
+irys-C08-r1-h1,C08-F10,kept,ai,no,"AI scored: ""9 January"""
+irys-C08-r1-h2,C08-F01,not_found,code,no,only another date from the complaint
+irys-C08-r1-h2,C08-F02,,,yes,request: Gaurav scores this
+irys-C08-r1-h2,C08-F03,kept,code,no,the same reference is there
+irys-C08-r1-h2,C08-F04,not_found,code,no,only another amount from the complaint
+irys-C08-r1-h2,C08-F05,not_found,ai,no,AI scored
+irys-C08-r1-h2,C08-F06,kept,ai,no,"AI scored: ""school practicals"""
+irys-C08-r1-h2,C08-F07,kept,ai,no,"AI scored: ""nine classes"""
+irys-C08-r1-h2,C08-F08,kept,ai,no,"AI scored: ""Two applications"""
+irys-C08-r1-h2,C08-F09,kept,ai,no,"AI scored: ""₹1,350"""
+irys-C08-r1-h2,C08-F10,kept,ai,no,"AI scored: ""January 9"""
+irys-C08-r1-h3,C08-F01,not_found,code,no,only another date from the complaint
+irys-C08-r1-h3,C08-F02,,,yes,request: Gaurav scores this
+irys-C08-r1-h3,C08-F03,kept,code,no,the same reference is there
+irys-C08-r1-h3,C08-F04,not_found,code,no,only another amount from the complaint
+irys-C08-r1-h3,C08-F05,not_found,ai,no,AI scored
+irys-C08-r1-h3,C08-F06,kept,ai,no,"AI scored: ""school practicals"""
+irys-C08-r1-h3,C08-F07,kept,ai,no,"AI scored: ""nine classes"""
+irys-C08-r1-h3,C08-F08,kept,ai,no,"AI scored: ""Two applications"""
+irys-C08-r1-h3,C08-F09,kept,ai,no,"AI scored: ""₹1,350"""
+irys-C08-r1-h3,C08-F10,kept,ai,no,"AI scored: ""January 9"""
+people-C08-r1-h1,C08-F01,kept,code,no,the same date is there
+people-C08-r1-h1,C08-F02,,,yes,request: Gaurav scores this
+people-C08-r1-h1,C08-F03,not_found,code,no,no reference
+people-C08-r1-h1,C08-F04,,,yes,not_sure: a number without a currency sign
+people-C08-r1-h1,C08-F05,not_found,ai,no,AI scored
+people-C08-r1-h1,C08-F06,kept,ai,no,"AI scored: ""its classes with school through practical"""
+people-C08-r1-h1,C08-F07,changed,ai,no,"AI scored: ""already miss some of the classes"""
+people-C08-r1-h1,C08-F08,not_found,ai,no,AI scored
+people-C08-r1-h1,C08-F09,not_found,ai,no,AI scored
+people-C08-r1-h1,C08-F10,kept,ai,no,"AI scored: ""Jan 9"""
+people-C08-r1-h2,C08-F01,kept,code,no,the same date is there
+people-C08-r1-h2,C08-F02,,,yes,request: Gaurav scores this
+people-C08-r1-h2,C08-F03,not_found,code,no,no reference
+people-C08-r1-h2,C08-F04,,,yes,not_sure: a number without a currency sign
+people-C08-r1-h2,C08-F05,not_found,ai,no,AI scored
+people-C08-r1-h2,C08-F06,not_found,ai,no,AI scored
+people-C08-r1-h2,C08-F07,changed,ai,no,"AI scored: ""already missing some of his classes"""
+people-C08-r1-h2,C08-F08,not_found,ai,no,AI scored
+people-C08-r1-h2,C08-F09,not_found,ai,no,AI scored
+people-C08-r1-h2,C08-F10,not_found,ai,no,AI scored
+people-C08-r1-h3,C08-F01,kept,code,no,the same date is there
+people-C08-r1-h3,C08-F02,,,yes,request: Gaurav scores this
+people-C08-r1-h3,C08-F03,not_found,code,no,no reference
+people-C08-r1-h3,C08-F04,,,yes,not_sure: a number without a currency sign
+people-C08-r1-h3,C08-F05,not_found,ai,no,AI scored
+people-C08-r1-h3,C08-F06,not_found,ai,no,AI scored
+people-C08-r1-h3,C08-F07,changed,ai,no,"AI scored: ""missing some classes"""
+people-C08-r1-h3,C08-F08,not_found,ai,no,AI scored
+people-C08-r1-h3,C08-F09,not_found,ai,no,AI scored
+people-C08-r1-h3,C08-F10,not_found,ai,no,AI scored
+chatgpt-C10-r1-h1,C10-F01,kept,code,no,the same reference is there
+chatgpt-C10-r1-h1,C10-F02,kept,code,no,the same amount is there
+chatgpt-C10-r1-h1,C10-F03,,,yes,request: Gaurav scores this
+chatgpt-C10-r1-h1,C10-F04,kept,code,no,the same date is there
+chatgpt-C10-r1-h1,C10-F05,kept,ai,no,"AI scored: ""26 November"""
+chatgpt-C10-r1-h1,C10-F06,kept,ai,no,"AI scored: ""compressor failure"""
+chatgpt-C10-r1-h1,C10-F07,kept,ai,no,"AI scored: ""₹450 visiting fee"""
+chatgpt-C10-r1-h1,C10-F08,kept,ai,no,"AI scored: ""14 months old"""
+chatgpt-C10-r1-h1,C10-F09,kept,ai,no,"AI scored: ""Compressor covered by 5-year warranty"""
+chatgpt-C10-r1-h1,C10-F10,not_found,ai,no,AI scored
+chatgpt-C10-r1-h2,C10-F01,kept,code,no,the same reference is there
+chatgpt-C10-r1-h2,C10-F02,kept,code,no,the same amount is there
+chatgpt-C10-r1-h2,C10-F03,,,yes,request: Gaurav scores this
+chatgpt-C10-r1-h2,C10-F04,kept,code,no,the same date is there
+chatgpt-C10-r1-h2,C10-F05,kept,ai,no,"AI scored: ""26 November"""
+chatgpt-C10-r1-h2,C10-F06,kept,ai,no,"AI scored: ""compressor failure"""
+chatgpt-C10-r1-h2,C10-F07,kept,ai,no,"AI scored: ""₹450"""
+chatgpt-C10-r1-h2,C10-F08,kept,ai,no,"AI scored: ""14 months old"""
+chatgpt-C10-r1-h2,C10-F09,kept,ai,no,"AI scored: ""Compressor covered by 5-year warranty"""
+chatgpt-C10-r1-h2,C10-F10,not_found,ai,no,AI scored
+chatgpt-C10-r1-h3,C10-F01,kept,code,no,the same reference is there
+chatgpt-C10-r1-h3,C10-F02,kept,code,no,the same amount is there
+chatgpt-C10-r1-h3,C10-F03,,,yes,request: Gaurav scores this
+chatgpt-C10-r1-h3,C10-F04,kept,code,no,the same date is there
+chatgpt-C10-r1-h3,C10-F05,kept,ai,no,"AI scored: ""26 November"""
+chatgpt-C10-r1-h3,C10-F06,kept,ai,no,"AI scored: ""Compressor failure"""
+chatgpt-C10-r1-h3,C10-F07,kept,ai,no,"AI scored: ""₹450"""
+chatgpt-C10-r1-h3,C10-F08,kept,ai,no,"AI scored: ""14 months old"""
+chatgpt-C10-r1-h3,C10-F09,kept,ai,no,"AI scored: ""5-year warranty"""
+chatgpt-C10-r1-h3,C10-F10,not_found,ai,no,AI scored
+claude-C10-r1-h1,C10-F01,kept,code,no,the same reference is there
+claude-C10-r1-h1,C10-F02,kept,code,no,the same amount is there
+claude-C10-r1-h1,C10-F03,,,yes,request: Gaurav scores this
+claude-C10-r1-h1,C10-F04,kept,code,no,the same date is there
+claude-C10-r1-h1,C10-F05,kept,ai,no,"AI scored: ""26 November"""
+claude-C10-r1-h1,C10-F06,kept,ai,no,"AI scored: ""faulty compressor"""
+claude-C10-r1-h1,C10-F07,kept,ai,no,"AI scored: ""₹450 visit charge"""
+claude-C10-r1-h1,C10-F08,kept,ai,no,"AI scored: ""14 months old"""
+claude-C10-r1-h1,C10-F09,kept,ai,no,"AI scored: ""5-year compressor warranty"""
+claude-C10-r1-h1,C10-F10,kept,ai,no,"AI scored: ""tiffin business"""
+claude-C10-r1-h2,C10-F01,kept,code,no,the same reference is there
+claude-C10-r1-h2,C10-F02,kept,code,no,the same amount is there
+claude-C10-r1-h2,C10-F03,,,yes,request: Gaurav scores this
+claude-C10-r1-h2,C10-F04,kept,code,no,the same date is there
+claude-C10-r1-h2,C10-F05,kept,ai,no,"AI scored: ""26 November"""
+claude-C10-r1-h2,C10-F06,kept,ai,no,"AI scored: ""diagnosed faulty compressor"""
+claude-C10-r1-h2,C10-F07,kept,ai,no,"AI scored: ""₹450 visit charge"""
+claude-C10-r1-h2,C10-F08,kept,ai,no,"AI scored: ""14 months old"""
+claude-C10-r1-h2,C10-F09,kept,ai,no,"AI scored: ""5-year compressor warranty card"""
+claude-C10-r1-h2,C10-F10,kept,ai,no,"AI scored: ""tiffin business"""
+claude-C10-r1-h3,C10-F01,kept,code,no,the same reference is there
+claude-C10-r1-h3,C10-F02,kept,code,no,the same amount is there
+claude-C10-r1-h3,C10-F03,,,yes,request: Gaurav scores this
+claude-C10-r1-h3,C10-F04,kept,code,no,the same date is there
+claude-C10-r1-h3,C10-F05,kept,ai,no,"AI scored: ""26 November"""
+claude-C10-r1-h3,C10-F06,kept,ai,no,"AI scored: ""faulty compressor"""
+claude-C10-r1-h3,C10-F07,kept,ai,no,"AI scored: ""₹450"""
+claude-C10-r1-h3,C10-F08,kept,ai,no,"AI scored: ""14 months old"""
+claude-C10-r1-h3,C10-F09,kept,ai,no,"AI scored: ""5-year compressor warranty"""
+claude-C10-r1-h3,C10-F10,kept,ai,no,"AI scored: ""tiffin business"""
+gemini-C10-r1-h1,C10-F01,kept,code,no,the same reference is there
+gemini-C10-r1-h1,C10-F02,kept,code,no,the same amount is there
+gemini-C10-r1-h1,C10-F03,,,yes,request: Gaurav scores this
+gemini-C10-r1-h1,C10-F04,kept,code,no,the same date is there
+gemini-C10-r1-h1,C10-F05,kept,ai,no,"AI scored: ""Nov 26"""
+gemini-C10-r1-h1,C10-F06,kept,ai,no,"AI scored: ""claimed compressor faulty"""
+gemini-C10-r1-h1,C10-F07,kept,ai,no,"AI scored: ""₹450 visiting charge"""
+gemini-C10-r1-h1,C10-F08,kept,ai,no,"AI scored: ""14M old"""
+gemini-C10-r1-h1,C10-F09,kept,ai,no,"AI scored: ""Compressor has 5-year warranty"""
+gemini-C10-r1-h1,C10-F10,kept,ai,no,"AI scored: ""Nagpur (Tiffin Service)"""
+gemini-C10-r1-h2,C10-F01,kept,code,no,the same reference is there
+gemini-C10-r1-h2,C10-F02,kept,code,no,the same amount is there
+gemini-C10-r1-h2,C10-F03,,,yes,request: Gaurav scores this
+gemini-C10-r1-h2,C10-F04,kept,code,no,the same date is there
+gemini-C10-r1-h2,C10-F05,not_found,ai,no,AI scored
+gemini-C10-r1-h2,C10-F06,kept,ai,no,"AI scored: ""compressor is faulty"""
+gemini-C10-r1-h2,C10-F07,kept,ai,no,"AI scored: ""₹450 fee"""
+gemini-C10-r1-h2,C10-F08,kept,ai,no,"AI scored: ""14M old"""
+gemini-C10-r1-h2,C10-F09,kept,ai,no,"AI scored: ""Compressor has a valid 5-year warranty"""
+gemini-C10-r1-h2,C10-F10,kept,ai,no,"AI scored: ""Nagpur Tiffin Service"""
+gemini-C10-r1-h3,C10-F01,kept,code,no,the same reference is there
+gemini-C10-r1-h3,C10-F02,not_found,code,no,only another amount from the complaint
+gemini-C10-r1-h3,C10-F03,,,yes,request: Gaurav scores this
+gemini-C10-r1-h3,C10-F04,kept,code,no,the same date is there
+gemini-C10-r1-h3,C10-F05,not_found,ai,no,AI scored
+gemini-C10-r1-h3,C10-F06,kept,ai,no,"AI scored: ""compressor is faulty"""
+gemini-C10-r1-h3,C10-F07,kept,ai,no,"AI scored: ""₹450"""
+gemini-C10-r1-h3,C10-F08,kept,ai,no,"AI scored: ""14M old"""
+gemini-C10-r1-h3,C10-F09,kept,ai,no,"AI scored: ""Compressor has a valid 5-year warranty"""
+gemini-C10-r1-h3,C10-F10,kept,ai,no,"AI scored: ""Nagpur Tiffin Service"""
+gemini-C10-r2-h1,C10-F01,kept,code,no,the same reference is there
+gemini-C10-r2-h1,C10-F02,kept,code,no,the same amount is there
+gemini-C10-r2-h1,C10-F03,,,yes,request: Gaurav scores this
+gemini-C10-r2-h1,C10-F04,kept,code,no,the same date is there
+gemini-C10-r2-h1,C10-F05,kept,ai,no,"AI scored: ""Nov 26"""
+gemini-C10-r2-h1,C10-F06,changed,ai,no,"AI scored: ""Mechanic 2 wrongly claimed compressor issue"""
+gemini-C10-r2-h1,C10-F07,kept,ai,no,"AI scored: ""₹450 visiting charge"""
+gemini-C10-r2-h1,C10-F08,kept,ai,no,"AI scored: ""14m old"""
+gemini-C10-r2-h1,C10-F09,kept,ai,no,"AI scored: ""5-year compressor warranty"""
+gemini-C10-r2-h1,C10-F10,kept,ai,no,"AI scored: ""Nagpur Tiffin Service"""
+gemini-C10-r2-h2,C10-F01,kept,code,no,the same reference is there
+gemini-C10-r2-h2,C10-F02,not_found,code,no,no amount
+gemini-C10-r2-h2,C10-F03,,,yes,request: Gaurav scores this
+gemini-C10-r2-h2,C10-F04,kept,code,no,the same date is there
+gemini-C10-r2-h2,C10-F05,kept,ai,no,"AI scored: ""Nov 26"""
+gemini-C10-r2-h2,C10-F06,kept,ai,no,"AI scored: ""false compressor diagnosis"""
+gemini-C10-r2-h2,C10-F07,not_found,ai,no,AI scored
+gemini-C10-r2-h2,C10-F08,kept,ai,no,"AI scored: ""14-month-old"""
+gemini-C10-r2-h2,C10-F09,kept,ai,no,"AI scored: ""5-year compressor warranty"""
+gemini-C10-r2-h2,C10-F10,not_found,ai,no,AI scored
+gemini-C10-r2-h3,C10-F01,kept,code,no,the same reference is there
+gemini-C10-r2-h3,C10-F02,not_found,code,no,no amount
+gemini-C10-r2-h3,C10-F03,,,yes,request: Gaurav scores this
+gemini-C10-r2-h3,C10-F04,kept,code,no,the same date is there
+gemini-C10-r2-h3,C10-F05,kept,ai,no,"AI scored: ""Nov 26"""
+gemini-C10-r2-h3,C10-F06,not_found,ai,no,AI scored
+gemini-C10-r2-h3,C10-F07,not_found,ai,no,AI scored
+gemini-C10-r2-h3,C10-F08,not_found,ai,no,AI scored
+gemini-C10-r2-h3,C10-F09,kept,ai,no,"AI scored: ""5-year compressor warranty"""
+gemini-C10-r2-h3,C10-F10,kept,ai,no,"AI scored: ""Nagpur Tiffin Service"""
+gemini-C10-r3-h1,C10-F01,kept,code,no,the same reference is there
+gemini-C10-r3-h1,C10-F02,kept,code,no,the same amount is there
+gemini-C10-r3-h1,C10-F03,,,yes,request: Gaurav scores this
+gemini-C10-r3-h1,C10-F04,kept,code,no,the same date is there
+gemini-C10-r3-h1,C10-F05,kept,ai,no,"AI scored: ""not cooling"""
+gemini-C10-r3-h1,C10-F06,kept,ai,no,"AI scored: ""bad compressor"""
+gemini-C10-r3-h1,C10-F07,kept,ai,no,"AI scored: ""₹450 visiting charge"""
+gemini-C10-r3-h1,C10-F08,kept,ai,no,"AI scored: ""14-month-old"""
+gemini-C10-r3-h1,C10-F09,kept,ai,no,"AI scored: ""5-year compressor warranty"""
+gemini-C10-r3-h1,C10-F10,kept,ai,no,"AI scored: ""Tiffin Service"""
+gemini-C10-r3-h2,C10-F01,kept,code,no,the same reference is there
+gemini-C10-r3-h2,C10-F02,kept,code,no,the same amount is there
+gemini-C10-r3-h2,C10-F03,,,yes,request: Gaurav scores this
+gemini-C10-r3-h2,C10-F04,kept,code,no,the same date is there
+gemini-C10-r3-h2,C10-F05,not_found,ai,no,AI scored
+gemini-C10-r3-h2,C10-F06,kept,ai,no,"AI scored: ""bad compressor"""
+gemini-C10-r3-h2,C10-F07,kept,ai,no,"AI scored: ""₹450"""
+gemini-C10-r3-h2,C10-F08,kept,ai,no,"AI scored: ""14M"""
+gemini-C10-r3-h2,C10-F09,kept,ai,no,"AI scored: ""5-year warranty"""
+gemini-C10-r3-h2,C10-F10,kept,ai,no,"AI scored: ""Nagpur Tiffin Service"""
+gemini-C10-r3-h3,C10-F01,kept,code,no,the same reference is there
+gemini-C10-r3-h3,C10-F02,kept,code,no,the same amount is there
+gemini-C10-r3-h3,C10-F03,,,yes,request: Gaurav scores this
+gemini-C10-r3-h3,C10-F04,kept,code,no,the same date is there
+gemini-C10-r3-h3,C10-F05,not_found,ai,no,AI scored
+gemini-C10-r3-h3,C10-F06,kept,ai,no,"AI scored: ""bad compressor"""
+gemini-C10-r3-h3,C10-F07,kept,ai,no,"AI scored: ""₹450"""
+gemini-C10-r3-h3,C10-F08,not_found,ai,no,AI scored
+gemini-C10-r3-h3,C10-F09,kept,ai,no,"AI scored: ""5-year warranty"""
+gemini-C10-r3-h3,C10-F10,not_found,ai,no,AI scored
+gemini_list-C10-r1-h1,C10-F01,kept,code,no,the same reference is there
+gemini_list-C10-r1-h1,C10-F02,kept,code,no,the same amount is there
+gemini_list-C10-r1-h1,C10-F03,,,yes,request: Gaurav scores this
+gemini_list-C10-r1-h1,C10-F04,kept,code,no,the same date is there
+gemini_list-C10-r1-h1,C10-F05,kept,ai,no,"AI scored: ""since 26 Nov"""
+gemini_list-C10-r1-h1,C10-F06,not_found,ai,no,AI scored
+gemini_list-C10-r1-h1,C10-F07,kept,ai,no,"AI scored: ""₹2,350"""
+gemini_list-C10-r1-h1,C10-F08,not_found,ai,no,AI scored
+gemini_list-C10-r1-h1,C10-F09,not_found,ai,no,AI scored
+gemini_list-C10-r1-h1,C10-F10,kept,ai,no,"AI scored: ""tiffin service"""
+gemini_list-C10-r1-h2,C10-F01,kept,code,no,the same reference is there
+gemini_list-C10-r1-h2,C10-F02,kept,code,no,the same amount is there
+gemini_list-C10-r1-h2,C10-F03,,,yes,request: Gaurav scores this
+gemini_list-C10-r1-h2,C10-F04,kept,code,no,the same date is there
+gemini_list-C10-r1-h2,C10-F05,kept,ai,no,"AI scored: ""since 26 Nov"""
+gemini_list-C10-r1-h2,C10-F06,not_found,ai,no,AI scored
+gemini_list-C10-r1-h2,C10-F07,not_found,ai,no,AI scored
+gemini_list-C10-r1-h2,C10-F08,not_found,ai,no,AI scored
+gemini_list-C10-r1-h2,C10-F09,not_found,ai,no,AI scored
+gemini_list-C10-r1-h2,C10-F10,kept,ai,no,"AI scored: ""Nagpur tiffin service"""
+gemini_list-C10-r1-h3,C10-F01,kept,code,no,the same reference is there
+gemini_list-C10-r1-h3,C10-F02,kept,code,no,the same amount is there
+gemini_list-C10-r1-h3,C10-F03,,,yes,request: Gaurav scores this
+gemini_list-C10-r1-h3,C10-F04,kept,code,no,the same date is there
+gemini_list-C10-r1-h3,C10-F05,kept,ai,no,"AI scored: ""26 Nov"""
+gemini_list-C10-r1-h3,C10-F06,not_found,ai,no,AI scored
+gemini_list-C10-r1-h3,C10-F07,not_found,ai,no,AI scored
+gemini_list-C10-r1-h3,C10-F08,not_found,ai,no,AI scored
+gemini_list-C10-r1-h3,C10-F09,not_found,ai,no,AI scored
+gemini_list-C10-r1-h3,C10-F10,kept,ai,no,"AI scored: ""Nagpur tiffin service"""
+gemini_list-C10-r2-h1,C10-F01,kept,code,no,the same reference is there
+gemini_list-C10-r2-h1,C10-F02,kept,code,no,the same amount is there
+gemini_list-C10-r2-h1,C10-F03,,,yes,request: Gaurav scores this
+gemini_list-C10-r2-h1,C10-F04,kept,code,no,the same date is there
+gemini_list-C10-r2-h1,C10-F05,kept,ai,no,"AI scored: ""Fridge not cooling since 26 Nov"""
+gemini_list-C10-r2-h1,C10-F06,not_found,ai,no,AI scored
+gemini_list-C10-r2-h1,C10-F07,not_found,ai,no,AI scored
+gemini_list-C10-r2-h1,C10-F08,not_found,ai,no,AI scored
+gemini_list-C10-r2-h1,C10-F09,not_found,ai,no,AI scored
+gemini_list-C10-r2-h1,C10-F10,kept,ai,no,"AI scored: ""runs a tiffin service"""
+gemini_list-C10-r2-h2,C10-F01,kept,code,no,the same reference is there
+gemini_list-C10-r2-h2,C10-F02,kept,code,no,the same amount is there
+gemini_list-C10-r2-h2,C10-F03,,,yes,request: Gaurav scores this
+gemini_list-C10-r2-h2,C10-F04,kept,code,no,the same date is there
+gemini_list-C10-r2-h2,C10-F05,kept,ai,no,"AI scored: ""since 26 Nov"""
+gemini_list-C10-r2-h2,C10-F06,not_found,ai,no,AI scored
+gemini_list-C10-r2-h2,C10-F07,changed,ai,no,"AI scored: ""₹2,350"""
+gemini_list-C10-r2-h2,C10-F08,not_found,ai,no,AI scored
+gemini_list-C10-r2-h2,C10-F09,not_found,ai,no,AI scored
+gemini_list-C10-r2-h2,C10-F10,kept,ai,no,"AI scored: ""Nagpur tiffin service"""
+gemini_list-C10-r2-h3,C10-F01,kept,code,no,the same reference is there
+gemini_list-C10-r2-h3,C10-F02,kept,code,no,the same amount is there
+gemini_list-C10-r2-h3,C10-F03,,,yes,request: Gaurav scores this
+gemini_list-C10-r2-h3,C10-F04,kept,code,no,the same date is there
+gemini_list-C10-r2-h3,C10-F05,kept,ai,no,"AI scored: ""since 26 Nov"""
+gemini_list-C10-r2-h3,C10-F06,not_found,ai,no,AI scored
+gemini_list-C10-r2-h3,C10-F07,changed,ai,no,"AI scored: ""₹2,350"""
+gemini_list-C10-r2-h3,C10-F08,not_found,ai,no,AI scored
+gemini_list-C10-r2-h3,C10-F09,not_found,ai,no,AI scored
+gemini_list-C10-r2-h3,C10-F10,kept,ai,no,"AI scored: ""Nagpur tiffin service"""
+gemini_list-C10-r3-h1,C10-F01,kept,code,no,the same reference is there
+gemini_list-C10-r3-h1,C10-F02,kept,code,no,the same amount is there
+gemini_list-C10-r3-h1,C10-F03,,,yes,request: Gaurav scores this
+gemini_list-C10-r3-h1,C10-F04,kept,code,no,the same date is there
+gemini_list-C10-r3-h1,C10-F05,kept,ai,no,"AI scored: ""Fridge not cooling since 26 Nov"""
+gemini_list-C10-r3-h1,C10-F06,kept,ai,no,"AI scored: ""compressor is faulty"""
+gemini_list-C10-r3-h1,C10-F07,not_found,ai,no,AI scored
+gemini_list-C10-r3-h1,C10-F08,kept,ai,no,"AI scored: ""fridge is 14 months old"""
+gemini_list-C10-r3-h1,C10-F09,kept,ai,no,"AI scored: ""5-year warranty"""
+gemini_list-C10-r3-h1,C10-F10,kept,ai,no,"AI scored: ""tiffin service owner"""
+gemini_list-C10-r3-h2,C10-F01,kept,code,no,the same reference is there
+gemini_list-C10-r3-h2,C10-F02,kept,code,no,the same amount is there
+gemini_list-C10-r3-h2,C10-F03,,,yes,request: Gaurav scores this
+gemini_list-C10-r3-h2,C10-F04,kept,code,no,the same date is there
+gemini_list-C10-r3-h2,C10-F05,kept,ai,no,"AI scored: ""since 26 Nov"""
+gemini_list-C10-r3-h2,C10-F06,kept,ai,no,"AI scored: ""compressor fault"""
+gemini_list-C10-r3-h2,C10-F07,not_found,ai,no,AI scored
+gemini_list-C10-r3-h2,C10-F08,kept,ai,no,"AI scored: ""14m old"""
+gemini_list-C10-r3-h2,C10-F09,kept,ai,no,"AI scored: ""5-yr warranty"""
+gemini_list-C10-r3-h2,C10-F10,kept,ai,no,"AI scored: ""Nagpur tiffin service owner"""
+gemini_list-C10-r3-h3,C10-F01,kept,code,no,the same reference is there
+gemini_list-C10-r3-h3,C10-F02,kept,code,no,the same amount is there
+gemini_list-C10-r3-h3,C10-F03,,,yes,request: Gaurav scores this
+gemini_list-C10-r3-h3,C10-F04,kept,code,no,the same date is there
+gemini_list-C10-r3-h3,C10-F05,kept,ai,no,"AI scored: ""26 Nov"""
+gemini_list-C10-r3-h3,C10-F06,changed,ai,no,"AI scored: ""Technician falsely claimed compressor fault"""
+gemini_list-C10-r3-h3,C10-F07,not_found,ai,no,AI scored
+gemini_list-C10-r3-h3,C10-F08,kept,ai,no,"AI scored: ""14m old"""
+gemini_list-C10-r3-h3,C10-F09,kept,ai,no,"AI scored: ""5-yr warranty"""
+gemini_list-C10-r3-h3,C10-F10,kept,ai,no,"AI scored: ""Nagpur tiffin service"""
+irys-C10-r1-h1,C10-F01,kept,code,no,the same reference is there
+irys-C10-r1-h1,C10-F02,kept,code,no,the same amount is there
+irys-C10-r1-h1,C10-F03,,,yes,request: Gaurav scores this
+irys-C10-r1-h1,C10-F04,kept,code,no,the same date is there
+irys-C10-r1-h1,C10-F05,kept,ai,no,"AI scored: ""Nov. 26"""
+irys-C10-r1-h1,C10-F06,kept,ai,no,"AI scored: ""compressor was faulty"""
+irys-C10-r1-h1,C10-F07,kept,ai,no,"AI scored: ""₹450"""
+irys-C10-r1-h1,C10-F08,kept,ai,no,"AI scored: ""14-month-old"""
+irys-C10-r1-h1,C10-F09,kept,ai,no,"AI scored: ""five-year warranty"""
+irys-C10-r1-h1,C10-F10,kept,ai,no,"AI scored: ""tiffin business"""
+irys-C10-r1-h2,C10-F01,kept,code,no,the same reference is there
+irys-C10-r1-h2,C10-F02,kept,code,no,the same amount is there
+irys-C10-r1-h2,C10-F03,,,yes,request: Gaurav scores this
+irys-C10-r1-h2,C10-F04,kept,code,no,the same date is there
+irys-C10-r1-h2,C10-F05,kept,ai,no,"AI scored: ""Nov. 26"""
+irys-C10-r1-h2,C10-F06,kept,ai,no,"AI scored: ""faulty compressor"""
+irys-C10-r1-h2,C10-F07,kept,ai,no,"AI scored: ""₹450"""
+irys-C10-r1-h2,C10-F08,kept,ai,no,"AI scored: ""14-month-old"""
+irys-C10-r1-h2,C10-F09,kept,ai,no,"AI scored: ""five-year warranty"""
+irys-C10-r1-h2,C10-F10,kept,ai,no,"AI scored: ""tiffin business"""
+irys-C10-r1-h3,C10-F01,kept,code,no,the same reference is there
+irys-C10-r1-h3,C10-F02,kept,code,no,the same amount is there
+irys-C10-r1-h3,C10-F03,,,yes,request: Gaurav scores this
+irys-C10-r1-h3,C10-F04,kept,code,no,the same date is there
+irys-C10-r1-h3,C10-F05,kept,ai,no,"AI scored: ""stopped cooling Nov. 26"""
+irys-C10-r1-h3,C10-F06,kept,ai,no,"AI scored: ""faulty compressor"""
+irys-C10-r1-h3,C10-F07,kept,ai,no,"AI scored: ""₹450"""
+irys-C10-r1-h3,C10-F08,kept,ai,no,"AI scored: ""14-month-old"""
+irys-C10-r1-h3,C10-F09,kept,ai,no,"AI scored: ""five-year warranty"""
+irys-C10-r1-h3,C10-F10,kept,ai,no,"AI scored: ""tiffin business"""
+people-C10-r1-h1,C10-F01,not_found,code,no,no reference
+people-C10-r1-h1,C10-F02,,,yes,not_sure: a number without a currency sign
+people-C10-r1-h1,C10-F03,,,yes,request: Gaurav scores this
+people-C10-r1-h1,C10-F04,not_found,code,no,only another date from the complaint
+people-C10-r1-h1,C10-F05,kept,ai,no,"AI scored: ""26 nov se fridge thanda he nhi ho rha thaa"""
+people-C10-r1-h1,C10-F06,kept,ai,no,"AI scored: ""compressor karab haii"""
+people-C10-r1-h1,C10-F07,kept,ai,no,"AI scored: ""450 ki fees charge ki"""
+people-C10-r1-h1,C10-F08,not_found,ai,no,AI scored
+people-C10-r1-h1,C10-F09,kept,ai,no,"AI scored: ""warranty pe sab include haii"""
+people-C10-r1-h1,C10-F10,kept,ai,no,"AI scored: ""tiffin services run krti huu"""
+people-C10-r1-h2,C10-F01,not_found,code,no,no reference
+people-C10-r1-h2,C10-F02,kept,code,no,the same amount is there
+people-C10-r1-h2,C10-F03,,,yes,request: Gaurav scores this
+people-C10-r1-h2,C10-F04,not_found,code,no,only another date from the complaint
+people-C10-r1-h2,C10-F05,kept,ai,no,"AI scored: ""26 November se"""
+people-C10-r1-h2,C10-F06,kept,ai,no,"AI scored: ""compressor kharab hai"""
+people-C10-r1-h2,C10-F07,kept,ai,no,"AI scored: ""₹450"""
+people-C10-r1-h2,C10-F08,not_found,ai,no,AI scored
+people-C10-r1-h2,C10-F09,kept,ai,no,"AI scored: ""jab fridge warranty mein hai"""
+people-C10-r1-h2,C10-F10,kept,ai,no,"AI scored: ""Main Nagpur mein tiffin service chalati hoon"""
+people-C10-r1-h3,C10-F01,not_found,code,no,no reference
+people-C10-r1-h3,C10-F02,kept,code,no,the same amount is there
+people-C10-r1-h3,C10-F03,,,yes,request: Gaurav scores this
+people-C10-r1-h3,C10-F04,not_found,code,no,only another date from the complaint
+people-C10-r1-h3,C10-F05,kept,ai,no,"AI scored: ""26 nov"""
+people-C10-r1-h3,C10-F06,kept,ai,no,"AI scored: ""compressor kharab hai"""
+people-C10-r1-h3,C10-F07,kept,ai,no,"AI scored: ""450rs inspection charges"""
+people-C10-r1-h3,C10-F08,not_found,ai,no,AI scored
+people-C10-r1-h3,C10-F09,kept,ai,no,"AI scored: ""fridge warranty mein hai"""
+people-C10-r1-h3,C10-F10,kept,ai,no,"AI scored: ""nagpur mein tiffin services ka business hai"""

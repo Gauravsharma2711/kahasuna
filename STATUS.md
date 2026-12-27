@@ -4,9 +4,11 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** R6 Interviews
-- **Next action:** Gaurav talks to 5 people for 10 minutes each. Claude writes the five questions first.
-- **Blocked by:** nothing
+- **Current phase:** R6 Interviews and R7 Scoring, side by side
+- **Next action, R7:** Gaurav scores with `research/tools/score.html`. His friend scores with `private/kahasuna-friend-sheet.html`. When both files are in Downloads, run `research/src/score.py save`, then `research/src/score.py agree`. Do not run `score.py pages` again.
+- **Next action, R6:** Gaurav talks to 5 people with `research/INTERVIEWS.md` and fills in `private/INTERVIEW_NOTES.md`. Then Claude sorts the notes into themes, with exact quotes.
+- **Blocked by:** Gaurav's scores, the friend's scores and the 5 interviews
+- **Do not show results by group** until both people have finished scoring.
 
 ## Phases
 
@@ -17,8 +19,8 @@ Update this file at the end of every phase and whenever a decision changes.
 | R3 Ten complaints | 27 Dec | Done |
 | R4 People test | 27 Dec | Done |
 | R5 AI test | 28 Dec | Done |
-| R6 Interviews | 28 Dec | Not started |
-| R7 Scoring | 28 Dec | Not started |
+| R6 Interviews | 28 Dec | In progress. Questions ready, 0 of 5 interviews done |
+| R7 Scoring | 28 Dec | In progress. Code and AI scores saved. Waiting for Gaurav's 497 answers and the friend's 240 |
 | R8 Findings | 29 Dec | Not started |
 | R9 Report and carousel | 29 Dec | Not started |
 | R10 Publish and submit | 29 Dec | Not started |
@@ -48,6 +50,9 @@ Update this file at the end of every phase and whenever a decision changes.
 | 27 Dec | Gaurav approved the final test rules with five fixes: hidden groups and examples for scoring the request, each must-keep fact once and in varied order, other numbers count as not found, fixed AI models and settings, and a fair comparison when WhatsApp chains stop early. |
 | 27 Dec | Gaurav approved all 10 complaints. Do not change them now. They are in `research/data/complaints.json` and `research/data/held_out/complaints.json`. |
 | 27 Dec | Notes on even-numbered complaints go in `research/data/held_out/notes.csv`, so they stay unseen until P6. Odd ones go in `research/data/notes.csv`. |
+| 28 Dec | R6 stays open for the 5 interviews. R7 runs now, side by side. |
+| 28 Dec | Gemini (`gemini-3.5-flash-lite`) suggests the scores for the six other facts. It does not see the group names. The same model wrote the two Gemini groups, so the report must say this. |
+| 28 Dec | Gaurav checks a random 10% of the AI scores (180, random seed 2026) without seeing the AI's answer. |
 
 ## Facts we have checked
 
@@ -62,6 +67,9 @@ Update this file at the end of every phase and whenever a decision changes.
 - Irys added the surname "Sharma" to the student's name in C08, in all 3 handoffs. The complaint has no surname. "Sharma" is also Gaurav's surname. We do not know why Irys added it.
 - Irys wrote that the agreement number "was not found in the available documents" in C09, in handoffs 2 and 3. The number itself is still in both notes. We do not know which documents Irys meant.
 - For the 90 pasted notes, `date_time` is when Gaurav saved the note on the paste page.
+- All 300 notes match the plan: 10 per handoff in each one-run group and 30 per handoff in each Gemini group. There are no gaps.
+- First scores saved on 28 Dec: 883 by code, 1,796 by AI, 317 waiting for Gaurav (300 requests and 17 amounts), 4 left empty because the AI's quote was not in the note. Files: `scores.csv` and `ai_scores.csv` in `research/data/` and `research/data/held_out/`.
+- Notes hold 15 possible invented amounts or dates and no invented reference number. Seven of them have no currency sign and need Gaurav's check. Files: `invented.csv` in the same two folders.
 - The GitHub repo is public: https://github.com/Gauravsharma2711/kahasuna (checked 27 Dec).
 
 ## Still to confirm
@@ -83,7 +91,7 @@ Add a number only when it exists in a file. Include the file path.
 
 ## Deviations from the research protocol
 
-None yet.
+- 28 Dec, R7: `TECH_SPEC.md` tells code to ignore a number without a currency sign. That would score a note such as "7200 extra" as not found. When the right amount is not there with a currency sign, and such a number of 100 or more is, code now leaves the score empty and Gaurav decides. This was fixed before any result was seen. It affects 12 of the 300 notes. What counts as kept, changed or not found did not change.
 
 ## Later (not for this hackathon)
 
