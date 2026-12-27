@@ -5,8 +5,8 @@ Update this file at the end of every phase and whenever a decision changes.
 ## Now
 
 - **Current phase:** R5 AI test
-- **Next action:** Claude Code writes the Gemini script and the paste sheet for Irys, ChatGPT and Claude. Gaurav puts the Gemini key in `.env.local` and finds a friend to be the second scorer.
-- **Blocked by:** nothing
+- **Next action:** Gaurav does the 90 notes for Irys, ChatGPT and Claude with `research/tools/paste.html`. To save them, run `research/src/ai_notes.py paste`. For "R5 status", run `research/src/ai_notes.py status`. The 180 Gemini notes are saved.
+- **Blocked by:** the 90 notes Gaurav pastes by hand
 
 ## Phases
 
@@ -16,7 +16,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | R2 Test rules | 27 Dec | Done |
 | R3 Ten complaints | 27 Dec | Done |
 | R4 People test | 27 Dec | Done |
-| R5 AI test | 28 Dec | Not started |
+| R5 AI test | 28 Dec | In progress. 180 of 270 AI notes saved (Gemini). 90 by hand still to do |
 | R6 Interviews | 28 Dec | Not started |
 | R7 Scoring | 28 Dec | Not started |
 | R8 Findings | 29 Dec | Not started |

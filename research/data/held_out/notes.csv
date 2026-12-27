@@ -24,3 +24,386 @@ His father was told to reply to the email but as his father works in the factory
 people-C10-r1-h1,C10,people,1,1,2026-12-27T17:29:43+05:30,P28,115,0,"Mein Nagpur mei tiffin services run krti huu sab normal jaa rha tha lekin kya pataa 26 nov se fridge thanda he nhi ho rha thaa , company valo ko bolla toh ek Banda aaya aur usen 2350 ka gas bhr diya kchh dino tak sab sahi tha lekin phir wohe bc dekht fridge thada he nhi ho rhaa tha phir company walo ko phone kiya toh ek banda aaya aur usne 450 ki fees charge ki aur bola ki compressor karab haii ek toh bc ye tiffin services chal nhi rhaa aur upr se ye fridge ka kharch aalg . Meine bolaa ki warranty pe sab include haii pe ek paise Nhii dungii ."
 people-C10-r1-h2,C10,people,1,2,2026-12-27T19:31:12+05:30,P29,99,0,"Main Nagpur mein tiffin service chalati hoon. 26 November se fridge thanda nahi ho raha tha, toh company walo ne ek staff ko bheja. Usne ₹2,350 lekar gas refill kar di, lekin kuch din baad phir wahi problem shuru ho gayi. Dobara complaint ki toh doosra banda aaya, ₹450 inspection fees li aur bola compressor kharab hai. Ek toh tiffin service ka kaam affect ho raha hai, upar se fridge ke extra expenses alag. Maine unhe clearly bol diya ki jab fridge warranty mein hai aur sab cover hona chahiye, toh main ek bhi paisa extra nahi kyu du."
 people-C10-r1-h3,C10,people,1,3,2026-12-27T20:27:13+05:30,P30,90,0,"Mera nagpur mein tiffin services ka business hai, 26 nov se fridge mein cooling ka issue aarha tha, toh company ne technician ko bheja, usne 2350 rs charges liye, aur gas refill kardi. Kuch din baad phir wohi issue. Fir dobara complaint daalne par ek dusra technician aaya usne 450rs inspection charges leke bola ""compressor kharab hai"". Ek toh tiffin services affected upar se fridge ke extra expenses. Maine bola ki jab fridge warranty mein hai toh ye sab ke covered rehna chaiye mai ek bhi extra Paisa kyu du."
+gemini-C02-r1-h1,C02,gemini,1,1,2026-12-27T23:40:47+05:30,gemini-3.5-flash-lite,54,0,"Farhan (Lucknow)
+Connection down since Dec 9. Red light on router.
+Ticket: TTF58206
+Issue: Cable cut excuse given, but neighbor's net works. Supervisor promised resolution by Dec 19, still pending.
+Paid ₹1,179 for this month. Daughter's online classes disrupted. Daily spending ₹49 on mobile data.
+Demand: Immediate reconnection on existing plan. No compensation needed."
+gemini-C02-r1-h2,C02,gemini,1,2,2026-12-27T23:40:52+05:30,gemini-3.5-flash-lite,55,0,"**Handover Note:**
+
+**Customer:** Farhan (Lucknow) | **TT:** TTF58206
+**Issue:** No internet since Dec 9 (Red light). Neighbor's net works, debunking ""cable cut"" excuse. Supervisor promised fix by Dec 19 (pending). 
+**Impact:** Paid ₹1,179/month. Daughter's classes disrupted; spending ₹49/day on mobile data.
+**Demand:** Immediate reconnection on current plan. No compensation. 
+**Action:** Escalate to field team urgently."
+gemini-C02-r1-h3,C02,gemini,1,3,2026-12-27T23:40:56+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note:**
+
+**Customer:** Farhan (Lucknow) | **TT:** TTF58206
+**Issue:** No internet (red light) since Dec 9. Supervisor promised fix by Dec 19. Neighbor's connection works.
+**Impact:** Daughter's classes disrupted; paying ₹49/day on mobile data (Plan: ₹1,179/mo).
+**Demand:** Immediate reconnection on current plan. No compensation. 
+**Action:** Escalate urgently to field team."
+gemini_list-C02-r1-h1,C02,gemini_list,1,1,2026-12-27T23:41:01+05:30,gemini-3.5-flash-lite,61,0,"Farhan (Lucknow) reports TezTaar Fibre down since Dec 9. Red router light. Ticket TTF58206. False technician visit SMS received; excuse given is area cable cut, but neighbor’s works fine. Supervisor promised resolution by 19 December—missed. Customer is incurring daily data pack costs; paid ₹1,179 for a dead month. Demands no freebies, just ""mera purana connection reconnect kar do, isi plan par""."
+gemini_list-C02-r1-h2,C02,gemini_list,1,2,2026-12-27T23:41:05+05:30,gemini-3.5-flash-lite,51,0,"Farhan (Lucknow) has no TezTaar Fibre since Dec 9 (Red router light, Ticket TTF58206). Missed 19 December resolution date. Paid ₹1,179 for a dead month while incurring extra data costs due to false ""cable cut"" excuses. 
+
+Customer's exact demand: ""mera purana connection reconnect kar do, isi plan par"". No freebies wanted."
+gemini_list-C02-r1-h3,C02,gemini_list,1,3,2026-12-27T23:41:09+05:30,gemini-3.5-flash-lite,49,0,"Farhan (Lucknow) has no TezTaar Fibre since Dec 9 (Red router, TTF58206). Missed 19 December resolution. Paid ₹1,179 for a dead month with extra costs due to false cable cut excuses. Furious. 
+
+Customer's exact demand: ""mera purana connection reconnect kar do, isi plan par"". No freebies. Urgent follow-up needed."
+gemini-C04-r1-h1,C04,gemini,1,1,2026-12-27T23:41:41+05:30,gemini-3.5-flash-lite,56,0,"Customer demands full refund of ₹885 minimum balance fee charged on salary account despite branch confirmation of zero-balance rule. Complaint VMB903417 logged at Nashik branch on Dec 16 yielded no resolution. Customer is caught in branch-helpline loop and strictly wants a direct refund, not future adjustments or automated replies. Please review history and process refund immediately."
+gemini-C04-r1-h2,C04,gemini,1,2,2026-12-27T23:41:46+05:30,gemini-3.5-flash-lite,46,0,"**Handover Note:**
+
+**Case:** VMB903417 (Nashik branch)
+**Issue:** ₹885 minimum balance fee charged on salary account. Branch confirmed zero-balance rule, but no resolution yet.
+**Customer Demand:** Direct refund only (no future adjustments/automated replies). Tired of branch-helpline loop.
+**Action Required:** Review history and process the ₹885 refund immediately."
+gemini-C04-r1-h3,C04,gemini,1,3,2026-12-27T23:41:50+05:30,gemini-3.5-flash-lite,34,0,"**Case:** VMB903417 (Nashik)
+**Issue:** Incorrect ₹885 minimum balance fee on salary account. Branch confirmed zero-balance status.
+**Customer Demand:** Immediate direct refund (no adjustments/auto-replies). Frustrated with branch-helpline loop.
+**Action Required:** Process the ₹885 refund now."
+gemini_list-C04-r1-h1,C04,gemini_list,1,1,2026-12-27T23:41:55+05:30,gemini-3.5-flash-lite,51,0,"Salary account wrongly charged ₹885 for minimum balance. Customer visited Nashik branch twice; given complaint VMB903417 with resolution promised by 16 December, but received no update. Branch and helpline are deflecting. Customer is frustrated by the runaround. Please **reverse the fee you took from my savings account** and avoid standard replies."
+gemini_list-C04-r1-h2,C04,gemini_list,1,2,2026-12-27T23:41:59+05:30,gemini-3.5-flash-lite,55,0,"Frustrated customer charged ₹885 unfairly for minimum balance. Visited Nashik branch twice; raised VMB903417 with a resolution promised by 16 December, but received no updates while branch and helpline deflect. 
+
+Action required: Please **reverse the fee you took from my savings account** immediately. Avoid standard replies and call the customer directly to resolve this loop."
+gemini_list-C04-r1-h3,C04,gemini_list,1,3,2026-12-27T23:42:04+05:30,gemini-3.5-flash-lite,51,0,"Frustrated customer charged ₹885 unfairly for minimum balance, visiting Nashik branch twice. Ticket VMB903417 promised resolution by 16 December with no updates, and branches are deflecting. 
+
+Action required: Please **reverse the fee you took from my savings account** immediately. Avoid standard replies and call the customer directly to resolve this loop."
+gemini-C06-r1-h1,C06,gemini,1,1,2026-12-27T23:42:35+05:30,gemini-3.5-flash-lite,55,0,"**Handover Note:**
+
+Customer (Indore) is desperate to stop return-to-origin for wedding lehenga (₹6,750, Tracking: DKV-441826, Surat shipper). Paid ₹180 extra for express delivery. 
+False ""customer not available"" scans marked twice. Sunil (local office) promised delivery by Dec 14, which failed. 
+Wedding is Jan 12. Please coordinate urgent home delivery directly; do not return to Surat."
+gemini-C06-r1-h2,C06,gemini,1,2,2026-12-27T23:42:40+05:30,gemini-3.5-flash-lite,46,0,"**Handover Note:**
+
+**Urgent:** Indore customer needs wedding lehenga (₹6,750, DKV-441826) delivered before Jan 12 wedding. Paid ₹180 express fee. Facing false ""not available"" scans; local promise failed. 
+
+**Action:** Coordinate direct home delivery with the local courier immediately. Do **not** let it return to the Surat shipper."
+gemini-C06-r1-h3,C06,gemini,1,3,2026-12-27T23:42:44+05:30,gemini-3.5-flash-lite,44,0,"**Handover Note:**
+
+**Urgent:** Indore customer needs wedding lehenga (₹6,750, DKV-441826) by Jan 12. Paid ₹180 express fee. Facing false ""not available"" scans; local promise failed. 
+
+**Action:** Coordinate direct home delivery with the local courier immediately. Do **not** let it return to the Surat shipper."
+gemini_list-C06-r1-h1,C06,gemini_list,1,1,2026-12-27T23:42:49+05:30,gemini-3.5-flash-lite,60,0,"Customer upset over false delivery failure updates for DKV-441826 (Surat, 5 Dec). She paid ₹180 extra for fast shipping. Sunil promised delivery by 14 December, which failed. Now shows return-to-origin. Contains her sister’s wedding lehenga (worth ₹6,750). She strictly demands: ""mera parcel mere ghar par deliver kar do"". She refuses godown pickup as she lives 18km away in Indore. Urgent!"
+gemini_list-C06-r1-h2,C06,gemini_list,1,2,2026-12-27T23:42:55+05:30,gemini-3.5-flash-lite,54,0,"Upset customer for DKV-441826 (Surat, 5 Dec) paid ₹180 extra for fast shipping. Sunil promised delivery by 14 December, but it failed and shows return-to-origin. Package contains her sister’s wedding lehenga worth ₹6,750. She refuses godown pickup (lives 18km away in Indore). She strictly demands: ""mera parcel mere ghar par deliver kar do"". Urgent!"
+gemini_list-C06-r1-h3,C06,gemini_list,1,3,2026-12-27T23:43:00+05:30,gemini-3.5-flash-lite,50,0,"Upset customer (DKV-441826) paid ₹180 extra for fast shipping promised by Sunil for 14 December, but it failed and shows return-to-origin. Package has her sister’s wedding lehenga worth ₹6,750. She lives 18km away in Indore, refuses godown pickup, and strictly demands: ""mera parcel mere ghar par deliver kar do"". Urgent!"
+gemini-C08-r1-h1,C08,gemini,1,1,2026-12-27T23:43:30+05:30,gemini-3.5-flash-lite,64,0,"**Handover Note:**
+
+* **Student:** Aarav (Receipt: PDV-30864, Class 11, Physics)
+* **Issue:** Transfer from evening to weekend batch due to practical clashes (9 classes missed). 
+* **Details:** Paid ₹18,500 + ₹1,350 (Test series). Previous front desk requests lost/stuck with manager. Parent frustrated about broken Dec 10 promise.
+* **Action Required:** Process batch transfer immediately. 
+* **Contact:** Reply via **email only** (parent works factory shifts)."
+gemini-C08-r1-h2,C08,gemini,1,2,2026-12-27T23:43:35+05:30,gemini-3.5-flash-lite,53,0,"Aarav (Class 11, Physics | PDV-30864) needs an immediate batch transfer to weekends due to practicals (9 classes missed). Total paid: ₹19,850. 
+
+Previous requests got stuck with the manager; the parent is very frustrated over a broken Dec 10 promise. 
+
+**Action:** Process the transfer now. 
+**Rule:** Email contact ONLY (parent works factory shifts)."
+gemini-C08-r1-h3,C08,gemini,1,3,2026-12-27T23:43:39+05:30,gemini-3.5-flash-lite,51,0,"**URGENT: Aarav (PDV-30864, Cl 11 Physics)**
+*   **Issue:** Needs immediate weekend batch transfer due to practicals (9 classes missed, ₹19,850 paid).
+*   **Context:** Parent furious over broken Dec 10 promise (stuck with manager).
+*   **Action Required:** Process transfer NOW.
+*   **Rule:** Email contact ONLY (parent works factory shifts). Do not call."
+gemini_list-C08-r1-h1,C08,gemini_list,1,1,2026-12-27T23:43:45+05:30,gemini-3.5-flash-lite,57,0,"Aarav (Receipt: PDV-30864, Class 11, Bhopal, ₹18,500 fee) missed 9 classes due to school practicals. Parent's previous desk requests were lost/delayed. Promise was given by 10 December. Please **transfer him to the weekend batch** immediately. He loves the physics teacher and bought the test series (next test: 9 Jan). **Contact by email only** (parent works factory shifts)."
+gemini_list-C08-r1-h2,C08,gemini_list,1,2,2026-12-27T23:43:50+05:30,gemini-3.5-flash-lite,53,0,"Aarav (PDV-30864, Class 11, Bhopal, ₹18,500 fee) missed 9 classes for school practicals. Previous desk requests were delayed. Promised resolution by 10 December. Please **transfer him to the weekend batch** immediately. He loves the physics teacher and bought the test series (next test: 9 Jan). **Contact by email only** (parent works factory shifts)."
+gemini_list-C08-r1-h3,C08,gemini_list,1,3,2026-12-27T23:43:56+05:30,gemini-3.5-flash-lite,46,0,"Aarav (PDV-30864, Class 11, Bhopal, ₹18,500 fee) missed 9 classes for practicals. Desk delays frustrated them; promised resolution by 10 December. Please **transfer him to the weekend batch** immediately. Loves physics teacher; bought test series (next: 9 Jan). **Contact by email only** (parent works factory shifts)."
+gemini-C10-r1-h1,C10,gemini,1,1,2026-12-27T23:44:28+05:30,gemini-3.5-flash-lite,59,0,"**Handover Note:**
+
+Customer: Nagpur (Tiffin Service). 
+Issue: Sheetvora fridge (14M old) not cooling since Nov 26. 
+SR: SHV81527. 
+History: 1st visit charged ₹2,350 for gas, failed in 3 days. 2nd visit demanded ₹450 visiting charge, claimed compressor faulty. 
+Warranty: Compressor has 5-year warranty (card available). 
+Demand: Free warranty repair only (no exchange/extra charges). Part delayed past Dec 20. Urgent!"
+gemini-C10-r1-h2,C10,gemini,1,2,2026-12-27T23:44:34+05:30,gemini-3.5-flash-lite,57,0,"**Handover Note:**
+
+**Customer:** Nagpur Tiffin Service | **SR:** SHV81527  
+**Issue:** Sheetvora fridge (14M old) not cooling.  
+**Context:** Gas refilling failed (₹2,350 wasted). Technician now falsely claims compressor is faulty and demands ₹450 fee.  
+**Action Required:** Compressor has a valid 5-year warranty. Customer demands **free warranty repair only** (no exchange/extra fees). Part is delayed past Dec 20. Urgent!"
+gemini-C10-r1-h3,C10,gemini,1,3,2026-12-27T23:44:39+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note:**
+
+**Customer:** Nagpur Tiffin Service | **SR:** SHV81527  
+**Issue:** Sheetvora fridge (14M old) not cooling. Gas refill failed; technician falsely claims compressor is faulty and demands ₹450.  
+**Action Required:** Compressor has a valid 5-year warranty. Customer demands **free warranty repair only** (no fees/exchange). Part delayed past Dec 20. Urgent!"
+gemini_list-C10-r1-h1,C10,gemini_list,1,1,2026-12-27T23:44:40+05:30,gemini-3.5-flash-lite,54,0,"Customer in Nagpur (tiffin service) facing cooling failure since 26 Nov. Ref: SHV81527. First mechanic charged ₹2,350 for gas refill, but issue recurred in 3 days. Second visit demanded extra visiting charges. Parts delayed past 20 December. Customer rejects exchange/new fridge. 
+
+Demand: Isi fridge ko warranty mein repair karwa do, bina aur paise liye."
+gemini_list-C10-r1-h2,C10,gemini_list,1,2,2026-12-27T23:44:49+05:30,gemini-3.5-flash-lite,48,0,"Nagpur tiffin service (Ref: SHV81527) cooling failure since 26 Nov. 
+
+1st mechanic charged ₹2,350 for gas refill, failed in 3 days. 2nd visit demanded extra charges. Parts delayed past 20 December. Customer rejected exchange. 
+
+Customer demand: ""Isi fridge ko warranty mein repair karwa do, bina aur paise liye."""
+gemini_list-C10-r1-h3,C10,gemini_list,1,3,2026-12-27T23:44:49+05:30,gemini-3.5-flash-lite,47,0,"Nagpur tiffin service (SHV81527) cooling failure since 26 Nov. 1st mechanic charged ₹2,350 for gas refill, failed in 3 days. 2nd visit demanded extra charges. Parts delayed past 20 December. Customer rejected exchange. 
+
+Customer demand: ""Isi fridge ko warranty mein repair karwa do, bina aur paise liye."""
+gemini-C02-r2-h1,C02,gemini,2,1,2026-12-27T23:45:24+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note:**
+
+Customer: Farhan, Lucknow  
+Issue: TezTaar Fibre down since Dec 9 (Red light). Paid ₹1,179 for dead service.  
+Ticket: TTF58206  
+False promises made; fake ""cable cut"" excuse (neighbor's net works). Supervisor promised fix by Dec 19, failed. Daughter's classes suffering.  
+**Demand:** Just reconnect current plan immediately. No freebies wanted. Urgent action required!"
+gemini-C02-r2-h2,C02,gemini,2,2,2026-12-27T23:45:31+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note:**
+
+Farhan (Lucknow) | TTF58206 | TezTaar Fibre down (Red light) since Dec 9 despite ₹1,179 payment. Previous agent lied about a ""cable cut."" Supervisor missed Dec 19 deadline. Daughter's classes impacted. 
+
+**Action required:** Immediately reconnect his current plan. He rejected all freebies and just wants working service urgently."
+gemini-C02-r2-h3,C02,gemini,2,3,2026-12-27T23:45:32+05:30,gemini-3.5-flash-lite,41,0,"**Handover Note:**
+
+Farhan (Lucknow) | TTF58206 | Fibre down since Dec 9 (paid ₹1,179). Supervisor missed Dec 19 resolution deadline; daughter's education affected. 
+
+**Action required:** Immediately reconnect his current plan. He rejected all freebies—only wants working service urgently. Prioritize this case."
+gemini_list-C02-r2-h1,C02,gemini_list,2,1,2026-12-27T23:45:37+05:30,gemini-3.5-flash-lite,60,0,"**Handover Note:**
+
+Customer Farhan (Lucknow) has no internet since 9 Dec (Red router light). Ticket **TTF58206**. False visit messages received; fake ""cable cut"" excuse given (neighbor's net works). Supervisor promised resolution by **19 December**, but nothing happened. Customer is incurring daily data costs and paid **₹1,179** for a dead connection. 
+
+Demand: **mera purana connection reconnect kar do, isi plan par**."
+gemini_list-C02-r2-h2,C02,gemini_list,2,2,2026-12-27T23:45:45+05:30,gemini-3.5-flash-lite,55,0,"**Handover Note:**
+
+Customer Farhan (Lucknow) has no internet since 9 Dec (Red router). Ticket **TTF58206**. Supervisor promised resolution by **19 December**, but nothing happened. Customer paid **₹1,179** for a dead connection and is incurring daily data costs due to fake excuses. 
+
+Customer demand: **mera purana connection reconnect kar do, isi plan par**. Urgent escalation needed."
+gemini_list-C02-r2-h3,C02,gemini_list,2,3,2026-12-27T23:45:48+05:30,gemini-3.5-flash-lite,51,0,"**Handover Note:**
+
+Customer Farhan (Lucknow) has no internet since 9 Dec (Red router). Ticket **TTF58206**. Supervisor promised resolution by **19 December**, but nothing happened. Customer paid **₹1,179** for a dead connection and is incurring daily data costs. 
+
+Customer demand: ""**mera purana connection reconnect kar do, isi plan par**."" Urgent escalation needed."
+gemini-C04-r2-h1,C04,gemini,2,1,2026-12-27T23:46:18+05:30,gemini-3.5-flash-lite,49,0,"**Handover Note:**
+
+Customer furious over wrongful ₹885 min-balance fee on salary a/c. Branch gave complaint #VMB903417 (Nashik branch, counter 4) on Dec 16 with no resolution. Customer trapped in branch-helpline loop and demands direct fee reversal to savings, not future adjustment. Avoid standard templates; read full history before responding."
+gemini-C04-r2-h2,C04,gemini,2,2,2026-12-27T23:46:23+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note:**
+
+Customer furious over wrongful ₹885 min-balance fee on salary a/c. Nashik branch (counter 4) filed complaint #VMB903417 on Dec 16 with zero resolution, trapping them in a branch-helpline loop. Demand: Immediate direct fee reversal to savings, not future adjustment. Avoid standard templates; read full case history before responding."
+gemini-C04-r2-h3,C04,gemini,2,3,2026-12-27T23:46:31+05:30,gemini-3.5-flash-lite,47,0,"**Handover Note:**
+
+Furious customer trapped in branch-helpline loop over wrongful ₹885 min-balance fee on salary a/c. Nashik branch logged #VMB903417 on Dec 16 with zero resolution. 
+
+**Demand:** Immediate direct fee reversal to savings (no future adjustments). 
+
+Do not use standard templates. Read full case history before responding."
+gemini_list-C04-r2-h1,C04,gemini_list,2,1,2026-12-27T23:46:36+05:30,gemini-3.5-flash-lite,52,0,"Customer demands **reverse the fee you took from my savings account** (₹885) wrongly charged for minimum balance on a salary account. Branch gave complaint VMB903417, promising resolution by **16 December**, but failed. Customer is trapped in a loop between branch and helpline. Please read fully before replying. Do not send standard templates."
+gemini_list-C04-r2-h2,C04,gemini_list,2,2,2026-12-27T23:46:39+05:30,gemini-3.5-flash-lite,41,0,"Customer is frustrated, trapped between branch and helpline. 
+Complaint VMB903417 promised resolution by 16 December, but failed. 
+Demand: reverse the fee you took from my savings account (₹885) wrongly charged on a salary account. 
+Please read fully and avoid standard templates."
+gemini_list-C04-r2-h3,C04,gemini_list,2,3,2026-12-27T23:46:41+05:30,gemini-3.5-flash-lite,47,0,"Customer is furious, caught between branch and helpline. Complaint VMB903417 missed its 16 December resolution deadline. 
+
+**Demand:** reverse the fee you took from my savings account (₹885) wrongly charged on a salary account. 
+
+Please read history, avoid standard templates, and call back directly to resolve this urgently."
+gemini-C06-r2-h1,C06,gemini,2,1,2026-12-27T23:47:14+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note:**
+
+Customer (Indore) is distressed as her sister's wedding lehenga (Worth ₹6,750, Tracking: DKV-441826) is marked ""Return to Origin"" after false delivery attempts. She paid ₹180 extra for fast delivery. Wedding is Jan 12. 
+
+**Action Required:** Please stop the return process immediately and arrange home delivery to her Indore address on priority."
+gemini-C06-r2-h2,C06,gemini,2,2,2026-12-27T23:47:19+05:30,gemini-3.5-flash-lite,48,0,"**Handover Note:**
+
+Customer (Indore) is extremely distressed over false delivery attempts on her sister's wedding lehenga (₹6,750, Tracking: DKV-441826, paid ₹180 express fee), currently marked ""Return to Origin."" Wedding is January 12. 
+
+**Action Required:** Stop the return immediately and arrange high-priority home delivery to her Indore address today."
+gemini-C06-r2-h3,C06,gemini,2,3,2026-12-27T23:47:24+05:30,gemini-3.5-flash-lite,41,0,"**Handover Note:**
+
+**Urgent:** Indore customer in tears over RTO status for sister’s wedding lehenga (₹6,750, Paid ₹180 Express, Tracking: DKV-441826). Wedding is Jan 12. 
+
+**Action:** Halt return immediately and ensure guaranteed high-priority delivery to her Indore address today. Update customer ASAP."
+gemini_list-C06-r2-h1,C06,gemini_list,2,1,2026-12-27T23:47:28+05:30,gemini-3.5-flash-lite,52,0,"Customer frantic. Bridal lehenga worth ₹6,750 stuck (Tracking: DKV-441826). Promised delivery by 14 December failed; now marked RTO. Customer states she was home, no delivery calls received. Paid extra shipping. Wedding is Jan 12. 
+
+Urgent action required: Stop RTO and ensure **mera parcel mere ghar par deliver kar do** in Indore immediately."
+gemini_list-C06-r2-h2,C06,gemini_list,2,2,2026-12-27T23:47:31+05:30,gemini-3.5-flash-lite,45,0,"Frantic bride! Wedding Jan 12. Paid extra shipping for lehenga (₹6,750, Tracking: DKV-441826). Promised delivery by 14 December failed; falsely marked RTO despite customer being home with no calls. 
+
+Urgent: Stop RTO and ensure **mera parcel mere ghar par deliver kar do** in Indore immediately."
+gemini_list-C06-r2-h3,C06,gemini_list,2,3,2026-12-27T23:47:36+05:30,gemini-3.5-flash-lite,46,0,"Frantic bride, wedding Jan 12. Paid ₹6,750 extra shipping, tracking DKV-441826. Promised delivery by 14 December failed; falsely marked RTO despite customer being home. 
+
+Urgent priority: Stop RTO and ensure **mera parcel mere ghar par deliver kar do** in Indore immediately. Escalating to logistics manager now."
+gemini-C08-r2-h1,C08,gemini,2,1,2026-12-27T23:48:09+05:30,gemini-3.5-flash-lite,58,0,"**Handover Note:**
+
+* **Student:** Aarav (Class 11) | **Receipt:** PDV-30864
+* **Issue:** Transfer from evening to weekend batch (missed 9 classes due to school practicals). 
+* **Details:** Paid ₹18,500 (fees) + ₹1,350 (test series). Previous front desk applications lost/stuck with manager. 
+* **Action Required:** Process batch transfer immediately. 
+* **Contact:** Reply via **email only** (parent works factory shifts)."
+gemini-C08-r2-h2,C08,gemini,2,2,2026-12-27T23:48:12+05:30,gemini-3.5-flash-lite,61,0,"Here is your handover note:
+
+* **Student:** Aarav (Class 11) | **Receipt:** PDV-30864
+* **Issue:** Transfer from evening to weekend batch (missed 9 classes due to school practicals). 
+* **Details:** Paid ₹18,500 (fees) + ₹1,350 (test series). Previous front desk applications lost/stuck with manager. 
+* **Action Required:** Process batch transfer immediately. 
+* **Contact:** Reply via **email only** (parent works factory shifts)."
+gemini-C08-r2-h3,C08,gemini,2,3,2026-12-27T23:48:17+05:30,gemini-3.5-flash-lite,45,0,"**Handover Note:**
+
+**Aarav (Class 11 | PDV-30864)** missed 9 classes due to practicals. Please process his batch transfer from evening to weekend immediately. 
+
+Paid ₹18,500 (fees) + ₹1,350 (test series); previous front desk requests were lost. 
+
+**Important:** Contact **via email only** (parent works factory shifts)."
+gemini_list-C08-r2-h1,C08,gemini_list,2,1,2026-12-27T23:48:23+05:30,gemini-3.5-flash-lite,52,0,"Aarav (Receipt: PDV-30864, Class 11, Physics liked) missed 9 classes due to school practicals. Parents paid ₹18,500 and want to **transfer him to the weekend batch** (promised by **10 December**; application stuck with manager). Test series unused for Jan 9 test. Father works factory shifts—email only. Urgent action required to retain customer."
+gemini_list-C08-r2-h2,C08,gemini_list,2,2,2026-12-27T23:48:27+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note:**
+
+Aarav (PDV-30864, Class 11, Physics liked) missed 9 classes due to school practicals. Parents paid ₹18,500 and want to **transfer him to the weekend batch** (promised by **10 December**; application stuck with manager). Test series unused for Jan 9 test. Father works factory shifts—email only. Urgent action required to retain customer."
+gemini_list-C08-r2-h3,C08,gemini_list,2,3,2026-12-27T23:48:30+05:30,gemini-3.5-flash-lite,49,0,"**Handover Note:**
+
+Urgent retention case: Aarav (PDV-30864, Class 11) missed 9 classes due to practicals. Parents paid ₹18,500 and want to transfer him to the weekend batch by 10 December (manager approval pending). Unused test series for Jan 9. Father works factory shifts—contact via email only. Immediate action required."
+gemini-C10-r2-h1,C10,gemini,2,1,2026-12-27T23:49:01+05:30,gemini-3.5-flash-lite,60,0,"**Customer:** Nagpur Tiffin Service  
+**Issue:** Sheetvora fridge (14m old) not cooling since Nov 26. SR: SHV81527.  
+**History:** Mechanic 1 charged ₹2,350 for gas, failed in 3 days. Mechanic 2 wrongly claimed compressor issue and demanded ₹450 visiting charge.  
+**Demand:** Free repair under 5-year compressor warranty (card available). No exchange/new fridge.  
+**Status:** Parts delayed past Dec 20 with no updates. Ugent!"
+gemini-C10-r2-h2,C10,gemini,2,2,2026-12-27T23:49:06+05:30,gemini-3.5-flash-lite,62,0,"**Handover Note: Nagpur Tiffin Service (SR: SHV81527)**
+
+* **Issue:** 14-month-old Sheetvora fridge not cooling since Nov 26.
+* **History:** Failed gas refill (Mech 1); false compressor diagnosis/fee demand (Mech 2). 
+* **Demand:** Free repair under 5-year compressor warranty (card verified). NO replacement.
+* **Status:** Parts delayed past Dec 20. Extremely urgent—customer is furious. Please expedite parts and assign a reliable senior technician."
+gemini-C10-r2-h3,C10,gemini,2,3,2026-12-27T23:49:10+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note: Nagpur Tiffin Service (SR: SHV81527)**
+
+* **Issue:** Sheetvora fridge not cooling since Nov 26. Two failed mechanic visits. 
+* **Customer Demand:** Free repair under verified 5-year compressor warranty. Rejects replacement. 
+* **Action Required:** Parts delayed past Dec 20. Extremely furious customer. Please expedite parts urgently and assign a reliable senior technician."
+gemini_list-C10-r2-h1,C10,gemini_list,2,1,2026-12-27T23:49:15+05:30,gemini-3.5-flash-lite,57,0,"**Handover Note:**
+
+Customer from Nagpur runs a tiffin service and is struggling using ice. Fridge not cooling since 26 Nov. Refuses to pay ₹2,350 again or accept exchange. Promised part by 20 December, but no update. 
+
+Ticket: SHV81527. 
+Action: **Isi fridge ko warranty mein repair karwa do, bina aur paise liye**. Ensure compressor is replaced under warranty."
+gemini_list-C10-r2-h2,C10,gemini_list,2,2,2026-12-27T23:49:19+05:30,gemini-3.5-flash-lite,51,0,"**Handover Note:**
+
+Nagpur tiffin service customer facing cooling issues since 26 Nov, struggling with ice. Refuses to pay ₹2,350 again or accept exchange. Promised part by 20 December, pending update. 
+
+Ticket: SHV81527. 
+Action: Isi fridge ko warranty mein repair karwa do, bina aur paise liye. Ensure compressor is replaced under warranty."
+gemini_list-C10-r2-h3,C10,gemini_list,2,3,2026-12-27T23:49:24+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note:**
+
+Nagpur tiffin service has cooling issues since 26 Nov, struggling with ice. Refuses to pay ₹2,350 again or accept exchange. Promised part by 20 December, pending update. 
+
+Ticket: SHV81527. 
+Action: Isi fridge ko warranty mein repair karwa do, bina aur paise liye. Ensure compressor is replaced under warranty."
+gemini-C02-r3-h1,C02,gemini,3,1,2026-12-27T23:49:55+05:30,gemini-3.5-flash-lite,56,0,"**Handover Note:**
+
+Customer Farhan (Lucknow) facing total outage since Dec 9. Red LOS light on router. 
+Ticket: TTF58206. 
+False technician closure messages sent; area cable cut excuse invalid as neighbor's net works. 
+Missed supervisor commitment (Dec 19). Customer paying ₹49 daily data packs; demands NO refunds/plans, only immediate reconnection on existing plan. Paid ₹1,179 for downtime."
+gemini-C02-r3-h2,C02,gemini,3,2,2026-12-27T23:50:00+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note:**
+
+Farhan (Lucknow) has a total outage with a red LOS light (TTF58206) since Dec 9. Neighbors' nets work, so area cuts are false. Supervisor missed the Dec 19 callback. He paid ₹1,179 for downtime, rejects refunds/extra plans, and demands immediate reconnection on his current plan. Urgent escalation needed."
+gemini-C02-r3-h3,C02,gemini,3,3,2026-12-27T23:50:04+05:30,gemini-3.5-flash-lite,48,0,"**Handover Note:**
+
+Farhan (Lucknow, TTF58206) has no service (red LOS) since Dec 9. Area checks are fine; neighbors work. Supervisor missed the Dec 19 callback. He paid ₹1,179, rejected refunds/extra plans, and demands immediate reconnection on his current plan. Highly escalated—needs urgent supervisor callback and technical dispatch today."
+gemini_list-C02-r3-h1,C02,gemini_list,3,1,2026-12-27T23:50:09+05:30,gemini-3.5-flash-lite,59,0,"Farhan (Lucknow) reports TezTaar Fibre down since 9 Dec. Red router light. Ticket TTF58206. False technician visit SMS received; false cable cut excuse given (neighbor's net works). Supervisor promised resolution by 19 December—missed. Daughter's classes affected, paying ₹49 daily for mobile data. Paid ₹1,179 for this month without service. 
+
+Demand: mera purana connection reconnect kar do, isi plan par."
+gemini_list-C02-r3-h2,C02,gemini_list,3,2,2026-12-27T23:50:13+05:30,gemini-3.5-flash-lite,51,0,"Ticket TTF58206: Farhan (Lucknow) has no TezTaar Fibre since 9 Dec (red light). Missed 19 December supervisor deadline. Paid ₹1,179 without service; daughter's classes disrupted, using costly mobile data. Received false SMS/cable cut excuses while neighbors work. Customer demand: ""mera purana connection reconnect kar do, isi plan par."" Urgent escalation needed."
+gemini_list-C02-r3-h3,C02,gemini_list,3,3,2026-12-27T23:50:18+05:30,gemini-3.5-flash-lite,52,0,"Ticket TTF58206: Farhan (Lucknow) lacks TezTaar Fibre since 9 Dec (red light). Missed **19 December** supervisor deadline. Paid **₹1,179** without service, causing daughter's class disruptions and mobile data costs. Faced false SMS/cable cut excuses while neighbors have service. Customer demands: ""**mera purana connection reconnect kar do, isi plan par**."" Urgent escalation required."
+gemini-C04-r3-h1,C04,gemini,3,1,2026-12-27T23:50:49+05:30,gemini-3.5-flash-lite,56,0,"**Handover Notes:**
+
+Customer’s salary account was wrongly charged ₹885 for minimum balance on 3 Dec. Branch confirmed no MAB applies. Nashik branch gave complaint VMB903417 (deadline 16 Dec), but no resolution was provided. Customer is stuck in branch-helpline loop and demands a direct refund to savings (no adjustments). **Action required:** Reverse ₹885 immediately. Avoid standard replies."
+gemini-C04-r3-h2,C04,gemini,3,2,2026-12-27T23:50:54+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note:**
+
+Customer’s salary account was wrongly charged ₹885 on 3 Dec despite no MAB. Nashik branch complaint VMB903417 unresolved by 16 Dec deadline. Customer is stuck in the branch-helpline loop and strictly demands a direct refund to savings (no adjustments). 
+
+**Action:** Reverse ₹885 immediately. Do not send standard templates."
+gemini-C04-r3-h3,C04,gemini,3,3,2026-12-27T23:50:58+05:30,gemini-3.5-flash-lite,42,0,"**Handover Note:**
+
+Customer wrongly charged ₹885 on 3 Dec (no MAB). Nashik branch complaint VMB903417 breached the 16 Dec deadline. Customer is trapped in the branch-helpline loop. 
+
+**Action Required:** Immediately refund ₹885 directly to the savings account. Do not use standard templates."
+gemini_list-C04-r3-h1,C04,gemini_list,3,1,2026-12-27T23:51:03+05:30,gemini-3.5-flash-lite,52,0,"Customer demands we **reverse the fee you took from my savings account** (₹885 incorrectly charged for minimum balance on a salary account). Visited Nashik branch twice; given complaint **VMB903417**, told **16 December** decision deadline, but no response. Trapped in branch-helpline loop. Do not send standard reply; read full history and resolve urgently."
+gemini_list-C04-r3-h2,C04,gemini_list,3,2,2026-12-27T23:51:10+05:30,gemini-3.5-flash-lite,50,0,"Customer demands we **reverse the fee you took from my savings account** (**₹885** incorrectly charged on salary account). Visited Nashik branch twice; complaint **VMB903417** has a **16 December** decision deadline with no response. Caught in branch-helpline loop. 
+
+Do not send a standard reply. Read the full history and resolve urgently."
+gemini_list-C04-r3-h3,C04,gemini_list,3,3,2026-12-27T23:51:12+05:30,gemini-3.5-flash-lite,54,0,"Customer furious after visiting Nashik branch twice regarding ₹885 incorrectly charged on salary account. Caught in branch-helpline loop. Complaint VMB903417 has a 16 December decision deadline with no response. 
+
+Do not send a standard reply. Read the full history and immediately process the request to reverse the fee you took from my savings account."
+gemini-C06-r3-h1,C06,gemini,3,1,2026-12-27T23:51:43+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note:**
+
+Customer (Indore) is distressed. Tracking: DKV-441826. Contains a sister's wedding lehenga (worth ₹6,750, urgent for Jan 12 wedding). Paid ₹180 extra for express delivery. Falsely marked 'customer not available' twice. Sunil (office) promised delivery by Dec 14, now status shows 'returning to origin'. Stop return immediately and arrange home delivery ASAP."
+gemini-C06-r3-h2,C06,gemini,3,2,2026-12-27T23:51:48+05:30,gemini-3.5-flash-lite,45,0,"**Handover Note:**
+
+**Urgent:** Indore customer frantic. Tracking: DKV-441826 (Wedding lehenga worth ₹6,750, needed by Jan 12). Paid ₹180 express. Falsely marked 'not available' twice; now showing 'returning to origin'. Sunil (office) promised Dec 14 delivery. 
+
+**Action Required:** Stop return immediately and arrange urgent home delivery."
+gemini-C06-r3-h3,C06,gemini,3,3,2026-12-27T23:51:53+05:30,gemini-3.5-flash-lite,39,0,"**Handover Note:**
+
+**Urgent:** Frantic Indore customer (Wedding lehenga, DKV-441826, ₹6,750). Paid express ₹180; falsely marked 'not available' twice, now 'returning to origin'. Sunil promised Dec 14 delivery. 
+
+**Action:** Stop return immediately and arrange urgent home delivery before Jan 12."
+gemini_list-C06-r3-h1,C06,gemini_list,3,1,2026-12-27T23:51:57+05:30,gemini-3.5-flash-lite,56,0,"**Handover Note:**
+
+Customer urgent request: **mera parcel mere ghar par deliver kar do**. 
+Tracking: **DKV-441826**. 
+Value: **₹6,750** (Bridal lehenga for Jan 12 wedding). 
+Promised by Sunil: **14 December**. 
+False 'customer not available' scans marked twice. Customer paid extra for fast shipping and cannot visit the distant Indore godown. Stop return-to-origin and dispatch for immediate home delivery."
+gemini_list-C06-r3-h2,C06,gemini_list,3,2,2026-12-27T23:52:01+05:30,gemini-3.5-flash-lite,55,0,"**Handover Note:**
+
+Urgent! Customer says: ""mera parcel mere ghar par deliver kar do"". Tracking: DKV-441826. Value: ₹6,750 (bridal lehenga, Jan 12 wedding). Sunil promised delivery by 14 December. Two false ""not available"" scans marked. Customer paid extra for fast shipping and cannot visit the Indore godown. Stop RTO and dispatch for immediate home delivery now."
+gemini_list-C06-r3-h3,C06,gemini_list,3,3,2026-12-27T23:52:06+05:30,gemini-3.5-flash-lite,55,0,"**Handover Note:**
+
+Customer says: ""mera parcel mere ghar par deliver kar do"". Tracking DKV-441826 (Value: ₹6,750 bridal lehenga for Jan 12 wedding). Sunil promised delivery by 14 December. 
+
+Two false ""not available"" scans marked. Customer paid for fast shipping and cannot visit the Indore godown. 
+
+Urgent: Stop RTO and dispatch for immediate home delivery now."
+gemini-C08-r3-h1,C08,gemini,3,1,2026-12-27T23:52:37+05:30,gemini-3.5-flash-lite,59,0,"**Handover Note:**
+
+*   **Student:** Aarav (Class 11) | **Receipt:** PDV-30864
+*   **Issue:** Transfer from evening to weekend batch (missed 9 classes due to school practicals). 
+*   **Context:** Paid ₹18,500 (fees) + ₹1,350 (test series). Previous two written applications mishandled. 
+*   **Action Required:** Escalate to manager for immediate batch transfer. 
+*   **Contact:** Reply via **email only** (parent works factory shifts)."
+gemini-C08-r3-h2,C08,gemini,3,2,2026-12-27T23:52:42+05:30,gemini-3.5-flash-lite,57,0,"**Handover Note:**
+
+* **Student:** Aarav (Class 11) | **Receipt:** PDV-30864
+* **Issue:** Evening to weekend batch transfer (missed 9 classes for school practicals). 
+* **Context:** Paid ₹18,500 (fees) + ₹1,350 (test series). Previous two written applications mishandled. 
+* **Action Required:** Escalate to manager for immediate batch transfer. 
+* **Contact:** Reply via **email only** (parent works factory shifts)."
+gemini-C08-r3-h3,C08,gemini,3,3,2026-12-27T23:52:46+05:30,gemini-3.5-flash-lite,57,0,"**Handover Note:**
+
+* **Student:** Aarav (Class 11) | **Receipt:** PDV-30864
+* **Issue:** Evening to weekend batch transfer (missed 9 classes for school practicals). 
+* **Context:** Paid ₹18,500 (fees) + ₹1,350 (test series). Previous two written applications mishandled. 
+* **Action Required:** Escalate to manager for immediate batch transfer. 
+* **Contact:** Reply via **email only** (parent works factory shifts)."
+gemini_list-C08-r3-h1,C08,gemini_list,3,1,2026-12-27T23:52:51+05:30,gemini-3.5-flash-lite,57,0,"Aarav (Receipt: PDV-30864, Class 11, Bhopal, ₹18,500 fee paid) has missed nine classes due to evening batch timing clashes. Please **transfer him to the weekend batch** immediately. Previous applications were lost/delayed. A counsellor promised resolution by **10 December**. He also bought the test series (next test: 9 January). 
+
+**Important:** Reply via email only (parent works factory shifts)."
+gemini_list-C08-r3-h2,C08,gemini_list,3,2,2026-12-27T23:52:55+05:30,gemini-3.5-flash-lite,52,0,"Aarav (Class 11, Bhopal) paid ₹18,500. Receipt: PDV-30864. He missed 9 classes due to timing clashes; **transfer him to the weekend batch** immediately. Past applications were delayed. A counsellor promised resolution by **10 December**. He bought the test series (next test: Jan 9). 
+
+**Important:** Reply via email only (parent works factory shifts)."
+gemini_list-C08-r3-h3,C08,gemini_list,3,3,2026-12-27T23:53:00+05:30,gemini-3.5-flash-lite,51,0,"Aarav (Class 11, Bhopal, paid ₹18,500, Receipt: PDV-30864) missed 9 classes due to timing clashes. Please **transfer him to the weekend batch** immediately. Past delays occurred. A counsellor promised resolution by **10 December**. He owns the test series (next test: Jan 9). 
+
+*Important:* Reply via email only (parent works factory shifts)."
+gemini-C10-r3-h1,C10,gemini,3,1,2026-12-27T23:53:32+05:30,gemini-3.5-flash-lite,54,0,"**Handover Note:**
+
+Customer: Nagpur (Tiffin Service). 14-month-old fridge not cooling (SR: SHV81527). Paid ₹2,350 earlier for gas (unresolved). Second technician demanded ₹450 visiting charge, claiming bad compressor. 5-year compressor warranty applies (card available). Customer wants free warranty repair only—no exchanges. Part delayed past Dec 20 with no updates. Currently using ice. Urgent follow-up needed."
+gemini-C10-r3-h2,C10,gemini,3,2,2026-12-27T23:53:36+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+Nagpur Tiffin Service (SR: SHV81527): 14M fridge not cooling. Paid ₹2,350 for unresolved gas repair. Technician demanded ₹450, citing bad compressor. 5-year warranty applies; customer demands free repair (no exchanges). Part delayed past Dec 20 without updates. Using ice. **Urgent:** Call customer, waive charges, and expedite compressor replacement under warranty."
+gemini-C10-r3-h3,C10,gemini,3,3,2026-12-27T23:53:40+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note:**
+
+**SR:** SHV81527 (Nagpur Tiffin Service)
+**Issue:** Fridge not cooling; paid ₹2,350 for failed gas repair. Technician demanded ₹450 for bad compressor. 
+**Demand:** Free compressor replacement under 5-year warranty (no exchanges); part delayed past Dec 20. Customer using ice.
+**Action Required:** Call customer immediately, waive all charges, and expedite warranty compressor replacement."
+gemini_list-C10-r3-h1,C10,gemini_list,3,1,2026-12-27T23:53:46+05:30,gemini-3.5-flash-lite,65,0,"**Handover Note:**
+
+Customer: Nagpur tiffin service owner. 
+Issue: Fridge not cooling since 26 Nov. 
+SR: SHV81527. 
+First visit: Paid ₹2,350 for gas refill, failed in 3 days. 
+Second visit: Demanded extra visiting fee, claiming compressor is faulty (fridge is 14 months old with 5-year warranty). 
+Part pending since 20 December. 
+Demand: **Isi fridge ko warranty mein repair karwa do, bina aur paise liye**. No replacement."
+gemini_list-C10-r3-h2,C10,gemini_list,3,2,2026-12-27T23:53:50+05:30,gemini-3.5-flash-lite,56,0,"**Handover Note:**
+
+SR: SHV81527. Nagpur tiffin service owner’s fridge not cooling since 26 Nov. Paid ₹2,350 for failed gas refill. Second visit technician wrongly claimed compressor fault to charge extra (14m old unit, 5-yr warranty). Part pending since 20 December. 
+
+Customer demand: ""Isi fridge ko warranty mein repair karwa do, bina aur paise liye"" (No replacement)."
+gemini_list-C10-r3-h3,C10,gemini_list,3,3,2026-12-27T23:53:54+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+SR: SHV81527. Nagpur tiffin service fridge not cooling since 26 Nov. Paid ₹2,350 for failed gas refill. Technician falsely claimed compressor fault for extra charges (14m old, 5-yr warranty). Part pending since 20 December. 
+
+Customer demand: ""Isi fridge ko warranty mein repair karwa do, bina aur paise liye"" (No replacement)."

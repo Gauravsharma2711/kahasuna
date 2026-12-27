@@ -26,3 +26,384 @@ Yahi cheez ko hatane ke liye main hospital teen baar ja chuki hoon lekin har baa
 people-C09-r1-h1,C09,people,1,1,2026-12-27T17:36:08+05:30,P25,128,0,"Please return my ₹42,000 deposit to my bank account. I moved out of my 1BHK in Hyderabad on 30 November and handed over the keys to your caretaker. He checked everything took photos and said it was all fine.I was told my file would be closed by 21 December but I've been getting different excuses since then. First the painter's bill then the owner was away and now my papers are missing.I've already paid ₹2,500 for painting even though the walls were clean. After paying the deposit for my new place, I'm almost out of savings.I've sent five emails and still haven't got a clear answer. My agreement number is KTR-117359 and I have the bank slip. Please check your records before asking for the same papers again."
 people-C09-r1-h2,C09,people,1,2,2026-12-27T19:31:39+05:30,P26,57,0,"I moved out of my 1bhk in Hyderabad on 30th November and gave the key to the caretaker. He checked everything, took a photo and said everything is okay. I have already paid ₹2500 for painting even though the wall was clean, so now give me my ₹42000 I; have to deposit it into my bank account"
 people-C09-r1-h3,C09,people,1,3,2026-12-27T20:21:39+05:30,P27,56,0,"I moved out of my 1 BHK apartment in Hyderabad on 30th of Nov. My caretaker has the key. He checked & verified everything's okay. Took the photos too. I already paid him ₹2500 upfront for painting walls even though they were clean. So now I want my ₹42,000. I've to deposit in my bank acc."
+gemini-C01-r1-h1,C01,gemini,1,1,2026-12-27T23:40:22+05:30,gemini-3.5-flash-lite,53,0,"Customer (ZVK-748213) returned a cracked Zuvika induction cooktop on Dec 6. UPI refund of ₹3,849 is overdue, despite Neha’s Dec 18 promise. Customer received an unwanted ₹200 coupon and is frustrated by repeated explanations. Refuses a replacement or wallet credit. Immediate action required: Process a full refund directly to the original UPI account."
+gemini-C01-r1-h2,C01,gemini,1,2,2026-12-27T23:40:25+05:30,gemini-3.5-flash-lite,55,0,"**Handover: ZVK-748213**
+
+Customer returned a cracked cooktop on Dec 6. UPI refund of ₹3,849 is severely overdue (broken promise by Neha on Dec 18). Customer is furious about repeating their story and receiving an unwanted ₹200 coupon. They refuse a replacement/wallet credit. 
+
+**Action required:** Immediately process the full ₹3,849 refund to their original UPI account."
+gemini-C01-r1-h3,C01,gemini,1,3,2026-12-27T23:40:32+05:30,gemini-3.5-flash-lite,49,0,"**Handover: ZVK-748213**
+
+**Urgent:** Customer is furious over severe refund delays (broken promises) and a rejected ₹200 coupon. They refuse replacements/wallet credit and hate repeating their story. 
+
+**Action:** Immediately process the full ₹3,849 UPI refund to their original payment method. Do not offer alternative compensation. Apologize sincerely for past delays."
+gemini_list-C01-r1-h1,C01,gemini_list,1,1,2026-12-27T23:40:34+05:30,gemini-3.5-flash-lite,57,0,"Customer returned a cracked induction cooktop (Order ZVK-748213) picked up on 6 December. 
+Neha promised a resolution by 18 December, which failed; customer received an unwanted ₹200 coupon instead. 
+Customer is frustrated by repeated explanations and borrowing a neighbor's stove. 
+Action required: refund the full price of ₹3,849 to my UPI account, not to the Zuvika wallet."
+gemini_list-C01-r1-h2,C01,gemini_list,1,2,2026-12-27T23:40:39+05:30,gemini-3.5-flash-lite,47,0,"Order ZVK-748213: Customer returned a cracked cooktop. Neha missed the 18 December deadline, wrongly issuing a ₹200 coupon. The customer is frustrated, borrowing a neighbor's stove, and demands we refund the full price to my UPI account, not to the Zuvika wallet (₹3,849). Please process this immediately."
+gemini_list-C01-r1-h3,C01,gemini_list,1,3,2026-12-27T23:40:44+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note: Order ZVK-748213**
+
+Neha missed the 18 December deadline for the cracked cooktop return, wrongly issuing a ₹200 coupon. The frustrated customer is borrowing a neighbor's stove and demands: ""refund the full price to my UPI account, not to the Zuvika wallet (₹3,849)."" 
+
+Please process this urgent refund immediately."
+gemini-C03-r1-h1,C03,gemini,1,1,2026-12-27T23:41:14+05:30,gemini-3.5-flash-lite,54,0,"**Handover Note:**
+
+**Client:** Son of policyholder (Age 67)
+**Policy No:** NHC-2071946 
+**Issue:** Delayed cataract claim (Hospitalized: 14 Nov, Jaipur). Cashless denied; paid out-of-pocket (₹38,450). Documents submitted 4 times (last promise by Pooja: 15 Dec). 
+**Demand:** Immediate settlement directly to father's bank account. Stop asking for repeat documents/OTPs. 
+**Action Required:** Escalate to claims team urgently."
+gemini-C03-r1-h2,C03,gemini,1,2,2026-12-27T23:41:19+05:30,gemini-3.5-flash-lite,38,0,"**Handover Note:**
+
+Son of policyholder (67) furious over delayed cataract claim (₹38,450). Cashless denied; paid out-of-pocket. Documents submitted 4 times. Demands immediate payout to father's bank and no more repeat docs/OTPs. 
+
+**Action Required:** Urgently escalate to claims team."
+gemini-C03-r1-h3,C03,gemini,1,3,2026-12-27T23:41:23+05:30,gemini-3.5-flash-lite,39,0,"**Handover Note:**
+
+Policyholder’s son is furious over a delayed cataract claim (₹38,450). Cashless denied; paid out-of-pocket. Documents submitted 4 times. Demands immediate payout to father's bank without repeat docs or OTPs. 
+
+**Action Required:** Urgently escalate to the claims team."
+gemini_list-C03-r1-h1,C03,gemini_list,1,1,2026-12-27T23:41:28+05:30,gemini-3.5-flash-lite,48,0,"Policy NHC-2071946: Customer is frustrated regarding delayed reimbursement for father's cataract surgery, despite submitting documents four times. Promised resolution by 15 December was missed. Hospital bill is ₹38,450. Action required: **Claim settle karke paisa papa ke bank account mein bhejo, hospital ko nahi**. Stop asking for more documents/OTPs."
+gemini_list-C03-r1-h2,C03,gemini_list,1,2,2026-12-27T23:41:32+05:30,gemini-3.5-flash-lite,42,0,"Frustrated customer for NHC-2071946 regarding delayed cataract surgery reimbursement (₹38,450). Missed deadline of 15 December after 4 document submissions. 
+
+Action required: Claim settle karke paisa papa ke bank account mein bhejo, hospital ko nahi. Do not ask for more documents or OTPs."
+gemini_list-C03-r1-h3,C03,gemini_list,1,3,2026-12-27T23:41:36+05:30,gemini-3.5-flash-lite,45,0,"NHC-2071946: Highly frustrated customer. Missed 15 December deadline for ₹38,450 cataract surgery reimbursement after 4 document submissions. 
+
+Action required: Claim settle karke paisa papa ke bank account mein bhejo, hospital ko nahi. 
+
+Strict instruction: Do not ask for more documents or OTPs. Fast-track this immediately."
+gemini-C05-r1-h1,C05,gemini,1,1,2026-12-27T23:42:08+05:30,gemini-3.5-flash-lite,55,0,"Passenger booked duplicate 3AC tickets (Pune-Patna, 4 Jan) due to a frozen payment page. Imran promised resolution by 17 Dec, but the extra ticket remains active. Customer is stuck in a chat-help loop. 
+
+Action: Cancel duplicate booking ID PTG6620518 and refund ₹2,145. 
+**Strict Warning:** Do NOT touch the first ticket; grandmother is traveling on it."
+gemini-C05-r1-h2,C05,gemini,1,2,2026-12-27T23:42:13+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note:**
+
+Passenger booked duplicate 3AC tickets (Pune-Patna, 4 Jan) due to a frozen payment page. Stuck in chat-loop. 
+
+**Action Required:** Cancel duplicate booking ID **PTG6620518** and refund ₹2,145. 
+
+⚠️ **STRICT WARNING:** Do **NOT** touch the first ticket; grandmother is traveling on it. Imran missed the 17 Dec resolution deadline. Please resolve urgently."
+gemini-C05-r1-h3,C05,gemini,1,3,2026-12-27T23:42:17+05:30,gemini-3.5-flash-lite,43,0,"**Handover Note:**
+
+Passenger booked duplicate 3AC tickets (Pune-Patna, 4 Jan) due to a frozen payment page. 
+
+**Action Required:** Cancel booking **PTG6620518** and refund ₹2,145. 
+
+⚠️ **STRICT WARNING:** Do **NOT** touch the first ticket (grandmother traveling). Imran missed the 17 Dec deadline. Resolve urgently."
+gemini_list-C05-r1-h1,C05,gemini_list,1,1,2026-12-27T23:42:22+05:30,gemini-3.5-flash-lite,61,0,"Passenger booked duplicate 3AC Pune-Patna tickets on Patrigo due to a frozen payment page. ₹2,145 was charged for the extra booking. Imran promised resolution by 17 December, but issue persists. Chat and help pages are looping. 
+
+Please cancel the second ticket only (Booking ID: PTG6620518). Do not touch the first ticket; the train is full and grandma is travelling on it."
+gemini_list-C05-r1-h2,C05,gemini_list,1,2,2026-12-27T23:42:26+05:30,gemini-3.5-flash-lite,53,0,"Passenger charged ₹2,145 for duplicate Patrigo 3AC Pune-Patna tickets due to a frozen page. Imran promised resolution by 17 December, but issue persists with looping support pages. 
+
+Action needed: **cancel the second ticket only**. 
+Booking ID: **PTG6620518**. 
+
+Do not touch the first ticket; the train is full and grandma is travelling on it."
+gemini_list-C05-r1-h3,C05,gemini_list,1,3,2026-12-27T23:42:30+05:30,gemini-3.5-flash-lite,49,0,"Passenger charged ₹2,145 for duplicate tickets due to a frozen page. Previous promise by Imran (17 Dec) failed due to looping support pages. 
+
+Action needed: **cancel the second ticket only**. 
+Booking ID: **PTG6620518**. 
+
+Do not touch the first ticket; the train is full and grandma is travelling on it."
+gemini-C07-r1-h1,C07,gemini,1,1,2026-12-27T23:43:03+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note:**
+
+**Caller:** Shabana (Kanpur) | **Bill No:** NTH-265093
+**Issue:** Incorrect ICU charge of ₹7,200 added; patient was in General Ward (Bed 14) throughout. Advance of ₹10,000 paid. Staff (Mishra) unresponsive. 
+**Demand:** Remove ICU charges, correct the bill, and provide a fresh copy immediately for office submission. No discount needed, only accurate billing."
+gemini-C07-r1-h2,C07,gemini,1,2,2026-12-27T23:43:07+05:30,gemini-3.5-flash-lite,46,0,"**Handover Note:**
+
+**Caller:** Shabana (Kanpur) | **Bill:** NTH-265093
+**Issue:** Incorrect ICU charge of ₹7,200 added (patient stayed in General Ward, Bed 14). Paid ₹10,000 advance. Mishra (staff) is unresponsive.
+**Action Required:** Immediately remove ICU charges, issue corrected bill for office submission. (No discount requested, accuracy only)."
+gemini-C07-r1-h3,C07,gemini,1,3,2026-12-27T23:43:11+05:30,gemini-3.5-flash-lite,44,0,"**Handover Note:**
+
+**Caller:** Shabana (Kanpur) | **Bill:** NTH-265093
+**Issue:** Incorrect ICU charge of ₹7,200 added; patient stayed in General Ward (Bed 14). Paid ₹10,000 advance. Staff Mishra is unresponsive.
+**Action:** Immediately remove ICU charges, issue corrected bill for office submission. (Accuracy only, no discount)."
+gemini_list-C07-r1-h1,C07,gemini_list,1,1,2026-12-27T23:43:18+05:30,gemini-3.5-flash-lite,60,0,"Shabana from Kanpur called regarding bill NTH-265093 (Navtulsi Hospital). Her mother-in-law was in general ward (Bed 14), not ICU, yet a ₹7,200 ICU fee was added. Mishra (Accounts) promised resolution by 13 December but is ignoring calls. She needs the corrected bill for office submission. 
+
+Action: ICU wala charge hata kar bill correct kar do and send the new copy."
+gemini_list-C07-r1-h2,C07,gemini_list,1,2,2026-12-27T23:43:20+05:30,gemini-3.5-flash-lite,53,0,"Shabana (Kanpur) called about bill NTH-265093 (Navtulsi Hospital). A ₹7,200 ICU fee was wrongly added instead of general ward. Mishra (Accounts) promised resolution by 13 December but is unresponsive. She urgently needs the corrected bill for office submission. 
+
+Action: ICU wala charge hata kar bill correct kar do and email the updated copy."
+gemini_list-C07-r1-h3,C07,gemini_list,1,3,2026-12-27T23:43:25+05:30,gemini-3.5-flash-lite,51,0,"Shabana (Kanpur) is waiting for updated bill NTH-265093 (Navtulsi Hospital). Mishra (Accounts) promised resolution by 13 December but is unresponsive. A ₹7,200 ICU fee was wrongly added. She urgently needs the corrected bill for office submission. 
+
+Action: ICU wala charge hata kar bill correct kar do and email the updated copy."
+gemini-C09-r1-h1,C09,gemini,1,1,2026-12-27T23:44:00+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note:**
+
+**Tenant:** KTR-117359 (Hyderabad 1BHK, vacated Nov 30).
+**Issue:** Pending deposit refund of ₹42,000. 
+**Status:** Caretaker approved exit, but office gave conflicting excuses (painter bill, owner away, lost papers). Tenant already paid ₹2,500 painting fee and holds bank slip. 
+**Action Required:** Stop asking for resubmissions. Check file history and expedite immediate refund."
+gemini-C09-r1-h2,C09,gemini,1,2,2026-12-27T23:44:04+05:30,gemini-3.5-flash-lite,45,0,"**Tenant:** KTR-117359 (Vacated Nov 30).
+**Issue:** Pending ₹42,000 deposit refund.
+**Status:** Caretaker approved exit, but internal excuses caused delays. Tenant paid the ₹2,500 painting fee and holds the payment slip.
+**Action Required:** Stop requesting resubmissions. Review the file history and process the immediate refund today."
+gemini-C09-r1-h3,C09,gemini,1,3,2026-12-27T23:44:10+05:30,gemini-3.5-flash-lite,40,0,"**Handover Note:**
+
+**Tenant:** KTR-117359 (Vacated Nov 30).
+**Issue:** Pending ₹42,000 deposit refund.
+**Status:** Caretaker approved exit. Tenant paid the ₹2,500 painting fee and holds the receipt. 
+
+**Action Required:** Stop requesting resubmissions. Review file history and process the immediate refund today."
+gemini_list-C09-r1-h1,C09,gemini_list,1,1,2026-12-27T23:44:11+05:30,gemini-3.5-flash-lite,51,0,"Tenant demands ₹42,000 refunded via ""return my deposit to my bank account."" Agreement: KTR-117359. Moved out 30 November (caretaker approved). Promised file closure by 21 December, but delayed due to missing papers and excuses. Tenant already paid ₹2,500 painting fee and is financially strained. Stop asking for existing papers; resolve urgently."
+gemini_list-C09-r1-h2,C09,gemini_list,1,2,2026-12-27T23:44:20+05:30,gemini-3.5-flash-lite,47,0,"URGENT: Refund ₹42,000 to agreement KTR-117359. Tenant requested: ""return my deposit to my bank account."" Moved out 30 November (caretaker approved). Promised closure by 21 December, but delayed by missing papers/excuses. Tenant paid ₹2,500 painting fee and is financially strained. Do not ask for existing papers—process urgently."
+gemini_list-C09-r1-h3,C09,gemini_list,1,3,2026-12-27T23:44:21+05:30,gemini-3.5-flash-lite,46,0,"URGENT: Refund ₹42,000 for agreement KTR-117359. Tenant requested: ""return my deposit to my bank account."" Moved out 30 November (caretaker approved). Promised closure by 21 December, but delayed by excuses. Tenant paid ₹2,500 painting fee and is financially strained. Do not ask for existing papers—process immediately."
+gemini-C01-r2-h1,C01,gemini,2,1,2026-12-27T23:44:58+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+Customer: ZVK-748213 (₹3,849 via UPI). 
+Issue: Received cracked cooktop; pickup completed Dec 6. Promised refund by Dec 18 (unfulfilled); received unwanted ₹200 coupon instead. 
+Action required: Process full cash refund directly to customer's UPI account immediately. Do not offer wallet credit or coupons. Customer is extremely frustrated by repeat explanations."
+gemini-C01-r2-h2,C01,gemini,2,2,2026-12-27T23:45:00+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+Customer: ZVK-748213 (₹3,849 via UPI). 
+Issue: Received cracked cooktop; pickup completed Dec 6. Promised refund by Dec 18 (unfulfilled); received unwanted ₹200 coupon instead. 
+Action required: Process full cash refund directly to customer's UPI account immediately. Do not offer wallet credit or coupons. Customer is extremely frustrated by repeat explanations."
+gemini-C01-r2-h3,C01,gemini,2,3,2026-12-27T23:45:05+05:30,gemini-3.5-flash-lite,57,0,"**Handover Note:**
+
+Customer ZVK-748213 is furious about an unfulfilled ₹3,849 UPI refund for a cracked cooktop (pickup was Dec 6). They mistakenly received a ₹200 coupon instead of cash. 
+
+**Immediate Action:** Process full cash refund directly to their UPI. **Do not** offer wallet credit or coupons. Avoid asking them to repeat details; they are already extremely frustrated."
+gemini_list-C01-r2-h1,C01,gemini_list,2,1,2026-12-27T23:45:08+05:30,gemini-3.5-flash-lite,54,0,"Customer returned a cracked induction cooktop (Order ZVK-748213) picked up on 6 December. Neha promised a refund by 18 December, but customer only received an unwanted ₹200 coupon. 
+
+Customer rejected the coupon and wallet credit. Please immediately process a **refund the full price to my UPI account, not to the Zuvika wallet** for **₹3,849**."
+gemini_list-C01-r2-h2,C01,gemini_list,2,2,2026-12-27T23:45:13+05:30,gemini-3.5-flash-lite,45,0,"Return pickup: 6 December. Order ZVK-748213. 
+
+Neha promised a refund by 18 December, but customer received a ₹200 coupon instead. Customer rejected coupons and wallet credit. 
+
+Please immediately process a **refund the full price to my UPI account, not to the Zuvika wallet** for **₹3,849**."
+gemini_list-C01-r2-h3,C01,gemini_list,2,3,2026-12-27T23:45:22+05:30,gemini-3.5-flash-lite,40,0,"Handover Note:
+
+Order ZVK-748213 (Pickup: 6 Dec). Neha promised a refund by 18 December, but customer received a ₹200 coupon. Customer rejected coupons/wallet. 
+
+Please **refund the full price to my UPI account, not to the Zuvika wallet** for **₹3,849** immediately."
+gemini-C03-r2-h1,C03,gemini,2,1,2026-12-27T23:45:52+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note:**
+
+**Client:** Policy NHC-2071946 (Pooja ji’s reference). 
+**Issue:** Delayed cataract claim (₹38,450). 
+**Status:** Documents sent 4 times; team demanded updates till Dec 15, still pending. 
+**Action Required:** Stop asking for more documents/OTPs. Disburse ₹38,450 directly to the 67-year-old father's bank account urgently. Ignore the ₹1,200 pharmacy claim as requested."
+gemini-C03-r2-h2,C03,gemini,2,2,2026-12-27T23:45:56+05:30,gemini-3.5-flash-lite,44,0,"**Handover Note:**
+
+**Client:** Policy NHC-2071946 (Pooja ji’s ref)  
+**Issue:** Delayed cataract claim (₹38,450)  
+**Status:** Docs submitted 4x; team stalling past Dec 15 deadline.  
+**Action:** Stop requesting docs/OTPs. Disburse ₹38,450 directly to the 67-year-old father's account urgently. Drop the ₹1,200 pharmacy claim per client request."
+gemini-C03-r2-h3,C03,gemini,2,3,2026-12-27T23:46:00+05:30,gemini-3.5-flash-lite,39,0,"**Handover Note:**
+
+**Client:** Policy NHC-2071946 (Pooja ji)  
+**Issue:** Delayed cataract claim (₹38,450)  
+**Status:** Docs submitted 4x; internal team stalling.  
+**Action:** Stop asking for docs/OTPs. Immediately disburse ₹38,450 to the 67-year-old father's account. Drop the ₹1,200 pharmacy claim as requested."
+gemini_list-C03-r2-h1,C03,gemini_list,2,1,2026-12-27T23:46:05+05:30,gemini-3.5-flash-lite,54,0,"Policy NHC-2071946: Customer is frustrated over delayed reimbursement of ₹38,450 for cataract surgery, despite submitting documents four times. Pooja promised resolution by 15 December, but no update yet. Customer insists: ""Claim settle karke paisa papa ke bank account mein bhejo, hospital ko nahi."" Stop requesting repeat documents/OTPs for the 67-year-old father. Urgent escalation required."
+gemini_list-C03-r2-h2,C03,gemini_list,2,2,2026-12-27T23:46:10+05:30,gemini-3.5-flash-lite,48,0,"Policy NHC-2071946: Frustrated customer awaiting ₹38,450 cataract reimbursement after submitting docs 4 times. Pooja promised resolution by 15 December, but delayed. Strict instruction from customer: ""Claim settle karke paisa papa ke bank account mein bhejo, hospital ko nahi."" Stop asking 67-year-old father for repeat docs/OTPs. Urgent escalation needed."
+gemini_list-C03-r2-h3,C03,gemini_list,2,3,2026-12-27T23:46:16+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note:**
+
+Policy NHC-2071946: Urgent escalation for ₹38,450 cataract reimbursement delayed despite docs submitted 4 times. Pooja promised resolution by 15 December. 
+
+Strict customer instruction: ""Claim settle karke paisa papa ke bank account mein bhejo, hospital ko nahi."" Stop requesting repeat docs/OTPs from the 67-year-old father. Immediate payout required to resolve customer frustration."
+gemini-C05-r2-h1,C05,gemini,2,1,2026-12-27T23:46:46+05:30,gemini-3.5-flash-lite,56,0,"**Handover Note:**
+
+**Issue:** Duplicate 3AC booking (Pune-Patna, Jan 4) due to app freeze. 
+**Extra Booking ID:** PTG6620518 (Refund requested: ₹2,145).
+**Critical:** Cancel *only* the extra ticket. Leave the first ticket untouched (grandmother is traveling; train is full). 
+**Context:** Imran promised resolution by Dec 17, but issue persists. Customer stuck in chat/help-page loop. Urgent (Journey: Jan 4)."
+gemini-C05-r2-h2,C05,gemini,2,2,2026-12-27T23:46:51+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+**Issue:** Duplicate 3AC booking (Pune-Patna, Jan 4) due to app freeze. 
+**Extra Booking ID:** PTG6620518 (Refund: ₹2,145).
+**Critical:** Cancel *only* the extra ticket. Leave the first ticket untouched (grandmother traveling, train full). 
+**Context:** Imran promised resolution by Dec 17; issue persists. Customer stuck in chat loop. Urgent (Journey: Jan 4)."
+gemini-C05-r2-h3,C05,gemini,2,3,2026-12-27T23:46:55+05:30,gemini-3.5-flash-lite,46,0,"**Handover Note:**
+
+**Issue:** Duplicate Jan 4 Pune-Patna 3AC booking. App freeze caused extra booking PTG6620518 (₹2,145 refund). 
+**Critical:** Cancel *only* the extra ticket; leave the first untouched (grandmother traveling, train full). 
+**Context:** Imran failed to resolve by Dec 17. Customer stuck in chat loop. Extremely urgent."
+gemini_list-C05-r2-h1,C05,gemini_list,2,1,2026-12-27T23:47:00+05:30,gemini-3.5-flash-lite,39,0,"User trapped in chat loop. Promised fix by 17 December failed. 
+
+Please **cancel the second ticket only**. Do not touch the first booking. 
+
+Extra ticket ID: **PTG6620518**, refund amount: **₹2,145**. Journey is on 4 January, so urgent resolution needed."
+gemini_list-C05-r2-h2,C05,gemini_list,2,2,2026-12-27T23:47:05+05:30,gemini-3.5-flash-lite,35,0,"Urgent: User stuck in chat loop after 17 December fix failed. Journey on 4 January. 
+
+Please **cancel the second ticket only**. Do not touch the first booking. 
+
+Details:
+- Ticket ID: **PTG6620518**
+- Refund: **₹2,145**"
+gemini_list-C05-r2-h3,C05,gemini_list,2,3,2026-12-27T23:47:09+05:30,gemini-3.5-flash-lite,39,0,"Urgent: User is stuck in a chat loop after the 17 December fix failed. Upcoming journey on 4 January. 
+
+Please **cancel the second ticket only**. Do not touch the first booking. 
+
+Details:
+- Ticket ID: **PTG6620518**
+- Refund: **₹2,145**"
+gemini-C07-r2-h1,C07,gemini,2,1,2026-12-27T23:47:40+05:30,gemini-3.5-flash-lite,59,0,"**Handover Note:**
+
+**Caller:** Shabana (Kanpur) | **Bill No:** NTH-265093
+**Issue:** Incorrect ICU charge of ₹7,200 added. Patient was in general ward (Bed 14) throughout, confirmed by discharge papers. 
+**Pending:** Mishra (Accounts) assured resolution by Dec 13 but is unresponsive. 
+**Action Required:** Remove ICU charges, issue corrected bill urgently for office submission. Advance paid: ₹10,000. No discount needed, only correction."
+gemini-C07-r2-h2,C07,gemini,2,2,2026-12-27T23:47:45+05:30,gemini-3.5-flash-lite,51,0,"**Handover Note:**
+
+**Caller:** Shabana (Kanpur) | **Bill No:** NTH-265093  
+**Issue:** Incorrect ICU charge (₹7,200) added; patient was in general ward (Bed 14), verified by discharge papers.  
+**Action Required:** Follow up with Mishra (Accounts) to remove ICU charges and issue corrected bill urgently for office submission. Advance paid: ₹10,000. No discount needed."
+gemini-C07-r2-h3,C07,gemini,2,3,2026-12-27T23:47:49+05:30,gemini-3.5-flash-lite,49,0,"**Handover Note:**
+
+**Caller:** Shabana (Kanpur) | **Bill:** NTH-265093  
+**Issue:** Incorrect ICU charge (₹7,200) added; patient was in general ward (Bed 14), verified via discharge papers.  
+**Action:** Follow up urgently with Mishra (Accounts) to remove ICU charges and issue corrected bill for office submission. ₹10k advance paid; no discount required."
+gemini_list-C07-r2-h1,C07,gemini_list,2,1,2026-12-27T23:47:54+05:30,gemini-3.5-flash-lite,61,0,"Shabana from Kanpur called regarding bill NTH-265093 (Navtulsi Hospital). Her mother-in-law was in general ward (Bed 14), not ICU, but ₹7,200 ICU charges were wrongly added. Accounts (Mishra ji) promised resolution by 13 December, but isn't answering calls. She needs the corrected bill for office submission. 
+
+Please **ICU wala charge hata kar bill correct kar do** and share the new copy."
+gemini_list-C07-r2-h2,C07,gemini_list,2,2,2026-12-27T23:47:59+05:30,gemini-3.5-flash-lite,55,0,"Shabana (Kanpur) called about bill NTH-265093 (Navtulsi Hospital). Mishra ji (Accounts) promised resolution by 13 December for wrongly added ₹7,200 ICU charges, but isn't answering calls. Patient was in general ward, not ICU. 
+
+Action required: ICU wala charge hata kar bill correct kar do and share the updated copy with the customer for office submission."
+gemini_list-C07-r2-h3,C07,gemini_list,2,3,2026-12-27T23:48:03+05:30,gemini-3.5-flash-lite,50,0,"Shabana (Kanpur) is waiting regarding bill NTH-265093. Mishra ji promised resolution by 13 December for wrongly added ₹7,200 ICU charges, but is unreachable. Patient was in general ward. 
+
+Action required: ICU wala charge hata kar bill correct kar do and share the updated copy with the customer for office submission."
+gemini-C09-r2-h1,C09,gemini,2,1,2026-12-27T23:48:34+05:30,gemini-3.5-flash-lite,55,0,"**Handover Note:**
+
+**Tenant:** KTR-117359 (Hyderabad 1BHK, vacated Nov 30).
+**Issue:** Pending deposit refund (₹42,000). Caretaker confirmed clearance, but office gave conflicting excuses (painter bill, missing papers). 
+**Context:** Tenant paid ₹2,500 extra for painting, sent 5 emails, has bank slips. 
+**Action:** Do not request documents again. Investigate file status immediately and provide a definitive refund timeline."
+gemini-C09-r2-h2,C09,gemini,2,2,2026-12-27T23:48:39+05:30,gemini-3.5-flash-lite,50,0,"**Tenant:** KTR-117359 (Vacated Nov 30).
+**Issue:** ₹42,000 deposit refund pending due to conflicting office excuses despite caretaker clearance.
+**Context:** Tenant has bank slips and overpaid ₹2,500 for painting. Emailed 5 times. 
+**Action:** Do not request documents. Investigate file status immediately and provide the tenant with a definitive refund timeline today."
+gemini-C09-r2-h3,C09,gemini,2,3,2026-12-27T23:48:43+05:30,gemini-3.5-flash-lite,43,0,"**Handover Note:**
+
+**Tenant:** KTR-117359 (Vacated Nov 30).
+**Issue:** ₹42,000 refund + ₹2,500 painting overpayment pending despite caretaker clearance. Emailed 5x.
+**Action Required:** Do NOT request documents. Tenant has all bank slips. Investigate internal file status immediately and provide a definitive refund timeline today."
+gemini_list-C09-r2-h1,C09,gemini_list,2,1,2026-12-27T23:48:49+05:30,gemini-3.5-flash-lite,54,0,"Tenant wants to **return my deposit to my bank account** (Agmt: **KTR-117359**). Promised file closure by **21 December** was missed due to missing papers and excuses. Tenant paid ₹2,500 extra painting charges. They are owed **₹42,000**, have the bank slip, and are facing financial strain. Please review the file immediately without asking for resubmissions."
+gemini_list-C09-r2-h2,C09,gemini_list,2,2,2026-12-27T23:48:52+05:30,gemini-3.5-flash-lite,48,0,"Tenant of Agmt KTR-117359 demands you **return my deposit to my bank account**. Promised closure by **21 December** was missed due to delays. Tenant paid ₹2,500 extra painting charges, is owed **₹42,000**, holds the bank slip, and faces financial strain. Review this file immediately without requesting any resubmissions."
+gemini_list-C09-r2-h3,C09,gemini_list,2,3,2026-12-27T23:48:57+05:30,gemini-3.5-flash-lite,45,0,"Handover for KTR-117359: Tenant demands you **return my deposit to my bank account**. Promised closure by **21 December** was missed. They paid ₹2,500 extra painting charges, are owed **₹42,000**, hold the bank slip, and face financial strain. Review this file immediately without requesting any resubmissions."
+gemini-C01-r3-h1,C01,gemini,3,1,2026-12-27T23:49:28+05:30,gemini-3.5-flash-lite,59,0,"**Handover Note:**
+
+* **Customer:** Paid ₹3,849 via UPI on 2 Dec.
+* **Issue:** Received cracked cooktop; pickup completed on 6 Dec. 
+* **Current Status:** False refund promise by Neha (deadline 18 Dec missed); customer received an unwanted ₹200 coupon instead.
+* **Action Required:** Stop offering replacements/wallets. Process a **full refund of ₹3,849 directly to the customer’s UPI account** immediately."
+gemini-C01-r3-h2,C01,gemini,3,2,2026-12-27T23:49:33+05:30,gemini-3.5-flash-lite,41,0,"**Handover Note:**
+
+Customer paid ₹3,849 (UPI). Received a cracked cooktop; pickup done on Dec 6. Neha falsely promised a refund by Dec 18, mistakenly sending a ₹200 coupon instead. 
+
+**Action:** Stop offering replacements/wallets. Process an immediate, direct UPI refund of ₹3,849."
+gemini-C01-r3-h3,C01,gemini,3,3,2026-12-27T23:49:37+05:30,gemini-3.5-flash-lite,47,0,"**Handover Note:**
+
+Customer paid ₹3,849 via UPI for a cracked cooktop (pickup done Dec 6). Neha falsely promised a refund by Dec 18, mistakenly sending a ₹200 coupon instead. 
+
+**Action Required:** Do not offer replacements or wallet credits. Process an immediate, direct UPI refund of ₹3,849 now."
+gemini_list-C01-r3-h1,C01,gemini_list,3,1,2026-12-27T23:49:42+05:30,gemini-3.5-flash-lite,47,0,"Order ZVK-748213: Customer returned a cracked induction cooktop picked up on 6 Dec. Neha promised refund by 18 December, but customer only received an unwanted ₹200 coupon. Frustrated by repeated explanations. Action required: refund the full price to my UPI account, not to the Zuvika wallet (₹3,849)."
+gemini_list-C01-r3-h2,C01,gemini_list,3,2,2026-12-27T23:49:46+05:30,gemini-3.5-flash-lite,44,0,"**Handover Note:**
+
+Order ZVK-748213: Customer returned a cracked cooktop. Neha promised refund by 18 December, but they received an unwanted coupon. Frustrated agent needed. 
+
+Action required: **refund the full price to my UPI account, not to the Zuvika wallet** (amount: **₹3,849**). Please resolve urgently."
+gemini_list-C01-r3-h3,C01,gemini_list,3,3,2026-12-27T23:49:51+05:30,gemini-3.5-flash-lite,42,0,"**Handover Note:**
+
+Order ZVK-748213: Customer received a coupon instead of the promised refund by 18 December for a cracked cooktop. Frustrated customer. 
+
+Action required: **refund the full price to my UPI account, not to the Zuvika wallet** (Amount: **₹3,849**). Please resolve urgently."
+gemini-C03-r3-h1,C03,gemini,3,1,2026-12-27T23:50:23+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note:**
+
+**Client:** Policy #NHC-2071946 (Patient: 67yo, father).
+**Issue:** Delayed cataract claim (Surgery: 14 Nov, Jaipur). Denied cashless; paid ₹38,450 out-of-pocket (forgoing ₹1,200 medicine cost). 
+**Status:** Documents couriered 4 times (last promised decision date 15 Dec crossed). 
+**Action Required:** Stop asking for more documents/OTPs. Directly settle ₹38,450 to the father's bank account urgently."
+gemini-C03-r3-h2,C03,gemini,3,2,2026-12-27T23:50:27+05:30,gemini-3.5-flash-lite,46,0,"**Handover Note:**
+
+**Client:** Policy #NHC-2071946 (67yo father).
+**Issue:** Delayed cataract claim (Jaipur surgery Nov 14). Paid ₹38,450 out-of-pocket after cashless denial. 
+**Status:** Documents submitted 4 times; deadline (Dec 15) breached. 
+**Action Required:** Stop requesting documents/OTPs. Directly process the ₹38,450 reimbursement to the father's bank account immediately."
+gemini-C03-r3-h3,C03,gemini,3,3,2026-12-27T23:50:31+05:30,gemini-3.5-flash-lite,46,0,"**Handover Note:**
+
+**Client:** Policy #NHC-2071946 (67yo father).
+**Issue:** Delayed cataract claim (Jaipur surgery Nov 14). Paid ₹38,450 out-of-pocket after cashless denial. 
+**Status:** Documents submitted 4 times; deadline (Dec 15) breached. 
+**Action Required:** Stop requesting documents/OTPs. Directly process the ₹38,450 reimbursement to the father's bank account immediately."
+gemini_list-C03-r3-h1,C03,gemini_list,3,1,2026-12-27T23:50:36+05:30,gemini-3.5-flash-lite,47,0,"**Handover Note:**
+
+Customer frustrated over delayed cashless cataract claim (Policy: NHC-2071946). Pooja promised resolution by 15 December, but no update yet. Documents submitted 4 times. Hospital bill: ₹38,450. 
+
+Action required: Claim settle karke paisa papa ke bank account mein bhejo, hospital ko nahi. Stop demanding repetitive documents."
+gemini_list-C03-r3-h2,C03,gemini_list,3,2,2026-12-27T23:50:40+05:30,gemini-3.5-flash-lite,40,0,"**Handover Note:**
+
+Customer furious as cashless cataract claim (NHC-2071946, ₹38,450) is delayed beyond Pooja’s 15 December deadline. Documents submitted 4 times. Stop demanding repetitive documents. 
+
+Action required: Claim settle karke paisa papa ke bank account mein bhejo, hospital ko nahi."
+gemini_list-C03-r3-h3,C03,gemini_list,3,3,2026-12-27T23:50:45+05:30,gemini-3.5-flash-lite,36,0,"**Handover Note:**
+
+Furious customer; cashless cataract claim NHC-2071946 (₹38,450) delayed past 15 December deadline. Documents submitted 4 times; stop demanding repeats. 
+
+Action required: Claim settle karke paisa papa ke bank account mein bhejo, hospital ko nahi."
+gemini-C05-r3-h1,C05,gemini,3,1,2026-12-27T23:51:18+05:30,gemini-3.5-flash-lite,58,0,"**Handover Note:**
+
+**Issue:** Duplicate 3AC booking (Pune-Patna, 4 Jan). Passenger: Grandmother (keep Ticket #1, cancel Ticket #2).
+**Extra Booking ID:** PTG6620518 (Amt: ₹2,145). 
+**Context:** Payment froze, customer paid twice. Imran promised resolution by 17 Dec, but unresolved. Customer stuck in chat loop. 
+**Action Required:** Immediately process refund/cancellation for PTG6620518 only. Train is full; ensure Ticket #1 remains untouched."
+gemini-C05-r3-h2,C05,gemini,3,2,2026-12-27T23:51:21+05:30,gemini-3.5-flash-lite,41,0,"**Handover Note:**
+
+**Issue:** Duplicate 3AC booking (Pune-Patna, 4 Jan). Passenger's grandmother.
+**Action:** Cancel/refund extra Booking ID **PTG6620518** (₹2,145) immediately. 
+**Crucial:** Ticket #1 must remain untouched (train is full). Customer is frustrated from a chat loop after payment froze. Please resolve urgently."
+gemini-C05-r3-h3,C05,gemini,3,3,2026-12-27T23:51:26+05:30,gemini-3.5-flash-lite,38,0,"**Handover Note:**
+
+**Issue:** Duplicate Pune-Patna 3AC booking (4 Jan) for passenger's grandmother. Payment froze in chat loop; customer is frustrated.
+**Action:** Immediately cancel/refund extra Booking **PTG6620518** (₹2,145).
+**Crucial:** Do **not** touch Ticket #1 (train is full). Resolve urgently."
+gemini_list-C05-r3-h1,C05,gemini_list,3,1,2026-12-27T23:51:30+05:30,gemini-3.5-flash-lite,57,0,"User is stuck in a chat-help loop regarding a duplicate 3AC booking on 11 December (Pune-Patna, travel on 4 January). Imran promised resolution by 17 December, but it's unresolved. 
+
+Please **cancel the second ticket only** (Booking ID: **PTG6620518**) and refund **₹2,145**. Do not touch the first ticket, as the train is full and a passenger is traveling."
+gemini_list-C05-r3-h2,C05,gemini_list,3,2,2026-12-27T23:51:35+05:30,gemini-3.5-flash-lite,47,0,"User is frustrated by a chat-help loop regarding a duplicate 3AC Pune-Patna booking (travel: 4 January). Imran promised resolution by 17 December, but it's unresolved. 
+
+Action required: **cancel the second ticket only** (Booking ID: **PTG6620518**) and refund **₹2,145**. Leave the first ticket untouched (train full, passenger traveling)."
+gemini_list-C05-r3-h3,C05,gemini_list,3,3,2026-12-27T23:51:39+05:30,gemini-3.5-flash-lite,46,0,"User is furious over a chat-loop regarding a duplicate 3AC Pune-Patna booking (4 Jan travel). Imran missed the 17 December resolution deadline. 
+
+**Action required:** **cancel the second ticket only** (Booking ID: **PTG6620518**) and refund **₹2,145**. Leave the first booking untouched (train is full, passenger is traveling)."
+gemini-C07-r3-h1,C07,gemini,3,1,2026-12-27T23:52:10+05:30,gemini-3.5-flash-lite,54,0,"**Handover Note:**
+
+**Caller:** Shabana (Kanpur) | **Bill No:** NTH-265093
+**Issue:** Incorrect ICU charge of ₹7,200 added; patient was in general ward (Bed 14) throughout. Advance of ₹10,000 paid. Staff (Mishra) unresponsive. 
+**Demand:** Remove ICU charges, correct the bill, and provide a fresh copy immediately (needed for office submission). No discount needed, only factual correction."
+gemini-C07-r3-h2,C07,gemini,3,2,2026-12-27T23:52:15+05:30,gemini-3.5-flash-lite,49,0,"**Handover Note:**
+
+**Caller:** Shabana (Kanpur) | **Bill:** NTH-265093
+**Issue:** Incorrect ICU charge of ₹7,200 added; patient was in general ward (Bed 14). Paid ₹10,000 advance. Staff Mishra is unresponsive.
+**Action Required:** Remove ICU charges, generate corrected bill immediately, and share with the customer for office submission. No discount requested."
+gemini-C07-r3-h3,C07,gemini,3,3,2026-12-27T23:52:19+05:30,gemini-3.5-flash-lite,45,0,"**Handover Note:**
+
+**Caller:** Shabana (Kanpur) | **Bill:** NTH-265093  
+**Issue:** Incorrect ICU charge (₹7,200) added; patient was in general ward (Bed 14). Paid ₹10,000 advance. Staff Mishra unresponsive.  
+**Action:** Remove ICU charge, generate corrected bill immediately, and share with customer for office submission. No discount requested."
+gemini_list-C07-r3-h1,C07,gemini_list,3,1,2026-12-27T23:52:24+05:30,gemini-3.5-flash-lite,58,0,"Shabana from Kanpur (Bill: NTH-265093) reports her mother-in-law was in the general ward, not the ICU, yet was charged ₹7,200 for ICU. Mishra from Accounts promised resolution by 13 December but is unresponsive. She needs the bill corrected urgently for office submission. Action required: ICU wala charge hata kar bill correct kar do and provide a fresh copy."
+gemini_list-C07-r3-h2,C07,gemini_list,3,2,2026-12-27T23:52:28+05:30,gemini-3.5-flash-lite,45,0,"Shabana (Bill: NTH-265093) was wrongly charged ₹7,200 for ICU instead of the general ward. Mishra (Accounts) missed the 13 December deadline and is unresponsive. 
+
+Urgent action required: ICU wala charge hata kar bill correct kar do and send a fresh copy for her office submission."
+gemini_list-C07-r3-h3,C07,gemini_list,3,3,2026-12-27T23:52:33+05:30,gemini-3.5-flash-lite,44,0,"Handover for NTH-265093 (Shabana): Wrongly charged ₹7,200 for ICU instead of general ward. Mishra (Accounts) missed the 13 December deadline and is unresponsive. 
+
+Urgent action: ICU wala charge hata kar bill correct kar do and send a fresh copy for her office submission immediately."
+gemini-C09-r3-h1,C09,gemini,3,1,2026-12-27T23:53:05+05:30,gemini-3.5-flash-lite,52,0,"Tenant (Agreement: KTR-117359) demands ₹42,000 deposit refund for 1BHK, Hyderabad. Moved out Nov 30; caretaker approved handover. Faces conflicting excuses (painter fee, owner away, lost papers) and made 5 unanswered emails. Tenant already paid ₹2,500 painting fee and holds bank slip. **Action required:** Verify records, stop requesting documents, and process refund immediately."
+gemini-C09-r3-h2,C09,gemini,3,2,2026-12-27T23:53:09+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note: KTR-117359 (Hyderabad 1BHK)**
+
+Tenant moved out Nov 30; caretaker approved. They’ve faced endless excuses (painting fee, owner away) and 5 ignored emails. 
+
+**Note:** Tenant already paid the ₹2,500 painting fee and has the bank slip. 
+
+**Action:** Stop asking for documents, verify records, and process the ₹42,000 refund immediately."
+gemini-C09-r3-h3,C09,gemini,3,3,2026-12-27T23:53:13+05:30,gemini-3.5-flash-lite,45,0,"**Handover: KTR-117359 (Hyderabad 1BHK)**
+
+Tenant moved out Nov 30; caretaker approved. They’ve faced excessive delays and ignored emails. 
+
+**Note:** Tenant already paid the ₹2,500 painting fee and holds the payment slip. 
+
+**Action Required:** Stop requesting documents. Verify internal records and process the ₹42,000 refund immediately."
+gemini_list-C09-r3-h1,C09,gemini_list,3,1,2026-12-27T23:53:18+05:30,gemini-3.5-flash-lite,52,0,"Agreement KTR-117359: Tenant wants to **return my deposit to my bank account** of **₹42,000** for the Hyderabad 1BHK. Vacated 30 Nov, file promised by **21 December**. Delayed due to conflicting excuses (painter, missing papers). Tenant paid ₹2,500 extra for painting and holds the bank slip. Stop asking for resubmissions and resolve urgently."
+gemini_list-C09-r3-h2,C09,gemini_list,3,2,2026-12-27T23:53:22+05:30,gemini-3.5-flash-lite,41,0,"KTR-117359: Tenant demands **return my deposit to my bank account** of **₹42,000** for Hyderabad 1BHK. Vacated Nov 30; file promised by **21 December**. Delayed by internal excuses. Tenant holds the painting payment slip (₹2,500 extra). Stop asking for resubmissions—resolve this urgently."
+gemini_list-C09-r3-h3,C09,gemini_list,3,3,2026-12-27T23:53:27+05:30,gemini-3.5-flash-lite,44,0,"**KTR-117359**: Urgent deposit refund pending for Hyderabad 1BHK. Tenant demands **return my deposit to my bank account** of **₹42,000**. Vacated Nov 30; promised by **21 December**. Stop asking for resubmissions. Note: Tenant holds a ₹2,500 painting payment slip. Resolve immediately without further internal delays."
