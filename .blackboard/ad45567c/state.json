@@ -88,7 +88,7 @@
       "content": "The pasted Challenge 02 text looks like a rewritten guide, not the original form. Source: docs/SUBMISSION_FORMS.md, Challenge 02.",
       "source": null,
       "confidence": 1,
-      "status": "active",
+      "status": "superseded",
       "tags": [
         "gap",
         "forms"
@@ -110,7 +110,7 @@
       "content": "The Gemini limits supplied on 27 December are ranges and do not name a model. Source: message from Gaurav, recorded in STATUS.md, Still to confirm.",
       "source": null,
       "confidence": 1,
-      "status": "active",
+      "status": "superseded",
       "tags": [
         "gap"
       ],
@@ -123,6 +123,55 @@
       "contradicts_entries": [],
       "supersedes_entries": [],
       "addresses_signals": []
+    },
+    {
+      "id": "e7",
+      "type": "observation",
+      "label": "Challenge 02 form confirmed",
+      "content": "The original Challenge 02 form is saved. Fields marked required: name, what it was built on, and public GitHub URL. A demo video of up to 3 minutes is a required deliverable. Source: docs/SUBMISSION_FORMS.md, Challenge 02.",
+      "source": null,
+      "confidence": 1,
+      "status": "active",
+      "tags": [
+        "finding",
+        "forms"
+      ],
+      "created_by": "claude-code",
+      "iteration": 0,
+      "opens_questions": [
+        "Does the Challenges list on the forms have any options before we submit?"
+      ],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [
+        "e5"
+      ],
+      "addresses_signals": [
+        "s1"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "observation",
+      "label": "Gemini limits confirmed",
+      "content": "Gemini 3.5 Flash Lite free limits: 15 requests a minute, 250,000 input tokens a minute, 500 requests a day. Source: chart in Google AI Studio, 27 December, recorded in STATUS.md.",
+      "source": null,
+      "confidence": 1,
+      "status": "active",
+      "tags": [
+        "finding"
+      ],
+      "created_by": "claude-code",
+      "iteration": 0,
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [
+        "e6"
+      ],
+      "addresses_signals": [
+        "s2"
+      ]
     }
   ],
   "signals": [
@@ -132,8 +181,8 @@
       "content": "What does the original Challenge 02 form say, and which fields are required?",
       "origin_entry": "e5",
       "priority": "medium",
-      "status": "open",
-      "addressed_by": null,
+      "status": "addressed",
+      "addressed_by": "e7",
       "iteration_created": 0
     },
     {
@@ -141,6 +190,16 @@
       "type": "question",
       "content": "What limits does Google AI Studio show for gemini-3.5-flash-lite in this account?",
       "origin_entry": "e6",
+      "priority": "medium",
+      "status": "addressed",
+      "addressed_by": "e8",
+      "iteration_created": 0
+    },
+    {
+      "id": "s3",
+      "type": "question",
+      "content": "Does the Challenges list on the forms have any options before we submit?",
+      "origin_entry": "e7",
       "priority": "medium",
       "status": "open",
       "addressed_by": null,
@@ -152,5 +211,5 @@
     "name": "kahasuna"
   },
   "created_at": "2026-12-27T10:16:42.397Z",
-  "updated_at": "2026-12-27T10:16:42.406Z"
+  "updated_at": "2026-12-27T10:32:36.962Z"
 }

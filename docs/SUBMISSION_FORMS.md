@@ -1,179 +1,159 @@
 # Submission forms
 
-The text in the two grey boxes is exactly what Gaurav pasted on 27 December 2026. Do not edit it. The lists after the boxes are our own summary. "UNCLEAR" means the pasted text does not tell us, so we have not guessed.
+Copied from the two Hack2skill form pages by Gaurav on 27 December 2026. The text in the two grey boxes is word for word, so do not edit it. We left out the page menu, account details and footer.
 
-## Challenge 01 (research): pasted text
+The lists after the boxes are our own summary. A field counts as "required" only if the form shows a `*` next to it. "UNCLEAR" means the page does not tell us, so we have not guessed.
+
+## Challenge 01 (research): original text
 
 ~~~~text
-# Challenge 01 - Prove the Value
+Challenge 01 - Prove the Value
+MODULE CLOSING IN
+05d07h58m
+Submission Instruction
+To access the IRYS platform simply go to https://www.irys.ai/ and sign up using your registered email id. You will have access to the platform for 7 days.
 
-**Module Closing In:** 05d 08h 18m  
-**Starting Date:** 11/12/2026 12:00:00 AM (IST)  
-**Ending Date:** 01/01/2027 11:59:00 PM (IST)  
+* Who it's for: Analysts, marketers, PMs, creators, and researchers. No coding required.
+* What to submit: 
+   * Pick a company, industry, product, law, or policy.
+   * Use AI tools to research it and share an original insight that no one has clearly named yet. 
+   * List the AI tools you used and what worked well.
+   * Publish your findings publicly as a social media post.
+   * Mandatory to use this hashtag: #ProveItWithIRYS in the social media post. 
+* Access check: Make sure all links and files are publicly viewable before you submit this form.
+* Irys platform: You can optionally use the Irys Web platform and Long-Context API to test and compare against other AI tools.
+* How you will be judged: Product sense, research quality, and go-to-market, each weighted equally.
 
----
+By submitting you agree your work to be used in marketing and shown publicly, with attribution.
+Starting Date
+11/12/2026 12:00:00 AM(IST)
+Ending Date
+01/01/2027 11:59:00 PM(IST)
+Challenges
+What is the title of your research report/teardown/market analysis?
+*
+Product sense
+0/1024
+Summarise your main finding in one sentence.
+*
+Research quality
+0/1024
+Share your Idea with us [Include the AI tools you used and what worked well].
+*
+Drop your file here or browse
+Supports: image, pdf, document, document file upto 5 MB.
+Research quality. It can be a pitch deck, design mockups, or a simple idea document.
+Share the link to your social media post.
+Go-to-market [Use this hashtag: #ProveItWithIRYS in the social media post.]
 
-## Submission Instructions
-
-* **Platform Access:** Go to [https://www.irys.ai/](https://www.irys.ai/) and sign up using your registered email ID for 7-day access to the platform.
-* **Who It's For:** Analysts, marketers, PMs, creators, and researchers (no coding required).
-* **What to Submit:**
-  1. Pick a company, industry, product, law, or policy.
-  2. Use AI tools to research it and share an original insight that no one has clearly named yet.
-  3. List the AI tools you used and what worked well.
-  4. Publish your findings publicly as a social media post using the mandatory hashtag: `#ProveItWithIRYS`.
-* **Access Check:** Ensure all links and files are publicly viewable before submitting the form.
-* **Irys Platform (Optional):** You can use the Irys Web platform and Long-Context API to test and compare against other AI tools.
-* **Judging Criteria:** Product sense, research quality, and go-to-market (each weighted equally).
-* **Terms:** By submitting, you agree that your work may be used in marketing and shown publicly, with attribution.
-
----
-
-## Submission Form Fields
-
-### 1. Challenge Selection
-* **Field:** Challenges (`--Select an Option--`)
-
-### 2. Report Title *(Required)*
-* **Prompt:** What is the title of your research report/teardown/market analysis?
-* **Category:** Product sense
-* **Limit:** 0/1024 characters
-
-### 3. One-Sentence Summary *(Required)*
-* **Prompt:** Summarise your main finding in one sentence.
-* **Category:** Research quality
-* **Limit:** 0/1024 characters
-
-### 4. Idea & File Upload *(Required)*
-* **Prompt:** Share your Idea with us [Include the AI tools you used and what worked well].
-* **Category:** Research quality
-* **Format:** Pitch deck, design mockups, or a simple idea document (supports image, PDF, or document file up to 5 MB).
-
-### 5. Social Media Link
-* **Prompt:** Share the link to your social media post.
-* **Category:** Go-to-market
-* **Requirement:** Must include `#ProveItWithIRYS` in the social media post.
-
-### 6. Highlight / Hook
-* **Prompt:** What's the coolest thing you want everyone to know about your work?
-* **Category:** Go-to-market
-* **Limit:** 0/1024 characters
-
-### 7. Elevator Pitch
-* **Prompt:** Your elevator pitch in 2 to 3 sentences.
-* **Category:** Product sense
-* **Limit:** 0/1024 characters
+What's the coolest thing you want everyone to know about your work?
+Go-to-market
+0/1024
+Your elevator pitch in 2 to 3 sentences.
+Product sense
+0/1024
 ~~~~
 
 ## Challenge 01: what we must fill in
 
-| Field | Marked required? | Limit |
+| Field | Marked `*`? | Limit |
 | --- | --- | --- |
-| Challenge selection | UNCLEAR | Pick one. The options are UNCLEAR |
+| Challenges (a list) | No | The options are UNCLEAR |
 | Report title | Yes | 1,024 characters |
-| One-sentence summary | Yes | 1,024 characters, one sentence |
-| Idea and file upload | Yes | Image, PDF or document, up to 5 MB. Include the AI tools used and what worked well |
-| Social media link | Not marked, but the instructions ask for a public post | Post must include `#ProveItWithIRYS` |
-| Highlight / hook | Not marked | 1,024 characters |
-| Elevator pitch | Not marked | 1,024 characters, 2 to 3 sentences |
+| Main finding | Yes | 1,024 characters, one sentence |
+| Idea file | Yes | Image, PDF or document, up to 5 MB. Include the AI tools used and what worked well |
+| Social media post link | No, but the instructions ask for a public post | Post must include `#ProveItWithIRYS` |
+| Coolest thing | No | 1,024 characters |
+| Elevator pitch | No | 1,024 characters, 2 to 3 sentences |
 
 **Dates**
 
-- Opens: "11/12/2026 12:00:00 AM (IST)". UNCLEAR whether this is 11 December or 12 November.
+- Opens: "11/12/2026 12:00:00 AM(IST)". The form is already open.
 - Closes: 1 January 2027, 11:59 PM IST.
 - Our own cut-off: evening of 29 December 2026.
 
-## Challenge 02 (app): pasted text
-
-This text looks like a rewritten guide, not the form itself. It has answer tips and a template. Replace it when Gaurav pastes the original page.
+## Challenge 02 (app): original text
 
 ~~~~text
-# Irys Open-Source Challenge — Submission Guide
+Challenge 02 - Build & Contribute
+MODULE CLOSING IN
+05d07h59m
+Submission Instruction
+To access the IRYS platform simply go to https://www.irys.ai/ and sign up using your registered email id. You will have access to the platform for 7 days.
 
-## 1. Core Requirements & Deadlines
-* **Deadline:** January 1, 2027, at 11:59 PM IST
-* **Platform Access:** Sign up with your registered email at [Irys](https://irys.ai) for a 7-day free trial (integrating the Irys Web platform or Long-Context API is optional).
-* **Build Scope:** Ship an open-source application, fix a hard technical problem, or contribute to an open-source ecosystem (start from Stateful Swarms, Stateful Codex, or your own project).
-* **Judging Criteria:** Evaluated equally across **Product Sense (33.3%)**, **Engineering Quality (33.3%)**, and **Go-To-Market (33.3%)**. A working v1 counts.
+* What to build: Ship an open-source application, fix a hard technical problem, or contribute to the open-source ecosystem. You can start from Stateful Swarms or Stateful Codex, or bring your own project.
+* Required deliverables:
+   * A public GitHub repository (or Pull Request link) with a clear README and a licence.
+   * Up to 3 minute walkthrough showing your project working live (It can be a simple screen recording with a voice over posted on either YouTube or LinkedIn).
+* Access check: Make sure your GitHub repository, social media post and any live deployment links are publicly accessible for judges.
+* Irys platform: Using the Irys Web platform or Long-Context API is optional. Feel free to integrate or benchmark it.
+* How you will be judged: Product sense, engineering quality, and go-to-market, each weighted equally.
 
----
+Note: A working first version counts.
+By submitting you agree your work to be used in marketing and shown publicly, with attribution.
+Starting Date
+11/12/2026 12:01:00 AM(IST)
+Ending Date
+01/01/2027 11:59:00 PM(IST)
+Challenges
+What is the name of your application, tool, or open-source contribution?
+*
+Product sense
+0/1024
+In one or two sentences, what did you build, who is it for and what problem does it solve. Note: This helps the judges see the potential of your idea.
+Product sense
+0/1024
+What did you build on?
+*
+Built on Stateful Swarms
+Built on Stateful Codex
+Built on Fractal Embeddings
+Built on Latent Space Reasoning
+Built on AI Moonshots
+Contributed to another open-source repository
+Other
+Engineering quality
+Public GitHub Repository URL - Link to your open-source repo (or specific Pull Requests if contributing to an existing project). Ensure it includes a clear README and licence.
+*
+Note:URL must include https or http , example: https://github.com/sample_user
 
-## 2. Required Deliverables Checklist
-Ensure all URLs are publicly accessible for judges:
-* [ ] **Public GitHub Repository or PR:** Must include a clear `README.md` and an open-source license (e.g., MIT).
-* [ ] **Demo Video (Max 3 Minutes):** Screen recording with voiceover showing the project working live, posted publicly on **YouTube** or **LinkedIn**.
-* [ ] **Live Deployment Link (Optional):** Public hosted URL if building a web app.
+Social media post of your demo video URL - Up to 3 minute walkthrough showing your project working live (It can be a simple screen recording with a voice over posted on either YouTube or LinkedIn).
+Note:URL must include https or http , example: https://linkedin.com/in/sample_user
 
----
+Live Deployment / Interactive Link - Link to the public hosted website.
+Engineering quality
 
-## 3. Submission Form Field Guide
-
-| Form Field | Limit | How to Answer Effectively |
-| :--- | :--- | :--- |
-| **Application / Contribution Name** | Text | Keep it short, memorable, and clear about what it does. |
-| **Product Sense (Problem & Audience)** | 1,024 chars | Write 1–2 sentences: *"[Tool Name] is a [category] for [target user] that solves [specific pain point] by [how it works]."* |
-| **What Did You Build On?** | Single choice | Select one: `Stateful Swarms`, `Stateful Codex`, `Fractal Embeddings`, `Latent Space Reasoning`, `AI Moonshots`, `Other OS repo`, or `Other`. |
-| **GitHub Repository URL** | URL (`https://...`) | Link directly to your public repo root or the specific Pull Request URL. |
-| **Social Media Video URL** | URL (`https://...`) | Direct link to your public YouTube video or LinkedIn post. |
-| **Live Deployment Link** | URL (`https://...`) | Link to your hosted website (e.g., Vercel, Hugging Face Spaces, GitHub Pages). |
-| **Go-To-Market (Coolest Thing)** | 1,024 chars | Highlight your strongest differentiator (e.g., benchmark gains, token/cost savings, or a concrete workflow unlocked). |
-| **Elevator Pitch** | 1,024 chars | 2–3 punchy sentences covering the hook, technical edge, and why users would adopt it today. |
-
----
-
-## 4. Copy-Paste Submission Draft Template
-
-```text
-Application Name:
-[Your Project Name]
-
-Product Sense (1–2 sentences):
-[Project Name] is an open-source [tool/agent/fix] built for [target developers/users] that solves [specific bottleneck] by [core mechanism].
-
-What Did You Build On:
-[Stateful Swarms / Stateful Codex / Fractal Embeddings / Latent Space Reasoning / AI Moonshots / Other]
-
-Public GitHub Repository URL:
-https://github.com
-
-Social Media Demo Video URL:
-https://youtube.com...
-
-Live Deployment Link:
-https://vercel.app
-
-Go-To-Market — Coolest Thing About Your Work:
-Unlike existing approaches that [fail at X], [Project Name] achieves [measurable improvement or capability], making it ready for immediate adoption in [real-world use case].
-
-Elevator Pitch (2–3 sentences):
-[Hook sentence describing the pain point]. [Project Name] solves this using [key technical insight] so teams can [primary outcome]. Get started in minutes via our open-source repo and live demo.
-```
+What's the coolest thing you want everyone to know about your work?
+Go-to-market
+0/1024
+Your elevator pitch in 2 to 3 sentences.
+Product sense
+0/1024
 ~~~~
 
 ## Challenge 02: what we must fill in
 
-The pasted text does not mark which form fields are required, except where noted.
-
-| Field | Required? | Limit |
+| Field | Marked `*`? | Limit |
 | --- | --- | --- |
-| Application / contribution name | UNCLEAR | Text. The limit is UNCLEAR |
-| Product sense (problem and audience) | UNCLEAR | 1,024 characters |
-| What did you build on? | UNCLEAR | Pick one: Stateful Swarms, Stateful Codex, Fractal Embeddings, Latent Space Reasoning, AI Moonshots, Other OS repo, Other |
-| GitHub repository URL | Yes, listed as a required deliverable | Public link, with a README and an open-source licence |
-| Social media video URL | Yes, listed as a required deliverable | Public YouTube or LinkedIn link, 3 minutes at most, with voiceover |
-| Live deployment link | Optional | Public link |
-| Go-to-market (coolest thing) | UNCLEAR | 1,024 characters |
-| Elevator pitch | UNCLEAR | 1,024 characters |
+| Challenges (a list) | No | The list was empty on 27 December: it showed only "--Select an Option--" |
+| Name | Yes | 1,024 characters |
+| What, for whom and which problem | No | 1,024 characters, one or two sentences |
+| What did you build on? | Yes | Pick from 7 options |
+| Public GitHub repository URL | Yes | Must start with `https` or `http`. Needs a clear README and a licence |
+| Demo video post URL | No, but it is a required deliverable | Up to 3 minutes, with voiceover, on YouTube or LinkedIn |
+| Live link | No | Public link |
+| Coolest thing | No | 1,024 characters |
+| Elevator pitch | No | 1,024 characters, 2 to 3 sentences |
 
 **Dates**
 
-- Opens: UNCLEAR.
+- Opens: "11/12/2026 12:01:00 AM(IST)". The form is already open.
 - Closes: 1 January 2027, 11:59 PM IST.
 - Our own cut-off: 1 January 2027, 6 PM IST.
 
+We fill in every field, including the ones without a `*`, because most of them name a judging area.
+
 ## Questions still open
 
-1. What does the original Challenge 02 form say, word for word, and which fields are marked required?
-2. What are the options in the "Challenges" list on the Challenge 01 form?
-3. Does Challenge 01 open on 11 December or 12 November? This does not affect our plan, because it is already open.
-4. Which "What did you build on?" option fits us? Decide in P10, based on what the finished app really uses.
+1. The "Challenges" list was empty on the Challenge 02 form. Check it again on both forms before submitting. If a form will not submit because of it, email support@hack2skill.com.
+2. Which "What did you build on?" option fits us? Decide in P10, based on what the finished app really uses.

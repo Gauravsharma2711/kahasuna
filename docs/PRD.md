@@ -112,7 +112,7 @@ Everything below has a free version. The only thing used beyond that is your exi
 | Writing all code | Claude Code | Your current access |
 | Website | Next.js, TypeScript, Tailwind CSS | Open source |
 | Hosting | [Vercel Hobby](https://vercel.com/docs/plans/hobby) | Free for personal, non-commercial use |
-| AI in the app | Gemini 3.5 Flash-Lite, free API | About 500 requests a day, [as developers observed](https://www.aifreeapi.com/en/posts/google-gemini-api-free-tier) |
+| AI in the app | Gemini 3.5 Flash-Lite, free API | 500 requests a day and 15 a minute, as shown in Gaurav's own Google AI Studio on 27 December |
 | Number and date checks | Our own TypeScript rules | No AI cost, same answer every time |
 | Irys shared memory | [Blackboard MCP](https://github.com/dl1683/irys-stateful-swarms/tree/HEAD/packages/blackboard-mcp) 0.2.4 | Free, MIT licence, no API key |
 | Irys as a test subject | [Irys 7-day trial](https://www.irys.ai/start) | No card needed |

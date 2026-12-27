@@ -4,15 +4,15 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** R1 Setup
-- **Next action:** Gaurav signs in to Irys with his Hack2skill email and pastes the original Challenge 02 form. Then R1 is done and he reviews the test rules (R2).
-- **Blocked by:** Irys login and the original Challenge 02 form (both from Gaurav)
+- **Current phase:** R2 Test rules
+- **Next action:** Gaurav reads `docs/RESEARCH_PROTOCOL.md`, approves it or asks for changes, and finds a friend to be the second scorer.
+- **Blocked by:** Gaurav's approval of the test rules. No test may run before that.
 
 ## Phases
 
 | Phase | Day | State |
 | --- | --- | --- |
-| R1 Setup | 27 Dec | In progress |
+| R1 Setup | 27 Dec | Done |
 | R2 Test rules | 27 Dec | Drafted, needs approval |
 | R3 Ten complaints | 27 Dec | Not started |
 | R4 People test | 27 Dec | Not started |
@@ -54,9 +54,9 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Still to confirm
 
-- [x] Challenge 01 form text saved in `docs/SUBMISSION_FORMS.md`. Its "Challenges" options and start date are UNCLEAR.
-- [ ] Original Challenge 02 form. The saved text looks like a rewritten guide.
-- [ ] Free Gemini limits shown in Gaurav's own Google AI Studio for `gemini-3.5-flash-lite`. The numbers he sent are ranges with no model name (15 to 30 requests a minute, 500 to 1,500 a day).
+- [x] Both original forms saved in `docs/SUBMISSION_FORMS.md`.
+- [ ] The "Challenges" list was empty on the Challenge 02 form. Check it on both forms before submitting.
+- [x] Free Gemini limits for Gemini 3.5 Flash Lite, read from the chart in Gaurav's own Google AI Studio on 27 Dec: 15 requests a minute, 250,000 input tokens a minute, 500 requests a day.
 - [ ] The live claude.ai plans do not have the 27 December fixes made here in `PRD.md`, `MASTER_PLAN.md` and `PHASE_GUIDE.md`. Do not copy them over these files without checking.
 - [ ] Whether Irys gives access to its Long-Context API.
 - [ ] Whether the name Kahasuna is free as a domain and on the Play Store.

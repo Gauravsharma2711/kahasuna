@@ -113,7 +113,7 @@ If time runs short, cut in this order: share card, usage counter, second and thi
 
 ## Submission checklist
 
-The exact fields and limits are in [SUBMISSION_FORMS.md](SUBMISSION_FORMS.md). Items marked UNCLEAR there still need checking on your own dashboard.
+The exact fields and limits are in [SUBMISSION_FORMS.md](SUBMISSION_FORMS.md). Check the empty "Challenges" list again before submitting.
 
 ### Challenge 01: Research
 
