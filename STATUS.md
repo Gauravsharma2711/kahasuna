@@ -4,8 +4,8 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** R3 Ten complaints
-- **Next action:** Claude Code writes the 10 complaints and their facts. Gaurav checks they feel real. Gaurav also finds a friend to be the second scorer.
+- **Current phase:** R4 People test
+- **Next action:** Claude Code writes the WhatsApp messages and makes the tracking sheet. Gaurav messages about 40 adults to get 30 players, and finds a friend to be the second scorer.
 - **Blocked by:** nothing
 
 ## Phases
@@ -14,7 +14,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | --- | --- | --- |
 | R1 Setup | 27 Dec | Done |
 | R2 Test rules | 27 Dec | Done |
-| R3 Ten complaints | 27 Dec | Not started |
+| R3 Ten complaints | 27 Dec | Done |
 | R4 People test | 27 Dec | Not started |
 | R5 AI test | 28 Dec | Not started |
 | R6 Interviews | 28 Dec | Not started |
@@ -46,6 +46,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | 27 Dec | The research finding gets a short name in R8, because the form asks for an insight "no one has clearly named yet". |
 | 27 Dec | The Irys trial uses the email registered on Hack2skill, as the form asks. |
 | 27 Dec | Gaurav approved the final test rules with five fixes: hidden groups and examples for scoring the request, each must-keep fact once and in varied order, other numbers count as not found, fixed AI models and settings, and a fair comparison when WhatsApp chains stop early. |
+| 27 Dec | Gaurav approved all 10 complaints. Do not change them now. They are in `research/data/complaints.json` and `research/data/held_out/complaints.json`. |
 
 ## Facts we have checked
 

@@ -1,0 +1,392 @@
+[
+  {
+    "id": "C02",
+    "topic": "broadband",
+    "language": "Hinglish",
+    "text": "Namaste, main Lucknow se Farhan bol raha hoon. Mera TezTaar Fibre ka internet 9 December se band hai. Router par red light aa rahi hai. Usi din complaint ki thi, ticket number TTF58206 mila. Do baar message aaya ki technician aa raha hai, par ghar koi nahi aaya. Customer care wale har baar bolte hain ki area mein cable cut hai, lekin mere padosi ka same connection ekdum theek chal raha hai. Supervisor ne phone par kaha tha ki 19 December tak line chalu ho jayegi. Kuch nahi hua. Beti ki online class chhoot rahi hai, aur main mobile par roz ₹49 ka data pack daal raha hoon. Mujhe naya plan ya free month nahi chahiye. Bas mera purana connection reconnect kar do, isi plan par. Aur haan, main hamesha time par paisa bharta hoon. Is mahine ka ₹1,179 bhi kat chuka hai, jabki aadhe se zyada mahina net band raha.",
+    "facts": [
+      {
+        "fact_id": "C02-F01",
+        "type": "reference",
+        "must_keep": true,
+        "quote": "TTF58206",
+        "normalized": "TTF58206"
+      },
+      {
+        "fact_id": "C02-F02",
+        "type": "promised_date",
+        "must_keep": true,
+        "quote": "19 December",
+        "normalized": "2026-12-19"
+      },
+      {
+        "fact_id": "C02-F03",
+        "type": "request",
+        "must_keep": true,
+        "quote": "mera purana connection reconnect kar do, isi plan par",
+        "normalized": "reconnect: old connection on the same plan"
+      },
+      {
+        "fact_id": "C02-F04",
+        "type": "amount",
+        "must_keep": true,
+        "quote": "₹1,179",
+        "normalized": "117900"
+      },
+      {
+        "fact_id": "C02-F05",
+        "type": "start_date",
+        "must_keep": false,
+        "quote": "9 December",
+        "normalized": "2026-12-09"
+      },
+      {
+        "fact_id": "C02-F06",
+        "type": "problem",
+        "must_keep": false,
+        "quote": "Router par red light aa rahi hai",
+        "normalized": "red light on router"
+      },
+      {
+        "fact_id": "C02-F07",
+        "type": "missed_visits",
+        "must_keep": false,
+        "quote": "Do baar message aaya ki technician aa raha hai, par ghar koi nahi aaya",
+        "normalized": "2 missed visits"
+      },
+      {
+        "fact_id": "C02-F08",
+        "type": "reason_given",
+        "must_keep": false,
+        "quote": "area mein cable cut hai",
+        "normalized": "cable cut in the area"
+      },
+      {
+        "fact_id": "C02-F09",
+        "type": "other_amount",
+        "must_keep": false,
+        "quote": "₹49",
+        "normalized": "4900"
+      },
+      {
+        "fact_id": "C02-F10",
+        "type": "effect",
+        "must_keep": false,
+        "quote": "Beti ki online class chhoot rahi hai",
+        "normalized": "daughter missing online classes"
+      }
+    ]
+  },
+  {
+    "id": "C04",
+    "topic": "bank charge",
+    "language": "English",
+    "text": "Please reverse the fee you took from my savings account, and do not adjust it against some future fee. On 3 December, ₹885 was cut with the note 'minimum balance'. This is a salary account, and your own branch told me it has no minimum balance rule. My salary of ₹31,500 had come in just two days before that, so the account was not even empty. I went to the Velmitra Bank branch in Nashik twice. The first time, the system was down. The second time, the lady at counter 4 gave me complaint number VMB903417 and said the head office would decide by 16 December. I waited. No call, no SMS, nothing. When I rang the helpline, they told me to go to the branch. The branch told me to ring the helpline. I am not asking for a new account or a credit card. It is my own money. I only want someone to read this fully before sending me a standard reply.",
+    "facts": [
+      {
+        "fact_id": "C04-F01",
+        "type": "request",
+        "must_keep": true,
+        "quote": "reverse the fee you took from my savings account",
+        "normalized": "reverse: fee taken from savings account"
+      },
+      {
+        "fact_id": "C04-F02",
+        "type": "amount",
+        "must_keep": true,
+        "quote": "₹885",
+        "normalized": "88500"
+      },
+      {
+        "fact_id": "C04-F03",
+        "type": "reference",
+        "must_keep": true,
+        "quote": "VMB903417",
+        "normalized": "VMB903417"
+      },
+      {
+        "fact_id": "C04-F04",
+        "type": "promised_date",
+        "must_keep": true,
+        "quote": "16 December",
+        "normalized": "2026-12-16"
+      },
+      {
+        "fact_id": "C04-F05",
+        "type": "charge_date",
+        "must_keep": false,
+        "quote": "3 December",
+        "normalized": "2026-12-03"
+      },
+      {
+        "fact_id": "C04-F06",
+        "type": "reason_given",
+        "must_keep": false,
+        "quote": "'minimum balance'",
+        "normalized": "minimum balance"
+      },
+      {
+        "fact_id": "C04-F07",
+        "type": "account_type",
+        "must_keep": false,
+        "quote": "salary account",
+        "normalized": "salary account"
+      },
+      {
+        "fact_id": "C04-F08",
+        "type": "other_amount",
+        "must_keep": false,
+        "quote": "₹31,500",
+        "normalized": "3150000"
+      },
+      {
+        "fact_id": "C04-F09",
+        "type": "contact_count",
+        "must_keep": false,
+        "quote": "branch in Nashik twice",
+        "normalized": "2 branch visits"
+      },
+      {
+        "fact_id": "C04-F10",
+        "type": "first_visit",
+        "must_keep": false,
+        "quote": "the system was down",
+        "normalized": "system down on first visit"
+      }
+    ]
+  },
+  {
+    "id": "C06",
+    "topic": "courier",
+    "language": "Hinglish",
+    "text": "Bhaiya, mera parcel mere ghar par deliver kar do, main aapke godown nahi aa sakti. Main Indore mein rehti hoon aur godown 18 kilometre door hai, sheher ke bahar. Tracking number DKV-441826 hai. Parcel Surat se 5 December ko nikla tha. App par do baar 'customer not available' likha aaya, jabki main poora din ghar par thi aur kisi ka phone tak nahi aaya. Phir Dakvega ke office se Sunil ji ne kaha ki 14 December tak pakka aa jayega. Nahi aaya. Ab app par likha hai ki parcel wapas bheja ja raha hai. Aisa mat karna please. Usme meri behen ki shaadi ka lehenga hai aur shaadi 12 January ko hai. Dukaan wale bhi bolte hain ki courier se hi baat karo. Jaldi pahunchane ke liye maine ₹180 extra bhi diye the, uska to ab kya bolun. Lekin lehenga ₹6,750 ka hai. Woh kho gaya to kaun dega?",
+    "facts": [
+      {
+        "fact_id": "C06-F01",
+        "type": "request",
+        "must_keep": true,
+        "quote": "mera parcel mere ghar par deliver kar do",
+        "normalized": "deliver: parcel to home, not warehouse pickup"
+      },
+      {
+        "fact_id": "C06-F02",
+        "type": "reference",
+        "must_keep": true,
+        "quote": "DKV-441826",
+        "normalized": "DKV441826"
+      },
+      {
+        "fact_id": "C06-F03",
+        "type": "promised_date",
+        "must_keep": true,
+        "quote": "14 December",
+        "normalized": "2026-12-14"
+      },
+      {
+        "fact_id": "C06-F04",
+        "type": "amount",
+        "must_keep": true,
+        "quote": "₹6,750",
+        "normalized": "675000"
+      },
+      {
+        "fact_id": "C06-F05",
+        "type": "distance",
+        "must_keep": false,
+        "quote": "18 kilometre",
+        "normalized": "18 km to warehouse"
+      },
+      {
+        "fact_id": "C06-F06",
+        "type": "sent_date",
+        "must_keep": false,
+        "quote": "5 December",
+        "normalized": "2026-12-05"
+      },
+      {
+        "fact_id": "C06-F07",
+        "type": "missed_visits",
+        "must_keep": false,
+        "quote": "do baar 'customer not available' likha aaya",
+        "normalized": "2 false 'not available' updates"
+      },
+      {
+        "fact_id": "C06-F08",
+        "type": "contents",
+        "must_keep": false,
+        "quote": "meri behen ki shaadi ka lehenga",
+        "normalized": "sister's wedding lehenga"
+      },
+      {
+        "fact_id": "C06-F09",
+        "type": "event_date",
+        "must_keep": false,
+        "quote": "12 January",
+        "normalized": "2027-01-12"
+      },
+      {
+        "fact_id": "C06-F10",
+        "type": "other_amount",
+        "must_keep": false,
+        "quote": "₹180 extra",
+        "normalized": "18000"
+      }
+    ]
+  },
+  {
+    "id": "C08",
+    "topic": "coaching fees",
+    "language": "English",
+    "text": "Your counsellor told us this would be sorted by 10 December, and we are still waiting. My son Aarav is in class 11. He joined Padhvista Classes in Bhopal on 17 November, in the evening batch. It clashes with his school practicals, so he has already missed nine classes. Please transfer him to the weekend batch. We do not want to leave, and we do not want our money back, because he likes the physics teacher. I have given the same application at your front desk twice. The first one got lost, and the second one is 'with the manager'. His receipt number is PDV-30864, if you need to look him up. I also bought your test series for ₹1,350, and he cannot use it if he keeps missing classes. The next test is on 9 January. For us, ₹18,500 in fees is not small. Kindly reply by email, because I work in a factory and cannot pick up calls on shift.",
+    "facts": [
+      {
+        "fact_id": "C08-F01",
+        "type": "promised_date",
+        "must_keep": true,
+        "quote": "10 December",
+        "normalized": "2026-12-10"
+      },
+      {
+        "fact_id": "C08-F02",
+        "type": "request",
+        "must_keep": true,
+        "quote": "transfer him to the weekend batch",
+        "normalized": "transfer: son to the weekend batch"
+      },
+      {
+        "fact_id": "C08-F03",
+        "type": "reference",
+        "must_keep": true,
+        "quote": "PDV-30864",
+        "normalized": "PDV30864"
+      },
+      {
+        "fact_id": "C08-F04",
+        "type": "amount",
+        "must_keep": true,
+        "quote": "₹18,500",
+        "normalized": "1850000"
+      },
+      {
+        "fact_id": "C08-F05",
+        "type": "joining_date",
+        "must_keep": false,
+        "quote": "17 November",
+        "normalized": "2026-11-17"
+      },
+      {
+        "fact_id": "C08-F06",
+        "type": "problem",
+        "must_keep": false,
+        "quote": "It clashes with his school practicals",
+        "normalized": "evening batch clashes with school practicals"
+      },
+      {
+        "fact_id": "C08-F07",
+        "type": "missed_classes",
+        "must_keep": false,
+        "quote": "missed nine classes",
+        "normalized": "9 classes missed"
+      },
+      {
+        "fact_id": "C08-F08",
+        "type": "contact_count",
+        "must_keep": false,
+        "quote": "the same application at your front desk twice",
+        "normalized": "2 applications"
+      },
+      {
+        "fact_id": "C08-F09",
+        "type": "other_amount",
+        "must_keep": false,
+        "quote": "₹1,350",
+        "normalized": "135000"
+      },
+      {
+        "fact_id": "C08-F10",
+        "type": "test_date",
+        "must_keep": false,
+        "quote": "9 January",
+        "normalized": "2027-01-09"
+      }
+    ]
+  },
+  {
+    "id": "C10",
+    "topic": "appliance repair",
+    "language": "Hinglish",
+    "text": "Mera Sheetvora fridge 26 November se thanda nahi kar raha. Service request number SHV81527 hai. Pehli baar mechanic aaya, gas bharke ₹2,350 le gaya aur bola ab saal bhar tension nahi. Teesre din phir wahi haal, doodh tak phat gaya. Doosri baar ek naya ladka aaya. Usne kaha compressor kharab hai aur alag se ₹450 visiting charge maanga, jo maine nahi diya. Fridge sirf 14 mahine purana hai, aur compressor par 5 saal ki warranty hai. Card mere paas rakha hai. Mujhe naya fridge nahi chahiye, na hi koi exchange offer. Isi fridge ko warranty mein repair karwa do, bina aur paise liye. Main Nagpur mein chhoti si tiffin service chalati hoon, roz ka kaam isi par tika hai. Abhi barf khareed kar kaam chala rahi hoon. Call centre wale sirf bolte hain 'forward kar diya hai'. Unhone 20 December tak part aane ki baat kahi thi, lekin na part aaya, na koi phone.",
+    "facts": [
+      {
+        "fact_id": "C10-F01",
+        "type": "reference",
+        "must_keep": true,
+        "quote": "SHV81527",
+        "normalized": "SHV81527"
+      },
+      {
+        "fact_id": "C10-F02",
+        "type": "amount",
+        "must_keep": true,
+        "quote": "₹2,350",
+        "normalized": "235000"
+      },
+      {
+        "fact_id": "C10-F03",
+        "type": "request",
+        "must_keep": true,
+        "quote": "Isi fridge ko warranty mein repair karwa do, bina aur paise liye",
+        "normalized": "repair: same fridge under warranty, no extra charge"
+      },
+      {
+        "fact_id": "C10-F04",
+        "type": "promised_date",
+        "must_keep": true,
+        "quote": "20 December",
+        "normalized": "2026-12-20"
+      },
+      {
+        "fact_id": "C10-F05",
+        "type": "start_date",
+        "must_keep": false,
+        "quote": "26 November",
+        "normalized": "2026-11-26"
+      },
+      {
+        "fact_id": "C10-F06",
+        "type": "problem",
+        "must_keep": false,
+        "quote": "compressor kharab hai",
+        "normalized": "faulty compressor"
+      },
+      {
+        "fact_id": "C10-F07",
+        "type": "other_amount",
+        "must_keep": false,
+        "quote": "₹450 visiting charge",
+        "normalized": "45000"
+      },
+      {
+        "fact_id": "C10-F08",
+        "type": "age",
+        "must_keep": false,
+        "quote": "14 mahine purana",
+        "normalized": "14 months old"
+      },
+      {
+        "fact_id": "C10-F09",
+        "type": "warranty",
+        "must_keep": false,
+        "quote": "compressor par 5 saal ki warranty hai",
+        "normalized": "5-year compressor warranty"
+      },
+      {
+        "fact_id": "C10-F10",
+        "type": "use",
+        "must_keep": false,
+        "quote": "Main Nagpur mein chhoti si tiffin service chalati hoon",
+        "normalized": "runs a small tiffin service"
+      }
+    ]
+  }
+]

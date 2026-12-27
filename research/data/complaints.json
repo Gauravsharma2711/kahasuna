@@ -1,0 +1,392 @@
+[
+  {
+    "id": "C01",
+    "topic": "refund",
+    "language": "English",
+    "text": "Hi, I bought an induction cooktop from Zuvika on 2 December and paid ₹3,849 by UPI. When I opened the box, the glass was cracked from one side to the other. My order number is ZVK-748213. I sent photos on chat the same evening, and your pickup person took it back on 6 December. After that, nothing. I have chatted with your team three times, and each time a new person asks me to explain everything from the start. One of them, Neha, told me the money would reach me by 18 December. That day is long gone and all I have got is a ₹200 coupon, which I never asked for. My mother is still managing on a borrowed gas stove from next door. I am not looking for another cooktop, and I will not use the coupon. Please refund the full price to my UPI account, not to the Zuvika wallet.",
+    "facts": [
+      {
+        "fact_id": "C01-F01",
+        "type": "amount",
+        "must_keep": true,
+        "quote": "₹3,849",
+        "normalized": "384900"
+      },
+      {
+        "fact_id": "C01-F02",
+        "type": "reference",
+        "must_keep": true,
+        "quote": "ZVK-748213",
+        "normalized": "ZVK748213"
+      },
+      {
+        "fact_id": "C01-F03",
+        "type": "promised_date",
+        "must_keep": true,
+        "quote": "18 December",
+        "normalized": "2026-12-18"
+      },
+      {
+        "fact_id": "C01-F04",
+        "type": "request",
+        "must_keep": true,
+        "quote": "refund the full price to my UPI account, not to the Zuvika wallet",
+        "normalized": "refund: full price to UPI account, not wallet"
+      },
+      {
+        "fact_id": "C01-F05",
+        "type": "product",
+        "must_keep": false,
+        "quote": "induction cooktop",
+        "normalized": "induction cooktop"
+      },
+      {
+        "fact_id": "C01-F06",
+        "type": "purchase_date",
+        "must_keep": false,
+        "quote": "2 December",
+        "normalized": "2026-12-02"
+      },
+      {
+        "fact_id": "C01-F07",
+        "type": "problem",
+        "must_keep": false,
+        "quote": "the glass was cracked",
+        "normalized": "cracked glass"
+      },
+      {
+        "fact_id": "C01-F08",
+        "type": "pickup_date",
+        "must_keep": false,
+        "quote": "6 December",
+        "normalized": "2026-12-06"
+      },
+      {
+        "fact_id": "C01-F09",
+        "type": "contact_count",
+        "must_keep": false,
+        "quote": "chatted with your team three times",
+        "normalized": "3 chats"
+      },
+      {
+        "fact_id": "C01-F10",
+        "type": "other_amount",
+        "must_keep": false,
+        "quote": "₹200 coupon",
+        "normalized": "20000"
+      }
+    ]
+  },
+  {
+    "id": "C03",
+    "topic": "insurance",
+    "language": "Hinglish",
+    "text": "Aapki team se Pooja ji ne likh kar diya tha ki claim ka faisla 15 December tak aa jayega. Aaj tak koi jawab nahi. Mere papa ka cataract operation 14 November ko hua tha, Jaipur ke ek private hospital mein. Humne pehle hi Nivarth Health Cover ko bata diya tha, phir bhi cashless nahi mila aur poora paisa jeb se dena pada. Saare original bill 21 November ko courier kar diye the. Phir bhi har hafte ek naya document maangte ho, kabhi lens ka sticker, kabhi doctor ki chitthi. Kul milakar char baar kaagaz bhej chuke hain. Ab seedhi baat karte hain. Claim settle karke paisa papa ke bank account mein bhejo, hospital ko nahi. Hospital ka bill ₹38,450 tha. Dawai ke ₹1,200 alag lage the, woh hum maang bhi nahi rahe. Policy number NHC-2071946 hai. Papa 67 saal ke hain, unse baar baar OTP aur form mat bharwao please.",
+    "facts": [
+      {
+        "fact_id": "C03-F01",
+        "type": "promised_date",
+        "must_keep": true,
+        "quote": "15 December",
+        "normalized": "2026-12-15"
+      },
+      {
+        "fact_id": "C03-F02",
+        "type": "request",
+        "must_keep": true,
+        "quote": "Claim settle karke paisa papa ke bank account mein bhejo, hospital ko nahi",
+        "normalized": "settle: pay claim to father's bank account, not the hospital"
+      },
+      {
+        "fact_id": "C03-F03",
+        "type": "amount",
+        "must_keep": true,
+        "quote": "₹38,450",
+        "normalized": "3845000"
+      },
+      {
+        "fact_id": "C03-F04",
+        "type": "reference",
+        "must_keep": true,
+        "quote": "NHC-2071946",
+        "normalized": "NHC2071946"
+      },
+      {
+        "fact_id": "C03-F05",
+        "type": "treatment",
+        "must_keep": false,
+        "quote": "cataract operation",
+        "normalized": "cataract operation"
+      },
+      {
+        "fact_id": "C03-F06",
+        "type": "treatment_date",
+        "must_keep": false,
+        "quote": "14 November",
+        "normalized": "2026-11-14"
+      },
+      {
+        "fact_id": "C03-F07",
+        "type": "papers_sent_date",
+        "must_keep": false,
+        "quote": "21 November",
+        "normalized": "2026-11-21"
+      },
+      {
+        "fact_id": "C03-F08",
+        "type": "contact_count",
+        "must_keep": false,
+        "quote": "char baar kaagaz bhej chuke hain",
+        "normalized": "papers sent 4 times"
+      },
+      {
+        "fact_id": "C03-F09",
+        "type": "other_amount",
+        "must_keep": false,
+        "quote": "₹1,200",
+        "normalized": "120000"
+      },
+      {
+        "fact_id": "C03-F10",
+        "type": "age",
+        "must_keep": false,
+        "quote": "67 saal",
+        "normalized": "67 years"
+      }
+    ]
+  },
+  {
+    "id": "C05",
+    "topic": "train ticket",
+    "language": "English",
+    "text": "I was booking one 3AC ticket from Pune to Patna on the Patrigo app on 11 December. The payment page froze, so I pressed pay again. Now I have two tickets for the same train and the same passenger, and ₹2,145 has gone for the extra one. There was also a ₹35 app fee, you can keep that. I wrote to you that same night. Your agent Imran replied that it would be sorted out by 17 December, but the extra ticket is still showing in my trips. The journey is on 4 January, so there is not much time left. Chat support sends me a link to the help page, and the help page sends me back to chat. I have done this round four times. Please cancel the second ticket only. Do not touch the first one, because my grandmother is travelling on it and that train is already full. The booking ID of the extra ticket is PTG6620518.",
+    "facts": [
+      {
+        "fact_id": "C05-F01",
+        "type": "amount",
+        "must_keep": true,
+        "quote": "₹2,145",
+        "normalized": "214500"
+      },
+      {
+        "fact_id": "C05-F02",
+        "type": "promised_date",
+        "must_keep": true,
+        "quote": "17 December",
+        "normalized": "2026-12-17"
+      },
+      {
+        "fact_id": "C05-F03",
+        "type": "request",
+        "must_keep": true,
+        "quote": "cancel the second ticket only",
+        "normalized": "cancel: second ticket only, keep the first"
+      },
+      {
+        "fact_id": "C05-F04",
+        "type": "reference",
+        "must_keep": true,
+        "quote": "PTG6620518",
+        "normalized": "PTG6620518"
+      },
+      {
+        "fact_id": "C05-F05",
+        "type": "route",
+        "must_keep": false,
+        "quote": "from Pune to Patna",
+        "normalized": "Pune to Patna"
+      },
+      {
+        "fact_id": "C05-F06",
+        "type": "booking_date",
+        "must_keep": false,
+        "quote": "11 December",
+        "normalized": "2026-12-11"
+      },
+      {
+        "fact_id": "C05-F07",
+        "type": "problem",
+        "must_keep": false,
+        "quote": "The payment page froze, so I pressed pay again",
+        "normalized": "payment page froze and was paid twice"
+      },
+      {
+        "fact_id": "C05-F08",
+        "type": "other_amount",
+        "must_keep": false,
+        "quote": "₹35 app fee",
+        "normalized": "3500"
+      },
+      {
+        "fact_id": "C05-F09",
+        "type": "journey_date",
+        "must_keep": false,
+        "quote": "4 January",
+        "normalized": "2027-01-04"
+      },
+      {
+        "fact_id": "C05-F10",
+        "type": "contact_count",
+        "must_keep": false,
+        "quote": "four times",
+        "normalized": "4 times"
+      }
+    ]
+  },
+  {
+    "id": "C07",
+    "topic": "hospital bill",
+    "language": "Hinglish",
+    "text": "Main Kanpur se Shabana likh rahi hoon. Meri saas 28 November se Navtulsi Hospital mein bharti thi, dengue ke liye. Bill number NTH-265093 dekhiye. Usme ICU ke naam par ₹7,200 jode gaye hain, jabki woh ek din bhi ICU mein nahi thi. Poore time general ward mein thi, bed 14 par. Discharge paper mein bhi yahi likha hai. Humne ₹10,000 advance pehle din hi jama kar diya tha. Billing counter par teen baar ja chuki hoon. Kabhi bolte hain computer wala chhutti par hai, kabhi bolte hain doctor se likhwa kar lao. Accounts ke Mishra ji ne kaha tha ki 13 December tak sab saaf ho jayega, par ab woh phone hi nahi uthate. Mujhe yeh bill apne office mein jama karna hai, isliye aisa galat bill mere kisi kaam ka nahi. Discount nahi chahiye. Bas ICU wala charge hata kar bill correct kar do aur nayi copy de do.",
+    "facts": [
+      {
+        "fact_id": "C07-F01",
+        "type": "reference",
+        "must_keep": true,
+        "quote": "NTH-265093",
+        "normalized": "NTH265093"
+      },
+      {
+        "fact_id": "C07-F02",
+        "type": "amount",
+        "must_keep": true,
+        "quote": "₹7,200",
+        "normalized": "720000"
+      },
+      {
+        "fact_id": "C07-F03",
+        "type": "promised_date",
+        "must_keep": true,
+        "quote": "13 December",
+        "normalized": "2026-12-13"
+      },
+      {
+        "fact_id": "C07-F04",
+        "type": "request",
+        "must_keep": true,
+        "quote": "ICU wala charge hata kar bill correct kar do",
+        "normalized": "correct: remove ICU charge from the bill"
+      },
+      {
+        "fact_id": "C07-F05",
+        "type": "admission_date",
+        "must_keep": false,
+        "quote": "28 November",
+        "normalized": "2026-11-28"
+      },
+      {
+        "fact_id": "C07-F06",
+        "type": "illness",
+        "must_keep": false,
+        "quote": "dengue",
+        "normalized": "dengue"
+      },
+      {
+        "fact_id": "C07-F07",
+        "type": "ward",
+        "must_keep": false,
+        "quote": "Poore time general ward mein thi",
+        "normalized": "general ward the whole time"
+      },
+      {
+        "fact_id": "C07-F08",
+        "type": "other_amount",
+        "must_keep": false,
+        "quote": "₹10,000 advance",
+        "normalized": "1000000"
+      },
+      {
+        "fact_id": "C07-F09",
+        "type": "contact_count",
+        "must_keep": false,
+        "quote": "Billing counter par teen baar ja chuki hoon",
+        "normalized": "3 visits to billing counter"
+      },
+      {
+        "fact_id": "C07-F10",
+        "type": "use",
+        "must_keep": false,
+        "quote": "Mujhe yeh bill apne office mein jama karna hai",
+        "normalized": "bill needed for office"
+      }
+    ]
+  },
+  {
+    "id": "C09",
+    "topic": "rental deposit",
+    "language": "English",
+    "text": "Please return my deposit to my bank account. I moved out of the 1BHK in Hyderabad on 30 November and gave the keys to your caretaker the same day. He checked every room, took photos and said all was fine. Kothrivo's office then told me they would close my file by 21 December. Since then I have heard three different stories. First it was the painter's bill, then the owner was out of town, and last week somebody said my papers cannot be found. The amount is ₹42,000, and I still have the bank slip. I have already paid ₹2,500 separately for painting, even though I stayed only eleven months and the walls were clean. Now I have had to pay a deposit for my new place too, so my savings are almost over. I have sent five emails, and nobody has given me a straight answer. My agreement number is KTR-117359. Please check it before asking me for the same papers again.",
+    "facts": [
+      {
+        "fact_id": "C09-F01",
+        "type": "request",
+        "must_keep": true,
+        "quote": "return my deposit to my bank account",
+        "normalized": "return: deposit to bank account"
+      },
+      {
+        "fact_id": "C09-F02",
+        "type": "promised_date",
+        "must_keep": true,
+        "quote": "21 December",
+        "normalized": "2026-12-21"
+      },
+      {
+        "fact_id": "C09-F03",
+        "type": "amount",
+        "must_keep": true,
+        "quote": "₹42,000",
+        "normalized": "4200000"
+      },
+      {
+        "fact_id": "C09-F04",
+        "type": "reference",
+        "must_keep": true,
+        "quote": "KTR-117359",
+        "normalized": "KTR117359"
+      },
+      {
+        "fact_id": "C09-F05",
+        "type": "move_out_date",
+        "must_keep": false,
+        "quote": "30 November",
+        "normalized": "2026-11-30"
+      },
+      {
+        "fact_id": "C09-F06",
+        "type": "home",
+        "must_keep": false,
+        "quote": "1BHK in Hyderabad",
+        "normalized": "1BHK in Hyderabad"
+      },
+      {
+        "fact_id": "C09-F07",
+        "type": "inspection",
+        "must_keep": false,
+        "quote": "He checked every room, took photos and said all was fine",
+        "normalized": "caretaker checked and approved the flat"
+      },
+      {
+        "fact_id": "C09-F08",
+        "type": "other_amount",
+        "must_keep": false,
+        "quote": "₹2,500 separately for painting",
+        "normalized": "250000"
+      },
+      {
+        "fact_id": "C09-F09",
+        "type": "stay",
+        "must_keep": false,
+        "quote": "eleven months",
+        "normalized": "11 months"
+      },
+      {
+        "fact_id": "C09-F10",
+        "type": "contact_count",
+        "must_keep": false,
+        "quote": "five emails",
+        "normalized": "5 emails"
+      }
+    ]
+  }
+]
