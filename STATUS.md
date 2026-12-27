@@ -5,15 +5,15 @@ Update this file at the end of every phase and whenever a decision changes.
 ## Now
 
 - **Current phase:** R2 Test rules
-- **Next action:** Gaurav reads `docs/RESEARCH_PROTOCOL.md`, approves it or asks for changes, and finds a friend to be the second scorer.
-- **Blocked by:** Gaurav's approval of the test rules. No test may run before that.
+- **Next action:** Push the final test rules to public GitHub. Then start R3, the 10 complaints. Gaurav also finds a friend to be the second scorer.
+- **Blocked by:** nothing once the rules are pushed. No test may run before that.
 
 ## Phases
 
 | Phase | Day | State |
 | --- | --- | --- |
 | R1 Setup | 27 Dec | Done |
-| R2 Test rules | 27 Dec | Drafted, needs approval |
+| R2 Test rules | 27 Dec | Approved and final. Done once pushed |
 | R3 Ten complaints | 27 Dec | Not started |
 | R4 People test | 27 Dec | Not started |
 | R5 AI test | 28 Dec | Not started |
@@ -45,6 +45,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | 27 Dec | Push to GitHub at the end of every phase. Commits carry only Gaurav's name. |
 | 27 Dec | The research finding gets a short name in R8, because the form asks for an insight "no one has clearly named yet". |
 | 27 Dec | The Irys trial uses the email registered on Hack2skill, as the form asks. |
+| 27 Dec | Gaurav approved the final test rules with five fixes: hidden groups and examples for scoring the request, each must-keep fact once and in varied order, other numbers count as not found, fixed AI models and settings, and a fair comparison when WhatsApp chains stop early. |
 
 ## Facts we have checked
 

@@ -99,7 +99,7 @@ That is 270 AI notes, 90 of them by hand, plus 30 from people.
 
 - Ten complaints are enough to show a pattern, not to rank AI companies.
 - People retell from memory while AIs read the text, so the two are not a direct race.
-- The Gemini script uses a lighter model than the Gemini app may use.
+- The Gemini script uses `gemini-3.5-flash-lite`, which may give different results from the Gemini app people use.
 
 If the AIs keep almost every fact, the report says so. The story then becomes where people lose facts and whether AI can help.
 

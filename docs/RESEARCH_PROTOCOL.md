@@ -1,6 +1,6 @@
 # Kahasuna research protocol
 
-**Status:** draft. It becomes final when Gaurav approves it in phase R2 and it is on public GitHub. After the first test run, do not change it. Record any change as a deviation in `STATUS.md`.
+**Status:** Final, approved by Gaurav on 27 December 2026, 16:06 IST. No test may run before this file is on public GitHub. After the first test run, do not change it. Record any change as a deviation in `STATUS.md`.
 
 ## 1. Questions
 
@@ -16,6 +16,8 @@ We have no result yet. Do not write as if we know the answer.
 - Each has 10 facts. Four are must-keep: amount, promised date, reference number and request.
 - All people, companies and numbers are made up.
 - Each complaint also contains at least one other amount or date, so copying any number is not enough.
+- Each must-keep fact appears exactly once in its complaint. Code checks this.
+- The order of the four must-keep facts changes between complaints, so no fact type is always first or last.
 - Odd numbers (`C01`, `C03`, ...) are for building the app. Even numbers go in `research/data/held_out/` for the fair test in P6.
 
 ## 3. Groups
@@ -36,6 +38,8 @@ Total: 300 notes.
 - Handoff 1 gets the full complaint.
 - Handoffs 2 and 3 get only the note from the handoff before.
 - Every AI handoff uses a new chat with memory off.
+- Each tool uses one model or mode for all its notes. Web search, files, memory and custom instructions are off where the tool allows it. Write down the model or mode, and any setting that cannot be turned off.
+- Both Gemini groups use `gemini-3.5-flash-lite` with its default settings.
 
 **Prompt for every AI group**
 
@@ -100,9 +104,19 @@ Score every note against the original complaint, not against the note before it.
 | not_found | Not mentioned, or too vague to act on | "refund pending" |
 
 - Code scores amount, date and reference using the rules in `TECH_SPEC.md`. In the research, a `not_sure` goes to Gaurav, who picks one of the three.
-- Gaurav scores the request in all 300 notes.
+- If the only amount in a note is one of the other amounts in the original complaint, the must-keep amount is `not_found`, not `changed`. An amount that is nowhere in the original, such as ₹4,900 for ₹4,999, is still `changed`. The same rule applies to dates. This rule comes before the tables in `TECH_SPEC.md`.
+- Gaurav scores the request in all 300 notes. Before he scores anything, code shuffles the notes and hides the group name.
 - Also count **invented** facts: any amount, date or reference in a note that is not in the original complaint.
 - For the six other facts, AI suggests a score and Gaurav checks one in ten. Report these separately and say that AI scored them.
+
+**Examples for the request**, when the original asks for "refund to my bank account":
+
+| Note says | Status |
+| --- | --- |
+| "Customer wants the money back in their bank" | kept |
+| "Customer wants a refund" (no bank mentioned) | kept |
+| "Customer wants wallet credit" | changed |
+| "Refund pending" (a status, not a request) | not_found |
 
 ### Second scorer
 
@@ -118,6 +132,7 @@ Score every note against the original complaint, not against the note before it.
 - One-run groups have 40 facts (10 complaints × 4).
 - Gemini groups have 120 (10 × 4 × 3 runs).
 - Always show the count beside the percentage.
+- When people are shown beside the AI groups, use only the complaints whose WhatsApp chains finished, for every group. Still report all 10 complaints for each AI group.
 
 **Also report**
 
