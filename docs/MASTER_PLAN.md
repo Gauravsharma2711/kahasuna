@@ -84,11 +84,9 @@ Tag Hack2skill and Irys, use #ProveItWithIRYS, and reply to every comment on the
 
 ### WhatsApp message to start a chain
 
-Send this to the first person in each chain:
+The four messages (invitation, how to play, reminder and thank-you) are in `research/tools/chain.html`, in English and Hinglish. Invite every player with the same message.
 
-> Hi! Quick 2-minute game for my hackathon research. I’ll send you a short made-up complaint. Read it once, close it, then tell me the story in your own words, like you’re passing it to a friend. No looking back! I may publish your version, but never your name. Are you in?
-
-When they reply, forward only their version to the next person. Never send the original.
+When they reply, copy only their version to the next person. Do not use Forward, and never send the original.
 
 ## Checkpoints and cut list
 

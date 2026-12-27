@@ -1,0 +1,2 @@
+# Replies and notes must stay exactly as typed, so Git must not change their line endings.
+research/data/** -text

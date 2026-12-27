@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kahasuna: WhatsApp chains</title>
+<style>
+  :root { --ink: #1d2433; --soft: #535c6e; --line: #cfd5df; --bg: #f6f7f9; --main: #1f4f8f; --warn: #8a2b0e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, "Segoe UI", sans-serif; }
+  main { max-width: 960px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 0 0 8px; }
+  h3 { font-size: 1rem; margin: 16px 0 4px; }
+  p { margin: 0 0 10px; }
+  section { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 14px; margin: 14px 0; }
+  button, select, textarea, .file { font: inherit; }
+  button, .file { background: #fff; color: var(--main); border: 1px solid var(--main); border-radius: 6px; padding: 8px 12px; cursor: pointer; margin: 0 6px 8px 0; display: inline-block; }
+  button.main { background: var(--main); color: #fff; }
+  button:disabled { opacity: .55; cursor: default; }
+  :focus-visible, .file:focus-within { outline: 3px solid #e08a00; outline-offset: 2px; }
+  textarea { width: 100%; border: 1px solid var(--soft); border-radius: 6px; padding: 10px; min-height: 130px; margin-bottom: 8px; }
+  textarea[readonly] { background: var(--bg); }
+  select { padding: 8px; border-radius: 6px; margin: 0 6px 8px 0; max-width: 100%; }
+  .wide { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  td button { margin: 0; padding: 4px 10px; }
+  tr.on { background: #e9f0f9; }
+  .soft { color: var(--soft); }
+  .warn { color: var(--warn); font-weight: 600; }
+  .banner { background: #fff1d6; border: 2px solid #b46900; border-radius: 8px; padding: 10px; font-weight: 600; }
+  #status { font-weight: 600; }
+  input[type=file] { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  input[type=checkbox] { width: 20px; height: 20px; vertical-align: middle; margin-right: 6px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>WhatsApp chains</h1>
+  <p class="soft">Works offline. Nothing you paste here leaves this computer.</p>
+  <p id="test" class="banner" hidden>TEST MODE: use only fake replies here. A test file can never become research data.</p>
+  <p id="broken" class="banner" hidden>The complaints did not load. Keep this page in its folder, inside research/tools, and open it from there.</p>
+
+  <section aria-label="Progress">
+    <p id="status" role="status"></p>
+    <button class="main" id="download">Download my progress</button>
+    <label class="file">Load a progress file<input type="file" id="load" accept=".json,application/json"></label>
+    <p id="saved" class="soft"></p>
+    <p id="notice" class="warn" role="alert"></p>
+    <div class="wide"><table>
+      <thead><tr><th>Chain</th><th>Complaint</th><th>People</th><th>Now</th><th><span class="soft">Open</span></th></tr></thead>
+      <tbody id="chains"></tbody>
+    </table></div>
+  </section>
+
+  <section id="panel" aria-label="Next step"></section>
+
+  <section>
+    <h2>Messages to copy</h2>
+    <label for="lang">Language</label>
+    <select id="lang"><option value="en">English</option><option value="hi">Hinglish</option></select>
+    <div id="messages"></div>
+  </section>
+</main>
+
+<script src="../data/held_out/chain_complaints.js"></script>
+<script>
+"use strict";
+const TEST = new URLSearchParams(location.search).has("test");
+const KEY = TEST ? "kahasuna-chains-test" : "kahasuna-chains";
+const TEXTS = window.CHAIN_COMPLAINTS || {};
+const REASONS = ["No reply", "Did not want to continue", "Did not follow the steps", "Other"];
+
+const MESSAGES = [
+  { id: "invite", title: "1. Invitation",
+    en: "Hi! Could you help with my hackathon research? It is a short game on WhatsApp. You will read one short message about a made-up complaint, then type the story again in your own words. I may publish what you type, word for word, but never your name or number. It is fine to say no, and you can stop at any time. Players must be 18 or older. If you are in, please reply YES.",
+    hi: "Hi! Meri hackathon research mein thodi madad karenge? WhatsApp par ek chhota sa game hai. Aapko ek banayi hui (made-up) complaint ke baare mein ek chhota message milega. Use padhkar wahi baat apne shabdon mein type karni hai. Aap jo likhenge, use main waise ka waisa publish kar sakta hoon, lekin aapka naam ya number kabhi nahi. Mana karna bilkul theek hai, aur aap kabhi bhi ruk sakte hain. Umar 18 ya usse zyada honi chahiye. Agar aap taiyaar hain, to YES likhkar bhejiye." },
+  { id: "how", title: "2. How to play (send after they say YES)",
+    en: "Thank you! Here is how to play:\n1. My next message is the story. Read it once.\n2. Close it. Please do not look back at it or copy it.\n3. Type the story to me in your own words, as if you are passing it to a friend.\nPlease send one text message, not a voice note, and do not use any AI tool. There is no right or wrong answer, and spelling does not matter. Please do not write your name or number in it.",
+    hi: "Thank you! Game aise khelna hai:\n1. Mera agla message kahani hai. Use ek baar padhiye.\n2. Phir band kar dijiye. Please dobara mat dekhiye aur copy mat kijiye.\n3. Ab wahi baat apne shabdon mein mujhe type karke bhejiye, jaise kisi dost ko bata rahe hon.\nPlease ek hi text message bhejiye, voice note nahi, aur koi AI tool use mat kijiye. Sahi ya galat kuch nahi hai, aur spelling ki chinta mat kijiye. Message mein apna naam ya number mat likhiye." },
+  { id: "remind", title: "3. Gentle reminder",
+    en: "Hi! A small reminder about the story game, whenever you have a minute. If you have already read the message, just type what you remember, without looking back. If you would rather stop, that is completely fine. Just tell me.",
+    hi: "Hi! Story wale game ka chhota sa reminder, jab bhi time mile. Agar aapne message padh liya hai, to jo yaad hai bas wahi likh dijiye, dobara dekhe bina. Agar aage nahi khelna, to bhi bilkul theek hai. Bas bata dijiye." },
+  { id: "thanks", title: "4. Thank you",
+    en: "Got it, thank you so much! Your part is done, and it really helps my research. Your name and number stay private. Please do not talk about the story with others for a few days. I will send you the results when they are ready.",
+    hi: "Mil gaya, bahut bahut thank you! Aapka part ho gaya, aur isse meri research mein sach mein madad mili. Aapka naam aur number private rahega. Please kuch din tak yeh kahani kisi ko mat bataiye. Results taiyaar hote hi main aapko bhej dunga." },
+];
+
+const $ = (id) => document.getElementById(id);
+const pad = (n) => String(n).padStart(2, "0");
+const code = (n) => "P" + pad(n);
+
+function now() {
+  const d = new Date(), off = -d.getTimezoneOffset(), a = Math.abs(off);
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}` +
+    `${off < 0 ? "-" : "+"}${pad(Math.floor(a / 60))}:${pad(a % 60)}`;
+}
+function ago(iso) {
+  const min = Math.max(0, Math.round((Date.now() - new Date(iso)) / 60000));
+  if (min < 60) return min + (min === 1 ? " minute" : " minutes");
+  const h = Math.floor(min / 60);
+  return h + (h === 1 ? " hour" : " hours");
+}
+function fresh() {
+  const chains = [];
+  for (let c = 1; c <= 10; c++) {
+    chains.push({ chain: c, complaint_id: "C" + pad(c), stopped_at: null, stop_reason: null,
+      steps: [1, 2, 3].map((position) => ({ code: code((c - 1) * 3 + position), position, consent_at: null, sent_at: null, reply: null, reply_at: null })) });
+  }
+  return { format: "kahasuna-chains", version: 1, test: TEST, saved_at: null, chains };
+}
+function valid(s) {
+  const plan = fresh();
+  return s && s.format === plan.format && s.version === 1 && Array.isArray(s.chains) && s.chains.length === 10 &&
+    s.chains.every((c, i) => c.chain === i + 1 && c.complaint_id === plan.chains[i].complaint_id && Array.isArray(c.steps) &&
+      c.steps.length === 3 && c.steps.every((x, j) => x.code === plan.chains[i].steps[j].code && x.position === j + 1));
+}
+
+let state = fresh(), open = 1, storageWorks = true;
+let downloadedAt = null, draft = {};
+function read() {
+  try {
+    const s = JSON.parse(localStorage.getItem(KEY));
+    if (valid(s) && Boolean(s.test) === TEST) state = s;
+    downloadedAt = localStorage.getItem(KEY + "-downloaded");
+  } catch (e) { storageWorks = false; }
+}
+function save() {
+  state.saved_at = now();
+  try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { storageWorks = false; }
+  render();
+}
+
+/* The step a chain is on now, or null when it is finished. */
+const current = (c) => c.steps.find((s) => s.reply === null) || null;
+function stage(c) {
+  if (c.stopped_at) return "stopped";
+  const s = current(c);
+  if (!s) return "finished";
+  if (s.sent_at) return "waiting";
+  return s.position === 1 ? "not started" : "ready to send";
+}
+/* Position 1 gets the complaint. Positions 2 and 3 can only ever get the reply before them. */
+function textFor(c, s) {
+  return s.position === 1 ? TEXTS[c.complaint_id] : c.steps[s.position - 2].reply;
+}
+const squash = (t) => t.replace(/\s+/g, " ").trim().toLowerCase();
+function problem(c, s, reply) {
+  if (!reply.trim()) return "Paste their reply first.";
+  if (squash(reply) === squash(textFor(c, s))) return "This is the same text you sent them, not a retelling. Paste their own reply. If they sent it back unchanged, stop the chain with the reason \"Did not follow the steps\".";
+  if (/^\s*\[[^\]\n]*\d{1,2}:\d{2}[^\]\n]*\]\s[^\n:]+:/m.test(reply)) return "WhatsApp added a name and time to this copy. Copy each message on its own, then paste only the words.";
+  if (/(?:\+?91[\s-]?)?\b[6-9]\d{4}[\s-]?\d{5}\b/.test(reply) || /\S+@\S+\.\S+/.test(reply)) return "This looks like it has a phone number or an email address. Do not save it. Ask Claude Code what to do.";
+  return "";
+}
+
+function el(tag, props, ...kids) {
+  const node = Object.assign(document.createElement(tag), props || {});
+  node.append(...kids);
+  return node;
+}
+async function copy(button, box) {
+  let ok = false;
+  try { await navigator.clipboard.writeText(box.value); ok = true; }
+  catch (e) { box.focus(); box.select(); ok = document.execCommand("copy"); }
+  const label = button.dataset.label || (button.dataset.label = button.textContent);
+  button.textContent = ok ? "Copied" : "Could not copy. Select the text and press Ctrl+C";
+  setTimeout(() => { button.textContent = label; }, 2500);
+}
+/* A button that needs a second press, for steps that remove or replace something. */
+function careful(label, again, act) {
+  const b = el("button", { type: "button", textContent: label });
+  let armed = false;
+  b.onclick = () => {
+    if (armed) return act();
+    armed = true; b.textContent = again;
+    setTimeout(() => { armed = false; b.textContent = label; }, 6000);
+  };
+  return b;
+}
+function copyBox(text, label, buttonText, main) {
+  const box = el("textarea", { readOnly: true, value: text });
+  box.setAttribute("aria-label", label);
+  const b = el("button", { type: "button", textContent: buttonText, className: main ? "main" : "" });
+  b.onclick = () => copy(b, box);
+  return [box, b];
+}
+
+function statusLine() {
+  const by = (name) => state.chains.filter((c) => stage(c) === name);
+  const waiting = by("waiting").map(current).sort((a, b) => new Date(a.sent_at) - new Date(b.sent_at));
+  const oldest = waiting.length ? ` (oldest: ${waiting[0].code}, ${ago(waiting[0].sent_at)})` : "";
+  return `Finished ${by("finished").length} | Waiting for reply ${waiting.length}${oldest} | Ready to send ${by("ready to send").length} | Not started ${by("not started").length} | Stopped ${by("stopped").length}`;
+}
+function describe(c) {
+  const s = current(c), st = stage(c);
+  if (st === "finished") return "Finished";
+  if (st === "stopped") return `Stopped at ${s.code}: ${c.stop_reason}`;
+  if (st === "waiting") return `Waiting for ${s.code}, ${ago(s.sent_at)}`;
+  return st === "not started" ? `Not started. Next: ${s.code}` : `Ready to send to ${s.code}`;
+}
+
+function panel() {
+  const p = $("panel"), c = state.chains[open - 1], s = current(c), st = stage(c);
+  p.replaceChildren(el("h2", { textContent: `Chain ${c.chain}, complaint ${c.complaint_id}` }), el("p", { textContent: describe(c) }));
+
+  if (st === "not started" || st === "ready to send") {
+    p.append(el("h3", { textContent: `Step 1. Invite ${s.code}` }));
+    const tick = el("input", { type: "checkbox", checked: Boolean(s.consent_at), id: "consent" });
+    tick.onchange = () => { s.consent_at = tick.checked ? now() : null; save(); };
+    p.append(el("p", {}, el("label", {}, tick, `${s.code} said YES to my invitation, and I have sent "How to play"`)));
+    if (s.consent_at) {
+      p.append(el("h3", { textContent: `Step 2. Send exactly this to ${s.code}` }));
+      p.append(el("p", { className: "soft", textContent: s.position === 1 ? "This is the full complaint. Only the first person gets it." : `This is ${c.steps[s.position - 2].code}'s reply, word for word. Do not fix anything. Copy it from here; do not use Forward.` }));
+      p.append(...copyBox(textFor(c, s), `Text for ${s.code}`, `Copy text for ${s.code}`, true));
+      const sent = el("button", { type: "button", textContent: `I have sent it to ${s.code}` });
+      sent.onclick = () => { s.sent_at = now(); save(); };
+      p.append(sent);
+    }
+  }
+  if (st === "waiting") {
+    p.append(el("h3", { textContent: `Paste ${s.code}'s reply` }));
+    p.append(el("p", { className: "soft", textContent: "Paste it exactly as they typed it, mistakes included. If they sent several messages, paste them in order on new lines." }));
+    const box = el("textarea", { id: "reply", value: draft[s.code] || "" });
+    box.setAttribute("aria-label", `Reply from ${s.code}`);
+    box.oninput = () => { draft[s.code] = box.value; };
+    const note = el("p", { className: "warn" });
+    note.setAttribute("role", "alert");
+    const b = el("button", { type: "button", className: "main", textContent: `Save ${s.code}'s reply` });
+    b.onclick = () => {
+      const why = problem(c, s, box.value);
+      if (why) { note.textContent = why; return; }
+      s.reply = box.value; s.reply_at = now(); delete draft[s.code]; save();
+    };
+    p.append(box, note, b);
+  }
+  if (st === "finished") p.append(el("p", { textContent: "All three replies are saved. Send the thank-you message to anyone you have not thanked yet." }));
+  if (st === "stopped") p.append(el("p", { textContent: "Nobody else joins this chain. Its finished replies are kept." }));
+
+  const last = lastAction(c);
+  if (last) {
+    p.append(el("h3", { textContent: "Change something" }));
+    p.append(careful(`Undo: ${last.label}`, "Press again to undo", () => { last.undo(); save(); }));
+  }
+  if (st === "waiting" || st === "ready to send") {
+    const why = el("select", {}, ...REASONS.map((r) => el("option", { textContent: r })));
+    why.setAttribute("aria-label", "Why the chain stopped");
+    p.append(el("p", {}, why, careful("Mark this chain stopped", "Press again to stop it", () => { c.stopped_at = now(); c.stop_reason = why.value; save(); })));
+  }
+}
+function lastAction(c) {
+  if (c.stopped_at) return { label: "chain stopped", undo() { c.stopped_at = null; c.stop_reason = null; } };
+  const s = current(c);
+  if (s && s.sent_at) return { label: `sent to ${s.code}`, undo() { s.sent_at = null; } };
+  const done = c.steps.filter((x) => x.reply !== null).pop();
+  if (!done) return null;
+  return { label: `${done.code}'s reply`, undo() {
+    draft[done.code] = done.reply; done.reply = null; done.reply_at = null;
+    const next = c.steps[done.position]; if (next) next.consent_at = null;
+  } };
+}
+
+function render() {
+  $("status").textContent = statusLine();
+  $("saved").textContent = !storageWorks ? "This browser cannot save on its own. Download your progress after every step."
+    : !state.saved_at ? "No progress yet." : downloadedAt === state.saved_at ? "Your latest progress is downloaded."
+    : "Saved in this browser, but not downloaded since your last change.";
+  $("chains").replaceChildren(...state.chains.map((c) => {
+    const b = el("button", { type: "button", textContent: "Open" });
+    b.setAttribute("aria-label", `Open chain ${c.chain}`);
+    b.onclick = () => { open = c.chain; render(); $("panel").scrollIntoView({ block: "start" }); };
+    return el("tr", { className: c.chain === open ? "on" : "" }, el("td", { textContent: c.chain }), el("td", { textContent: c.complaint_id }),
+      el("td", { textContent: c.steps.map((s) => s.code).join(", ") }), el("td", { textContent: describe(c) }), el("td", {}, b));
+  }));
+  panel();
+}
+function messages() {
+  const lang = $("lang").value;
+  $("messages").replaceChildren(...MESSAGES.flatMap((m) => [el("h3", { textContent: m.title }), ...copyBox(m[lang], m.title, "Copy message")]));
+}
+
+$("download").onclick = () => {
+  if (!state.saved_at) state.saved_at = now();
+  const stamp = state.saved_at.slice(0, 19).replace(/[-:]/g, "").replace("T", "-");
+  const url = URL.createObjectURL(new Blob([JSON.stringify(state, null, 2)], { type: "application/json" }));
+  const a = el("a", { href: url, download: `kahasuna-chains${TEST ? "-TEST" : ""}-${stamp}.json` });
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 5000);
+  downloadedAt = state.saved_at;
+  try { localStorage.setItem(KEY, JSON.stringify(state)); localStorage.setItem(KEY + "-downloaded", downloadedAt); } catch (e) { storageWorks = false; }
+  render();
+};
+$("load").onchange = async (event) => {
+  const file = event.target.files[0];
+  event.target.value = "";
+  if (!file) return;
+  const notice = $("notice");
+  let s = null;
+  try { s = JSON.parse(await file.text()); } catch (e) { /* handled below */ }
+  if (!valid(s)) { notice.textContent = "That is not a Kahasuna progress file. Nothing was changed."; return; }
+  if (Boolean(s.test) !== TEST) { notice.textContent = "That file belongs to the other mode (test or real). Nothing was changed."; return; }
+  const use = () => { state = s; draft = {}; notice.replaceChildren(); downloadedAt = s.saved_at;
+    try { localStorage.setItem(KEY, JSON.stringify(s)); localStorage.setItem(KEY + "-downloaded", s.saved_at); } catch (e) { storageWorks = false; }
+    render(); };
+  if (!state.saved_at) return use();
+  notice.replaceChildren(`The file was saved at ${s.saved_at}. This browser has progress from ${state.saved_at}. `, careful("Use the file instead", "Press again to replace", use));
+};
+$("lang").onchange = messages;
+/* Keep two open tabs in step, so one cannot overwrite the other. */
+window.addEventListener("storage", (e) => { if (e.key === KEY) { read(); render(); } });
+
+$("test").hidden = !TEST;
+read();
+messages();
+if (Object.keys(TEXTS).length === 10) render();
+else { $("broken").hidden = false; $("download").disabled = true; }
+</script>
+</body>
+</html>

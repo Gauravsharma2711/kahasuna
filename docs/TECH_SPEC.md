@@ -14,6 +14,7 @@ kahasuna/
     data/held_out/   complaints kept for the fair test in P6
     src/             Python scripts
     tests/           Python tests
+    tools/           the offline page for the WhatsApp chains
     output/          charts and tables
   app/
     src/app/         pages and API routes
