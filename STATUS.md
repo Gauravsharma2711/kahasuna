@@ -58,7 +58,7 @@ Update this file at the end of every phase and whenever a decision changes.
 - For people, `date_time` is when Gaurav saved the reply on the page, not when the person sent it. Do not use it to report how long people took.
 - The AI test finished on 28 Dec: 270 AI notes, so all 300 notes are saved in `research/data/notes.csv` and `research/data/held_out/notes.csv`. No note needed a second try.
 - Model or mode shown for each tool: Irys "Quick Mode", ChatGPT "GPT-6-Luna", Claude "claude-opus-5.6", both Gemini groups `gemini-3.5-flash-lite`.
-- Settings that could not be turned off: Irys, ChatGPT and Claude are all **not recorded yet** (see "Still to confirm").
+- Settings that could not be turned off (web search, files, memory, custom instructions): none in Irys, ChatGPT or Claude. This is Gaurav's answer on 28 Dec, given after the test.
 - Irys added the surname "Sharma" to the student's name in C08, in all 3 handoffs. The complaint has no surname. "Sharma" is also Gaurav's surname. We do not know why Irys added it.
 - Irys wrote that the agreement number "was not found in the available documents" in C09, in handoffs 2 and 3. The number itself is still in both notes. We do not know which documents Irys meant.
 - For the 90 pasted notes, `date_time` is when Gaurav saved the note on the paste page.
@@ -67,7 +67,7 @@ Update this file at the end of every phase and whenever a decision changes.
 ## Still to confirm
 
 - [x] Both original forms saved in `docs/SUBMISSION_FORMS.md`.
-- [ ] Which settings could not be turned off in Irys, ChatGPT and Claude (web search, files, memory, custom instructions). The test rules ask us to write this down. Gaurav to answer before the report in R9.
+- [x] Which settings could not be turned off in Irys, ChatGPT and Claude: none (from Gaurav, 28 Dec).
 - [ ] The "Challenges" list was empty on the Challenge 02 form. Check it on both forms before submitting.
 - [x] Free Gemini limits for Gemini 3.5 Flash Lite, read from the chart in Gaurav's own Google AI Studio on 27 Dec: 15 requests a minute, 250,000 input tokens a minute, 500 requests a day.
 - [ ] The live claude.ai plans do not have the 27 December fixes made here in `PRD.md`, `MASTER_PLAN.md` and `PHASE_GUIDE.md`. Do not copy them over these files without checking.
