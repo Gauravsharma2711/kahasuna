@@ -4,16 +4,16 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** R2 Test rules
-- **Next action:** Push the final test rules to public GitHub. Then start R3, the 10 complaints. Gaurav also finds a friend to be the second scorer.
-- **Blocked by:** nothing once the rules are pushed. No test may run before that.
+- **Current phase:** R3 Ten complaints
+- **Next action:** Claude Code writes the 10 complaints and their facts. Gaurav checks they feel real. Gaurav also finds a friend to be the second scorer.
+- **Blocked by:** nothing
 
 ## Phases
 
 | Phase | Day | State |
 | --- | --- | --- |
 | R1 Setup | 27 Dec | Done |
-| R2 Test rules | 27 Dec | Approved and final. Done once pushed |
+| R2 Test rules | 27 Dec | Done |
 | R3 Ten complaints | 27 Dec | Not started |
 | R4 People test | 27 Dec | Not started |
 | R5 AI test | 28 Dec | Not started |
@@ -51,6 +51,7 @@ Update this file at the end of every phase and whenever a decision changes.
 
 - The dashboard shows two forms, one per challenge, open until 1 January (from Gaurav, 27 Dec).
 - The event terms allow one person per team.
+- The final test rules were pushed to public GitHub on 27 Dec at 16:07 IST in commit `e3e8a3f`, before any test run.
 - The GitHub repo is public: https://github.com/Gauravsharma2711/kahasuna (checked 27 Dec).
 
 ## Still to confirm
