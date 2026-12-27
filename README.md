@@ -27,6 +27,7 @@ You need Python 3.12.
 ```powershell
 py -3.12 -m venv .venv
 .venv\Scripts\python -m pip install -r research/requirements.txt
+.venv\Scripts\python -m pytest research
 ```
 
 ## Being open

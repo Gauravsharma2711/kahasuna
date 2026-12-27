@@ -5,8 +5,8 @@ Update this file at the end of every phase and whenever a decision changes.
 ## Now
 
 - **Current phase:** R1 Setup
-- **Next action:** Gaurav starts the Irys trial and saves both submission forms as text in `docs/SUBMISSION_FORMS.md`. Then R1 is done and he reviews the test rules (R2).
-- **Blocked by:** nothing
+- **Next action:** Gaurav signs in to Irys with his Hack2skill email and pastes the original Challenge 02 form. Then R1 is done and he reviews the test rules (R2).
+- **Blocked by:** Irys login and the original Challenge 02 form (both from Gaurav)
 
 ## Phases
 
@@ -43,6 +43,8 @@ Update this file at the end of every phase and whenever a decision changes.
 | 27 Dec | The app uses Gemini Flash-Lite with a no-AI fallback. |
 | 27 Dec | Blackboard is pinned to version 0.2.4. Python packages are pinned in `research/requirements.txt`. |
 | 27 Dec | Push to GitHub at the end of every phase. Commits carry only Gaurav's name. |
+| 27 Dec | The research finding gets a short name in R8, because the form asks for an insight "no one has clearly named yet". |
+| 27 Dec | The Irys trial uses the email registered on Hack2skill, as the form asks. |
 
 ## Facts we have checked
 
@@ -52,8 +54,10 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Still to confirm
 
-- [ ] Exact fields and word limits in both forms. Save them as `docs/SUBMISSION_FORMS.md`.
-- [ ] Free Gemini limits shown in Gaurav's own Google AI Studio.
+- [x] Challenge 01 form text saved in `docs/SUBMISSION_FORMS.md`. Its "Challenges" options and start date are UNCLEAR.
+- [ ] Original Challenge 02 form. The saved text looks like a rewritten guide.
+- [ ] Free Gemini limits shown in Gaurav's own Google AI Studio for `gemini-3.5-flash-lite`. The numbers he sent are ranges with no model name (15 to 30 requests a minute, 500 to 1,500 a day).
+- [ ] The live claude.ai plans do not have the 27 December fixes made here in `PRD.md`, `MASTER_PLAN.md` and `PHASE_GUIDE.md`. Do not copy them over these files without checking.
 - [ ] Whether Irys gives access to its Long-Context API.
 - [ ] Whether the name Kahasuna is free as a domain and on the Play Store.
 

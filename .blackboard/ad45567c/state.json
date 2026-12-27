@@ -1,0 +1,156 @@
+{
+  "id": "ad45567c",
+  "task": "kahasuna",
+  "iteration": 0,
+  "entries": [
+    {
+      "id": "e1",
+      "type": "strategy",
+      "label": "Research first, then app",
+      "content": "Enter both challenges: research (Challenge 01) first, then the app (Challenge 02). Source: STATUS.md, Decisions.",
+      "source": null,
+      "confidence": 1,
+      "status": "active",
+      "tags": [
+        "decision"
+      ],
+      "created_by": "claude-code",
+      "iteration": 0,
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e2",
+      "type": "strategy",
+      "label": "Code compares, AI finds",
+      "content": "AI may find and quote facts. Code decides whether amounts, dates and reference numbers match. Source: CLAUDE.md, rule 4.",
+      "source": null,
+      "confidence": 1,
+      "status": "active",
+      "tags": [
+        "decision"
+      ],
+      "created_by": "claude-code",
+      "iteration": 0,
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e3",
+      "type": "observation",
+      "label": "Challenge 01 upload limits",
+      "content": "The research upload is limited to 5 MB and must include the AI tools used and what worked well. Source: docs/SUBMISSION_FORMS.md, Challenge 01, field 4.",
+      "source": null,
+      "confidence": 1,
+      "status": "active",
+      "tags": [
+        "finding",
+        "forms"
+      ],
+      "created_by": "claude-code",
+      "iteration": 0,
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e4",
+      "type": "observation",
+      "label": "Finding needs a name",
+      "content": "Challenge 01 asks for an original insight that no one has clearly named yet, so the finding gets a short name in R8. Source: docs/SUBMISSION_FORMS.md, Challenge 01, instructions.",
+      "source": null,
+      "confidence": 1,
+      "status": "active",
+      "tags": [
+        "finding",
+        "forms"
+      ],
+      "created_by": "claude-code",
+      "iteration": 0,
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "label": "Challenge 02 form not exact",
+      "content": "The pasted Challenge 02 text looks like a rewritten guide, not the original form. Source: docs/SUBMISSION_FORMS.md, Challenge 02.",
+      "source": null,
+      "confidence": 1,
+      "status": "active",
+      "tags": [
+        "gap",
+        "forms"
+      ],
+      "created_by": "claude-code",
+      "iteration": 0,
+      "opens_questions": [
+        "What does the original Challenge 02 form say, and which fields are required?"
+      ],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "label": "Gemini limits not confirmed",
+      "content": "The Gemini limits supplied on 27 December are ranges and do not name a model. Source: message from Gaurav, recorded in STATUS.md, Still to confirm.",
+      "source": null,
+      "confidence": 1,
+      "status": "active",
+      "tags": [
+        "gap"
+      ],
+      "created_by": "claude-code",
+      "iteration": 0,
+      "opens_questions": [
+        "What limits does Google AI Studio show for gemini-3.5-flash-lite in this account?"
+      ],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
+    }
+  ],
+  "signals": [
+    {
+      "id": "s1",
+      "type": "question",
+      "content": "What does the original Challenge 02 form say, and which fields are required?",
+      "origin_entry": "e5",
+      "priority": "medium",
+      "status": "open",
+      "addressed_by": null,
+      "iteration_created": 0
+    },
+    {
+      "id": "s2",
+      "type": "question",
+      "content": "What limits does Google AI Studio show for gemini-3.5-flash-lite in this account?",
+      "origin_entry": "e6",
+      "priority": "medium",
+      "status": "open",
+      "addressed_by": null,
+      "iteration_created": 0
+    }
+  ],
+  "documents": [],
+  "metadata": {
+    "name": "kahasuna"
+  },
+  "created_at": "2026-12-27T10:16:42.397Z",
+  "updated_at": "2026-12-27T10:16:42.406Z"
+}

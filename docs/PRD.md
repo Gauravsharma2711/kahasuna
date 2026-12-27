@@ -150,6 +150,7 @@ Every judging point has a visible answer in the product, the README and the demo
 
 | Judging area | What they check | Our answer |
 | --- | --- | --- |
+| Research Quality (Challenge 01) | Sound method and evidence | Rules published before the test, every note published, a second scorer and limits stated openly |
 | Product Sense | Market research and size | Survey data, our own test and 5 interviews |
 | Product Sense | Clear problem | “You said 4 things. Their reply has 2.” |
 | Product Sense | User-focused solution | The user corrects the facts and gets a message to send |

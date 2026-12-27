@@ -44,7 +44,7 @@ The work has 10 research phases (R1 to R10) and 10 app phases (P1 to P10). Do th
 
 **You do**
 
-- Start the Irys 7-day trial with your own email. Skip connecting Gmail and Drive; we don’t need them.
+- Start the Irys 7-day trial with the email you registered on Hack2skill. Skip connecting Gmail and Drive; we don’t need them.
 - Create a public GitHub repo called `kahasuna`.
 - Unzip the Kahasuna agent pack into the repo, so Claude Code can read the whole plan.
 - Copy the full text of both submission forms into a file, including word limits.
@@ -162,10 +162,11 @@ The work has 10 research phases (R1 to R10) and 10 app phases (P1 to P10). Do th
 - Claude Code calculates survival after each handoff and how uncertain each number is.
 - Claude Code makes three charts: survival by handoff, people beside AI, and with or without the fact list.
 - Claude tries to prove our own conclusion wrong.
+- Claude suggests three short names for the finding, because the form asks for an insight “no one has clearly named yet”.
 
 **You do**
 
-- Choose the headline and the best before-and-after example.
+- Choose the headline, the name for the finding and the best before-and-after example.
 - Recount one number by hand from the sheet.
 
 **Done when:** you can say the main finding in one sentence with one number.

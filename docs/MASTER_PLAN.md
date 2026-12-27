@@ -113,11 +113,13 @@ If time runs short, cut in this order: share card, usage counter, second and thi
 
 ## Submission checklist
 
-Check the exact fields on your own dashboard first. The items below come from the event page and another participant’s copy of the form.
+The exact fields and limits are in [SUBMISSION_FORMS.md](SUBMISSION_FORMS.md). Items marked UNCLEAR there still need checking on your own dashboard.
 
 ### Challenge 01: Research
 
-- [ ] Report as a PDF with a public link
+- [ ] Report as a PDF with a public link, and the uploaded file is 5 MB or less
+- [ ] Finding has a short, clear name of its own
+- [ ] Report lists the AI tools used and what worked well
 - [ ] All complaints, notes and scores public on GitHub
 - [ ] LinkedIn post live with #ProveItWithIRYS
 - [ ] Irys comparison included
@@ -131,6 +133,6 @@ Check the exact fields on your own dashboard first. The items below come from th
 - [ ] README first screen: who, GIF, links, one number
 - [ ] Demo video under 3 minutes that names each judging area
 - [ ] 60-second backup video saved offline
-- [ ] LinkedIn or YouTube post with the demo
+- [ ] Public LinkedIn or YouTube post with the full demo video and voiceover
 - [ ] Every link tested on a phone that isn’t logged in
 - [ ] Form submitted and screenshot saved

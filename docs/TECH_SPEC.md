@@ -13,6 +13,7 @@ kahasuna/
     data/            complaints, notes and scores
     data/held_out/   complaints kept for the fair test in P6
     src/             Python scripts
+    tests/           Python tests
     output/          charts and tables
   app/
     src/app/         pages and API routes
