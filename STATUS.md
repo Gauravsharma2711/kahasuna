@@ -4,10 +4,10 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** R6 and R7 are done. R8 Findings is next and waits for Gaurav's go-ahead.
-- **Next action:** Claude calculates the results by group and makes the charts. Gaurav picks the headline.
+- **Current phase:** R8 is done. R9 Report and carousel is next and waits for Gaurav's go-ahead.
+- **Next action:** Read the three related papers in `research/FINDINGS.md`, then write the report.
 - **Blocked by:** nothing
-- **For R8:** use the decision in `settled.csv` for the 12 discussed notes and `scores.csv` for the rest. Do not run `score.py pages` again.
+- **Results:** `research/output/results.json`, made by `research/src/findings.py`. Charts: `research/src/charts.py`. The 12 discussed notes use the decision in `settled.csv`. Do not run `score.py pages` again.
 
 ## Phases
 
@@ -20,7 +20,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | R5 AI test | 28 Dec | Done |
 | R6 Interviews | 28 Dec | Done |
 | R7 Scoring | 28 Dec | Done |
-| R8 Findings | 29 Dec | Not started |
+| R8 Findings | 29 Dec | Done (28 Dec) |
 | R9 Report and carousel | 29 Dec | Not started |
 | R10 Publish and submit | 29 Dec | Not started |
 | P1 App setup | 30 Dec | Not started |
@@ -52,6 +52,8 @@ Update this file at the end of every phase and whenever a decision changes.
 | 28 Dec | R6 stays open for the 5 interviews. R7 runs now, side by side. |
 | 28 Dec | Gemini (`gemini-3.5-flash-lite`) suggests the scores for the six other facts. It does not see the group names. The same model wrote the two Gemini groups, so the report must say this. |
 | 28 Dec | Gaurav checks a random 10% of the AI scores (180, random seed 2026) without seeing the AI's answer. |
+| 28 Dec | R8 headline: "The AI remembered the money. It forgot the promise." The Gemini numbers must stay beside it: 16 of 30 notes lost the promised date, and all 16 still had the amount. |
+| 28 Dec | The finding is named The Clean Note Trap. The example is Gemini, C01, run 1. Details and limits: `research/FINDINGS.md`. |
 
 ## Facts we have checked
 
@@ -75,6 +77,7 @@ Update this file at the end of every phase and whenever a decision changes.
 - Notes hold 15 possible invented amounts or dates and no invented reference number. Seven of them have no currency sign. Gaurav scored all seven as changed, so they count as invented. One amount (₹19,850, in two notes) is the sum of two real amounts, and the one date (1 December) was worked out from "two days before". The report must say this. Files: `invented.csv` in the same two folders.
 - Five interviews are done (28 Dec, in person, from Gaurav). Themes and three quotes: `research/INTERVIEW_THEMES.md`. Notes stay in `private/`. All five agreed to be quoted without their name. Only the words of I2, I4 and I5 are exact, so only those are quoted.
 - Gaurav first sent an illustrative draft about the same five situations. It was not used. He first dated the interviews 18 to 22 December, then corrected this to 28 December.
+- Gaurav recounted the promised dates in the 30 Gemini notes after handoff 3, without the list: 14 yes and 16 no. This matches the code. He already knew our figure when he counted, so do not call it a blind check.
 - The GitHub repo is public: https://github.com/Gauravsharma2711/kahasuna (checked 27 Dec).
 
 ## Still to confirm
@@ -83,6 +86,8 @@ Update this file at the end of every phase and whenever a decision changes.
 - [x] Which settings could not be turned off in Irys, ChatGPT and Claude: none (from Gaurav, 28 Dec).
 - [ ] Limits to state in the report about the interviews: all five stories are about government paperwork, not companies. The five are people Gaurav knows, two from his household, and one played the WhatsApp game. The notes were written from memory.
 - [ ] Limit to state in the report: agreement on the request is only moderate (kappa 0.471), and the friend checked 60 of the 300 requests. Gaurav's blind checks also show that he sometimes scored the same meaning in other words as changed. The other 240 requests have one scorer.
+- [ ] Limits to state in the report about the results: the main finding is about one small model; ChatGPT and Claude kept almost everything without a list; the list was added at every handoff; the cost to other facts was noticed after seeing the data; a kept date can still be misused in the note. Full list in `research/FINDINGS.md`.
+- [ ] Read the related papers listed in `research/FINDINGS.md` before R9. Do not claim that nobody has studied this.
 - [ ] The "Challenges" list was empty on the Challenge 02 form. Check it on both forms before submitting.
 - [x] Free Gemini limits for Gemini 3.5 Flash Lite, read from the chart in Gaurav's own Google AI Studio on 27 Dec: 15 requests a minute, 250,000 input tokens a minute, 500 requests a day.
 - [ ] The live claude.ai plans do not have the 27 December fixes made here in `PRD.md`, `MASTER_PLAN.md` and `PHASE_GUIDE.md`. Do not copy them over these files without checking.
@@ -97,6 +102,12 @@ Add a number only when it exists in a file. Include the file path.
 | --- | --- | --- |
 | 228 of 240 (95.0%), kappa 0.818 | Agreement on all four must-keep facts, before discussion | `research/output/agreement.json` |
 | 48 of 60 (80.0%), kappa 0.471 | Agreement on the request, before discussion | `research/output/agreement.json` |
+| 120 of 120 against 95 of 120 | Must-keep facts kept by Gemini after 3 handoffs, with and without the fact list. Difference 20.8 points (95% range 14.2 to 27.5) | `research/output/results.json` |
+| 68 of 180 against 92 of 180 | The six other facts kept by Gemini after 3 handoffs, with and without the list. Scored by AI | `research/output/results.json` |
+| 16 of 30, and 16 of 16 | Gemini notes without the promised date after 3 handoffs, without the list, and how many of those still had the amount. Counted after seeing the results | `research/output/results.json` |
+| 8 of 30 against 30 of 30 | Gemini notes with all four must-keep facts after 3 handoffs, without and with the list. Counted after seeing the results | `research/output/results.json` |
+| 14 of 30 | Promised dates kept by Gemini after 3 handoffs, without the list | `research/output/results.json` |
+| 36, 40, 39 and 14 of 40 | Must-keep facts kept after 3 handoffs by Irys, ChatGPT, Claude and people. Not a ranking | `research/output/results.json` |
 | 60 of 60 (100%) each, kappa 1.0 | Agreement on amount, promised date and reference, before discussion | `research/output/agreement.json` |
 
 ## Deviations from the research protocol

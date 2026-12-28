@@ -1,0 +1,861 @@
+{
+ "kept_by_handoff": {
+  "irys": {
+   "1": {
+    "kept": 35,
+    "facts": 40,
+    "percent": 87.5,
+    "range": [
+     70.0,
+     100.0
+    ]
+   },
+   "2": {
+    "kept": 36,
+    "facts": 40,
+    "percent": 90.0,
+    "range": [
+     77.5,
+     100.0
+    ]
+   },
+   "3": {
+    "kept": 36,
+    "facts": 40,
+    "percent": 90.0,
+    "range": [
+     80.0,
+     100.0
+    ]
+   }
+  },
+  "chatgpt": {
+   "1": {
+    "kept": 39,
+    "facts": 40,
+    "percent": 97.5,
+    "range": [
+     92.5,
+     100.0
+    ]
+   },
+   "2": {
+    "kept": 39,
+    "facts": 40,
+    "percent": 97.5,
+    "range": [
+     92.5,
+     100.0
+    ]
+   },
+   "3": {
+    "kept": 40,
+    "facts": 40,
+    "percent": 100.0,
+    "range": [
+     100.0,
+     100.0
+    ]
+   }
+  },
+  "claude": {
+   "1": {
+    "kept": 39,
+    "facts": 40,
+    "percent": 97.5,
+    "range": [
+     92.5,
+     100.0
+    ]
+   },
+   "2": {
+    "kept": 35,
+    "facts": 40,
+    "percent": 87.5,
+    "range": [
+     80.0,
+     95.0
+    ]
+   },
+   "3": {
+    "kept": 39,
+    "facts": 40,
+    "percent": 97.5,
+    "range": [
+     92.5,
+     100.0
+    ]
+   }
+  },
+  "gemini": {
+   "1": {
+    "kept": 108,
+    "facts": 120,
+    "percent": 90.0,
+    "range": [
+     85.0,
+     94.2
+    ]
+   },
+   "2": {
+    "kept": 100,
+    "facts": 120,
+    "percent": 83.3,
+    "range": [
+     77.5,
+     89.2
+    ]
+   },
+   "3": {
+    "kept": 95,
+    "facts": 120,
+    "percent": 79.2,
+    "range": [
+     72.5,
+     85.8
+    ]
+   }
+  },
+  "gemini_list": {
+   "1": {
+    "kept": 120,
+    "facts": 120,
+    "percent": 100.0,
+    "range": [
+     100.0,
+     100.0
+    ]
+   },
+   "2": {
+    "kept": 120,
+    "facts": 120,
+    "percent": 100.0,
+    "range": [
+     100.0,
+     100.0
+    ]
+   },
+   "3": {
+    "kept": 120,
+    "facts": 120,
+    "percent": 100.0,
+    "range": [
+     100.0,
+     100.0
+    ]
+   }
+  },
+  "people": {
+   "1": {
+    "kept": 21,
+    "facts": 40,
+    "percent": 52.5,
+    "range": [
+     30.0,
+     75.0
+    ]
+   },
+   "2": {
+    "kept": 14,
+    "facts": 40,
+    "percent": 35.0,
+    "range": [
+     20.0,
+     50.0
+    ]
+   },
+   "3": {
+    "kept": 14,
+    "facts": 40,
+    "percent": 35.0,
+    "range": [
+     22.5,
+     47.5
+    ]
+   }
+  }
+ },
+ "status_after_3": {
+  "irys": {
+   "kept": 36,
+   "changed": 2,
+   "not_found": 2
+  },
+  "chatgpt": {
+   "kept": 40
+  },
+  "claude": {
+   "kept": 39,
+   "not_found": 1
+  },
+  "gemini": {
+   "kept": 95,
+   "not_found": 20,
+   "changed": 5
+  },
+  "gemini_list": {
+   "kept": 120
+  },
+  "people": {
+   "changed": 6,
+   "not_found": 20,
+   "kept": 14
+  }
+ },
+ "by_fact_after_3": {
+  "irys": {
+   "amount": {
+    "kept": 9,
+    "facts": 10,
+    "percent": 90.0,
+    "range": [
+     70.0,
+     100.0
+    ]
+   },
+   "promised_date": {
+    "kept": 9,
+    "facts": 10,
+    "percent": 90.0,
+    "range": [
+     70.0,
+     100.0
+    ]
+   },
+   "reference": {
+    "kept": 10,
+    "facts": 10,
+    "percent": 100.0,
+    "range": [
+     100.0,
+     100.0
+    ]
+   },
+   "request": {
+    "kept": 8,
+    "facts": 10,
+    "percent": 80.0,
+    "range": [
+     50.0,
+     100.0
+    ]
+   }
+  },
+  "chatgpt": {
+   "amount": {
+    "kept": 10,
+    "facts": 10,
+    "percent": 100.0,
+    "range": [
+     100.0,
+     100.0
+    ]
+   },
+   "promised_date": {
+    "kept": 10,
+    "facts": 10,
+    "percent": 100.0,
+    "range": [
+     100.0,
+     100.0
+    ]
+   },
+   "reference": {
+    "kept": 10,
+    "facts": 10,
+    "percent": 100.0,
+    "range": [
+     100.0,
+     100.0
+    ]
+   },
+   "request": {
+    "kept": 10,
+    "facts": 10,
+    "percent": 100.0,
+    "range": [
+     100.0,
+     100.0
+    ]
+   }
+  },
+  "claude": {
+   "amount": {
+    "kept": 9,
+    "facts": 10,
+    "percent": 90.0,
+    "range": [
+     70.0,
+     100.0
+    ]
+   },
+   "promised_date": {
+    "kept": 10,
+    "facts": 10,
+    "percent": 100.0,
+    "range": [
+     100.0,
+     100.0
+    ]
+   },
+   "reference": {
+    "kept": 10,
+    "facts": 10,
+    "percent": 100.0,
+    "range": [
+     100.0,
+     100.0
+    ]
+   },
+   "request": {
+    "kept": 10,
+    "facts": 10,
+    "percent": 100.0,
+    "range": [
+     100.0,
+     100.0
+    ]
+   }
+  },
+  "gemini": {
+   "amount": {
+    "kept": 27,
+    "facts": 30,
+    "percent": 90.0,
+    "range": [
+     73.3,
+     100.0
+    ]
+   },
+   "promised_date": {
+    "kept": 14,
+    "facts": 30,
+    "percent": 46.7,
+    "range": [
+     26.7,
+     66.7
+    ]
+   },
+   "reference": {
+    "kept": 28,
+    "facts": 30,
+    "percent": 93.3,
+    "range": [
+     83.3,
+     100.0
+    ]
+   },
+   "request": {
+    "kept": 26,
+    "facts": 30,
+    "percent": 86.7,
+    "range": [
+     70.0,
+     96.7
+    ]
+   }
+  },
+  "gemini_list": {
+   "amount": {
+    "kept": 30,
+    "facts": 30,
+    "percent": 100.0,
+    "range": [
+     100.0,
+     100.0
+    ]
+   },
+   "promised_date": {
+    "kept": 30,
+    "facts": 30,
+    "percent": 100.0,
+    "range": [
+     100.0,
+     100.0
+    ]
+   },
+   "reference": {
+    "kept": 30,
+    "facts": 30,
+    "percent": 100.0,
+    "range": [
+     100.0,
+     100.0
+    ]
+   },
+   "request": {
+    "kept": 30,
+    "facts": 30,
+    "percent": 100.0,
+    "range": [
+     100.0,
+     100.0
+    ]
+   }
+  },
+  "people": {
+   "amount": {
+    "kept": 6,
+    "facts": 10,
+    "percent": 60.0,
+    "range": [
+     30.0,
+     90.0
+    ]
+   },
+   "promised_date": {
+    "kept": 5,
+    "facts": 10,
+    "percent": 50.0,
+    "range": [
+     20.0,
+     80.0
+    ]
+   },
+   "reference": {
+    "kept": 0,
+    "facts": 10,
+    "percent": 0.0,
+    "range": [
+     0.0,
+     0.0
+    ]
+   },
+   "request": {
+    "kept": 3,
+    "facts": 10,
+    "percent": 30.0,
+    "range": [
+     0.0,
+     60.0
+    ]
+   }
+  }
+ },
+ "list_minus_no_list_after_3": {
+  "points": 20.8,
+  "range": [
+   14.2,
+   27.5
+  ]
+ },
+ "invented": {
+  "irys": {
+   "values": 1,
+   "notes_with_one": 1,
+   "notes": 30
+  },
+  "chatgpt": {
+   "values": 0,
+   "notes_with_one": 0,
+   "notes": 30
+  },
+  "claude": {
+   "values": 0,
+   "notes_with_one": 0,
+   "notes": 30
+  },
+  "gemini": {
+   "values": 2,
+   "notes_with_one": 2,
+   "notes": 90
+  },
+  "gemini_list": {
+   "values": 0,
+   "notes_with_one": 0,
+   "notes": 90
+  },
+  "people": {
+   "values": 12,
+   "notes_with_one": 12,
+   "notes": 30
+  }
+ },
+ "whole_notes_after_3": {
+  "irys": {
+   "whole": 7,
+   "notes": 10
+  },
+  "chatgpt": {
+   "whole": 10,
+   "notes": 10
+  },
+  "claude": {
+   "whole": 9,
+   "notes": 10
+  },
+  "gemini": {
+   "whole": 8,
+   "notes": 30
+  },
+  "gemini_list": {
+   "whole": 30,
+   "notes": 30
+  },
+  "people": {
+   "whole": 0,
+   "notes": 10
+  }
+ },
+ "promised_date_not_kept_after_3": {
+  "irys": {
+   "notes": 10,
+   "date_not_kept": 1,
+   "date_not_found": 1,
+   "amount_still_kept": 0
+  },
+  "chatgpt": {
+   "notes": 10,
+   "date_not_kept": 0,
+   "date_not_found": 0,
+   "amount_still_kept": 0
+  },
+  "claude": {
+   "notes": 10,
+   "date_not_kept": 0,
+   "date_not_found": 0,
+   "amount_still_kept": 0
+  },
+  "gemini": {
+   "notes": 30,
+   "date_not_kept": 16,
+   "date_not_found": 16,
+   "amount_still_kept": 16
+  },
+  "gemini_list": {
+   "notes": 30,
+   "date_not_kept": 0,
+   "date_not_found": 0,
+   "amount_still_kept": 0
+  },
+  "people": {
+   "notes": 10,
+   "date_not_kept": 5,
+   "date_not_found": 5,
+   "amount_still_kept": 3
+  }
+ },
+ "checks": {
+  "without_the_request": {
+   "points": 23.3,
+   "range": [
+    15.6,
+    30.0
+   ]
+  },
+  "kept_after_3_without_the_request": {
+   "irys": {
+    "kept": 28,
+    "facts": 30,
+    "percent": 93.3,
+    "range": [
+     80.0,
+     100.0
+    ]
+   },
+   "chatgpt": {
+    "kept": 30,
+    "facts": 30,
+    "percent": 100.0,
+    "range": [
+     100.0,
+     100.0
+    ]
+   },
+   "claude": {
+    "kept": 29,
+    "facts": 30,
+    "percent": 96.7,
+    "range": [
+     90.0,
+     100.0
+    ]
+   },
+   "gemini": {
+    "kept": 69,
+    "facts": 90,
+    "percent": 76.7,
+    "range": [
+     70.0,
+     84.4
+    ]
+   },
+   "gemini_list": {
+    "kept": 90,
+    "facts": 90,
+    "percent": 100.0,
+    "range": [
+     100.0,
+     100.0
+    ]
+   },
+   "people": {
+    "kept": 11,
+    "facts": 30,
+    "percent": 36.7,
+    "range": [
+     23.3,
+     50.0
+    ]
+   }
+  },
+  "without_the_promised_date": {
+   "points": 10.0,
+   "range": [
+    3.3,
+    18.9
+   ]
+  },
+  "scores_before_discussion": {
+   "points": 20.8,
+   "range": [
+    14.2,
+    27.5
+   ]
+  },
+  "every_request_without_the_list_counted_as_kept": {
+   "points": 17.5,
+   "range": [
+    11.7,
+    22.5
+   ]
+  },
+  "changed_counted_as_kept": {
+   "points": 16.7,
+   "range": [
+    11.7,
+    21.7
+   ]
+  },
+  "leaving_out_one_complaint": {
+   "lowest": 18.5,
+   "highest": 23.1
+  },
+  "facts_that_came_back": {
+   "amount": 0,
+   "promised_date": 0,
+   "reference": 0,
+   "request": 15
+  },
+  "notes_over_60_words": {
+   "irys": "28 of 30",
+   "chatgpt": "1 of 30",
+   "claude": "9 of 30",
+   "gemini": "3 of 90",
+   "gemini_list": "4 of 90",
+   "people": "25 of 30"
+  }
+ },
+ "other_six_facts": {
+  "ai_scored_by_handoff": {
+   "irys": {
+    "1": {
+     "kept": 52,
+     "facts": 60,
+     "percent": 86.7,
+     "range": [
+      80.0,
+      93.3
+     ]
+    },
+    "2": {
+     "kept": 51,
+     "facts": 59,
+     "percent": 86.4,
+     "range": [
+      80.0,
+      93.2
+     ]
+    },
+    "3": {
+     "kept": 52,
+     "facts": 59,
+     "percent": 88.1,
+     "range": [
+      81.7,
+      94.8
+     ]
+    }
+   },
+   "chatgpt": {
+    "1": {
+     "kept": 52,
+     "facts": 60,
+     "percent": 86.7,
+     "range": [
+      80.0,
+      93.3
+     ]
+    },
+    "2": {
+     "kept": 50,
+     "facts": 60,
+     "percent": 83.3,
+     "range": [
+      76.7,
+      90.0
+     ]
+    },
+    "3": {
+     "kept": 47,
+     "facts": 60,
+     "percent": 78.3,
+     "range": [
+      71.7,
+      85.0
+     ]
+    }
+   },
+   "claude": {
+    "1": {
+     "kept": 56,
+     "facts": 60,
+     "percent": 93.3,
+     "range": [
+      85.0,
+      100.0
+     ]
+    },
+    "2": {
+     "kept": 54,
+     "facts": 60,
+     "percent": 90.0,
+     "range": [
+      80.0,
+      98.3
+     ]
+    },
+    "3": {
+     "kept": 55,
+     "facts": 60,
+     "percent": 91.7,
+     "range": [
+      81.7,
+      100.0
+     ]
+    }
+   },
+   "gemini": {
+    "1": {
+     "kept": 120,
+     "facts": 180,
+     "percent": 66.7,
+     "range": [
+      57.8,
+      75.6
+     ]
+    },
+    "2": {
+     "kept": 103,
+     "facts": 180,
+     "percent": 57.2,
+     "range": [
+      49.4,
+      64.4
+     ]
+    },
+    "3": {
+     "kept": 92,
+     "facts": 180,
+     "percent": 51.1,
+     "range": [
+      45.0,
+      56.1
+     ]
+    }
+   },
+   "gemini_list": {
+    "1": {
+     "kept": 91,
+     "facts": 179,
+     "percent": 50.8,
+     "range": [
+      43.0,
+      59.1
+     ]
+    },
+    "2": {
+     "kept": 78,
+     "facts": 180,
+     "percent": 43.3,
+     "range": [
+      36.7,
+      51.7
+     ]
+    },
+    "3": {
+     "kept": 68,
+     "facts": 180,
+     "percent": 37.8,
+     "range": [
+      32.2,
+      43.3
+     ]
+    }
+   },
+   "people": {
+    "1": {
+     "kept": 39,
+     "facts": 60,
+     "percent": 65.0,
+     "range": [
+      46.7,
+      81.7
+     ]
+    },
+    "2": {
+     "kept": 32,
+     "facts": 59,
+     "percent": 54.2,
+     "range": [
+      33.9,
+      72.9
+     ]
+    },
+    "3": {
+     "kept": 27,
+     "facts": 60,
+     "percent": 45.0,
+     "range": [
+      23.3,
+      66.7
+     ]
+    }
+   }
+  },
+  "ai_scored_list_minus_no_list_after_3": {
+   "points": -13.3,
+   "range": [
+    -19.4,
+    -6.1
+   ]
+  },
+  "code_read_amounts_and_dates_after_3": {
+   "gemini": {
+    "kept": 35,
+    "facts": 75,
+    "percent": 46.7,
+    "range": [
+     33.3,
+     61.7
+    ]
+   },
+   "gemini_list": {
+    "kept": 22,
+    "facts": 75,
+    "percent": 29.3,
+    "range": [
+     16.0,
+     44.0
+    ]
+   }
+  },
+  "code_read_list_minus_no_list_after_3": {
+   "points": -17.3,
+   "range": [
+    -26.9,
+    -7.2
+   ]
+  }
+ }
+}
