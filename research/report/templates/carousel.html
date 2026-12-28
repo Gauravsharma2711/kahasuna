@@ -19,12 +19,12 @@ p + p { margin-top:26px; }
 .dark em { font-style:normal; color:#ff7ba6; }
 ol.four { list-style:none; margin:6px 0 44px; } ol.four li { font-size:48px; font-weight:600; padding:19px 0; border-top:3px solid var(--ink); } ol.four li:last-child { border-bottom:3px solid var(--ink); }
 .pair { display:grid; grid-template-columns:1fr 1fr; gap:48px; margin-bottom:36px; } .pair .big { font-size:124px; } .pair p { font-size:33px; line-height:1.35; margin-top:12px; }
-svg.notes { width:100%; }
+
 </style></head><body>
 
 <section class="slide dark"><div style="margin-top:10px"><h1 style="font-size:124px">The AI remembered the money.<br><br><em>It forgot the promise.</em></h1>
-  <p style="font-size:44px;margin-top:56px">It rewrote one complaint three times. By the third note, the date the company had promised was gone.</p></div>
-  <div class="foot"><span>We passed {{complaints}} made-up complaints through AI tools and people. This headline is about one of the AIs, Gemini 3.5 Flash-Lite.</span><span>1 / 8</span></div></section>
+  <p style="font-size:44px;margin-top:56px">That was our first result. Then we tested it again, and the story changed.</p></div>
+  <div class="foot"><span>We passed {{complaints}} made-up complaints through AI tools and people. The headline is about our first test of one of them, Gemini 3.5 Flash-Lite.</span><span>1 / 8</span></div></section>
 
 <section class="slide"><h2>It starts with a complaint</h2>
   <div class="who">The customer wrote:</div>
@@ -48,29 +48,31 @@ svg.notes { width:100%; }
 
 <section class="slide"><div class="big">{{gone_of}}</div>
   <p style="font-size:42px;margin:14px 0 34px">final Gemini notes had lost the promised date. <b>All {{gone_amount}} still had the amount.</b></p>
-  {{grid:10}}
-  <p class="small" style="margin-top:22px">Each sheet is one note. Grey bar: amount. Red bar: promised date. Dashed: not kept.</p>
-  <p style="margin-top:30px"><b>We call it the Clean Note Trap.</b> The note keeps the money, drops the promised date, and doesn’t say so.</p>
+  {{fig:carousel-notes|One small sheet for each final Gemini note. {{gone_of}} lost the promised date and all {{gone_amount}} still had the amount.}}
+  <p class="small" style="margin-top:22px">Each sheet is one note. Grey bar: amount. Red bar: promised date. Dotted: not kept.</p>
+  <p style="margin-top:30px">So we wrote the headline on slide 1. But we had only {{complaints}} complaints. <b>Was it a real rule?</b></p>
   <div class="foot"><span>{{complaints}} complaints, 3 runs each. ChatGPT and Claude kept the date in {{chatgpt_promised_date}} final notes, and Irys in {{irys_promised_date}}.</span><span>5 / 8</span></div></section>
 
-<section class="slide"><h2>One WhatsApp chain turned a refund into a coupon</h2>
-  <div class="who">The customer wrote:</div>
-  <div class="said" style="font-size:48px">{{q:C01|I will not use the coupon. Please refund the full price}} […]</div>
-  <div class="who">The third person passed on:</div>
-  <div class="said" style="font-size:48px">[…] {{q:people-C01-r1-h3|so now you’re confused whether to just use it or file a proper complaint.}}</div>
-  <p style="margin-top:54px">After three retellings, people had kept {{people_3}} key facts across all our chains. No chain still had its reference number.</p>
-  <div class="foot"><span>Not a contest: people retold from memory, while the AIs had the text in front of them.</span><span>6 / 8</span></div></section>
+<section class="slide"><h2>We tested again. The money went missing too.</h2>
+  <div class="pair" style="margin-bottom:22px"><div><div class="big">{{fu_plain_promised_date}}</div><p>final notes kept the promised date</p></div>
+    <div><div class="big" style="color:var(--ink)">{{fu_plain_amount}}</div><p>kept the main amount</p></div></div>
+  <p style="font-size:38px">So our first headline was not a general rule. Some amounts were even <b>changed</b>. A customer wanted ₹8,900 back and mentioned a ₹400 locker card. Note 3 said:</p>
+  <div class="said" style="font-size:44px;margin-top:24px">{{q:plain-F06-r2-h3|Demanding full refund (₹9,300) due to branch closure.}}</div>
+  <p style="font-size:38px;margin-top:30px"><b>We call this the Clean Note Trap:</b> the note reads as finished, but a key fact is gone or wrong.</p>
+  <div class="foot"><span>Gemini 3.5 Flash-Lite, 20 new made-up complaints, 2 runs each, three handoffs. The plan was written before the test.</span><span>6 / 8</span></div></section>
 
-<section class="slide"><h2>Four lines kept the facts</h2>
-  <ol class="four"><li>The amount</li><li>The date they promised</li><li>Your reference number</li><li>What you want</li></ol>
-  <div class="pair"><div><div class="big" style="color:var(--ink)">{{gemini_whole}}</div><p>Gemini notes kept all four facts without the list</p></div>
-    <div><div class="big" style="color:var(--blue)">{{gemini_list_whole}}</div><p>kept all four when we added the list every time</p></div></div>
-  <p style="font-size:34px"><b>A possible cost:</b> other details survived less often, {{gemini_list_other}} with the list against {{gemini_other}} without it.</p>
-  <div class="foot"><span>Gemini 3.5 Flash-Lite, after three handoffs. AI scored the other details.</span><span>7 / 8</span></div></section>
+<section class="slide"><h2>In our test, one sentence fixed it</h2>
+  <p>We added this to the prompt:</p>
+  <div class="said" style="margin:26px 0 54px">Keep every amount, date, reference number and request.</div>
+  <p style="margin-bottom:22px"><b>Final notes that lost or changed the amount, promised date or reference number:</b></p>
+  <div class="pair"><div><div class="big">{{fu_plain_lost}}</div><p>without the sentence</p></div>
+    <div><div class="big" style="color:var(--blue)">{{fu_reminder_lost}}</div><p>with the sentence</p></div></div>
+  <p>Attaching the original complaint did not clearly help.</p>
+  <div class="foot"><span>Gemini 3.5 Flash-Lite. We did not test the sentence on other AIs, or check what else it may cost.</span><span>7 / 8</span></div></section>
 
 <section class="slide dark"><h2 style="font-size:112px;margin-top:40px">Which fact went <em>missing</em> from your last complaint?</h2>
-  <p style="font-size:42px">Before you trust a reply or a ticket summary, check that it still says who promised what, and by when.</p>
-  <p class="small" style="margin-top:44px">This was a small test: {{complaints}} made-up complaints, and the headline is about one small Gemini model. It does not show how often this happens in real support teams.</p>
+  <p style="font-size:42px">Before you trust a reply or a ticket summary, check the amount, the promised date, the reference number and what you asked for.</p>
+  <p class="small" style="margin-top:44px">This was a small test on made-up complaints, and the main findings are about one small Gemini model. It does not show how often this happens in real support teams.</p>
   <p style="font-size:36px;margin-top:44px">Every complaint, note and score is public:<br><b>github.com/Gauravsharma2711/kahasuna</b></p>
   <div class="foot"><span>Gaurav Sharma. #ProveItWithIRYS</span><span>8 / 8</span></div></section>
 </body></html>

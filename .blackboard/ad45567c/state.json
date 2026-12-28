@@ -172,6 +172,65 @@
       "addresses_signals": [
         "s2"
       ]
+    },
+    {
+      "id": "e9",
+      "type": "observation",
+      "label": "Headline did not repeat",
+      "content": "Follow-up test, 20 new complaints, Gemini 3.5 Flash-Lite, plain prompt, after 3 handoffs: 27 of 40 promised dates and 28 of 40 main amounts kept. The first headline (money kept, promise lost) is true of the first test only. File: research/output/followup.json",
+      "source": null,
+      "confidence": 0.9,
+      "status": "active",
+      "tags": [
+        "finding",
+        "followup"
+      ],
+      "created_by": "claude-code",
+      "iteration": 0,
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e10",
+      "type": "observation",
+      "label": "One sentence kept facts",
+      "content": "Adding 'Keep every amount, date, reference number and request.' raised promised dates by 32.5 points (95% range 15 to 52.5, corrected p 0.023, planned). Notes that lost or changed the amount, promised date or reference: 21 of 40 without, 0 of 40 with (counted after seeing the results). File: research/output/followup.json",
+      "source": null,
+      "confidence": 0.8,
+      "status": "active",
+      "tags": [
+        "finding",
+        "followup"
+      ],
+      "created_by": "claude-code",
+      "iteration": 0,
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e11",
+      "type": "gap",
+      "label": "Reminder tested on one model",
+      "content": "The reminder sentence was tested on one small model and made-up complaints, and code checked only amounts, dates and reference numbers. Unknown: other models, real complaints, and whether other details are lost instead.",
+      "source": null,
+      "confidence": 0.7,
+      "status": "active",
+      "tags": [
+        "limit"
+      ],
+      "created_by": "claude-code",
+      "iteration": 0,
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
     }
   ],
   "signals": [
@@ -211,5 +270,5 @@
     "name": "kahasuna"
   },
   "created_at": "2026-12-27T10:16:42.397Z",
-  "updated_at": "2026-12-27T10:32:36.962Z"
+  "updated_at": "2026-12-28T19:41:25.473Z"
 }

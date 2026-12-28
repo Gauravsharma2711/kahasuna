@@ -1,5 +1,6 @@
 """Tests for the report and carousel in phase R9."""
 
+import json
 import re
 import sys
 from pathlib import Path
@@ -36,7 +37,12 @@ def test_the_carousel_uses_the_same_counts_as_the_report(pages):
 
 def test_the_headline_numbers(pages):
     for page in pages.values():
-        assert "16 of 30" in page and "8 of 30" in page and "30 of 30" in page
+        assert all(count in page for count in ("16 of 30", "27 of 40", "28 of 40", "21 of 40", "0 of 40"))
+
+
+def test_the_failed_prediction_is_in_the_abstract(pages):
+    abstract = pages["report"].split("<h2>1. Introduction")[0]
+    assert "did <i>not</i> confirm" in abstract and "one small model" in abstract
 
 
 def test_a_changed_quote_is_refused():
@@ -46,9 +52,45 @@ def test_a_changed_quote_is_refused():
         report.quote(texts, "note", "refund of [[a:₹3,489]] is overdue")
 
 
-def test_the_grid_shows_every_gemini_note():
-    grid = report.note_grid(10, 40, 12)
-    assert (grid.count('"sheet"'), grid.count('"gap promise"'), grid.count('"promise"'), grid.count('"gap amount"')) == (30, 16, 14, 3)
+def test_figures_are_excalidraw_files_made_from_the_current_results():
+    import figures
+    for name, plan in figures.plans().items():
+        scene = json.loads((figures.FOLDER / f"{name}.excalidraw").read_text(encoding="utf-8"))
+        assert scene["type"] == "excalidraw"
+        wanted = [e.get("text") or e.get("label", {}).get("text") for e in plan["elements"]]
+        shown = [e["originalText"] for e in scene["elements"] if e["type"] == "text"]
+        assert sorted(filter(None, wanted)) == sorted(shown)
+        bars = lambda items: [round(e["width"], 3) for e in items if e["type"] == "rectangle"]
+        assert bars(plan["elements"]) == bars(scene["elements"])
+
+
+def test_the_sheets_show_every_gemini_note():
+    import figures
+    boxes = [e for e in figures.sheets().elements if e["type"] == "rectangle"]
+    lost = lambda color: sum(e.get("strokeStyle") == "dotted" and e["strokeColor"] == color for e in boxes)
+    assert (len(boxes), lost(figures.RED), lost(figures.GREY)) == (90, 16, 3)
+
+
+def test_every_figure_table_and_reference_is_used():
+    text = (report.FOLDER / "templates" / "report.html").read_text(encoding="utf-8")
+    for kind, tag in (("Figure", "figcaption"), ("Table", "caption")):
+        numbers = [int(n) for n in re.findall(rf"<{tag}><b>{kind} (\d+)\.", text)]
+        assert numbers == list(range(1, len(numbers) + 1))
+        assert all(re.search(rf"{kind}s? {n}(?!\d)(?!\.</b>)|{kind} \d and {kind} {n}\b", text) for n in numbers)
+    body, references = text.split("<h2>References</h2>")
+    listed = re.findall(r"<li>\[(\d+)\]", references)
+    assert set(re.findall(r"\[(\d)\]", body)) == set(listed)
+
+
+def test_the_paper_is_readable_by_software():
+    """Real text in reading order, a title and accessibility tags."""
+    import pypdfium2
+    pdf = pypdfium2.PdfDocument(report.OUTPUTS["report"])
+    text = " ".join(" ".join(page.get_textpage().get_text_range().split()) for page in pdf)
+    places = [text.find(name) for name in ("Abstract", "1. Introduction", "2. Related work", "3. Method", "4. Results of the main test", "7. Limitations", "8. Conclusion", "Appendix A. Prompts", "Appendix B. One full chain")]
+    assert -1 not in places and places == sorted(places)
+    assert "₹3,849" in text and pypdfium2.raw.FPDFCatalog_IsTagged(pdf)
+    assert "Clean Note Trap" in pdf.get_metadata_dict()["Title"]
 
 
 def test_the_files_fit_the_form():

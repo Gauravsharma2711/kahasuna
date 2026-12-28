@@ -35,6 +35,18 @@ Trukhina and Vashkelis, May 2026. https://arxiv.org/abs/2605.17304
 - Proposes a format that lists what must survive when a chat is shortened, and a way to check it.
 - **What it means for us:** the idea of carrying key facts in a checked list already exists.
 
+## Added on 29 December, for the paper
+
+We opened each page below on 29 December. We read only the abstracts, except number 7, where we also read the results section.
+
+**5. LLM as a Broken Telephone.** Mohamed, Geng, Vazirgiannis and Shang, ACL 2025. https://arxiv.org/abs/2502.20258. They used repeated translation. Errors build up when a model keeps working on its own output. They say careful prompts can reduce this but not avoid it.
+
+**6. The serial reproduction of an urban myth.** Ost, Udell, Dear, Zinken, Blank and Costall, Memory, 2022. https://doi.org/10.1080/09658211.2022.2059514. People passed on two stories through five retellings. Read through Europe PMC.
+
+**7. Spot the BlindSpots.** Mayilvaghanan, Gupta and Kumar, 2025. https://arxiv.org/abs/2508.13124. Twenty models summarised 2,500 real contact centre calls. Named details, which include dates, identifiers and money, were covered least of all the kinds of content they measured. Their table and their text give different percentages for this, so we do not quote a number. They tested one summary for each call, not a chain.
+
+**8. Changes in Medical Errors after Implementation of a Handoff Program.** Starmer and others, New England Journal of Medicine, 2014. https://doi.org/10.1056/NEJMsa1405556. Nine hospitals started a handover programme with a fixed checklist, training and observation. Medical errors fell by 23%. It compares before with after, and the checklist was one part of several. Read through Europe PMC.
+
 ## What we can and cannot claim
 
 - **Not new:** handoffs lose information, some kinds of facts are lost more than others, and focusing on some facts can cost others.

@@ -17,6 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from ai_notes import DATA, GROUPS, ROOT, all_notes, load_complaints
 from score import all_scores, both, pair
 from scoring import amounts, dates
+from stats import most_unseen, sign_flip
 
 RESULTS = ROOT / "research" / "output" / "results.json"
 RESAMPLES, SEED = 10_000, 2026
@@ -89,7 +90,54 @@ def results(data=DATA):
     out["median_words_after_3"] = {g: median(r["words"] for r in pick(last, group=g, type="amount")) for g in GROUPS}
     out["checks"] = checks(rows, data)
     out["other_six_facts"] = other_facts(data)
+    out["audit"] = audit(rows, data)
     return out
+
+
+def compare(first, second):
+    """The difference, with an exact test that treats each complaint as one unit."""
+    names = sorted({r["complaint_id"] for r in first})
+    kept = lambda rows, c: sum(r["status"] == "kept" for r in rows if r["complaint_id"] == c)
+    gaps = [kept(first, c) - kept(second, c) for c in names]
+    return {**difference(first, second), "p": sign_flip(gaps), "complaints_higher": sum(g > 0 for g in gaps), "complaints_lower": sum(g < 0 for g in gaps), "complaints_equal": gaps.count(0)}
+
+
+def worst_type(rows):
+    """We picked the promised date because it was lowest. So compare it with the lowest type in shuffles of the four labels inside each complaint."""
+    names = sorted({r["complaint_id"] for r in rows})
+    kept = np.array([[sum(r["status"] == "kept" for r in pick(rows, complaint_id=c, type=t)) for t in TYPES] for c in names])
+    shuffled = np.random.default_rng(SEED).permuted(np.broadcast_to(kept, (RESAMPLES, *kept.shape)), axis=2).sum(axis=1).min(axis=1)
+    lowest = int(kept.sum(axis=0).min())
+    return {"type": TYPES[int(kept.sum(axis=0).argmin())], "kept": lowest, "p": round((int((shuffled <= lowest).sum()) + 1) / (RESAMPLES + 1), 4)}
+
+
+def order_in_text(data):
+    """Whether each must-keep fact is mentioned 1st, 2nd, 3rd or 4th in its complaint."""
+    out = {}
+    for c in load_complaints(data):
+        ranked = sorted((f for f in c["facts"] if f["must_keep"]), key=lambda f: c["text"].find(f["quote"]))
+        out |= {f["fact_id"]: i for i, f in enumerate(ranked, 1)}
+    return out
+
+
+def audit(rows, data):
+    """Weak points checked on 29 December, after the results were known. See research/FOLLOWUP_PLAN.md."""
+    last, order = pick(rows, handoff=3), order_in_text(data)
+    gemini = [{**r, "order": order[r["fact_id"]]} for r in pick(last, group="gemini")]
+    count = lambda rs: {"kept": sum(r["status"] == "kept" for r in rs), "facts": len(rs)}
+    code = {g: [r for r in others(data)[1] if r["group"] == g and r["handoff"] == 3] for g in GROUPS}
+    names = sorted({r["complaint_id"] for r in rows})
+    return {"list_minus_no_list": compare(pick(last, group="gemini_list"), pick(last, group="gemini")),
+            "gemini_promised_date_minus_amount": compare(pick(gemini, type="promised_date"), pick(gemini, type="amount")),
+            "gemini_lowest_type": worst_type(gemini),
+            "gemini_by_type_and_handoff": {t: {str(h): count(pick(rows, group="gemini", type=t, handoff=h)) for h in (1, 2, 3)} for t in TYPES},
+            "gemini_by_run": {t: [count(pick(gemini, type=t, run=k))["kept"] for k in (1, 2, 3)] for t in TYPES},
+            "gemini_promised_date_by_language": {l: count(pick(gemini, type="promised_date", language=l)) for l in ("English", "Hinglish")},
+            "gemini_promised_date_by_complaint": {c: count(pick(gemini, type="promised_date", complaint_id=c))["kept"] for c in names},
+            "gemini_by_order_in_complaint": {str(i): count(pick(gemini, order=i)) for i in (1, 2, 3, 4)},
+            "other_dates": {g: count([r for r in code[g] if r["kind"] == "date"]) for g in GROUPS},
+            "other_amounts": {g: count([r for r in code[g] if r["kind"] == "amount"]) for g in GROUPS},
+            "highest_rate_that_could_still_show_no_loss": round(100 * most_unseen(len(names)), 1)}
 
 
 def by_note(rows):
@@ -131,7 +179,7 @@ def others(data):
         for f in complaints[n["complaint_id"]]["facts"]:
             if not f["must_keep"] and (f["type"] == "other_amount" or f["type"].endswith("_date")):
                 found = (amounts if f["type"] == "other_amount" else dates)(n["text"])
-                code.append({**place(n), "status": "kept" if f["normalized"] in found else "not_kept"})
+                code.append({**place(n), "kind": "amount" if f["type"] == "other_amount" else "date", "status": "kept" if f["normalized"] in found else "not_kept"})
     return ai, code
 
 

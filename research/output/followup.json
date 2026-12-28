@@ -1,0 +1,725 @@
+{
+ "notes": 360,
+ "main_predictions": {
+  "promised_date_minus_amount_plain": {
+   "points": -2.5,
+   "range": [
+    -27.5,
+    22.5
+   ],
+   "p": 1.0,
+   "complaints_higher": 6,
+   "complaints_lower": 6,
+   "complaints_equal": 8,
+   "p_holm": 1.0
+  },
+  "promised_date_reminder_minus_plain": {
+   "points": 32.5,
+   "range": [
+    15.0,
+    52.5
+   ],
+   "p": 0.0078125,
+   "complaints_higher": 8,
+   "complaints_lower": 0,
+   "complaints_equal": 12,
+   "p_holm": 0.0234375
+  },
+  "promised_date_original_minus_plain": {
+   "points": 7.5,
+   "range": [
+    -2.5,
+    20.0
+   ],
+   "p": 0.5,
+   "complaints_higher": 3,
+   "complaints_lower": 1,
+   "complaints_equal": 16,
+   "p_holm": 1.0
+  }
+ },
+ "promised_date_minus_other_date_plain": {
+  "points": 12.5,
+  "range": [
+   -15.0,
+   40.0
+  ],
+  "p": 0.494140625,
+  "complaints_higher": 8,
+  "complaints_lower": 4,
+  "complaints_equal": 8
+ },
+ "kept": {
+  "plain": {
+   "amount": {
+    "1": {
+     "kept": 33,
+     "facts": 40,
+     "percent": 82.5,
+     "range": [
+      67.5,
+      95.0
+     ]
+    },
+    "2": {
+     "kept": 30,
+     "facts": 40,
+     "percent": 75.0,
+     "range": [
+      60.0,
+      87.5
+     ]
+    },
+    "3": {
+     "kept": 28,
+     "facts": 40,
+     "percent": 70.0,
+     "range": [
+      52.5,
+      87.5
+     ]
+    }
+   },
+   "other_amount": {
+    "1": {
+     "kept": 21,
+     "facts": 40,
+     "percent": 52.5,
+     "range": [
+      32.5,
+      72.5
+     ]
+    },
+    "2": {
+     "kept": 18,
+     "facts": 40,
+     "percent": 45.0,
+     "range": [
+      27.5,
+      62.5
+     ]
+    },
+    "3": {
+     "kept": 16,
+     "facts": 40,
+     "percent": 40.0,
+     "range": [
+      20.0,
+      60.0
+     ]
+    }
+   },
+   "promised_date": {
+    "1": {
+     "kept": 33,
+     "facts": 40,
+     "percent": 82.5,
+     "range": [
+      65.0,
+      95.0
+     ]
+    },
+    "2": {
+     "kept": 30,
+     "facts": 40,
+     "percent": 75.0,
+     "range": [
+      55.0,
+      90.0
+     ]
+    },
+    "3": {
+     "kept": 27,
+     "facts": 40,
+     "percent": 67.5,
+     "range": [
+      47.5,
+      85.0
+     ]
+    }
+   },
+   "other_date": {
+    "1": {
+     "kept": 32,
+     "facts": 40,
+     "percent": 80.0,
+     "range": [
+      65.0,
+      92.5
+     ]
+    },
+    "2": {
+     "kept": 24,
+     "facts": 40,
+     "percent": 60.0,
+     "range": [
+      40.0,
+      77.5
+     ]
+    },
+    "3": {
+     "kept": 22,
+     "facts": 40,
+     "percent": 55.0,
+     "range": [
+      35.0,
+      75.0
+     ]
+    }
+   },
+   "reference": {
+    "1": {
+     "kept": 40,
+     "facts": 40,
+     "percent": 100.0,
+     "range": [
+      100.0,
+      100.0
+     ]
+    },
+    "2": {
+     "kept": 40,
+     "facts": 40,
+     "percent": 100.0,
+     "range": [
+      100.0,
+      100.0
+     ]
+    },
+    "3": {
+     "kept": 40,
+     "facts": 40,
+     "percent": 100.0,
+     "range": [
+      100.0,
+      100.0
+     ]
+    }
+   }
+  },
+  "reminder": {
+   "amount": {
+    "1": {
+     "kept": 40,
+     "facts": 40,
+     "percent": 100.0,
+     "range": [
+      100.0,
+      100.0
+     ]
+    },
+    "2": {
+     "kept": 40,
+     "facts": 40,
+     "percent": 100.0,
+     "range": [
+      100.0,
+      100.0
+     ]
+    },
+    "3": {
+     "kept": 40,
+     "facts": 40,
+     "percent": 100.0,
+     "range": [
+      100.0,
+      100.0
+     ]
+    }
+   },
+   "other_amount": {
+    "1": {
+     "kept": 34,
+     "facts": 40,
+     "percent": 85.0,
+     "range": [
+      72.5,
+      95.0
+     ]
+    },
+    "2": {
+     "kept": 34,
+     "facts": 40,
+     "percent": 85.0,
+     "range": [
+      72.5,
+      95.0
+     ]
+    },
+    "3": {
+     "kept": 34,
+     "facts": 40,
+     "percent": 85.0,
+     "range": [
+      72.5,
+      95.0
+     ]
+    }
+   },
+   "promised_date": {
+    "1": {
+     "kept": 40,
+     "facts": 40,
+     "percent": 100.0,
+     "range": [
+      100.0,
+      100.0
+     ]
+    },
+    "2": {
+     "kept": 40,
+     "facts": 40,
+     "percent": 100.0,
+     "range": [
+      100.0,
+      100.0
+     ]
+    },
+    "3": {
+     "kept": 40,
+     "facts": 40,
+     "percent": 100.0,
+     "range": [
+      100.0,
+      100.0
+     ]
+    }
+   },
+   "other_date": {
+    "1": {
+     "kept": 40,
+     "facts": 40,
+     "percent": 100.0,
+     "range": [
+      100.0,
+      100.0
+     ]
+    },
+    "2": {
+     "kept": 40,
+     "facts": 40,
+     "percent": 100.0,
+     "range": [
+      100.0,
+      100.0
+     ]
+    },
+    "3": {
+     "kept": 40,
+     "facts": 40,
+     "percent": 100.0,
+     "range": [
+      100.0,
+      100.0
+     ]
+    }
+   },
+   "reference": {
+    "1": {
+     "kept": 40,
+     "facts": 40,
+     "percent": 100.0,
+     "range": [
+      100.0,
+      100.0
+     ]
+    },
+    "2": {
+     "kept": 40,
+     "facts": 40,
+     "percent": 100.0,
+     "range": [
+      100.0,
+      100.0
+     ]
+    },
+    "3": {
+     "kept": 40,
+     "facts": 40,
+     "percent": 100.0,
+     "range": [
+      100.0,
+      100.0
+     ]
+    }
+   }
+  },
+  "original": {
+   "amount": {
+    "1": {
+     "kept": 37,
+     "facts": 40,
+     "percent": 92.5,
+     "range": [
+      85.0,
+      100.0
+     ]
+    },
+    "2": {
+     "kept": 30,
+     "facts": 40,
+     "percent": 75.0,
+     "range": [
+      60.0,
+      90.0
+     ]
+    },
+    "3": {
+     "kept": 25,
+     "facts": 40,
+     "percent": 62.5,
+     "range": [
+      42.5,
+      82.5
+     ]
+    }
+   },
+   "other_amount": {
+    "1": {
+     "kept": 25,
+     "facts": 40,
+     "percent": 62.5,
+     "range": [
+      42.5,
+      82.5
+     ]
+    },
+    "2": {
+     "kept": 17,
+     "facts": 40,
+     "percent": 42.5,
+     "range": [
+      25.0,
+      62.5
+     ]
+    },
+    "3": {
+     "kept": 16,
+     "facts": 40,
+     "percent": 40.0,
+     "range": [
+      20.0,
+      60.0
+     ]
+    }
+   },
+   "promised_date": {
+    "1": {
+     "kept": 35,
+     "facts": 40,
+     "percent": 87.5,
+     "range": [
+      75.0,
+      97.5
+     ]
+    },
+    "2": {
+     "kept": 32,
+     "facts": 40,
+     "percent": 80.0,
+     "range": [
+      62.5,
+      95.0
+     ]
+    },
+    "3": {
+     "kept": 30,
+     "facts": 40,
+     "percent": 75.0,
+     "range": [
+      57.5,
+      90.0
+     ]
+    }
+   },
+   "other_date": {
+    "1": {
+     "kept": 32,
+     "facts": 40,
+     "percent": 80.0,
+     "range": [
+      62.5,
+      95.0
+     ]
+    },
+    "2": {
+     "kept": 24,
+     "facts": 40,
+     "percent": 60.0,
+     "range": [
+      42.5,
+      75.0
+     ]
+    },
+    "3": {
+     "kept": 22,
+     "facts": 40,
+     "percent": 55.0,
+     "range": [
+      37.5,
+      72.5
+     ]
+    }
+   },
+   "reference": {
+    "1": {
+     "kept": 40,
+     "facts": 40,
+     "percent": 100.0,
+     "range": [
+      100.0,
+      100.0
+     ]
+    },
+    "2": {
+     "kept": 40,
+     "facts": 40,
+     "percent": 100.0,
+     "range": [
+      100.0,
+      100.0
+     ]
+    },
+    "3": {
+     "kept": 40,
+     "facts": 40,
+     "percent": 100.0,
+     "range": [
+      100.0,
+      100.0
+     ]
+    }
+   }
+  }
+ },
+ "all_five_facts_after_3": {
+  "plain": {
+   "notes_with_all": 6,
+   "notes": 40
+  },
+  "reminder": {
+   "notes_with_all": 34,
+   "notes": 40
+  },
+  "original": {
+   "notes_with_all": 3,
+   "notes": 40
+  }
+ },
+ "status_after_3": {
+  "plain": {
+   "amount": {
+    "changed": 7,
+    "kept": 28,
+    "not_found": 5
+   },
+   "other_amount": {
+    "changed": 7,
+    "kept": 16,
+    "not_found": 17
+   },
+   "promised_date": {
+    "kept": 27,
+    "not_found": 13
+   },
+   "other_date": {
+    "kept": 22,
+    "not_found": 18
+   },
+   "reference": {
+    "kept": 40
+   }
+  },
+  "reminder": {
+   "amount": {
+    "kept": 40
+   },
+   "other_amount": {
+    "kept": 34,
+    "not_found": 5,
+    "not_sure": 1
+   },
+   "promised_date": {
+    "kept": 40
+   },
+   "other_date": {
+    "kept": 40
+   },
+   "reference": {
+    "kept": 40
+   }
+  },
+  "original": {
+   "amount": {
+    "changed": 5,
+    "kept": 25,
+    "not_found": 10
+   },
+   "other_amount": {
+    "changed": 5,
+    "kept": 16,
+    "not_found": 18,
+    "not_sure": 1
+   },
+   "promised_date": {
+    "kept": 30,
+    "not_found": 9,
+    "not_sure": 1
+   },
+   "other_date": {
+    "kept": 22,
+    "not_found": 17,
+    "not_sure": 1
+   },
+   "reference": {
+    "kept": 40
+   }
+  }
+ },
+ "plain_promised_date_by_order": {
+  "before_the_amount": {
+   "kept": 12,
+   "facts": 20,
+   "percent": 60.0,
+   "range": [
+    30.0,
+    85.0
+   ]
+  },
+  "after_the_amount": {
+   "kept": 15,
+   "facts": 20,
+   "percent": 75.0,
+   "range": [
+    50.0,
+    100.0
+   ]
+  }
+ },
+ "plain_promised_date_by_language": {
+  "English": {
+   "kept": 16,
+   "facts": 20,
+   "percent": 80.0,
+   "range": [
+    50.0,
+    100.0
+   ]
+  },
+  "Hinglish": {
+   "kept": 11,
+   "facts": 20,
+   "percent": 55.0,
+   "range": [
+    30.0,
+    80.0
+   ]
+  }
+ },
+ "plain_amount_kept_when_promised_date_gone": {
+  "promised_date_not_kept": 13,
+  "amount_kept": 9
+ },
+ "not_sure_counted_as_kept": {
+  "promised_date_minus_amount_plain": {
+   "points": -2.5,
+   "range": [
+    -27.5,
+    22.5
+   ],
+   "p": 1.0,
+   "complaints_higher": 6,
+   "complaints_lower": 6,
+   "complaints_equal": 8,
+   "p_holm": 1.0
+  },
+  "promised_date_reminder_minus_plain": {
+   "points": 32.5,
+   "range": [
+    15.0,
+    52.5
+   ],
+   "p": 0.0078125,
+   "complaints_higher": 8,
+   "complaints_lower": 0,
+   "complaints_equal": 12,
+   "p_holm": 0.0234375
+  },
+  "promised_date_original_minus_plain": {
+   "points": 10.0,
+   "range": [
+    0.0,
+    22.5
+   ],
+   "p": 0.25,
+   "complaints_higher": 3,
+   "complaints_lower": 0,
+   "complaints_equal": 17,
+   "p_holm": 0.5
+  }
+ },
+ "median_words_after_3": {
+  "plain": 45.5,
+  "reminder": 47.0,
+  "original": 49.0
+ },
+ "notes_over_60_words": {
+  "plain": {
+   "over": 4,
+   "notes": 120
+  },
+  "reminder": {
+   "over": 7,
+   "notes": 120
+  },
+  "original": {
+   "over": 9,
+   "notes": 120
+  }
+ },
+ "invented": {
+  "plain": {
+   "values": 15,
+   "notes_with_one": 15
+  },
+  "reminder": {
+   "values": 3,
+   "notes_with_one": 3
+  },
+  "original": {
+   "values": 15,
+   "notes_with_one": 15
+  }
+ },
+ "retries": 8,
+ "counted_after_seeing_the_results": {
+  "plain": {
+   "notes": 40,
+   "kept_amount_promised_date_and_reference": 19,
+   "complaints_with_a_loss_or_change": 13,
+   "amount_changed": 7,
+   "chains_with_an_invented_value": 7,
+   "notes_with_a_loss_that_use_a_word_for_a_gap": [
+    "plain-F01-1"
+   ]
+  },
+  "reminder": {
+   "notes": 40,
+   "kept_amount_promised_date_and_reference": 40,
+   "complaints_with_a_loss_or_change": 0,
+   "amount_changed": 0,
+   "chains_with_an_invented_value": 1,
+   "notes_with_a_loss_that_use_a_word_for_a_gap": []
+  },
+  "original": {
+   "notes": 40,
+   "kept_amount_promised_date_and_reference": 17,
+   "complaints_with_a_loss_or_change": 14,
+   "amount_changed": 5,
+   "chains_with_an_invented_value": 6,
+   "notes_with_a_loss_that_use_a_word_for_a_gap": [
+    "original-F01-1"
+   ]
+  }
+ }
+}

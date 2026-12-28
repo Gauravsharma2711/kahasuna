@@ -8,8 +8,3 @@ mark.a, mark.p { white-space:nowrap; }
 mark.a { background:var(--amount-wash); }
 mark.p { background:var(--promise-wash); color:var(--promise); }
 mark.x { border-bottom:.12em dashed var(--promise); border-radius:0; padding:0; }
-svg.notes .sheet { fill:#fff; stroke:#bdbdbd; stroke-width:1; }
-svg.notes .amount { fill:#8a8a88; }
-svg.notes .promise { fill:var(--promise); }
-svg.notes .gap { fill:none; stroke:#b0b0b0; stroke-width:1; stroke-dasharray:2.5 2; }
-svg.notes .gap.promise { stroke:var(--promise); }

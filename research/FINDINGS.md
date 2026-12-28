@@ -1,4 +1,26 @@
-# R8 findings
+# Findings
+
+## Update, 29 December: the follow-up test changed the story
+
+We tested our own headline on 20 new complaints with a plan written first (`research/FOLLOWUP_PLAN.md`). Numbers: `research/output/followup.json`, made by `research/src/followup.py`. All of it is Gemini 3.5 Flash-Lite, after three handoffs, scored only by code.
+
+| Prediction | Difference in points (95% range) | Corrected p | Held? |
+| --- | --- | --- | --- |
+| 1. The promised date is lost more than the main amount | -2.5 (-27.5 to 22.5) | 1.00 | **No** |
+| 2. A general reminder keeps the promised date better | +32.5 (15 to 52.5) | 0.023 | **Yes** |
+| 3. Attaching the original keeps the promised date better | +7.5 (-2.5 to 20) | 1.00 | Not shown |
+
+- **The headline is not a general rule.** With the plain prompt, 27 of 40 promised dates and 28 of 40 main amounts were kept. "The AI remembered the money. It forgot the promise." is true of the first test only.
+- **One sentence kept the facts.** "Keep every amount, date, reference number and request." Without it, 21 of 40 final notes had lost or changed the amount, the promised date or the reference number. With it, 0 of 40. We thought of this combined count after seeing the results. Prediction 2 was fixed before.
+- **Some amounts were changed, not lost.** In 7 of 40 final notes, Gemini had turned the amounts into a new total. ₹8,900 and ₹400 became "full refund (₹9,300)". Noticed after seeing the results.
+- **The Clean Note Trap is now wider:** a handover note that reads as finished, although a key fact from the complaint is missing or changed, and the note does not say so.
+- **Limits:** one small model, made-up complaints written by AI that knew what we expected, and code checked only amounts, dates and reference numbers.
+
+We also checked the main test again (the `audit` part of `results.json`). The gain from the list has p = 0.004. The promised date was the lowest fact with p = 0.002, even allowing for picking the lowest. But Gemini lost other dates just as often (17 of 45 kept), and the follow-up shows that ten complaints were too few for a general rule.
+
+Everything below is the first write-up from R8, about the main test only.
+
+# R8 findings: the main test
 
 Every number here comes from `research/output/results.json`, made by `research/src/findings.py`. Gaurav chose the headline, the name and the example on 28 December.
 
@@ -85,9 +107,7 @@ We chose this count after seeing the results.
 
 ## Charts
 
-1. `research/output/charts/1_survival_by_handoff.png`
-2. `research/output/charts/2_people_beside_ai.png`
-3. `research/output/charts/3_with_and_without_the_list.png`
+The figures are in `research/report/figures/`, made by `research/src/figures.py`. Open the `.excalidraw` files at excalidraw.com to edit them.
 
 ## We tried to prove ourselves wrong
 

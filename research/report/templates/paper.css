@@ -1,0 +1,32 @@
+@page { size:A4; margin:21mm 22mm 20mm; @bottom-center { content:counter(page); font:9pt Cambria,serif; color:#444; } @top-right { content:"The Clean Note Trap"; font:italic 8.5pt Cambria,serif; color:#666; } }
+@page :first { @top-right { content:""; } }
+* { box-sizing:border-box; margin:0; padding:0; }
+html { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+body { font:10.6pt/1.42 Cambria,Georgia,serif; color:#1b1b1f; background:#fff; }
+a { color:#1d4f8c; text-decoration:none; }
+header p { text-align:center; } header { text-align:center; margin:0 0 4.5mm; }
+h1 { font-size:25pt; line-height:1.18; font-weight:700; }
+.subtitle { font-size:13.5pt; margin-top:1.6mm; color:#3a3a40; }
+.author { font-size:12pt; margin-top:3.4mm; font-weight:700; }
+.where { font-size:9.6pt; color:#444; margin-top:.8mm; line-height:1.45; }
+h2 { font-size:14pt; line-height:1.25; margin:6.2mm 0 2mm; break-after:avoid; }
+h3 { font-size:11.4pt; line-height:1.3; margin:4.2mm 0 1.3mm; break-after:avoid; }
+p { margin-bottom:2.3mm; text-align:justify; orphans:2; widows:2; }
+ul,ol { padding-left:6.5mm; margin-bottom:2.6mm; } li { margin-bottom:.9mm; }
+section.abstract { border-top:.9pt solid #1b1b1f; border-bottom:.9pt solid #1b1b1f; padding:3.4mm 0 1.6mm; margin-bottom:5mm; }
+section.abstract h2 { font-size:11.5pt; margin:0 0 1.2mm; }
+section.abstract p { font-size:10pt; line-height:1.42; }
+figure { margin:3.6mm 0 4.4mm; break-inside:avoid; text-align:center; }
+figure img { display:inline-block; }
+figcaption, caption { font-size:9.2pt; line-height:1.36; color:#2e2e34; text-align:left; }
+figcaption { margin-top:2mm; }
+table.t { border-collapse:collapse; width:100%; font-size:9.4pt; line-height:1.32; margin:3.4mm 0 4.6mm; break-inside:avoid; border-bottom:.9pt solid #1b1b1f; }
+caption { caption-side:top; margin-bottom:1.5mm; padding-bottom:1.5mm; }
+th { text-align:left; font-weight:700; border-top:.9pt solid #1b1b1f; border-bottom:.6pt solid #1b1b1f; padding:1.3mm 2.5mm 1.3mm 0; vertical-align:bottom; }
+td { padding:1.05mm 2.5mm 1.05mm 0; vertical-align:top; }
+table.rows td { border-bottom:.4pt solid #d5d5da; }
+code { font:9.2pt Consolas,monospace; }
+pre { font:8.8pt/1.45 Consolas,monospace; background:#f5f5f7; border:.5pt solid #dcdce0; padding:2.6mm 3.4mm; margin:1.4mm 0 3.2mm; white-space:pre-wrap; break-inside:avoid; }
+blockquote { margin:1.6mm 6mm 2.8mm; font-size:10pt; } blockquote small { display:block; font-size:9pt; color:#555; margin-top:.5mm; }
+ol.refs { padding-left:0; list-style:none; font-size:9.6pt; line-height:1.4; } ol.refs li { padding-left:7.5mm; text-indent:-7.5mm; margin-bottom:1.5mm; break-inside:avoid; }
+h2.new { break-before:page; margin-top:0; }

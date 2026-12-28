@@ -68,3 +68,25 @@ def test_results_file_matches_the_scores():
     import json
     saved = json.loads(f.RESULTS.read_text(encoding="utf-8"))
     assert saved == json.loads(json.dumps(f.results()))
+
+
+def test_the_lowest_type_test_allows_for_picking_it_afterwards():
+    lost = [row(f"C{i:02d}", "changed" if t == "promised_date" else "kept", kind=t) for i in range(1, 11) for t in f.TYPES]
+    assert f.worst_type(lost)["type"] == "promised_date" and f.worst_type(lost)["p"] < 0.001
+    assert f.worst_type([{**r, "status": "kept"} for r in lost])["p"] == 1
+
+
+def test_compare_counts_whole_complaints():
+    a = [row(f"C{i:02d}", "kept") for i in range(1, 11)]
+    b = [row(f"C{i:02d}", "kept" if i > 8 else "changed") for i in range(1, 11)]
+    assert f.compare(a, b) == {"points": 80.0, "range": [50.0, 100.0], "p": 2 / 2 ** 8, "complaints_higher": 8, "complaints_lower": 0, "complaints_equal": 2}
+
+
+def test_the_audit_agrees_with_the_main_tables():
+    r = f.results()
+    a = r["audit"]
+    assert {t: a["gemini_by_type_and_handoff"][t]["3"]["kept"] for t in f.TYPES} == {t: r["by_fact_after_3"]["gemini"][t]["kept"] for t in f.TYPES}
+    assert sum(a["gemini_promised_date_by_complaint"].values()) == 14 == sum(v["kept"] for v in a["gemini_promised_date_by_language"].values())
+    assert sum(v["kept"] for v in a["gemini_by_order_in_complaint"].values()) == r["kept_by_handoff"]["gemini"]["3"]["kept"]
+    read = r["other_six_facts"]["code_read_amounts_and_dates_after_3"]["gemini"]
+    assert a["other_dates"]["gemini"]["kept"] + a["other_amounts"]["gemini"]["kept"] == read["kept"]

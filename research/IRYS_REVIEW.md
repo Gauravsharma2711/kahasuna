@@ -26,3 +26,5 @@ On 29 December 2026 Gaurav gave the draft report to Irys and asked it to list we
 - **Leave out the author's surname.** We kept it, because readers will see that it matches. We now say there is no evidence of a link.
 
 Irys worked from the report's text only. It said it had not seen the scores, the papers or the chart images.
+
+This review was of the draft before the follow-up test and the new paper format. Irys has not seen the final paper. The follow-up test later showed that Irys was right to call the headline too broad.

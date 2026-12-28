@@ -4,11 +4,11 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** R9 is done. R10 Publish and submit is next and waits for Gaurav's go-ahead.
+- **Current phase:** R9 is done, and the paper was then strengthened with a follow-up test (29 Dec). R10 Publish and submit is next and waits for Gaurav's go-ahead.
 - **Next action:** Prepare the form answers and the LinkedIn post. Gaurav posts, thanks the players and submits Challenge 01.
-- **Blocked by:** nothing
-- **Report and carousel:** `research/report/`. Edit the text in `research/report/templates/`, then run `research/src/report.py`. It fills in the numbers from the result files and stops if a quote is not word for word.
-- **Results:** `research/output/results.json`, made by `research/src/findings.py`. Charts: `research/src/charts.py`. The 12 discussed notes use the decision in `settled.csv`. Do not run `score.py pages` again.
+- **Blocked by:** nothing. Gaurav should confirm the new paper title, because the follow-up test did not support his first headline.
+- **Paper and carousel:** `research/report/`. Edit the text in `research/report/templates/`, then run `research/src/report.py`. It fills in the numbers from the result files and stops if a quote is not word for word. Figures: `research/src/figures.py` makes them with Excalidraw.
+- **Results:** `research/output/results.json`, made by `research/src/findings.py`. Follow-up test: `research/output/followup.json`, made by `research/src/followup.py`. The 12 discussed notes use the decision in `settled.csv`. Do not run `score.py pages` again.
 
 ## Phases
 
@@ -57,6 +57,10 @@ Update this file at the end of every phase and whenever a decision changes.
 | 28 Dec | The finding is named The Clean Note Trap. The example is Gemini, C01, run 1. Details and limits: `research/FINDINGS.md`. |
 | 29 Dec | Gaurav asked Claude to write the report's opening and ending from our own data instead of writing them himself. They use only the interviews and results. No personal story was invented. |
 | 29 Dec | The headline stays "It forgot the promise." Claude suggested "date" after two reader tests, and Gaurav did not take it up. |
+| 29 Dec | Before R10, Gaurav asked for the weak points to be fixed, a standard research paper format and Excalidraw figures. The old matplotlib charts were removed. |
+| 29 Dec | A follow-up test was added: 20 new complaints, three prompts, 360 Gemini notes. Plan: `research/FOLLOWUP_PLAN.md`, in commit `0f3e7b3`, before the first note. |
+| 29 Dec | The follow-up did not support the headline "The AI remembered the money. It forgot the promise." Claude changed the paper's title to "The Clean Note Trap: How AI Handover Notes Lose Key Facts, and the One Sentence That Kept Them". The old headline stays in the paper and carousel as our first result, which we then corrected. Gaurav has not confirmed this yet. |
+| 29 Dec | The Clean Note Trap now means any key fact that is missing or changed without the note saying so, not only the promised date. |
 
 ## Facts we have checked
 
@@ -116,12 +120,17 @@ Add a number only when it exists in a file. Include the file path.
 | 8 of 30 against 30 of 30 | Gemini notes with all four must-keep facts after 3 handoffs, without and with the list. Counted after seeing the results | `research/output/results.json` |
 | 14 of 30 | Promised dates kept by Gemini after 3 handoffs, without the list | `research/output/results.json` |
 | 36, 40, 39 and 14 of 40 | Must-keep facts kept after 3 handoffs by Irys, ChatGPT, Claude and people. Not a ranking | `research/output/results.json` |
+| 27 of 40 and 28 of 40 | Follow-up: promised dates and main amounts kept by Gemini with the plain prompt. The headline pattern did not repeat | `research/output/followup.json` |
+| 21 of 40 against 0 of 40 | Follow-up: final Gemini notes that lost or changed the amount, promised date or reference, without and with the general reminder. Counted after seeing the results | `research/output/followup.json` |
+| +32.5 points (15 to 52.5), corrected p = 0.023 | Follow-up: gain in promised dates from the general reminder. Planned before the test | `research/output/followup.json` |
 | 60 of 60 (100%) each, kappa 1.0 | Agreement on amount, promised date and reference, before discussion | `research/output/agreement.json` |
 
 ## Deviations from the research protocol
 
 - 28 Dec, R7: `TECH_SPEC.md` tells code to ignore a number without a currency sign. That would score a note such as "7200 extra" as not found. When the right amount is not there with a currency sign, and such a number of 100 or more is, code now leaves the score empty and Gaurav decides. This was fixed before any result was seen. It affects 12 of the 300 notes. What counts as kept, changed or not found did not change.
 - 28 Dec, R6: the first question asks about a problem with a company, but all five people talked about government paperwork. We kept their answers and say this openly.
+- 29 Dec, follow-up test: this is an addition. The main protocol, data and results did not change. Its own plan allowed one retry for each note. One note (`original-F01-r1-h3`) needed three tries because Google's server was busy (HTTP 503). Seven others needed one retry. No answer was thrown away.
+- 29 Dec: the follow-up plan was committed before the first note but pushed together with the results, so its time is our own record.
 
 ## Later (not for this hackathon)
 

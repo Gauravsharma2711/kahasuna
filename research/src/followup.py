@@ -6,6 +6,7 @@
 """
 
 import json
+import re
 import sys
 import time
 from collections import Counter
@@ -15,9 +16,9 @@ from statistics import median
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from ai_notes import DATA, PROMPT, ROOT, SECONDS_BETWEEN, WAIT_BEFORE_RETRY, Temporary, ask_gemini, make_row, note_id, read_csv, read_key, timestamp, write_csv
 from chains import COLUMNS, Problem
-from findings import difference, pick, share
+from findings import compare, pick, share
 from scoring import _amounts, amounts, dates, invented, references, score_amount, score_date, score_reference
-from stats import holm, sign_flip
+from stats import holm
 
 FOLDER = DATA / "followup"
 OUTPUT = ROOT / "research" / "output" / "followup.json"
@@ -131,13 +132,6 @@ def load(folder=FOLDER):
              "date_first": before(complaints[n["complaint_id"]], "promised_date", "amount")} for n in notes for kind, status in score(complaints[n["complaint_id"]], n["text"]).items()]
 
 
-def compare(first, second):
-    names = sorted({r["complaint_id"] for r in first})
-    kept = lambda rows, c: sum(r["status"] == "kept" for r in rows if r["complaint_id"] == c)
-    gaps = [kept(first, c) - kept(second, c) for c in names]
-    return {**difference(first, second), "p": sign_flip(gaps), "complaints_higher": sum(g > 0 for g in gaps), "complaints_lower": sum(g < 0 for g in gaps), "complaints_equal": gaps.count(0)}
-
-
 def comparisons(rows):
     last = pick(rows, handoff=3)
     of = lambda arm, kind: pick(last, group=arm, type=kind)
@@ -170,7 +164,28 @@ def results(folder=FOLDER):
             "notes_over_60_words": {a: {"over": sum(w > 60 for w in words[a]), "notes": len(words[a])} for a in ARMS},
             "invented": {a: {"values": sum(len(invented(complaints[n["complaint_id"]], n["text"])) for n in notes if n["group"] == a),
                              "notes_with_one": sum(bool(invented(complaints[n["complaint_id"]], n["text"])) for n in notes if n["group"] == a)} for a in ARMS},
-            "retries": sum(int(n["retry"]) > 0 for n in notes)}
+            "retries": sum(int(n["retry"]) > 0 for n in notes),
+            "counted_after_seeing_the_results": afterwards(last, notes, complaints)}
+
+
+KEY = ("amount", "promised_date", "reference")
+OPEN_GAP = re.compile(r"\b(?:not (?:provided|given|stated|specified|mentioned|available|known|clear)|unknown|unspecified|unclear|missing|pata nahi)\b", re.I)
+
+
+def afterwards(last, notes, complaints):
+    """Not in the plan. We thought of these counts after reading the results."""
+    status = {}
+    for r in last:
+        status.setdefault((r["group"], r["complaint_id"], r["run"]), {})[r["type"]] = r["status"]
+    whole = lambda s: all(s[k] == "kept" for k in KEY)
+    text = {(n["group"], n["complaint_id"], int(n["run"])): n["text"] for n in notes if n["handoff"] == "3"}
+    made_up = {(n["group"], n["complaint_id"], int(n["run"])) for n in notes if invented(complaints[n["complaint_id"]], n["text"])}
+    arm = lambda a: {k: s for k, s in status.items() if k[0] == a}
+    return {a: {"notes": len(arm(a)), "kept_amount_promised_date_and_reference": sum(map(whole, arm(a).values())),
+                "complaints_with_a_loss_or_change": len({k[1] for k, s in arm(a).items() if not whole(s)}),
+                "amount_changed": sum(s["amount"] == "changed" for s in arm(a).values()),
+                "chains_with_an_invented_value": sum(k[0] == a for k in made_up),
+                "notes_with_a_loss_that_use_a_word_for_a_gap": sorted("-".join(map(str, k)) for k, s in arm(a).items() if not whole(s) and OPEN_GAP.search(text[k]))} for a in ARMS}
 
 
 def gone(last):

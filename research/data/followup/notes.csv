@@ -1,0 +1,1708 @@
+note_id,complaint_id,group,run,handoff,date_time,model_or_mode,word_count,retry,text
+plain-F01-r1-h1,F01,plain,1,1,2026-12-29T00:29:55+05:30,gemini-3.5-flash-lite,57,0,"**Handover Note:**
+
+**Passenger:** Name not provided 
+**PNR/Baggage Ref:** MGD-403817 (Pune-Guwahati, 11 Dec). 
+**Issue:** Delayed bag with wedding clothes/camera + 3 others missing from same flight. 5 prior calls made with conflicting location updates. 
+**Demands:** 
+1. Deliver suitcase to home address (not airport). 
+2. Reimburse ₹6,740 for emergency clothes/shoes. 
+*Note: App previously issued an unhelpful ₹500 meal voucher.*"
+plain-F01-r1-h2,F01,plain,1,2,2026-12-29T00:30:04+05:30,gemini-3.5-flash-lite,45,0,"**Handover Note:**
+
+**Ref:** MGD-403817 (Pune-Guwahati, 11 Dec). 4 bags missing. 5 prior frustrated calls with conflicting updates. 
+**Demands:** 
+1. Home delivery for the wedding/camera bag. 
+2. ₹6,740 reimbursement for emergency clothes/shoes. 
+**Context:** App incorrectly issued a ₹500 meal voucher. Passenger needs accurate tracking and empathy."
+plain-F01-r1-h3,F01,plain,1,3,2026-12-29T00:30:05+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+**Ref:** MGD-403817 (Pune-Guwahati, 11 Dec). 4 bags missing. Highly frustrated (5 prior conflicting calls). 
+
+**Actions Required:** 
+1. Arrange home delivery for the wedding/camera bag immediately. 
+2. Process ₹6,740 reimbursement for emergency clothes/shoes. 
+3. Provide accurate tracking. 
+
+**Context:** Ignore the erroneous ₹500 meal voucher issued by the app. Lead with empathy."
+reminder-F01-r1-h1,F01,reminder,1,1,2026-12-29T00:30:10+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note:**
+
+Passenger flew Meghdoot Air Pune-Guwahati on 11 Dec (Ref: MGD-403817). Suitcase promised by 19 Dec; still missing. Four passengers affected total; 5 follow-up calls made. Received ₹500 meal voucher via app. Passenger demands reimbursement of ₹6,740 for emergency clothes/shoes and home delivery of the bag, not airport pickup."
+reminder-F01-r1-h2,F01,reminder,1,2,2026-12-29T00:30:14+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note:**
+
+Passenger flew Meghdoot Air Pune-Guwahati on 11 Dec (Ref: MGD-403817). Suitcase promised by 19 Dec; still missing. Four passengers affected total; 5 follow-up calls made. Received ₹500 meal voucher via app. Passenger demands reimbursement of ₹6,740 for emergency clothes/shoes and home delivery of the bag, not airport pickup."
+reminder-F01-r1-h3,F01,reminder,1,3,2026-12-29T00:30:18+05:30,gemini-3.5-flash-lite,47,0,"Passenger flew Meghdoot Air Pune-Guwahati on 11 Dec (Ref: MGD-403817). Suitcase promised by 19 Dec; still missing. Four passengers affected; 5 follow-up calls made. Received ₹500 meal voucher via app. Passenger demands reimbursement of ₹6,740 for emergency clothes/shoes and home delivery of the bag, not airport pickup."
+original-F01-r1-h1,F01,original,1,1,2026-12-29T00:30:23+05:30,gemini-3.5-flash-lite,58,0,"**Handover Note:**
+
+**Passenger:** Name unavailable (PNR: MGD-403817, Pune-Guwahati, 11 Dec).  
+**Issue:** Delayed bag with wedding clothes/camera + 3 others missing on same flight. 5 previous calls unresolved (location unknown).  
+**Demands:** Deliver suitcase to home address (not airport) and reimburse ₹6,740 for emergency shopping (2 kurtas, shoes).  
+**Status:** High frustration. App meal voucher provided; monetary reimbursement pending. Action required."
+original-F01-r1-h2,F01,original,1,2,2026-12-29T00:30:28+05:30,gemini-3.5-flash-lite,45,0,"**Passenger:** Name unavailable (PNR: MGD-403817, Pune-Guwahati, 11 Dec).
+
+**Issue:** Delayed bag (wedding clothes/camera). 5 unresolved calls; location unknown. 
+
+**Demands:** Deliver suitcase to home address (not airport) and reimburse ₹6,740 for emergency shopping. 
+
+**Status:** High frustration. App meal voucher provided; monetary reimbursement pending. Urgent action required."
+original-F01-r1-h3,F01,original,1,3,2026-12-29T00:31:54+05:30,gemini-3.5-flash-lite,43,2,"**Handover:**
+
+PNR MGD-403817 (Pune-Guwahati, 11 Dec). 
+
+Passenger is extremely frustrated due to 5 failed follow-ups. Bag location still unknown. 
+
+**Immediate actions required:**
+1. Trace bag urgently and dispatch directly to home address (no airport pickups). 
+2. Process reimbursement of ₹6,740 for emergency clothes/shoes."
+plain-F02-r1-h1,F02,plain,1,1,2026-12-29T00:32:03+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note:**
+
+Customer furious. Service desk missed 22 Dec technician visit for leaking Nirjal Home purifier (NRJ-590264). Mother slipped; buying water cans daily. Paid ₹4,350 for annual plan starting 28 Nov; wants immediate cancellation and full refund due to broken trust. Refuses third-party repair to protect warranty. Urgent call-back required."
+plain-F02-r1-h2,F02,plain,1,2,2026-12-29T00:32:07+05:30,gemini-3.5-flash-lite,37,0,"**Handover Note:**
+
+Furious customer (NRJ-590264); missed 22 Dec tech visit caused mother's slip and daily water expenses. Paid ₹4,350 on 28 Nov; demands immediate cancellation and full refund. Refuses third-party repair to protect warranty. Requires urgent call-back."
+plain-F02-r1-h3,F02,plain,1,3,2026-12-29T00:32:17+05:30,gemini-3.5-flash-lite,33,0,"**Handover Note:**
+
+Furious customer (NRJ-590264) demands immediate cancellation and full refund after missed 22 Dec tech visit caused injury/expenses. Paid ₹4,350 on 28 Nov. Rejects third-party repair to protect warranty. **Urgent call-back required.**"
+reminder-F02-r1-h1,F02,reminder,1,1,2026-12-29T00:32:19+05:30,gemini-3.5-flash-lite,58,0,"**Handover Note:**
+
+* **Customer:** Requests plan cancellation and ₹4,350 refund due to missed technician visit on 22 December.
+* **Details:** Nirjal Home water purifier leaking from bottom; service request NRJ-590264.
+* **Context:** Annual plan started 28 November (paid ₹4,350). Customer lost trust after a no-show and is currently buying water cans. 
+* **Action Required:** Process cancellation and refund."
+reminder-F02-r1-h2,F02,reminder,1,2,2026-12-29T00:32:22+05:30,gemini-3.5-flash-lite,46,0,"**Handover Note:**
+
+Customer Nirjal requests plan cancellation and ₹4,350 refund (paid 28 November) due to a missed technician visit on 22 December. 
+Water purifier (NRJ-590264) is leaking from the bottom. 
+Customer lost trust and is buying water cans. 
+
+**Action Required:** Process cancellation and ₹4,350 refund immediately."
+reminder-F02-r1-h3,F02,reminder,1,3,2026-12-29T00:32:27+05:30,gemini-3.5-flash-lite,44,0,"Customer Nirjal requests plan cancellation and ₹4,350 refund (paid 28 November) due to a missed technician visit on 22 December. 
+Water purifier (NRJ-590264) is leaking from the bottom. 
+Customer lost trust and is buying water cans. 
+
+**Action Required:** Process cancellation and ₹4,350 refund immediately."
+original-F02-r1-h1,F02,original,1,1,2026-12-29T00:32:32+05:30,gemini-3.5-flash-lite,58,0,"**Handover Note:**
+
+Customer is furious due to a missed technician visit (SR: NRJ-590264). Their Nirjal Home purifier is leaking, causing a slip hazard and forcing them to buy water cans. They have an active yearly plan (paid ₹4,350, started 28 Nov) and refused external repairs to protect warranty. 
+
+**Demand:** Immediate plan cancellation and full refund. Trust is broken."
+original-F02-r1-h2,F02,original,1,2,2026-12-29T00:32:35+05:30,gemini-3.5-flash-lite,51,0,"Customer (SR: NRJ-590264) is furious over a missed technician visit for their leaking purifier. Mother nearly slipped, and they now rely on heavy water cans. They rejected external repairs to protect warranty. 
+
+**Demand:** Immediate cancellation of the ₹4,350 yearly plan and a full refund due to broken trust. Action required urgently."
+original-F02-r1-h3,F02,original,1,3,2026-12-29T00:32:40+05:30,gemini-3.5-flash-lite,51,0,"SR: NRJ-590264. Customer is furious after a technician no-show for a leaking purifier. Mother slipped last week, and they now buy heavy water cans. Customer demands immediate cancellation and a full refund of their ₹4,350 annual plan due to broken trust. **Action:** Contact urgently to process the refund and cancellation request."
+plain-F03-r1-h1,F03,plain,1,1,2026-12-29T00:32:45+05:30,gemini-3.5-flash-lite,46,0,"**Handover Note:**
+
+**Issue:** Booking SNJ-271906 lost due to hotel error on Dec 5; guest stranded with elderly father and kids. 
+**Commitment:** Manager Mr Dutta promised full advance refund (₹7,280) by Dec 16. 
+**Status:** Refund pending; emails ignored. 
+**Action Required:** Process ₹7,280 refund immediately. Guest rejects vouchers/discounts."
+plain-F03-r1-h2,F03,plain,1,2,2026-12-29T00:32:51+05:30,gemini-3.5-flash-lite,42,0,"**Handover Note:**
+
+**Issue:** SNJ-271906 lost due to hotel error; guest stranded with family. 
+**Commitment:** Mr Dutta promised full refund (₹7,280) by Dec 16. 
+**Status:** Pending, emails ignored. 
+**Action Required:** Process ₹7,280 refund immediately. Guest strictly rejects vouchers or discounts. Follow up urgently."
+plain-F03-r1-h3,F03,plain,1,3,2026-12-29T00:32:57+05:30,gemini-3.5-flash-lite,35,0,"**Handover Note:**
+
+**Issue:** SNJ-271906 (hotel error, guest stranded).  
+**Commitment:** Mr Dutta promised full refund (₹7,280) by Dec 16.  
+**Status:** Pending, emails ignored.  
+**Action Required:** Process ₹7,280 refund immediately. Guest strictly rejects vouchers/discounts. Urgent follow-up required."
+reminder-F03-r1-h1,F03,reminder,1,1,2026-12-29T00:32:58+05:30,gemini-3.5-flash-lite,49,0,"**Handover Note:**
+
+Guest’s booking reference SNJ-271906 at Hotel Saanjh Residency on 5 Dec was dishonoured despite confirmation. Manager Mr Dutta promised full advance refund of ₹7,280 by 16 Dec, but only auto-replies sent since. Guest rejected alternative stays/free nights, wants ₹7,280 credited to bank immediately. (Ignore ₹1,150 taxi claim)."
+reminder-F03-r1-h2,F03,reminder,1,2,2026-12-29T00:33:03+05:30,gemini-3.5-flash-lite,39,0,"Ref: SNJ-271906 (Hotel Saanjh Residency, 5 Dec). Booking dishonoured. Mr Dutta promised full advance refund of ₹7,280 by 16 Dec; only auto-replies sent since. Guest rejected alternative stays/free nights, wants ₹7,280 credited to bank immediately. (Ignore ₹1,150 taxi claim)."
+reminder-F03-r1-h3,F03,reminder,1,3,2026-12-29T00:33:08+05:30,gemini-3.5-flash-lite,39,0,"Ref: SNJ-271906 (Hotel Saanjh Residency, 5 Dec). Booking dishonoured. Mr Dutta promised full advance refund of ₹7,280 by 16 Dec; only auto-replies sent since. Guest rejected alternative stays/free nights, wants ₹7,280 credited to bank immediately. (Ignore ₹1,150 taxi claim)."
+original-F03-r1-h1,F03,original,1,1,2026-12-29T00:33:18+05:30,gemini-3.5-flash-lite,56,0,"**Handover Note:**
+
+**Guest:** Family trip (elderly father, children).
+**Issue:** Booking SNJ-271906 (Hotel Saanjh Residency) was missing on 5 Dec after a 9-hour drive. Forced to find alternate stay.
+**Manager's Promise:** Mr. Dutta promised full advance refund (₹7,280) by 16 Dec. 
+**Status:** Refund overdue; emails ignored. Guest declined free stay/discounts.
+**Action Required:** Process ₹7,280 bank refund immediately."
+original-F03-r1-h2,F03,original,1,2,2026-12-29T00:33:22+05:30,gemini-3.5-flash-lite,51,0,"**Handover Note:**
+
+**Issue:** Booking SNJ-271906 was missing on 5 Dec. Guest forced to find alternate stay late at night.
+**Status:** Manager Mr. Dutta promised a full advance refund (₹7,280) by 16 Dec, but it is overdue and emails are ignored. Guest rejected vouchers/discounts.
+**Action Required:** Immediately process the ₹7,280 bank refund."
+original-F03-r1-h3,F03,original,1,3,2026-12-29T00:33:23+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+**Issue:** Booking SNJ-271906 (arrival 5 Dec) was missing; guest forced to find alternate accommodation. 
+**Status:** Manager Mr. Dutta promised a full advance refund (₹7,280) by 16 Dec, but it is overdue and emails are ignored. Guest refuses vouchers.
+**Action Required:** Immediately process the ₹7,280 bank refund and update the guest."
+plain-F04-r1-h1,F04,plain,1,1,2026-12-29T00:33:28+05:30,gemini-3.5-flash-lite,64,0,"**Handover Note:**
+
+Customer (1BHK, lives alone) received an inflated bill of ₹6,185 (normal: ₹1,240) due to an estimated reading on 3 Dec. 
+
+Active complaint: **UJP-836150** (logged early Dec). Inspector visit promised by 20 Dec but never happened (confirmed by gate guard). Meter photos submitted twice. 
+
+Customer works from home. **Action:** Put payment/disconnection hold on account and urgently dispatch an inspector to test the meter."
+plain-F04-r1-h2,F04,plain,1,2,2026-12-29T00:33:32+05:30,gemini-3.5-flash-lite,51,0,"**Handover Note:**
+
+Customer (lives alone) received a ₹6,185 inflated bill (normal: ₹1,240) due to a Dec 3 estimated reading. 
+
+Active complaint: **UJP-836150**. Inspector visit promised by Dec 20 was missed. Meter photos submitted twice. Customer works from home. 
+
+**Action:** Place a payment/disconnection hold and urgently dispatch an inspector for meter testing."
+plain-F04-r1-h3,F04,plain,1,3,2026-12-29T00:33:37+05:30,gemini-3.5-flash-lite,47,0,"**Handover Note:**
+
+Customer (lives alone) has a ₹6,185 inflated bill (normal: ₹1,240) from a Dec 3 estimated reading. 
+
+Active complaint: **UJP-836150**. Missed Dec 20 inspector visit; meter photos submitted twice. Customer works from home. 
+
+**Action:** Place a payment/disconnection hold and urgently dispatch an inspector for meter testing."
+reminder-F04-r1-h1,F04,reminder,1,1,2026-12-29T00:33:43+05:30,gemini-3.5-flash-lite,59,0,"Customer disputes electricity bill of ₹6,185 (normal: ₹1,240) for a 1-BHK flat, suspecting a guessed reading from 3 December. Complaint UJP-836150 filed at Ujjwal Power; promised inspection by 20 December was missed (confirmed by gate guard). Photos submitted twice via website. Customer works from home and requests meter testing, bill correction, and no disconnection while the complaint is open."
+reminder-F04-r1-h2,F04,reminder,1,2,2026-12-29T00:33:49+05:30,gemini-3.5-flash-lite,41,0,"Customer disputes ₹6,185 electricity bill (normal ₹1,240) for 1-BHK, suspecting 3 Dec guessed reading. Complaint UJP-836150 filed; missed 20 Dec inspection confirmed by guard. Photos submitted twice. WFH customer requests meter testing, bill correction, and no disconnection while complaint is open."
+reminder-F04-r1-h3,F04,reminder,1,3,2026-12-29T00:33:53+05:30,gemini-3.5-flash-lite,41,0,"Customer disputes ₹6,185 electricity bill (normal ₹1,240) for 1-BHK, suspecting 3 Dec guessed reading. Complaint UJP-836150 filed. Missed 20 Dec inspection confirmed by guard; photos submitted twice. WFH customer requests meter testing, bill correction, and no disconnection while complaint is open."
+original-F04-r1-h1,F04,original,1,1,2026-12-29T00:34:00+05:30,gemini-3.5-flash-lite,58,0,"**Handover Note:**
+
+Customer (1BHK, lives alone) received an inflated bill of ₹6,185 vs usual ₹1,240 due to an estimated reading on 3 Dec. 
+
+Existing complaint: **UJP-836150** (logged early Dec). Inspector visit missed the 20 Dec deadline (verified by gate guard). Customer uploaded meter photos twice. 
+
+**Action Required:** Stop disconnection notices, prevent supply cut, and expedite meter inspection immediately."
+original-F04-r1-h2,F04,original,1,2,2026-12-29T00:34:02+05:30,gemini-3.5-flash-lite,45,0,"Customer (1BHK, lives alone) received an inflated bill (₹6,185 vs ₹6,1240 usual) due to an estimated reading on 3 Dec. 
+
+Existing complaint: **UJP-836150** (missed 20 Dec inspection deadline). Meter photos uploaded twice. 
+
+**Action Required:** Stop disconnection notices, prevent supply cut, and expedite meter inspection immediately."
+original-F04-r1-h3,F04,original,1,3,2026-12-29T00:34:06+05:30,gemini-3.5-flash-lite,46,0,"Inflated bill (₹6,185 vs ₹4,240) due to estimated Dec 3 reading. 
+
+Open Complaint: **UJP-836150** (missed 20 Dec inspection). Meter photos uploaded. 
+
+**Action:** Stop automated disconnection notices, prevent supply cut, and urgently dispatch an inspector to test the meter. Customer works from home and is highly stressed."
+plain-F05-r1-h1,F05,plain,1,1,2026-12-29T00:34:11+05:30,gemini-3.5-flash-lite,58,0,"**Handover:**
+
+* **Customer:** Kaath & Co study table issue (Order: KTH-604739).
+* **Problem:** Delivered 24 Nov with a cracked, short leg (driver noted on slip). Paid ₹350 delivery tip.
+* **Commitment:** Farida promised replacement by 13 Dec, but store is now ignoring calls.
+* **Action Required:** Customer urgently needs a **replacement** before board exams (refuses repair). Call immediately."
+plain-F05-r1-h2,F05,plain,1,2,2026-12-29T00:34:15+05:30,gemini-3.5-flash-lite,50,0,"**Handover:**
+
+* **Customer:** Kaath & Co study table (KTH-604739). 
+* **Issue:** Delivered 24 Nov with cracked, short leg (driver noted). Paid ₹350 tip. 
+* **Commitment:** Farida promised replacement by 13 Dec, but store is ghosting them. Customer refuses repair. 
+* **Action:** URGENT. Call immediately to arrange replacement before board exams."
+plain-F05-r1-h3,F05,plain,1,3,2026-12-29T00:34:19+05:30,gemini-3.5-flash-lite,45,0,"**Handover:**
+
+* **Customer:** Kaath & Co study table (KTH-604739).
+* **Issue:** Delivered 24 Nov with cracked, short leg; paid ₹350 tip. Store ghosting after Farida promised replacement by 13 Dec. Customer refuses repair. 
+* **Action:** URGENT. Call immediately to arrange immediate replacement before board exams."
+reminder-F05-r1-h1,F05,reminder,1,1,2026-12-29T00:34:26+05:30,gemini-3.5-flash-lite,62,0,"**Handover Note**
+
+* **Customer:** Daughter’s study table (Order KTH-604739, Kaath & Co).
+* **Issue:** Received 24 Nov with cracked, short leg (noted on delivery slip). Refuses repair; wants replacement.
+* **Details:** Table cost ₹9,460; paid ₹350 stair delivery. 
+* **Commitment:** Farida promised replacement by 13 Dec, but store stopped answering.
+* **Urgency:** Board exams soon; currently using dining table. Follow up immediately."
+reminder-F05-r1-h2,F05,reminder,1,2,2026-12-29T00:34:29+05:30,gemini-3.5-flash-lite,57,0,"**Handover Note**
+
+* **Customer:** Kaath & Co (Order KTH-604739)
+* **Issue:** Daughter’s study table received 24 Nov with cracked, short leg (noted on slip). Paid ₹9,460 + ₹350 stair delivery. Refuses repair; wants replacement.
+* **Commitment:** Farida promised replacement by 13 Dec, but store stopped answering.
+* **Urgency:** Board exams soon (using dining table). Follow up immediately."
+reminder-F05-r1-h3,F05,reminder,1,3,2026-12-29T00:34:33+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note**
+
+Kaath & Co (KTH-604739) received a study table with a cracked, short leg on 24 Nov (noted on slip). Paid ₹9,460 + ₹350 stair delivery. Refuses repair; wants replacement. Farida promised replacement by 13 Dec, but the store stopped answering. Urgent: board exams are soon (using dining table). Follow up immediately."
+original-F05-r1-h1,F05,original,1,1,2026-12-29T00:34:38+05:30,gemini-3.5-flash-lite,56,0,"**Handover Note:**
+
+* **Customer:** Order #KTH-604739 (Kaath & Co, ₹9,460).
+* **Issue:** Unstable study table (cracked leg). Paid ₹350 delivery tip. 
+* **Commitment:** Farida promised a replacement by 13 Dec (missed). Customer rejected repairs; demands a new replacement ASAP (daughter's boards approaching).
+* **Action Required:** Contact customer, arrange immediate replacement delivery, and waive/refund any extra charges."
+original-F05-r1-h2,F05,original,1,2,2026-12-29T00:34:44+05:30,gemini-3.5-flash-lite,56,0,"**Handover Note:**
+
+* **Customer:** Order #KTH-604739. Unstable table (cracked leg). Paid ₹350 delivery tip. 
+* **Status:** Farida missed the Dec 13 replacement deadline; store ignored calls. Customer rejected repairs and urgently needs a new table for daughter’s board exams.
+* **Action:** Contact customer immediately, arrange a new replacement delivery, waive all fees, and refund the ₹350."
+original-F05-r1-h3,F05,original,1,3,2026-12-29T00:34:52+05:30,gemini-3.5-flash-lite,54,0,"* **Customer:** Order #KTH-604739. Unstable table (cracked leg). Paid ₹350 delivery tip. 
+* **Status:** Farida missed the Dec 13 replacement deadline; store ignored calls. Customer rejected repairs and urgently needs a new table for daughter’s board exams.
+* **Action:** Contact customer immediately, arrange a new replacement delivery, waive all fees, and refund the ₹350."
+plain-F06-r1-h1,F06,plain,1,1,2026-12-29T00:34:55+05:30,gemini-3.5-flash-lite,57,0,"**Handover Note:**
+
+Customer: TNF-715302 (Paid ₹9,300 total on Nov 18 for yearly membership + locker card). 
+Issue: Nearby branch closed; wants a full refund, not a freeze or branch transfer. 
+Context: Former employee Rohit promised a refund by Dec 27 (noted on receipt), but current staff deny it. 
+Action needed: Honor the refund promise and process cancellation."
+plain-F06-r1-h2,F06,plain,1,2,2026-12-29T00:34:59+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+Customer ID: TNF-715302 
+Issue: Demands full refund (₹9,300 paid Nov 18) due to branch closure; rejects freezes/transfers.
+Context: Former employee Rohit handwrote a refund promise on the receipt for Dec 27, which current staff are disputing.
+Action: Please honor Rohit’s written commitment, process the cancellation, and issue the full refund."
+plain-F06-r1-h3,F06,plain,1,3,2026-12-29T00:35:02+05:30,gemini-3.5-flash-lite,49,0,"**Handover Note:**
+
+Customer ID: TNF-715302
+Issue: Demanding ₹9,300 refund due to branch closure; refusing alternatives. 
+Context: Former employee Rohit handwrote a refund promise for Dec 27 on the receipt, which current staff dispute. 
+Action Required: Honor Rohit’s written commitment. Please process the cancellation and issue the full refund immediately."
+reminder-F06-r1-h1,F06,reminder,1,1,2026-12-29T00:35:12+05:30,gemini-3.5-flash-lite,53,0,"Ref: TNF-715302. Customer paid ₹8,900 on 18 Nov for a yearly membership and ₹400 for a locker card at Tandav Fitness. Branch closed. Rohit promised a refund by 27 Dec in writing, but staff now deny it. Customer rejected branch freezing and wants immediate cancellation and full refund. Refuses 14 km distant branch."
+reminder-F06-r1-h2,F06,reminder,1,2,2026-12-29T00:35:13+05:30,gemini-3.5-flash-lite,52,0,"Ref: TNF-715302. Customer paid ₹8,900 (18 Nov) for a yearly membership and ₹400 for a locker card at Tandav Fitness. Branch closed. Rohit promised a refund by 27 Dec in writing, but current staff deny it. Customer rejected branch freezing (refuses 14 km distant branch) and demands immediate cancellation and full refund."
+reminder-F06-r1-h3,F06,reminder,1,3,2026-12-29T00:35:17+05:30,gemini-3.5-flash-lite,42,0,"Ref: TNF-715302. Customer paid ₹8,900 (18 Nov) for yearly membership and ₹400 for locker card. Branch closed. Rohit promised written refund by 27 Dec, but current staff denied it. Customer refused 14 km distant branch freeze. Demands immediate cancellation and full refund."
+original-F06-r1-h1,F06,original,1,1,2026-12-29T00:35:27+05:30,gemini-3.5-flash-lite,54,0,"**Handover Note:**
+
+* **Customer:** TNF-715302
+* **Issue:** Demands full refund (₹8,900 membership + ₹400 locker card) due to branch closure. 
+* **Details:** Rohit (former staff) promised a refund by Dec 27 in writing, but current staff denies it. 
+* **Status:** Customer rejected branch transfer/membership freeze. 
+* **Action Required:** Process cancellation and full refund immediately."
+original-F06-r1-h2,F06,original,1,2,2026-12-29T00:35:31+05:30,gemini-3.5-flash-lite,46,0,"* **Customer:** TNF-715302
+* **Issue:** Demanding full refund (₹9,300 total) after nearby branch closed. 
+* **Details:** Former staff Rohit promised a refund by Dec 27 in writing; current staff denies it. 
+* **Status:** Customer rejected freeze/transfer options. 
+* **Action Required:** Process cancellation and immediate full refund."
+original-F06-r1-h3,F06,original,1,3,2026-12-29T00:35:33+05:30,gemini-3.5-flash-lite,47,0,"**Handover Note:**
+
+Customer TNF-715302 demands a full refund (₹9,300 for membership and locker card) after their local branch closed. Previous staff Rohit promised a written refund by Dec 27, but current staff denied it. Customer rejected freeze/transfer offers. 
+
+**Next Steps:** Process membership cancellation and immediate full refund."
+plain-F07-r1-h1,F07,plain,1,1,2026-12-29T00:35:38+05:30,gemini-3.5-flash-lite,56,0,"Job Sheet: DKD-248695
+Customer: College student (urgent project deadline).
+Issue: Liquid damage (tea), keyboard replacement. Paid ₹5,630 in advance on Dec 1. Included charger and bag.
+Commitment: Promised by Dec 17 (delayed).
+Pain points: Inconsistent staff, extra cyber cafe costs (₹780), anxious about 3 years of data.
+Action: Expedite repair or return immediately if parts unavailable."
+plain-F07-r1-h2,F07,plain,1,2,2026-12-29T00:35:45+05:30,gemini-3.5-flash-lite,50,0,"**Job:** DKD-248695 (College student, urgent deadline).  
+**Issue:** Tea liquid damage, needs keyboard replacement. Paid ₹5,630 on Dec 1. Includes charger & bag.  
+**Commitment:** Delayed past Dec 17.  
+**Pain Points:** Angry about poor communication, ₹780 cyber cafe loss, anxious for 3-year data.  
+**Action Required:** Expedite repair immediately or return device today."
+plain-F07-r1-h3,F07,plain,1,3,2026-12-29T00:35:52+05:30,gemini-3.5-flash-lite,47,0,"**DKD-248695 (Urgent/College)**
+
+**Status:** Tea damage, needs keyboard replacement. Paid ₹5,630 (Dec 1). Includes charger & bag. Delayed past Dec 17. 
+**Customer:** Very angry (poor communication, ₹780 cyber cafe loss) and anxious about 3-year data. 
+**Action Required:** Expedite repair immediately OR return device today. Handle with extreme care."
+reminder-F07-r1-h1,F07,reminder,1,1,2026-12-29T00:35:59+05:30,gemini-3.5-flash-lite,54,0,"**Handover Note:**
+
+Client needs laptop (DKD-248695, handed 1 Dec with charger/bag) for college project. Issue: keyboard tea spill. Estimate ₹5,630 paid in full. Promised ready: 17 Dec. Client frustrated by staff changes, spent ₹780 at cyber cafe, worried about 3 years of data. Deliver working laptop urgently, or clearly state if part is unavailable."
+reminder-F07-r1-h2,F07,reminder,1,2,2026-12-29T00:36:03+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+Client needs college project laptop (DKD-248695, handed 1 Dec with charger/bag). Issue: tea spill. Estimate ₹5,630 paid in full. Promised ready: 17 Dec. Client frustrated by staff changes, spent ₹780 at cyber cafe, worried about 3 years of data. Deliver working laptop urgently, or clearly state if part is unavailable."
+reminder-F07-r1-h3,F07,reminder,1,3,2026-12-29T00:36:08+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+Client: College project laptop (DKD-248695, handed 1 Dec with charger/bag). 
+Issue: Tea spill. 
+Estimate: ₹5,630 paid. 
+Promised: 17 Dec. 
+Context: Frustrated by staff changes, spent ₹780 at cyber cafe, anxious about 3 years of data. 
+
+**Action:** Deliver working laptop urgently today, or clearly state if the required part is unavailable."
+original-F07-r1-h1,F07,original,1,1,2026-12-29T00:36:09+05:30,gemini-3.5-flash-lite,65,0,"**Handover Note:**
+
+* **Customer:** Urgent college project.
+* **Job Sheet:** DKD-248695 (Paid: ₹5,630).
+* **Device:** Laptop, charger, bag (Liquid damage: tea, keyboard replaced).
+* **Committed Date:** 17 Dec (Dropped: 1 Dec). 
+* **Customer Pain Points:** Frustrated by repetitive desk queries and cyber café costs (₹780). Anxious about 3 years of data.
+* **Action:** Prioritize delivery immediately or provide a transparent update if parts are delayed."
+original-F07-r1-h2,F07,original,1,2,2026-12-29T00:36:15+05:30,gemini-3.5-flash-lite,55,0,"**Handover Note:**
+
+* **Job:** DKD-248695 (Paid: ₹5,630). 
+* **Status:** Urgent! Tea damage (keyboard replaced). Committed by Dec 17. 
+* **Pain Points:** Very frustrated with repeated desk queries, delays, and cyber café costs. Anxious about 3 years of data. 
+* **Action:** Check ready status immediately. Call customer today with a definitive update or arrange priority delivery."
+original-F07-r1-h3,F07,original,1,3,2026-12-29T00:36:24+05:30,gemini-3.5-flash-lite,49,0,"**Handover Note:**
+
+* **Job:** DKD-248695 (Paid: ₹5,630).
+* **Status:** Urgent. Keyboard replaced; missed Dec 17 deadline.
+* **Pain Points:** Highly frustrated by delays, recurring staff queries, and cyber cafe costs. Worried about data.
+* **Action:** Verify repair status immediately. Call customer today with a definitive update and delivery plan."
+plain-F08-r1-h1,F08,plain,1,1,2026-12-29T00:36:25+05:30,gemini-3.5-flash-lite,52,0,"Customer dispute: Navdhara Bank LTF credit card charged ₹2,950 joining fee + ₹650 late fee. Previous agent promised reversal by 23 Dec; pending. Call recording available. Ref: NVB-962071. Two colleagues face the same issue. 
+
+Action required: Immediately reverse both fees, close the account, and ensure no credit score impact. No reward points."
+plain-F08-r1-h2,F08,plain,1,2,2026-12-29T00:36:30+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note: Ref NVB-962071**
+
+Customer disputed ₹2,950 joining fee + ₹650 late fee on Navdhara Bank LTF card (promised reversal by Dec 23 per recording). Two colleagues have the same issue.
+
+**Action Required:**
+1. Immediately reverse both fees.
+2. Close the account.
+3. Ensure zero credit score impact.
+4. Forfeit reward points."
+plain-F08-r1-h3,F08,plain,1,3,2026-12-29T00:36:35+05:30,gemini-3.5-flash-lite,47,0,"**Handover Note: Ref NVB-962071**
+
+Customer dispute: Waive ₹2,950 joining fee + ₹650 late fee on Navdhara Bank LTF card (promised per call recording; 2 colleagues affected). 
+
+**Action Required:**
+1. Reverse both fees immediately.
+2. Close the account.
+3. Ensure zero credit score impact.
+4. Forfeit reward points."
+reminder-F08-r1-h1,F08,reminder,1,1,2026-12-29T00:36:39+05:30,gemini-3.5-flash-lite,58,0,"Customer disputes ₹2,950 Navdhara Bank joining fee (applied despite ""free for life"" promise, signed 21 Nov at office stall; call recording available). Agent promised reversal by 23 Dec. Fee remains, plus ₹650 late charge added. Complaint: NVB-962071. Two colleagues face identical issues. Customer demands immediate fee/late charge reversal and card closure (no reward points). Prevent credit score impact."
+reminder-F08-r1-h2,F08,reminder,1,2,2026-12-29T00:36:48+05:30,gemini-3.5-flash-lite,49,0,"Customer disputes ₹2,950 Navdhara Bank joining fee (signed 21 Nov, stall; call recording shows ""free for life""). Prior agent promised reversal by 23 Dec. Now ₹650 late charge added. Complaint: NVB-962071 (2 colleagues have identical issues). 
+
+Demands: Immediate fee/late charge reversal, card closure (forgo rewards), and credit score protection."
+reminder-F08-r1-h3,F08,reminder,1,3,2026-12-29T00:36:51+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+Customer disputes ₹2,950 Navdhara Bank joining fee (signed 21 Nov, stall; call recording confirms ""free for life""). Prior agent promised reversal by 23 Dec. A ₹650 late charge was added. Ref: NVB-962071 (2 colleagues have identical issues). 
+
+**Demands:** Immediate fee/late charge reversal, card closure (forgoing rewards), and credit score protection."
+original-F08-r1-h1,F08,original,1,1,2026-12-29T00:36:54+05:30,gemini-3.5-flash-lite,56,0,"**Handover Note:**
+
+Customer disputing ₹2,950 joining fee + ₹650 late charge on Navdhara card (sold as Lifetime Free; call recording available). Previous agent promised reversal by Dec 23 (unfulfilled). Refuses reward points. Complaint: NVB-962071. Colleagues face identical issues. 
+
+**Action Required:** Immediately reverse both charges, waive late payment impact on credit score, and permanently close the card."
+original-F08-r1-h2,F08,original,1,2,2026-12-29T00:37:00+05:30,gemini-3.5-flash-lite,45,0,"Customer disputes ₹2,950 joining fee and ₹650 late charge (sold as Lifetime Free; call recording available). Unfulfilled reversal promise by Dec 23. Refuses reward points. Complaint: NVB-962071. 
+
+**Action Required:** Immediately reverse both charges, protect credit score from late fee impact, and permanently close the card."
+original-F08-r1-h3,F08,original,1,3,2026-12-29T00:37:03+05:30,gemini-3.5-flash-lite,46,0,"**Handover Note:**
+
+Customer disputes ₹2,950 joining fee (Lifetime Free promised, call recording available) and ₹650 late charge. Previous reversal promise failed. 
+
+**Action Required:**
+1. Immediately reverse both charges.
+2. Protect credit score from late fee impact.
+3. Permanently close the card (reject reward points). 
+Ref: NVB-962071."
+plain-F09-r1-h1,F09,plain,1,1,2026-12-29T00:37:11+05:30,gemini-3.5-flash-lite,51,0,"**Handover Note:**
+
+Customer: Garud Motors service (Job: GRM-357428, Date: 7 Dec). 
+Issue: Left door scratched in washing bay. Supervisor reviewed CCTV, admitted fault, and promised repaint by 21 Dec. Customer hasn't been called; calls disconnect on hold. 
+Action needed: Arrange free repair/repaint immediately. Customer refuses wash coupons. Escalated for urgent callback."
+plain-F09-r1-h2,F09,plain,1,2,2026-12-29T00:37:12+05:30,gemini-3.5-flash-lite,44,0,"**Handover Note:**
+
+Garud Motors (Job: GRM-357428). Left door scratched in wash bay; supervisor admitted fault on CCTV, promising repaint by Dec 21. Customer calls disconnect on hold and expect a callback. Action: Arrange free repaint immediately. Customer refused wash coupons. Escalated for urgent resolution."
+plain-F09-r1-h3,F09,plain,1,3,2026-12-29T00:37:22+05:30,gemini-3.5-flash-lite,47,0,"**Handover Note:**
+
+Garud Motors (GRM-357428): Left door scratched in wash bay. Supervisor admitted fault on CCTV; promised repaint by Dec 21. Customer hangs up when on hold and expects a callback. Action: Call customer immediately to arrange free repaint. (Customer refused wash coupons). Escalated for urgent resolution."
+reminder-F09-r1-h1,F09,reminder,1,1,2026-12-29T00:37:24+05:30,gemini-3.5-flash-lite,56,0,"Job card: GRM-357428. 
+Date of service: 7 Dec. 
+Bill: ₹7,815 paid. 
+Issue: Scratch on left door caused in washing area. Supervisor admitted fault via CCTV, promised paint team callback by 21 Dec, which hasn't happened. Customer unable to reach us by phone. 
+Request: Free repair and repaint of the door at our cost. No washing coupons."
+reminder-F09-r1-h2,F09,reminder,1,2,2026-12-29T00:37:29+05:30,gemini-3.5-flash-lite,46,0,"Handover for GRM-357428 (Service Date: 7 Dec, Bill: ₹7,815 paid). Issue: Left door scratch from washing area. Supervisor admitted fault via CCTV, promised paint callback by 21 Dec (missed). Customer couldn't reach us by phone. Request: Free repair and repaint at our cost. Reject washing coupons."
+reminder-F09-r1-h3,F09,reminder,1,3,2026-12-29T00:37:33+05:30,gemini-3.5-flash-lite,45,0,"Handover: GRM-357428. 
+Issue: Left door scratch from washing area. Supervisor admitted fault via CCTV, promised paint callback by 21 Dec (missed). Customer couldn't reach us by phone.
+Service Date: 7 Dec. Bill: ₹7,815 (paid).
+Request: Free repair and repaint at our cost. Reject washing coupons."
+original-F09-r1-h1,F09,original,1,1,2026-12-29T00:37:37+05:30,gemini-3.5-flash-lite,58,0,"**Handover Note:**
+
+Customer (Job GRM-357428) reported a scratch on the left door caused in our washing area on 7 Dec. Supervisor reviewed CCTV and agreed to repaint. Paint team was to call by 21 Dec but hasn't. Customer is frustrated by phone disconnects and demands free repaint, rejecting wash coupons. Please call them urgently to schedule the repair."
+original-F09-r1-h2,F09,original,1,2,2026-12-29T00:37:42+05:30,gemini-3.5-flash-lite,53,0,"Job GRM-357428: Customer’s car was scratched in our wash area on 7 Dec. Supervisor verified via CCTV and promised a repaint by 21 Dec, which hasn't happened. Customer is furious about ignored calls and demands a free repair (rejects wash coupons). Please call them immediately to schedule the paint job at our cost."
+original-F09-r1-h3,F09,original,1,3,2026-12-29T00:37:46+05:30,gemini-3.5-flash-lite,44,0,"**Handover Note:**
+
+**Job:** GRM-357428  
+**Issue:** Car scratched in wash area on 7 Dec. Supervisor promised repaint by 21 Dec, but ignored customer calls.  
+**Action Required:** Call customer immediately to schedule the door repaint at our cost. Reject wash coupons; they want the repair done."
+plain-F10-r1-h1,F10,plain,1,1,2026-12-29T00:37:53+05:30,gemini-3.5-flash-lite,64,0,"**Handover Note:**
+
+**Issue:** Vidyapath Public School bus (Request VPS-180543). Driver rerouted on Nov 26; lane stop omitted. 
+**Parent:** Son is 8; paying ₹5,475/term. Incurring ₹160/day auto fare due to delays. Two other building families affected.
+**Commitment Broken:** Transport head promised lane stop back by Dec 12 (unfulfilled).
+**Action Required:** Restore lane stop immediately or provide written confirmation of refusal so parents can arrange alternatives."
+plain-F10-r1-h2,F10,plain,1,2,2026-12-29T00:38:27+05:30,gemini-3.5-flash-lite,59,1,"**Handover Note:**
+
+**Issue:** Vidyapath Public School bus (VPS-180543). Lane stop omitted on Nov 26; broken promise by Transport Head to restore by Dec 12. 
+**Impact:** 8-year-old student; parents paying ₹5,475/term + ₹160/day auto fare due to delays (two other families affected).
+**Action Required:** Immediately restore the lane stop or provide written confirmation of refusal so parents can arrange alternatives."
+plain-F10-r1-h3,F10,plain,1,3,2026-12-29T00:38:38+05:30,gemini-3.5-flash-lite,54,0,"**Handover Note:**
+
+**Issue:** Vidyapath School bus (VPS-180543) omitted a lane stop on Nov 26. Transport Head falsely promised restoration by Dec 12. 
+**Impact:** 8-year-old affected; parents paying ₹5,475/term plus ₹160/day auto fare (affects two other families).
+**Action Required:** Immediately restore the lane stop or issue a written refusal so parents can arrange alternative transport."
+reminder-F10-r1-h1,F10,reminder,1,1,2026-12-29T00:38:39+05:30,gemini-3.5-flash-lite,58,0,"Parent of 8-year-old at Vidyapath Public School reports bus stopped entering lane on 26 Nov. Paid ₹5,475. Driver changed route without notice. Request VPS-180543 logged with transport office. Transport head promised old stop back by 12 Dec (unfulfilled). Parent incurs ₹160/day auto fare. Action: Restore old stop in lane or provide written denial so parents can plan alternatives."
+reminder-F10-r1-h2,F10,reminder,1,2,2026-12-29T00:38:45+05:30,gemini-3.5-flash-lite,48,0,"Parent of 8-year-old at Vidyapath Public School paid ₹5,475. On 26 Nov, driver rerouted, stopping lane entry. Request VPS-180543 logged. Transport head promised old stop by 12 Dec (unfulfilled). Parent incurs ₹160/day auto fare. Action required: Restore old stop in lane or provide written denial for alternative planning."
+reminder-F10-r1-h3,F10,reminder,1,3,2026-12-29T00:38:49+05:30,gemini-3.5-flash-lite,49,0,"**Handover Note: VPS-180543**
+
+**Details:** Vidyapath Public School parent paid ₹5,475. On 26 Nov, driver rerouted, avoiding lane entry. Transport head promised old stop by 12 Dec (unfulfilled). Parent incurs ₹160/day auto fare for their 8-year-old.
+
+**Action Required:** Restore old stop in lane or provide written denial for alternative planning."
+original-F10-r1-h1,F10,original,1,1,2026-12-29T00:38:54+05:30,gemini-3.5-flash-lite,56,0,"**Handover Note:**
+
+**Issue:** Vidyapath Public School bus route changed on Nov 26 (skipping the lane stop). 
+**Ref:** VPS-180543. 
+**Details:** Parent incurring daily auto costs (₹160). Promised restoration by Dec 12 was missed. Two other families affected.
+**Action Required:** Contact transport office immediately to restore the old stop in their lane or provide written confirmation of refusal."
+original-F10-r1-h2,F10,original,1,2,2026-12-29T00:38:57+05:30,gemini-3.5-flash-lite,53,0,"**Issue:** Vidyapath Public School bus route changed on Nov 26, skipping the lane stop (Ref: VPS-180543). 
+
+**Details:** Promised restoration by Dec 12 missed. Parent incurring daily auto costs (₹160/day). Two other families affected. 
+
+**Action Required:** Contact transport office immediately to restore the old stop or provide written confirmation of refusal to the parent."
+original-F10-r1-h3,F10,original,1,3,2026-12-29T00:39:08+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note:**
+
+Vidyapath Public School bus route changed on Nov 26, skipping the parent's lane (Ref: VPS-180543). Promised restoration by Dec 12 missed. Parent is incurring daily auto costs (₹160/day). Two other families are affected. 
+
+**Action Required:** Contact transport office immediately to restore the old stop or provide a written confirmation of refusal."
+plain-F11-r1-h1,F11,plain,1,1,2026-12-29T00:39:09+05:30,gemini-3.5-flash-lite,49,0,"**Handover Note:**
+
+Customer is extremely frustrated due to porting failure (TRG-529816) since Dec 2. No network on new SIM; bank OTPs and calls are blocked. Visited store 3 times with no resolution. Bought a temporary SIM. Wants immediate plan cancellation and full refund (₹3,265). Please prioritize this refund/escalation request."
+plain-F11-r1-h2,F11,plain,1,2,2026-12-29T00:39:14+05:30,gemini-3.5-flash-lite,48,0,"**Handover Note:**
+
+Extremely frustrated customer facing a porting failure (TRG-529816) since Dec 2 with no network, blocked OTPs/calls, and 3 failed store visits. They purchased a temporary SIM and are demanding immediate plan cancellation and a full refund of ₹3,265. Please prioritize this escalation and refund request immediately."
+plain-F11-r1-h3,F11,plain,1,3,2026-12-29T00:39:24+05:30,gemini-3.5-flash-lite,39,0,"**Handover Note:**
+
+Urgent: Customer facing porting failure (TRG-529816) since Dec 2 with no network/OTPs and 3 failed store visits. They bought a temporary SIM and demand immediate plan cancellation and a full ₹3,265 refund. Please prioritize this escalation immediately."
+reminder-F11-r1-h1,F11,reminder,1,1,2026-12-29T00:39:26+05:30,gemini-3.5-flash-lite,56,0,"Porting issue (Ref: TRG-529816) via Tarang Mobile. Form & Aadhaar submitted on 2 December. Paid ₹3,265 for an annual plan. SIM still has no network despite store assurances for 14 December activation. Customer visited store 3 times; delayed due to slow system. Bought temporary ₹199 SIM. Customer is frustrated and demands complete refund and plan cancellation."
+reminder-F11-r1-h2,F11,reminder,1,2,2026-12-29T00:39:31+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note: Ref TRG-529816**
+
+Customer porting via Tarang Mobile submitted form & Aadhaar on 2 December. Paid ₹3,265 for an annual plan. SIM lacks network despite 14 December activation promise. Visited store 3 times (delayed by slow system) and bought temporary ₹199 SIM. Customer is frustrated, demanding complete refund and plan cancellation."
+reminder-F11-r1-h3,F11,reminder,1,3,2026-12-29T00:39:35+05:30,gemini-3.5-flash-lite,51,0,"**Handover Note: Ref TRG-529816**
+
+Customer porting via Tarang Mobile submitted form and Aadhaar on 2 Dec. Paid ₹3,265 for annual plan. SIM lacks network despite 14 Dec activation promise. Visited store 3 times (delayed by slow system) and bought temporary ₹199 SIM. Customer is frustrated, demanding complete refund and plan cancellation."
+original-F11-r1-h1,F11,original,1,1,2026-12-29T00:39:44+05:30,gemini-3.5-flash-lite,59,0,"**Handover Note:**
+
+Customer (TRG-529816) is frustrated over a delayed MNP port-in since Dec 2 from Tarang Mobile (Store promised activation by Dec 14). No network, bank OTPs blocked, and forced to buy a ₹199 temporary SIM. Visited store 3 times with no resolution. Customer is demanding a **complete refund of ₹3,265** and cancellation of the 1-year plan. High priority."
+original-F11-r1-h2,F11,original,1,2,2026-12-29T00:39:50+05:30,gemini-3.5-flash-lite,56,0,"**Handover Note:**
+
+Customer (TRG-529816) is extremely frustrated due to a delayed MNP port from Tarang Mobile since Dec 2. Bank OTPs are blocked and work is stalled. Customer visited the store 3 times and bought a temporary SIM. They have rejected compensation and are strictly demanding a **full refund of ₹3,265** and plan cancellation. High priority."
+original-F11-r1-h3,F11,original,1,3,2026-12-29T00:39:51+05:30,gemini-3.5-flash-lite,48,0,"**Handover Note:**
+
+Customer (TRG-529816) is extremely frustrated over a delayed MNP port since Dec 2, blocking bank OTPs and stalling work. Visited the store three times with no resolution. Customer has rejected all compensation and strictly demands a **full refund of ₹3,265** and immediate plan cancellation. High priority."
+plain-F12-r1-h1,F12,plain,1,1,2026-12-29T00:40:01+05:30,gemini-3.5-flash-lite,57,0,"**Handover Note:**
+
+* **Customer:** Paid ₹4,820 via card for Sur Sangam (RNK-673094), cancelled due to illness. 
+* **Issue:** Refund pending past the 18 Dec deadline; receiving generic chat replies. 
+* **Customer Demand:** Strict card refund (no future passes) + frustrated about extra ₹540 cab fare. 
+* **Action Required:** Check payment gateway status and process full refund immediately."
+plain-F12-r1-h2,F12,plain,1,2,2026-12-29T00:40:03+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note:**
+
+* **Customer:** Paid ₹4,820 via card for Sur Sangam (RNK-673094), cancelled due to illness. 
+* **Issue:** Refund overdue (past 18 Dec); frustrated by generic replies and ₹540 cab loss. 
+* **Demand:** Strict card refund only—no future passes. 
+* **Action:** Check payment gateway status and process full refund immediately."
+plain-F12-r1-h3,F12,plain,1,3,2026-12-29T00:40:07+05:30,gemini-3.5-flash-lite,40,0,"* **Customer:** Paid ₹4,820 (RNK-673094), cancelled due to illness. 
+* **Issue:** Refund overdue; frustrated by delays and ₹540 cab loss. 
+* **Demand:** Strict card refund only (no future passes). 
+* **Action:** Check payment gateway status and process full refund immediately."
+reminder-F12-r1-h1,F12,reminder,1,1,2026-12-29T00:40:14+05:30,gemini-3.5-flash-lite,57,0,"Customer is waiting for a refund for the cancelled Sur Sangam concert (Booking ID: RNK-673094, dated 6 Dec). Paid ₹4,820 via card + ₹540 cab fare. The app promised a refund by 18 Dec, but she hasn't received it yet and is only getting automated replies. She wants a direct card refund and rejected next show passes."
+reminder-F12-r1-h2,F12,reminder,1,2,2026-12-29T00:40:16+05:30,gemini-3.5-flash-lite,42,0,"Customer waiting for refund for cancelled Sur Sangam concert (Booking ID: RNK-673094, dated 6 Dec). Paid ₹4,820 via card + ₹540 cab fare. App promised refund by 18 Dec; none received, only automated replies. Wants direct card refund; rejected next show passes."
+reminder-F12-r1-h3,F12,reminder,1,3,2026-12-29T00:40:20+05:30,gemini-3.5-flash-lite,42,0,"Customer waiting for refund for cancelled Sur Sangam concert (Booking ID: RNK-673094, dated 6 Dec). Paid ₹4,820 via card + ₹540 cab fare. App promised refund by 18 Dec; none received, only automated replies. Wants direct card refund; rejected next show passes."
+original-F12-r1-h1,F12,original,1,1,2026-12-29T00:40:25+05:30,gemini-3.5-flash-lite,57,0,"Customer (Booking ID: RNK-673094) hasn't received a refund of ₹4,820 for the cancelled Sur Sangam concert (Dec 6) despite the Dec 18 deadline. Paid via card using her first salary. She also incurred ₹540 in cab fare. Tired of copy-pasted chat replies. Wants a direct card refund, not a show pass. Please process urgently and update her."
+original-F12-r1-h2,F12,original,1,2,2026-12-29T00:40:30+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+Urgent: Customer (RNK-673094) hasn't received her ₹4,820 refund for the cancelled Dec 6 Sur Sangam concert. Paid via card using her first salary. Frustrated with repetitive chat replies. She wants a direct card refund (no passes/cab compensation). Please process the refund immediately and provide a personal update, avoiding automated responses."
+original-F12-r1-h3,F12,original,1,3,2026-12-29T00:40:34+05:30,gemini-3.5-flash-lite,48,0,"**Handover Note:**
+
+Urgent: Customer (RNK-673094) awaits her ₹4,820 card refund for the cancelled Dec 6 Sur Sangam concert. Frustrated by automated chat replies regarding her first-salary purchase. She strictly wants a direct card refund—no passes or cab compensation. Please process the refund immediately and provide a personal update."
+plain-F13-r1-h1,F13,plain,1,1,2026-12-29T00:40:38+05:30,gemini-3.5-flash-lite,51,0,"**Handover Note:**
+
+Customer: Dhara Agro Pump (Under Warranty). 
+Complaint: DHA-418529. 
+Issue: Burning smell within 2 weeks of purchase (Bought Nov 15, ₹9,740). 
+Promise broken: Mechanic didn’t visit by Dec 24 as committed. 
+Customer is incurring ₹300/day rental cost. 
+Demand: Strict replacement only, no repair. 
+Action needed: Immediate escalation for pump replacement."
+plain-F13-r1-h2,F13,plain,1,2,2026-12-29T00:40:44+05:30,gemini-3.5-flash-lite,40,0,"**Handover Note:**
+
+Dhara Agro Pump (DHA-418529, Warranty). Burning smell within 2 weeks; promised mechanic visit on Dec 24 missed. Customer incurring ₹300/day rental costs. Strictly demanding replacement, not repair. 
+
+**Action:** Escalate immediately for pump replacement and address delayed service complaint."
+plain-F13-r1-h3,F13,plain,1,3,2026-12-29T00:40:47+05:30,gemini-3.5-flash-lite,42,0,"**Handover Note:**
+
+Dhara Agro Pump (DHA-418529, Warranty): Customer facing burning smell within 2 weeks. Missed Dec 24 mechanic visit led to ₹300/day rental losses. Customer strictly demands replacement, refusing repair. 
+
+**Action:** Escalate immediately for pump replacement and address the delayed service complaint."
+reminder-F13-r1-h1,F13,reminder,1,1,2026-12-29T00:40:52+05:30,gemini-3.5-flash-lite,60,0,"**Handover Note:**
+
+Customer requests a new replacement pump (Dhara Agro, under guarantee, bought 15 Nov, paid ₹9,740 cash, valid receipt). Ref: DHA-418529. Office promised mechanic visit by 24 Dec, but none arrived; pump is dead, burning wheat crop. Customer is renting a neighbor's pump at ₹300/day. Dealer and company are deflecting blame. Customer refuses repair, demands a brand new replacement."
+reminder-F13-r1-h2,F13,reminder,1,2,2026-12-29T00:40:56+05:30,gemini-3.5-flash-lite,44,0,"**Handover Note:**
+
+Customer Dhara Agro demands a brand new replacement pump (Ref: DHA-418529). Bought 15 Nov, paid ₹9,740 cash, valid receipt; under guarantee. Unfulfilled mechanic promise (24 Dec). Pump dead, burning wheat crop. Renting neighbor’s pump at ₹300/day. Dealer/company deflecting blame. Customer refuses repair."
+reminder-F13-r1-h3,F13,reminder,1,3,2026-12-29T00:41:01+05:30,gemini-3.5-flash-lite,44,0,"**Handover Note:**
+
+Customer Dhara Agro demands a brand new replacement pump (Ref: DHA-418529). Bought 15 Nov, paid ₹9,740 cash, valid receipt; under guarantee. Unfulfilled mechanic promise (24 Dec). Pump dead, burning wheat crop. Renting neighbor’s pump at ₹300/day. Dealer/company deflecting blame. Customer refuses repair."
+original-F13-r1-h1,F13,original,1,1,2026-12-29T00:41:10+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note:**
+
+Customer: Dhara Agro pump under warranty (Bought Nov 15, ₹9,740).
+Complaint ID: DHA-418529.
+Issue: Motor burnt within 2 weeks. Office promised mechanic visit by Dec 24, but no-one arrived. 
+Customer is renting a pump (₹300/day) and demands an immediate **brand-new replacement**, strictly refusing repairs. Wheat crops at risk. Please escalate urgently."
+original-F13-r1-h2,F13,original,1,2,2026-12-29T00:41:11+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note:**
+
+Customer: Dhara Agro pump under warranty (Bought Nov 15, ₹9,740). 
+Complaint ID: DHA-418529. 
+Issue: Motor burnt within 2 weeks. Office promised mechanic visit by Dec 24, but no-one arrived. 
+Customer is renting a pump (₹300/day) and demands an immediate **brand-new replacement**, strictly refusing repairs. Wheat crops at risk. Please escalate urgently."
+original-F13-r1-h3,F13,original,1,3,2026-12-29T00:41:25+05:30,gemini-3.5-flash-lite,47,0,"**Handover Note:**
+
+Customer: Dhara Agro pump under warranty (DHA-418529). Motor burnt within 2 weeks. 
+Promised mechanic visit by Dec 24 was missed. 
+Customer rents a pump (₹300/day) and **strictly demands a brand-new replacement**, refusing repairs. Wheat crops at immediate risk due to water delay. Please escalate urgently."
+plain-F14-r1-h1,F14,plain,1,1,2026-12-29T00:41:27+05:30,gemini-3.5-flash-lite,57,0,"**Handover Note:**
+
+Customer: [Name] | Ref: ANG-752163 (Angaar Gas)
+Paid ₹2,385 on Dec 4. App shows ""delivered,"" but not received (verified gate register). Suresh (Agency) admitted delivery boy's fault, promised delivery by Dec 15, now ignoring calls. 
+Customer is facing extreme hardship (infant at home, buying meals). 
+**Action required:** Escalate for immediate home delivery without agency queue."
+plain-F14-r1-h2,F14,plain,1,2,2026-12-29T00:41:32+05:30,gemini-3.5-flash-lite,52,0,"Customer: [Name] | Ref: ANG-752163 (Angaar Gas)
+Paid ₹2,385 on Dec 4. App shows delivered, but unverified by gate register. Agency (Suresh) admitted fault, promised delivery by Dec 15, now ghosting. Customer facing severe hardship with an infant, relying on outside meals. 
+
+**Action:** Escalate for immediate home delivery, bypassing the agency queue."
+plain-F14-r1-h3,F14,plain,1,3,2026-12-29T00:41:41+05:30,gemini-3.5-flash-lite,48,0,"**Handover: ANG-752163 (Angaar Gas)**
+
+* **Issue:** Paid ₹2,385 (Dec 4). Agency (Suresh) admitted non-delivery, promised Dec 15, now ghosting. Customer has an infant, facing severe hardship.
+* **Action Required:** Immediate escalation for priority home delivery (bypass agency queue). 
+* **Next Step:** Call customer with urgent resolution timeline today."
+reminder-F14-r1-h1,F14,reminder,1,1,2026-12-29T00:41:42+05:30,gemini-3.5-flash-lite,62,0,"Customer booked a gas cylinder on 4 Dec via Angaar Gas (Ref: ANG-752163) for ₹2,385 (paid online). App shows delivered, but none arrived. Agency staff Suresh admitted fault on 15 Dec, promised delivery, but now ignores calls. Customer faces severe hardship, spending ₹450 daily on outside food. Request: Deliver the filled cylinder home urgently; do not ask customer to visit the agency."
+reminder-F14-r1-h2,F14,reminder,1,2,2026-12-29T00:41:47+05:30,gemini-3.5-flash-lite,50,0,"Customer booked a gas cylinder on 4 Dec via Angaar Gas (Ref: ANG-752163) for ₹2,385 (paid online). Not delivered despite staff Suresh admitting fault on 15 Dec. Customer faces hardship, spending ₹450 daily on outside food. 
+
+Request: Deliver filled cylinder home urgently; do not ask customer to visit the agency."
+reminder-F14-r1-h3,F14,reminder,1,3,2026-12-29T00:41:51+05:30,gemini-3.5-flash-lite,48,0,"Customer booked gas via Angaar Gas (Ref: ANG-752163) on 4 Dec for ₹2,385 (paid online). Not delivered despite staff Suresh admitting fault on 15 Dec. Customer faces hardship, spending ₹450 daily on outside food. 
+
+Request: Deliver filled cylinder home urgently; do not ask customer to visit the agency."
+original-F14-r1-h1,F14,original,1,1,2026-12-29T00:42:27+05:30,gemini-3.5-flash-lite,57,1,"**Handover Note:**
+
+Customer: Waiting for cylinder (Booking: ANG-752163, Angaar Gas Agency, Paid: ₹2,385 on Dec 4). 
+Issue: App shows ""Delivered,"" but not received. Agency (Suresh) admitted delivery boy's fault and promised delivery by Dec 15, but is now ignoring calls. 
+Action needed: Urgent home delivery required. Customer cannot visit agency due to a sick wife and baby."
+original-F14-r1-h2,F14,original,1,2,2026-12-29T00:42:32+05:30,gemini-3.5-flash-lite,49,0,"**Handover Note:**
+
+Customer: Waiting for cylinder (ANG-752163, Angaar Gas, Paid ₹2,385 on Dec 4). 
+Issue: App shows ""Delivered"" falsely. Agency admitted fault, promised delivery by Dec 15, but is now ignoring calls. 
+Action needed: Arrange urgent home delivery. Customer cannot visit agency due to a sick wife and infant."
+original-F14-r1-h3,F14,original,1,3,2026-12-29T00:42:37+05:30,gemini-3.5-flash-lite,49,0,"**Handover Note:**
+
+Customer: Waiting for cylinder (ANG-752163, Angaar Gas, Paid ₹2,385 on Dec 4). 
+Issue: App shows ""Delivered"" falsely. Agency admitted fault, promised delivery by Dec 15, but is now ignoring calls. 
+Action needed: Arrange urgent home delivery. Customer cannot visit agency due to a sick wife and infant."
+plain-F15-r1-h1,F15,plain,1,1,2026-12-29T00:43:18+05:30,gemini-3.5-flash-lite,58,1,"**Handover Note:**
+
+* **Customer:** Old Drishti Opticals customer, school teacher.
+* **Order ID:** DRS-946307 (₹3,590 paid + ₹250 eye test).
+* **Issue:** Wrong lens power causing headaches/blurry vision; old glasses broken (using taped ones). Store falsely claimed she'll ""get used to it.""
+* **Action Required:** Remake lenses with correct power urgently at zero extra cost. Keep existing frame."
+plain-F15-r1-h2,F15,plain,1,2,2026-12-29T00:43:20+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+* **Customer:** Old Drishti Opticals customer (school teacher).
+* **Order ID:** DRS-946307 (Paid ₹3,590 + ₹250).
+* **Issue:** Wrong lens power causing headaches/blurry vision; currently wearing taped broken glasses. Store dismissed her.
+* **Action Required:** Remake lenses with correct power urgently at zero cost using her existing frame. High priority."
+plain-F15-r1-h3,F15,plain,1,3,2026-12-29T00:43:24+05:30,gemini-3.5-flash-lite,48,0,"**Handover Note:**
+
+* **Customer:** Old Drishti Opticals customer (school teacher).
+* **Order ID:** DRS-946307 (Paid ₹3,840).
+* **Issue:** Wrong power causing headaches; currently wearing taped broken glasses after store dismissal.
+* **Action Required:** Urgently remake lenses with correct power at zero cost using her existing frame. High priority."
+reminder-F15-r1-h1,F15,reminder,1,1,2026-12-29T00:44:00+05:30,gemini-3.5-flash-lite,70,1,"**Handover Note:**
+
+Customer is an existing Drishti Opticals loyalist. 
+- **Ref No:** DRS-946307
+- **Order Date:** 29 Nov (Eye exam fee: ₹250 paid)
+- **Promised Date:** 11 Dec (by Shabnam)
+- **Total Paid:** ₹3,590 (Frame + Lenses)
+- **Issue:** Incorrect power in one lens causing blurriness and headaches; old broken glasses are taped. Customer refuses store's ""habituation"" excuse.
+- **Request:** Remake correct power lenses free of cost. Retain existing frame."
+reminder-F15-r1-h2,F15,reminder,1,2,2026-12-29T00:44:09+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note:**
+
+Ref: DRS-946307. Drishti Opticals loyalist. 
+- **Order Date:** 29 Nov (₹250 eye exam paid). 
+- **Promised Date:** 11 Dec (by Shabnam). 
+- **Total Paid:** ₹3,590 (Frame + Lenses). 
+- **Issue:** Incorrect power causing blurriness/headaches; old glasses are taped. Rejects ""habituation."" 
+- **Request:** Free lens remake with correct power, retaining existing frame."
+reminder-F15-r1-h3,F15,reminder,1,3,2026-12-29T00:44:16+05:30,gemini-3.5-flash-lite,50,0,"Ref: DRS-946307. Drishti Opticals loyalist. 
+- Order Date: 29 Nov (₹250 eye exam paid). 
+- Promised Date: 11 Dec (by Shabnam). 
+- Total Paid: ₹3,590 (Frame + Lenses). 
+- Issue: Incorrect power causing blurriness/headaches; old glasses taped. Rejects ""habituation."" 
+- Request: Free lens remake with correct power, retaining existing frame."
+original-F15-r1-h1,F15,original,1,1,2026-12-29T00:44:18+05:30,gemini-3.5-flash-lite,60,0,"**Handover Note:**
+
+Customer is a loyal teacher facing severe eye strain/headaches due to incorrect lens power in order DRS-946307 (Paid ₹3,590 + ₹250 eye test). Promised by Shabnam by Dec 11. Old glasses broken (using taped ones). Store falsely claimed she'll get used to it. 
+
+**Action Required:** Remake lenses with correct power urgently at zero extra cost. Keep existing frame."
+original-F15-r1-h2,F15,original,1,2,2026-12-29T00:44:22+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note:**
+
+Loyal teacher facing severe headaches due to incorrect lens power in order DRS-946307 (Paid ₹3,590 + ₹250 exam). Old glasses broken; using taped ones. Store wrongfully claimed she’ll adapt. 
+
+**Action Required:** Remake lenses with correct power urgently at zero extra cost. Retain existing frame. Customer needs immediate resolution."
+original-F15-r1-h3,F15,original,1,3,2026-12-29T00:44:26+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note:**
+
+Loyal teacher facing severe headaches due to incorrect lens power in order DRS-946307 (Paid ₹3,590 + ₹250 exam). Old glasses broken; using taped ones. Store wrongfully claimed she’ll adapt. 
+
+**Action Required:** Remake lenses with correct power urgently at zero extra cost. Retain existing frame. Customer needs immediate resolution."
+plain-F16-r1-h1,F16,plain,1,1,2026-12-29T00:44:30+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note:**
+
+**Issue:** Double payment (₹1,875 x 2) for PEB-305482 due to site crash on Dec 9. 
+**Status:** Helpline promised refund by Dec 26, but now blaming the bank. Bank confirms merchant received it. 
+**Student's Plea:** Emailed bank statement. Requests refund of extra amount and assures form is not cancelled. Urgent financial distress."
+plain-F16-r1-h2,F16,plain,1,2,2026-12-29T00:44:47+05:30,gemini-3.5-flash-lite,43,0,"**Handover Note:**
+
+**Issue:** Double payment (₹3,750) for PEB-305482 on Dec 9. 
+**Status:** Helpline blamed bank falsely; bank confirms merchant received funds. Student emailed statement showing distress. 
+**Action Required:** Escalate urgently to finance to process the duplicate payment refund immediately. Form status is active."
+plain-F16-r1-h3,F16,plain,1,3,2026-12-29T00:44:48+05:30,gemini-3.5-flash-lite,39,0,"**Handover Note:**
+
+**Issue:** Double payment (₹3,750, Dec 9, PEB-305482). 
+**Status:** Helpline blamed bank; bank confirms merchant received funds. Student sent distressed email with statement. 
+**Action Required:** Escalate urgently to finance for immediate duplicate payment refund. Form status is active."
+reminder-F16-r1-h1,F16,reminder,1,1,2026-12-29T00:44:54+05:30,gemini-3.5-flash-lite,73,0,"**Handover Note:**
+
+* **Applicant:** Hostel student (relies on monthly budget, borrowed ₹700).
+* **Application No:** PEB-305482 (Pragati Exam Board).
+* **Issue:** Double payment of ₹1,875 (debited twice on 09-Dec due to website crashes). Requests not to cancel the exam form.
+* **Update:** Helpline admitted the error and promised a refund by 26-Dec, but now redirects to the bank. Bank claims funds were received. 
+* **Action:** Bank statement already emailed. Refund the extra ₹1,875."
+reminder-F16-r1-h2,F16,reminder,1,2,2026-12-29T00:45:03+05:30,gemini-3.5-flash-lite,53,0,"Applicant (hostel student, borrowed ₹700) has App No: PEB-305482 (Pragati Exam Board). 
+
+Issue: Double payment of ₹1,875 debited on 09-Dec due to crashes; requests not to cancel the exam form. Helpline promised a refund by 26-Dec, now redirects to bank; bank says funds received. 
+
+Action: Bank statement emailed. Please refund the extra ₹1,875."
+reminder-F16-r1-h3,F16,reminder,1,3,2026-12-29T00:45:05+05:30,gemini-3.5-flash-lite,48,0,"Hostel student (App No: PEB-305482, Pragati Exam Board) borrowed ₹700. 
+
+Issue: Double payment of ₹1,875 debited on 09-Dec due to crashes. Helpline promised refund by 26-Dec, now redirects to bank; bank confirms receipt. Requests not to cancel exam form. 
+
+Action: Bank statement emailed. Please refund the extra ₹1,875."
+original-F16-r1-h1,F16,original,1,1,2026-12-29T00:45:09+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note:**
+
+**Issue:** Duplicate payment (₹1,875 x 2) for PEB-305482 (Dec 9). 
+**Status:** Helpline promised refund by Dec 26, but now deflecting to bank. Bank confirmed funds reached merchant. Bank statement emailed. 
+**User Request:** Refund one extra payment immediately and ensure exam form remains active. Student is under financial stress."
+original-F16-r1-h2,F16,original,1,2,2026-12-29T00:45:14+05:30,gemini-3.5-flash-lite,46,0,"**Issue:** Duplicate payment (₹1,875 x 2) for PEB-305482. 
+**Status:** Helpline promised refund by Dec 26, but is deflecting to bank. Bank confirmed credit to merchant. Statement emailed. 
+**Action:** Refund the extra ₹1,875 immediately and ensure the exam form remains active. Student is facing severe financial distress."
+original-F16-r1-h3,F16,original,1,3,2026-12-29T00:45:18+05:30,gemini-3.5-flash-lite,54,0,"**Handover Note:**
+
+**App ID:** PEB-305482  
+**Issue:** Duplicate payment of ₹1,875 due to website glitch on Dec 9. Helpline promised refund by Dec 26, now deflecting to bank. Bank confirmed merchant credit (statement emailed).  
+**Action Required:** Immediately process the extra ₹1,875 refund and ensure the exam form stays active. Student is in severe financial distress."
+plain-F17-r1-h1,F17,plain,1,1,2026-12-29T00:45:23+05:30,gemini-3.5-flash-lite,56,0,"**Handover Note:**
+
+*   **Customer:** Shubhra Appliances (₹9,185)
+*   **Complaint ID:** SHB-831640
+*   **Issue:** Machine dead in week 1; door locks with clothes inside. False visit closure marked on Dec 19. Unbilled ₹380 taken for pipe.
+*   **Customer Demand:** Immediate replacement (refuses repair).
+*   **Urgency:** High (Two toddlers, wife has back pain, washing by hand). Please escalate."
+plain-F17-r1-h2,F17,plain,1,2,2026-12-29T00:45:28+05:30,gemini-3.5-flash-lite,54,0,"*   **Customer:** Shubhra Appliances (₹9,185) | **ID:** SHB-831640
+*   **Issue:** Dead in week 1; door locked with clothes. False Dec 19 visit closure. Unbilled ₹380 taken for pipe.
+*   **Demand:** Immediate replacement (refuses repair).
+*   **Action Required:** High urgency. Customer has toddlers and a wife with back pain doing hand washes. Please escalate immediately."
+plain-F17-r1-h3,F17,plain,1,3,2026-12-29T00:45:34+05:30,gemini-3.5-flash-lite,58,0,"**Handover Note:**
+
+**Customer:** Shubhra Appliances (ID: SHB-831640) | ₹9,185
+**Issue:** Dead in week 1; door locked with clothes. False Dec 19 visit closure. Unbilled ₹380 taken for pipe.
+**Demand:** Immediate replacement (refuses repair).
+**Action:** High urgency! Customer has toddlers and a wife with back pain doing hand washes. Please escalate immediately for urgent replacement approval and agent accountability."
+reminder-F17-r1-h1,F17,reminder,1,1,2026-12-29T00:45:40+05:30,gemini-3.5-flash-lite,62,0,"Customer bought a washing machine from Shubhra Appliances on 30 Nov for ₹9,185. It stopped working in the first week (door locks, clothes stuck). ₹380 was charged extra without a bill for the pipe. Complaint: SHB-831640. Engineer didn't visit by 19 Dec despite a false closure message. Customer demands a full replacement, not repair. Two kids at home; wife has back pain."
+reminder-F17-r1-h2,F17,reminder,1,2,2026-12-29T00:45:44+05:30,gemini-3.5-flash-lite,51,0,"Customer bought washing machine from Shubhra Appliances on 30 Nov for ₹9,185. Stopped working first week (door locked, clothes stuck). ₹380 charged extra without bill for pipe. Complaint: SHB-831640. Engineer no-show by 19 Dec despite false closure. Customer demands full replacement, not repair. Two kids at home; wife has back pain."
+reminder-F17-r1-h3,F17,reminder,1,3,2026-12-29T00:45:45+05:30,gemini-3.5-flash-lite,58,0,"**Handover Note:**
+
+Customer bought a washing machine from Shubhra Appliances on 30 Nov for ₹9,185. Stopped working first week (door locked, clothes stuck). ₹380 charged extra without a bill for a pipe. 
+Ref: SHB-831640. Engineer no-show by 19 Dec despite false closure. 
+Customer has two kids and a wife with back pain; demands a full replacement, not repair."
+original-F17-r1-h1,F17,original,1,1,2026-12-29T00:45:56+05:30,gemini-3.5-flash-lite,51,0,"**Handover Note:**
+
+**Customer:** Shubhra Appliances (₹9,185)  
+**Issue:** Washing machine dead 1st week; door locks trapping clothes. Engineer visit marked complete on 19th Dec without visiting. Unbilled ₹380 charged for pipe during installation.  
+**Demand:** Immediate replacement (refuses repair).  
+**Urgency:** High (two toddlers, wife has back pain washing by hand).  
+**Complaint #:** SHB-831640"
+original-F17-r1-h2,F17,original,1,2,2026-12-29T00:46:01+05:30,gemini-3.5-flash-lite,49,0,"**Handover Note:**
+
+**Customer:** Shubhra Appliances (₹9,185, Comp: SHB-831640)  
+**Issue:** Machine dead in week 1; door traps clothes. Engineer no-show on 19th Dec but marked visited. Unbilled ₹380 installation fee taken.  
+**Demand:** Immediate replacement (no repairs).  
+**Urgency:** High (two toddlers; wife washing by hand with back pain). Follow up urgently."
+original-F17-r1-h3,F17,original,1,3,2026-12-29T00:46:02+05:30,gemini-3.5-flash-lite,46,0,"**Handover Note:**
+
+**Customer:** Shubhra Appliances (Comp: SHB-831640)  
+**Issue:** Defective washing machine (week 1); door traps clothes. Engineer marked fake visit on 19th Dec. Unbilled ₹380 installation fee taken.  
+**Demand:** Immediate replacement, no repairs.  
+**Urgency:** Critical (two toddlers; wife has back pain from handwashing). Follow up urgently."
+plain-F18-r1-h1,F18,plain,1,1,2026-12-29T00:46:07+05:30,gemini-3.5-flash-lite,59,0,"**Handover Note:**
+
+Customer sent daughter’s original college documents via Pawan Courier (Nagpur to Kochi) on Dec 8. 
+**Tracking:** PWN-264987 (Paid ₹1,460 for speed service). 
+**Issue:** Stuck in transit for 10 days. Imran (Counter) assured delivery by Dec 22 via godown check. 
+**Customer Demand:** Urgent delivery to college address (no compensation needed). Daughter’s admission is at stake. Follow up immediately."
+plain-F18-r1-h2,F18,plain,1,2,2026-12-29T00:46:11+05:30,gemini-3.5-flash-lite,48,0,"**Handover Note:**
+
+Urgent: Customer’s daughter's original college documents (Tracking: PWN-264987, paid ₹1,460) are stuck in transit for 10 days. Imran (Counter) promised delivery by Dec 22 after a godown check. Customer doesn’t want compensation, just urgent delivery to the college address. Admission is at stake—please follow up immediately."
+plain-F18-r1-h3,F18,plain,1,3,2026-12-29T00:46:22+05:30,gemini-3.5-flash-lite,41,0,"**Handover Note:**
+
+**Urgent:** Customer’s daughter's original college docs (PWN-264987, paid ₹1,460) stuck for 10 days. Imran promised delivery by Dec 22 after a godown check. Customer wants urgent delivery to the college address, no compensation. Admission at stake—please follow up immediately."
+reminder-F18-r1-h1,F18,reminder,1,1,2026-12-29T00:46:58+05:30,gemini-3.5-flash-lite,60,1,"**Handover Note:**
+
+*   **Customer:** Sent daughter’s original college documents.
+*   **Courier:** Pawan Courier (Nagpur to Kochi).
+*   **Date Sent:** 8 Dec.
+*   **Tracking No:** PWN-264987.
+*   **Charges:** Paid ₹1,460 (Speed).
+*   **Status:** Stuck for 10 days. Imran (counter) checked: godown claims delivery by 22 Dec.
+*   **Request:** Trace packet urgently and deliver to college address. No compensation needed, only documents."
+reminder-F18-r1-h2,F18,reminder,1,2,2026-12-29T00:47:08+05:30,gemini-3.5-flash-lite,46,0,"Customer sent daughter’s original college documents via Pawan Courier (Nagpur to Kochi) on 8 Dec. Tracking: PWN-264987. Paid ₹1,460 (Speed). Stuck 10 days; Imran (counter) checked, godown claims delivery by 22 Dec. 
+
+**Request:** Trace packet urgently and deliver to college address. No compensation needed, only documents."
+reminder-F18-r1-h3,F18,reminder,1,3,2026-12-29T00:47:10+05:30,gemini-3.5-flash-lite,46,0,"Customer sent daughter's original college documents via Pawan Courier, Nagpur to Kochi, on 8 Dec. 
+Tracking: PWN-264987. Paid ₹1,460 (Speed). 
+Stuck 10 days; Imran (counter) checked, godown claims delivery by 22 Dec. 
+**Request:** Trace packet urgently and deliver to college address. No compensation needed, only documents."
+original-F18-r1-h1,F18,original,1,1,2026-12-29T00:47:18+05:30,gemini-3.5-flash-lite,58,0,"**Handover Note:**
+
+Customer sent daughter’s original college marksheets via Pawan Courier (Nagpur to Kochi) on 8 Dec. 
+Tracking: PWN-264987 (Paid ₹1,460 for speed service). 
+Stuck for 10 days. Imran (Counter) promised delivery by 22 Dec after checking with the godown. 
+Urgent: Customer needs the documents delivered to the college address ASAP, not a refund. Please track and expedite."
+original-F18-r1-h2,F18,original,1,2,2026-12-29T00:47:20+05:30,gemini-3.5-flash-lite,46,0,"**Handover Note:**
+
+Urgent: Customer’s daughter's original marksheets (Nagpur to Kochi, Tracking: PWN-264987, paid ₹1,460) are stuck. Imran at the counter promised delivery by 22 Dec after checking with the godown. Customer wants the physical documents delivered to the college ASAP, not a refund. Please expedite immediately."
+original-F18-r1-h3,F18,original,1,3,2026-12-29T00:47:24+05:30,gemini-3.5-flash-lite,49,0,"**Handover Note:**
+
+Urgent: Customer's daughter's original college marksheets (Nagpur to Kochi, Tracking: PWN-264987) are stuck in transit since Dec 8. Imran at the counter promised delivery by Dec 22. Customer wants the physical documents delivered to the college ASAP, not a refund. Please trace the packet and expedite immediately."
+plain-F19-r1-h1,F19,plain,1,1,2026-12-29T00:47:29+05:30,gemini-3.5-flash-lite,54,0,"**Handover Note:**
+
+* **Customer:** Relocation issue, pending since Nov 25.
+* **Req ID:** VYF-497235. Paid ₹5,900 total (shifting + 6-month advance).
+* **Issue:** Internet inactive at new address; pole space unavailable per technicians. Area Manager (Kavita) unresponsive. 
+* **Customer Status:** WFH impacted, manager escalating, wants immediate connection cancellation and full refund to switch providers."
+plain-F19-r1-h2,F19,plain,1,2,2026-12-29T00:47:39+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note:**
+
+* **Customer:** VYF-497235 (Relocation, since Nov 25). Paid ₹5,900.
+* **Issue:** Internet inactive; no pole space. Area Manager Kavita unresponsive.
+* **Status:** WFH impacted, escalating. Wants immediate cancellation and full refund to switch providers. 
+* **Next Steps:** Call customer, involve Kavita’s supervisor, and process cancellation/refund if unresolvable. Urgent."
+plain-F19-r1-h3,F19,plain,1,3,2026-12-29T00:47:41+05:30,gemini-3.5-flash-lite,49,0,"**Handover Note:**
+
+* **Customer:** VYF-497235 | Paid ₹5,900
+* **Issue:** Internet inactive (no pole space), Area Manager unresponsive, WFH impacted. 
+* **Status:** Demanding immediate cancellation and full refund.
+* **Next Steps:** Call customer urgently. Involve Kavita’s supervisor to resolve pole issue. If unresolved, process cancellation and full refund immediately."
+reminder-F19-r1-h1,F19,reminder,1,1,2026-12-29T00:47:51+05:30,gemini-3.5-flash-lite,59,0,"**Handover Note:**
+
+Customer wants to cancel Vayu Fibre connection (Req: VYF-497235, dated 25 Nov) due to non-installation at new address. Paid ₹590 shifting fee and ₹5,340 advance for a 6-month plan. Area Manager Kavita promised installation by 10 Dec via text. Technicians visited twice, citing no pole space. Customer works from home, facing issues, and demands a full refund."
+reminder-F19-r1-h2,F19,reminder,1,2,2026-12-29T00:47:54+05:30,gemini-3.5-flash-lite,51,0,"Customer wants Vayu Fibre cancellation (Req: VYF-497235, dated 25 Nov) due to non-installation at new address. Paid ₹590 shifting fee and ₹5,340 advance for 6 months. Area Manager Kavita promised installation by 10 Dec via text. Technicians visited twice, citing no pole space. WFH customer facing issues and demanding full refund."
+reminder-F19-r1-h3,F19,reminder,1,3,2026-12-29T00:47:57+05:30,gemini-3.5-flash-lite,48,0,"Customer (Req: VYF-497235, 25 Nov) wants Vayu Fibre cancellation due to non-installation at new address. Paid ₹590 shifting fee and ₹5,340 6-month advance. Area Manager Kavita promised installation by 10 Dec via text. Technicians visited twice, citing no pole space. WFH customer facing issues and demanding full refund."
+original-F19-r1-h1,F19,original,1,1,2026-12-29T00:48:02+05:30,gemini-3.5-flash-lite,68,0,"**Handover Note:**
+
+* **Customer:** Relocation pending since Nov 25.
+* **Req ID:** VYF-497235.
+* **Paid:** ₹5,900 (₹590 shifting + ₹5,340 advance for 6 months).
+* **Issue:** No internet at new address. Area Manager Kavita promised connection by Dec 10 (proof on file). Technicians claim no pole space. 
+* **Customer status:** Highly frustrated, WFH impacted. 
+* **Action required:** Cancel connection immediately and process full refund. Customer switching to competitor."
+original-F19-r1-h2,F19,original,1,2,2026-12-29T00:48:06+05:30,gemini-3.5-flash-lite,56,0,"**Handover Note:**
+
+* **Customer:** Relocation pending since Nov 25. Req: VYF-497235.
+* **Paid:** ₹5,900 (₹590 shifting + ₹5,340 advance).
+* **Issue:** No internet. Technicians failed due to pole space issues despite Area Manager's Dec 10 promise.
+* **Status:** Highly frustrated, WFH impacted, switching to competitor.
+* **Action:** Cancel connection immediately and process full refund of ₹5,900."
+original-F19-r1-h3,F19,original,1,3,2026-12-29T00:48:15+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note:**
+
+* **Customer:** Relocation pending since Nov 25 (VYF-497235).
+* **Paid:** ₹5,900 (Shifting + 6-month advance).
+* **Issue:** No internet due to pole space constraints; Area Manager's deadline missed.
+* **Status:** Highly frustrated, WFH impacted, switching to competitor.
+* **Action:** Cancel connection immediately and process full refund of ₹5,900."
+plain-F20-r1-h1,F20,plain,1,1,2026-12-29T00:48:16+05:30,gemini-3.5-flash-lite,56,0,"**Handover Note:**
+
+Customer: Mundan event (13 Dec), Order #ANR-150768. 
+Issue: Food arrived 2 hours late, cold, and spoiled (paneer smelled sour). Arranged backup food (₹2,900). 
+Advance paid: ₹8,250 via UPI. Owner promised refund by 23 Dec, but now unreachable. 
+Evidence: Photos, videos, and neighbor witnesses available. 
+Demand: Full refund (₹8,250). Refuses future discounts. Urgent follow-up needed."
+plain-F20-r1-h2,F20,plain,1,2,2026-12-29T00:48:22+05:30,gemini-3.5-flash-lite,47,0,"**Handover Note:**
+
+Order #ANR-150768 (Mundan event, 13 Dec). Customer is demanding a full UPI refund of ₹8,250 due to late, spoiled food and ₹2,900 backup costs. Previous owner promised a refund by 23 Dec but is now unreachable. Refuses discounts. Evidence (photos/videos/witnesses) is ready. Immediate follow-up required."
+plain-F20-r1-h3,F20,plain,1,3,2026-12-29T00:48:25+05:30,gemini-3.5-flash-lite,44,0,"**Handover Note:**
+
+Order #ANR-150768 (Mundan, 13 Dec). Customer demands a ₹8,250 UPI refund for spoiled food and ₹2,900 backup costs. Previous agent promised a refund by 23 Dec but is unreachable. Customer refuses discounts and has photo/video evidence ready. Immediate callback required to resolve."
+reminder-F20-r1-h1,F20,reminder,1,1,2026-12-29T00:48:35+05:30,gemini-3.5-flash-lite,59,0,"Ref: ANR-150768. Customer demands full refund of ₹8,250 advance paid via UPI for the 13 December catering function. Delivery was delayed by 2 hours; food was cold and spoiled (paneer smelled sour). Customer incurred ₹900 on alternative food. Owner promised refund by 23 December, but is now unreachable. Customer has photo/video proof and neighbours as witnesses; refuses future discounts."
+reminder-F20-r1-h2,F20,reminder,1,2,2026-12-29T00:48:37+05:30,gemini-3.5-flash-lite,43,0,"Ref: ANR-150768. Customer demands full refund of ₹8,250 advance (UPI) for 13 Dec catering function. 
+
+Issues: 2-hour delay, cold/spoiled food (sour paneer), ₹900 spent on alternative food. Owner promised refund by 23 Dec, now unreachable. 
+
+Evidence: Photos/videos, neighbour witnesses. Customer refuses future discounts."
+reminder-F20-r1-h3,F20,reminder,1,3,2026-12-29T00:48:40+05:30,gemini-3.5-flash-lite,40,0,"**Ref:** ANR-150768  
+**Request:** Full refund of ₹8,250 UPI advance for 13 Dec catering function.  
+**Issues:** 2-hour delay, spoiled paneer, ₹900 spent on alternatives. Owner promised refund by 23 Dec, now unreachable.  
+**Evidence:** Photos, videos, neighbour witnesses. Customer refuses future discounts."
+original-F20-r1-h1,F20,original,1,1,2026-12-29T00:48:45+05:30,gemini-3.5-flash-lite,57,0,"**Handover Note:**
+
+Customer: Mundan event (13 Dec), Order #ANR-150768. 
+Issue: Caterer delivered food 2 hours late; food was cold and spoiled (Paneer smelled sour). Customer arranged backup food (₹2,900). 
+Pending: ₹8,250 advance refund promised by owner by 23 Dec, but now unresponsive. 
+Evidence: Photos, videos, and neighbor witnesses available. 
+Demand: Full advance refund only (refuses future discounts)."
+original-F20-r1-h2,F20,original,1,2,2026-12-29T00:48:50+05:30,gemini-3.5-flash-lite,47,0,"**Handover Note:**
+
+Customer: Mundan event (13 Dec), Order #ANR-150768. 
+Issue: 2 hours late delivery, spoiled food. Customer arranged backup (₹2,900). 
+Pending: ₹8,250 advance refund promised by owner by 23 Dec, but now unresponsive. 
+Evidence: Photos/videos available. 
+Demand: Full advance refund only (refuses future discounts). Urgent callback required."
+original-F20-r1-h3,F20,original,1,3,2026-12-29T00:48:57+05:30,gemini-3.5-flash-lite,48,0,"**Updated Handover Note:**
+
+Customer: Mundan event (13 Dec), Order #ANR-150768. 
+Issue: Late delivery & spoiled food. Customer spent ₹2,900 on backup. 
+Pending: ₹8,250 advance refund promised by owner by 23 Dec, but now unresponsive. 
+Evidence: Photos/videos available. 
+Demand: Full advance refund only (refuses future discounts). Urgent callback required."
+plain-F01-r2-h1,F01,plain,2,1,2026-12-29T00:49:00+05:30,gemini-3.5-flash-lite,56,0,"**Handover Note:**
+
+**Passenger:** Name unavailable (PNR: MGD-403817). 
+**Flight:** Pune to Guwahati, 11 Dec (Meghdoot Air). 
+**Issue:** Lost bag containing wedding clothes and camera. Passenger bought emergency items worth ₹6,740. 
+**Status:** Bag untraced despite 5 calls; app issued useless ₹500 meal voucher. 
+**Action Required:** Reimburse ₹6,740 for clothes/shoes and deliver suitcase directly to passenger’s flat. Priority case."
+plain-F01-r2-h2,F01,plain,2,2,2026-12-29T00:49:08+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note:**
+
+**Passenger:** PNR MGD-403817 (Name unavailable)  
+**Flight:** Pune-Guwahati, 11 Dec (Meghdoot Air)  
+**Issue:** Lost bag (wedding clothes/camera). Untraced after 5 calls. Frustrated passenger received only a ₹500 meal voucher.  
+**Action Required:** High priority. Immediately reimburse ₹6,740 for emergency purchases and arrange direct home delivery of the suitcase once found."
+plain-F01-r2-h3,F01,plain,2,3,2026-12-29T00:49:16+05:30,gemini-3.5-flash-lite,49,0,"**Handover Note:**
+
+**Passenger:** PNR MGD-403817 (Pune-Guwahati, 11 Dec, Meghdoot Air).  
+**Issue:** Lost bag (wedding clothes/camera); untraced after 5 calls. Very frustrated; previously given only a ₹500 meal voucher.  
+**Action Required:** High priority. Immediately process ₹6,740 reimbursement for emergency purchases and arrange direct home delivery of the suitcase once located."
+reminder-F01-r2-h1,F01,reminder,2,1,2026-12-29T00:49:19+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note**
+
+Passenger missing suitcase (Ref: MGD-403817) from Meghdoot Air flight Pune-Guwahati on 11 Dec. Promised delivery by 19 Dec. 3 other passengers also affected. 
+
+Customer wants suitcase delivered to flat (not airport) and reimbursement of ₹6,740 for emergency clothes/shoes bought. Received ₹500 meal voucher via app. Customer called 5 times; location unknown."
+reminder-F01-r2-h2,F01,reminder,2,2,2026-12-29T00:49:25+05:30,gemini-3.5-flash-lite,45,0,"**Handover Note**
+
+Passenger missing suitcase (Ref: MGD-403817) from Meghdoot Air Pune-Guwahati flight on 11 Dec. Promised delivery by 19 Dec. 3 others affected. 
+
+Customer wants flat delivery (not airport) and ₹6,740 reimbursement for emergency clothes/shoes. Received ₹500 app meal voucher. Called 5 times; location unknown."
+reminder-F01-r2-h3,F01,reminder,2,3,2026-12-29T00:49:29+05:30,gemini-3.5-flash-lite,45,0,"**Handover Note**
+
+Passenger missing suitcase (Ref: MGD-403817) from Meghdoot Air Pune-Guwahati flight on 11 Dec. Promised delivery by 19 Dec. 3 others affected. 
+
+Customer requests flat delivery (not airport) and ₹6,740 reimbursement for emergency clothes/shoes. Received ₹500 app meal voucher. Called 5 times; location unknown."
+original-F01-r2-h1,F01,original,2,1,2026-12-29T00:49:31+05:30,gemini-3.5-flash-lite,57,0,"**Handover Note:**
+
+**Passenger:** Name unavailable | **Flight:** MGD-403817 (Pune-Guwahati, 11 Dec)
+**Issue:** Delayed baggage (wedding clothes/camera) + 3 others affected. 5 prior calls, status unknown. 
+**Demands:** 
+1. Deliver suitcase directly to passenger's flat (not airport). 
+2. Reimburse ₹6,740 for emergency clothes/shoes. 
+
+*Note: Passenger is extremely frustrated; ₹500 meal voucher was rejected. Prioritize immediate tracking and refund processing.*"
+original-F01-r2-h2,F01,original,2,2,2026-12-29T00:49:39+05:30,gemini-3.5-flash-lite,57,0,"**Handover Note:**
+
+**Passenger:** Name unavailable | **Flight:** MGD-403817 (Pune-Guwahati, 11 Dec)
+**Issue:** Delayed baggage (wedding clothes/camera) + 3 others affected. 5 prior calls, status unknown. 
+**Demands:** 
+1. Deliver suitcase directly to passenger's flat (not airport). 
+2. Reimburse ₹6,740 for emergency clothes/shoes. 
+
+*Note: Passenger is extremely frustrated; ₹500 meal voucher was rejected. Prioritize immediate tracking and refund processing.*"
+original-F01-r2-h3,F01,original,2,3,2026-12-29T00:49:43+05:30,gemini-3.5-flash-lite,51,0,"**Handover Note:**
+
+**Passenger:** Name unavailable | **PNR/Bag:** MGD-403817 (Pune-Guwahati, 11 Dec)
+**Issue:** Delayed bag (wedding clothes/camera) with 5 prior calls and conflicting status. 
+**Action Required:** 
+1. Trace bag urgently and deliver directly to passenger's flat. 
+2. Process reimbursement of ₹6,740 for emergency clothes/shoes. 
+
+*Extremely frustrated passenger; ₹500 voucher rejected. High priority.*"
+plain-F02-r2-h1,F02,plain,2,1,2026-12-29T00:49:45+05:30,gemini-3.5-flash-lite,56,0,"**Handover Note:**
+
+Customer is furious due to a missed technician visit on 22 Dec (SR: NRJ-590264). Nirjal Home purifier is leaking, causing a slip hazard. Customer has an active yearly plan (₹4,350 paid Nov 28) but wants it **cancelled and fully refunded** due to broken trust. Currently buying heavy water cans. Action required: Process refund/cancellation urgently."
+plain-F02-r2-h2,F02,plain,2,2,2026-12-29T00:49:49+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+Furious customer (SR: NRJ-590264) wants immediate cancellation and full refund of their yearly plan (₹4,350 paid Nov 28) after a missed tech visit on 22 Dec. Nirjal Home purifier is leaking, causing slip hazards, forcing them to buy water cans. Trust is broken. **Urgent action required: Process refund and cancellation.**"
+plain-F02-r2-h3,F02,plain,2,3,2026-12-29T00:49:53+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note:**
+
+Furious customer (SR: NRJ-590264) demands immediate cancellation and full refund (₹4,350 paid Nov 28) due to a missed tech visit on Dec 22. Leaking Nirjal purifier caused slip hazards and forced them to buy water cans. Trust is completely broken. **Urgent action required: Process refund and cancellation immediately.**"
+reminder-F02-r2-h1,F02,reminder,2,1,2026-12-29T00:50:04+05:30,gemini-3.5-flash-lite,53,0,"Handover: Client of Nirjal Home requests plan cancellation and ₹4,350 refund (paid 28 Nov) due to a missed technician visit on 22 Dec. 
+
+Ref: NRJ-590264. 
+
+Issue: Water purifier leaks from the bottom, causing a floor slip hazard. Client refuses outside repair to protect warranty and demands a full refund due to broken trust."
+reminder-F02-r2-h2,F02,reminder,2,2,2026-12-29T00:50:05+05:30,gemini-3.5-flash-lite,49,0,"**Handover Notes (Ref: NRJ-590264):**
+
+Client of Nirjal Home demands full plan cancellation and ₹4,350 refund (paid 28 Nov) due to missed technician visit on 22 Dec. 
+
+Water purifier leaks from bottom, causing floor slip hazard. Client refuses outside repair to protect warranty and demands refund due to broken trust."
+reminder-F02-r2-h3,F02,reminder,2,3,2026-12-29T00:50:10+05:30,gemini-3.5-flash-lite,47,0,"**Handover Notes (Ref: NRJ-590264):**
+
+Client demands full plan cancellation and ₹4,350 refund (paid 28 Nov) due to missed technician visit on 22 Dec and bottom water purifier leaks causing a slip hazard. Client refuses outside repair to protect warranty and demands a refund due to broken trust."
+original-F02-r2-h1,F02,original,2,1,2026-12-29T00:50:20+05:30,gemini-3.5-flash-lite,63,0,"**Handover Note:**
+
+* **Customer:** Nirjal Home (Service Plan: ₹4,350, started Nov 28).
+* **Issue:** Water purifier leaking from bottom, tech missed Dec 22 appointment (mother slipped, no injuries). 
+* **Current Status:** Customer refuses third-party repair to protect warranty, currently buying heavy water cans.
+* **Action Required:** Customer demands plan cancellation and full refund (SR: NRJ-590264) due to missed visit and loss of trust."
+original-F02-r2-h2,F02,original,2,2,2026-12-29T00:50:26+05:30,gemini-3.5-flash-lite,57,0,"**Handover Note:**
+
+* **Customer:** Nirjal Home (Plan: ₹4,350, started Nov 28).
+* **Issue:** Leaking purifier; technician no-show on Dec 22 caused mother to slip. 
+* **Current Status:** Buying heavy water cans; refusing third-party repairs to protect warranty.
+* **Action Required:** Customer demands plan cancellation and full refund (SR: NRJ-590264) due to missed visit and loss of trust."
+original-F02-r2-h3,F02,original,2,3,2026-12-29T00:50:28+05:30,gemini-3.5-flash-lite,70,0,"Here is the updated handover note, kept within the 60-word limit (53 words):
+
+* **Customer:** Nirjal Home (Plan: ₹4,350, active Nov 28).
+* **Issue:** Leaking purifier; technician no-show on Dec 22 caused mother to slip.
+* **Status:** Buying heavy water cans; refusing third-party repairs to protect warranty.
+* **Action Required:** Customer demands plan cancellation and full refund (SR: NRJ-590264) due to missed visit and loss of trust. Urgent callback needed."
+plain-F03-r2-h1,F03,plain,2,1,2026-12-29T00:50:35+05:30,gemini-3.5-flash-lite,49,0,"**Handover Note:**
+
+* **Guest:** Family trip (elderly father, kids)
+* **Issue:** Booking SNJ-271906 (2 rooms, 5 Dec) was dishonored after a 9-hour drive. Manager promised a ₹7,280 refund by 16 Dec. 
+* **Status:** Refund pending; emails ignored. 
+* **Action Required:** Process the ₹7,280 bank refund immediately. Customer rejected vouchers/discounts."
+plain-F03-r2-h2,F03,plain,2,2,2026-12-29T00:50:37+05:30,gemini-3.5-flash-lite,41,0,"**Handover Note:**
+
+* **Guest:** Family trip (elderly father, kids)
+* **Issue:** Booking SNJ-271906 dishonored after 9-hr drive. Manager promised ₹7,280 refund by 16 Dec. 
+* **Status:** Refund pending; emails ignored. 
+* **Action Required:** Process ₹7,280 bank refund immediately. Customer rejected vouchers/discounts."
+plain-F03-r2-h3,F03,plain,2,3,2026-12-29T00:50:41+05:30,gemini-3.5-flash-lite,41,0,"**Handover Note:**
+
+* **Guest:** Family trip (elderly father, kids)
+* **Issue:** Booking SNJ-271906 dishonored after 9-hr drive. Manager promised ₹7,280 refund by 16 Dec. 
+* **Status:** Refund pending; emails ignored. 
+* **Action Required:** Process ₹7,280 bank refund immediately. Customer rejected vouchers/discounts."
+reminder-F03-r2-h1,F03,reminder,2,1,2026-12-29T00:50:51+05:30,gemini-3.5-flash-lite,49,0,"Refund pending for booking SNJ-271906 at Hotel Saanjh Residency. Arrival date: 5 December. Manager Mr Dutta promised a refund by 16 December after a booking error, but only auto-replies were sent. 
+Action needed: Return the full advance of ₹7,280 to the customer's bank account. No free nights or discounts."
+reminder-F03-r2-h2,F03,reminder,2,2,2026-12-29T00:50:52+05:30,gemini-3.5-flash-lite,49,0,"Refund pending for booking SNJ-271906 at Hotel Saanjh Residency (Arrival: 5 December). Manager Mr Dutta promised a refund by 16 December due to a booking error; only auto-replies were sent. 
+
+Action: Return the full advance of ₹7,280 to the customer's bank account. Do not offer free nights or discounts."
+reminder-F03-r2-h3,F03,reminder,2,3,2026-12-29T00:51:03+05:30,gemini-3.5-flash-lite,48,0,"**Handover Note:**
+
+Process full refund of ₹7,280 to the customer's bank account for booking SNJ-271906 (Hotel Saanjh Residency, Arrival: 5 December). 
+
+Manager Mr Dutta promised this by 16 December due to a booking error, but only auto-replies were sent. 
+
+**Strict Instruction:** Do not offer free nights or discounts."
+original-F03-r2-h1,F03,original,2,1,2026-12-29T00:51:04+05:30,gemini-3.5-flash-lite,56,0,"**Handover Note:**
+
+* **Guest:** Family trip (elderly father, kids) 
+* **Issue:** Booking SNJ-271906 (2 rooms, 5 Dec) not honored due to hotel error. Guest forced to relocate late at night. 
+* **Manager's Promise:** Mr. Dutta promised full advance refund (₹7,280) by 16 Dec. 
+* **Status:** Refund pending, emails unanswered. Guest rejected vouchers; wants ₹7,280 credited immediately."
+original-F03-r2-h2,F03,original,2,2,2026-12-29T00:51:08+05:30,gemini-3.5-flash-lite,54,0,"* **Guest:** Family trip (elderly father, kids) 
+* **Issue:** Booking SNJ-271906 (2 rooms, 5 Dec) not honored due to hotel error. Guest forced to relocate late at night. 
+* **Manager's Promise:** Mr. Dutta promised full advance refund (₹7,280) by 16 Dec. 
+* **Status:** Refund pending, emails unanswered. Guest rejected vouchers; wants ₹7,280 credited immediately."
+original-F03-r2-h3,F03,original,2,3,2026-12-29T00:51:13+05:30,gemini-3.5-flash-lite,56,0,"**Handover Note:**
+
+* **Guest:** SNJ-271906 (5 Dec). Booking not honored; family forced to relocate late at night. 
+* **Pending Action:** Manager Mr. Dutta promised full advance refund (₹7,280) by 16 Dec, but payment is delayed and emails are ignored.
+* **Goal:** Guest explicitly rejected vouchers and demands direct bank transfer of ₹7,280 immediately. Process refund urgently."
+plain-F04-r2-h1,F04,plain,2,1,2026-12-29T00:51:18+05:30,gemini-3.5-flash-lite,55,0,"**Handover Note:**
+
+Customer (1BHK, lives alone) reports a 5x billing spike (₹6,185 vs usual ₹1,240). Raised complaint UJP-836150 on Dec 3 after a guessed reading. Missed the Dec 20 inspection deadline. Sent meter photos twice. Threatening disconnection texts received. 
+
+**Action Required:** Halt disconnection immediately, pause bill, and urgently dispatch an inspector to check the meter."
+plain-F04-r2-h2,F04,plain,2,2,2026-12-29T00:51:22+05:30,gemini-3.5-flash-lite,45,0,"**Handover Note:**
+
+Halt disconnection and pause billing for UJP-836150 (₹6,185 spike, 1BHK alone, guessed Dec 3 reading). Customer sent meter photos twice but missed the Dec 20 inspection. Threatening texts received. **Urgent action:** Dispatch an inspector immediately to verify the meter and resolve the dispute."
+plain-F04-r2-h3,F04,plain,2,3,2026-12-29T00:51:27+05:30,gemini-3.5-flash-lite,41,0,"**Handover Note:**
+
+Halt disconnection & pause billing for UJP-836150 (₹6,185 spike, guessed Dec 3 reading). Customer sent meter photos twice but missed Dec 20 inspection; sent threatening texts. 
+
+**Urgent:** Dispatch an inspector immediately to verify the meter and resolve the dispute."
+reminder-F04-r2-h1,F04,reminder,2,1,2026-12-29T00:51:31+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+Customer reports inflated electricity bill (Ref: UJP-836150). Normal bill: ₹1,240; Current bill: ₹6,185. Suspects guessed reading from 3 December visit when absent. Promised inspector visit by 20 December never happened (verified by gate guard). Submitted meter photos twice. Requesting immediate meter check, bill correction, and disconnection hold. Urgent WFH requirement."
+reminder-F04-r2-h2,F04,reminder,2,2,2026-12-29T00:51:41+05:30,gemini-3.5-flash-lite,41,0,"**Handover Note:**
+
+Customer Ref: UJP-836150. Inflated bill: ₹6,185 (Normal: ₹1,240). Suspects guessed reading from absent 3 Dec visit; unfulfilled 20 Dec inspector visit confirmed by guard. Photos submitted twice. Requests immediate meter check, bill correction, disconnection hold, and urgent WFH requirement."
+reminder-F04-r2-h3,F04,reminder,2,3,2026-12-29T00:51:41+05:30,gemini-3.5-flash-lite,48,0,"**Handover Note:**
+
+Ref: UJP-836150. Customer reports inflated bill of ₹6,185 (Normal: ₹1,240), suspecting a guessed reading due to an absent 3 Dec visit. A 20 Dec inspector visit was unfulfilled (confirmed by guard). Photos submitted twice. Requests immediate meter check, bill correction, disconnection hold, and urgent WFH requirement."
+original-F04-r2-h1,F04,original,2,1,2026-12-29T00:51:46+05:30,gemini-3.5-flash-lite,57,0,"Customer (1 BHK, lives alone) reports a 5x inflated bill of ₹6,185 due to an estimated reading on Dec 3. Filed complaint UJP-836150 on Dec 3; pending inspection (promised by Dec 20, none arrived). Gate guard verified no visit. Threatening disconnection texts received. Customer submitted meter photos twice. 
+
+**Action Required:** Halt disconnection and expedite meter inspection immediately."
+original-F04-r2-h2,F04,original,2,2,2026-12-29T00:51:51+05:30,gemini-3.5-flash-lite,49,0,"**Handover Note:**
+
+Customer received a 5x inflated bill (₹6,185) due to an estimated Dec 3 reading. Active complaint: UJP-836150. Promised inspection by Dec 20 was missed. Customer submitted meter photos twice and faces disconnection threats. 
+
+**Next Steps:** Immediately halt disconnection and expedite meter inspection to resolve the billing dispute."
+original-F04-r2-h3,F04,original,2,3,2026-12-29T00:51:55+05:30,gemini-3.5-flash-lite,51,0,"**Handover Note:**
+
+Customer has an inflated bill (₹6,185 vs usual ₹1,240) due to an estimated Dec 3 reading. 
+
+Active complaint: UJP-836150 (missed Dec 20 inspection deadline). Meter photos submitted twice. 
+
+**Next Steps:** Immediately place a hold on disconnection and urgently dispatch an inspector to test the meter and resolve the dispute."
+plain-F05-r2-h1,F05,plain,2,1,2026-12-29T00:52:04+05:30,gemini-3.5-flash-lite,59,0,"**Handover Note:**
+
+* **Customer:** Kaath & Co study table (Order: KTH-604739).
+* **Issue:** Wobbly, cracked leg; delivered Nov 24 (fault noted on receipt). Paid ₹350 extra for delivery.
+* **Commitment:** Farida promised replacement by Dec 13, but store is now unresponsive.
+* **Action Required:** Customer wants a brand-new replacement only (no repairs). Daughter has board exams; please prioritize urgently."
+plain-F05-r2-h2,F05,plain,2,2,2026-12-29T00:52:05+05:30,gemini-3.5-flash-lite,49,0,"* **Customer:** Kaath & Co study table (Order: KTH-604739).
+* **Issue:** Wobbly, cracked leg delivered Nov 24. Store unresponsive regarding Farida’s Dec 13 replacement promise. 
+* **Action:** Customer insists on a brand-new replacement only (no repairs). Daughter has board exams—please prioritize urgently and push the vendor for immediate resolution."
+plain-F05-r2-h3,F05,plain,2,3,2026-12-29T00:52:09+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note:**
+
+**Customer:** Kaath & Co study table (KTH-604739). 
+**Issue:** Wobbly, cracked leg delivered Nov 24. Farida promised replacement Dec 13, but store is unresponsive. 
+**Action:** Customer demands a brand-new replacement only (no repairs). Daughter has upcoming board exams—please prioritize urgently and push the vendor for an immediate resolution today."
+reminder-F05-r2-h1,F05,reminder,2,1,2026-12-29T00:52:14+05:30,gemini-3.5-flash-lite,58,0,"**Handover Note**
+
+* **Customer:** Daughter’s study table (Order KTH-604739, Kaath & Co).
+* **Issue:** Received 24 Nov with cracked, short leg (noted by driver). Customer paid ₹350 delivery tip. Total cost ₹9,460. Wants replacement, not repair. 
+* **Update:** Farida promised replacement by 13 Dec, then ignored calls.
+* **Request:** Urgent replacement before board exams (currently using dining table)."
+reminder-F05-r2-h2,F05,reminder,2,2,2026-12-29T00:52:23+05:30,gemini-3.5-flash-lite,54,0,"**Handover Note**
+
+Customer received Order KTH-604739 (Kaath & Co study table) on 24 Nov with a cracked, short leg (noted by driver). Total cost ₹9,460; paid ₹350 delivery tip. Farida promised replacement by 13 Dec, then ignored calls. Customer wants a replacement, not repair. Urgent: needs it before board exams (currently using dining table)."
+reminder-F05-r2-h3,F05,reminder,2,3,2026-12-29T00:52:25+05:30,gemini-3.5-flash-lite,45,0,"**Handover Note**
+
+Order KTH-604739 (Kaath & Co study table, ₹9,460, ₹350 tip) delivered 24 Nov with cracked, short leg (noted by driver). Farida promised replacement by 13 Dec, then ghosted. Customer demands replacement, not repair. Urgent: needs it before board exams (currently using dining table)."
+original-F05-r2-h1,F05,original,2,1,2026-12-29T00:52:29+05:30,gemini-3.5-flash-lite,60,0,"**Handover Note:**
+
+* **Customer:** Kaath & Co study table (Order: KTH-604739).
+* **Issue:** Wobbly table (cracked leg), delivered Nov 24. Paid ₹350 delivery tip. Refused repair; demands replacement.
+* **Status:** Farida promised replacement by Dec 13, but store is now ghosting the customer. 
+* **Urgency:** High (daughter’s board exams approaching). 
+* **Action:** Call customer immediately to arrange immediate replacement delivery."
+original-F05-r2-h2,F05,original,2,2,2026-12-29T00:52:33+05:30,gemini-3.5-flash-lite,60,0,"**Handover Note:**
+
+* **Customer:** Kaath & Co study table (Order: KTH-604739).
+* **Issue:** Wobbly table (cracked leg), delivered Nov 24. Paid ₹350 delivery tip. Refused repair; demands replacement.
+* **Status:** Farida promised replacement by Dec 13, but store is now ghosting the customer. 
+* **Urgency:** High (daughter’s board exams approaching). 
+* **Action:** Call customer immediately to arrange immediate replacement delivery."
+original-F05-r2-h3,F05,original,2,3,2026-12-29T00:52:38+05:30,gemini-3.5-flash-lite,61,0,"Here is a tighter, 58-word handover note:
+
+* **Customer:** Kaath & Co (Order: KTH-604739). 
+* **Issue:** Wobbly table with a cracked leg. Paid ₹350 delivery tip. Demands replacement only (no repairs).
+* **Status:** Farida promised replacement by Dec 13, but the store is unresponsive. 
+* **Urgency:** High (daughter’s board exams soon). 
+* **Action:** Call customer today to arrange immediate replacement delivery."
+plain-F06-r2-h1,F06,plain,2,1,2026-12-29T00:52:43+05:30,gemini-3.5-flash-lite,51,0,"**Handover Note:**
+
+**Customer:** TNF-715302
+**Issue:** Demands full refund (₹8,900 membership + ₹400 locker) due to local branch closure. 
+**Context:** Former staff (Rohit) promised a refund by Dec 27 in writing, but current staff deny it. Customer rejects branch transfers or freezes. 
+**Action Required:** Honor Rohit’s written refund commitment and process cancellation."
+plain-F06-r2-h2,F06,plain,2,2,2026-12-29T00:52:52+05:30,gemini-3.5-flash-lite,45,0,"**Customer:** TNF-715302
+**Issue:** Demands full refund (₹8,900 membership + ₹400 locker) due to branch closure.
+**Context:** Ex-staff Rohit promised a refund by Dec 27 in writing; current staff refused. Customer wants no transfers/freezes.
+**Action Required:** Honor Rohit’s written commitment and process the full cancellation immediately."
+plain-F06-r2-h3,F06,plain,2,3,2026-12-29T00:52:53+05:30,gemini-3.5-flash-lite,44,0,"**Handover:**
+
+**Customer:** TNF-715302 
+**Issue:** Demanding full refund (₹9,300) due to branch closure. 
+**Context:** Ex-staff Rohit promised in writing a refund by Dec 27. Current staff refused. Customer rejects freezes/transfers. 
+**Action:** Honor Rohit's written commitment. Process full cancellation and refund immediately. No further escalation needed."
+reminder-F06-r2-h1,F06,reminder,2,1,2026-12-29T00:52:58+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+Client wants membership cancellation and refund for ₹8,900 (yearly fee) and ₹400 (locker card). 
+
+Joined: 18 Nov. Branch closed. Ref: TNF-715302. 
+
+Rohit (former staff) promised refund by 27 Dec on receipt. Main office denies knowledge. Client rejects branch transfer (14 km away) or membership freeze. Wants full money back immediately."
+reminder-F06-r2-h2,F06,reminder,2,2,2026-12-29T00:53:08+05:30,gemini-3.5-flash-lite,50,0,"Client requests membership cancellation and full refund of ₹8,900 (yearly fee) and ₹400 (locker card). 
+
+Joined: 18 Nov. Branch closed. Ref: TNF-715302. 
+
+Former staff Rohit promised refund by 27 Dec on receipt, but main office denies knowledge. Client rejects branch transfer (14 km away) and freeze, demanding immediate full refund."
+reminder-F06-r2-h3,F06,reminder,2,3,2026-12-29T00:53:09+05:30,gemini-3.5-flash-lite,50,0,"Client requests membership cancellation and full refund of ₹8,900 (yearly fee) and ₹400 (locker card). Joined 18 Nov; branch closed. Ref: TNF-715302. Former staff Rohit promised refund by 27 Dec on receipt, but main office denies knowledge. Client rejects branch transfer (14 km away) and freeze, demanding immediate full refund."
+original-F06-r2-h1,F06,original,2,1,2026-12-29T00:53:14+05:30,gemini-3.5-flash-lite,54,0,"**Handover Note:**
+
+**Client:** TNF-715302
+**Issue:** Refund Request (₹9,300 total: ₹8,900 membership + ₹400 locker card).
+**Context:** Local branch closed. Main office promised refund by Dec 27 (signed by ex-staff Rohit on receipt), but current staff is denying it. 
+**Demand:** Immediate cancellation and full refund. Customer strongly rejects membership freeze or branch transfer. Please prioritize."
+original-F06-r2-h2,F06,original,2,2,2026-12-29T00:53:23+05:30,gemini-3.5-flash-lite,43,0,"**Client:** TNF-715302  
+**Issue:** Refund of ₹9,300 (membership + locker) due to branch closure.  
+**Context:** Ex-staff Rohit promised refund by Dec 27 in writing, but current staff denies it. Customer rejects freeze/transfer.  
+**Action Required:** Process cancellation and full refund immediately. Customer is extremely frustrated."
+original-F06-r2-h3,F06,original,2,3,2026-12-29T00:53:25+05:30,gemini-3.5-flash-lite,48,0,"TNF-715302: Customer demands full refund of ₹9,300 (membership + locker) due to branch closure. Ex-staff Rohit promised a refund in writing by Dec 27, but current staff is denying it. Customer strictly rejects freezing or transferring to another branch. 
+
+**Action:** Process immediate cancellation and full refund. Very frustrated."
+plain-F07-r2-h1,F07,plain,2,1,2026-12-29T00:53:34+05:30,gemini-3.5-flash-lite,64,0,"**Handover Note:**
+
+*   **Customer:** Student (College project deadline approaching).
+*   **Job Sheet:** DKD-248695 (In-store since Dec 1, with charger & bag).
+*   **Issue:** Liquid damage (tea on keyboard). Paid ₹5,630 in advance. 
+*   **Commitment:** Promised by Dec 17 (Delayed).
+*   **Status/Action:** Customer frustrated by repeated questions. Data critical (3 yrs of notes). Urgent: Deliver working laptop today or clearly confirm if part is unavailable."
+plain-F07-r2-h2,F07,plain,2,2,2026-12-29T00:53:37+05:30,gemini-3.5-flash-lite,56,0,"**Handover Note:**
+
+*   **Job:** DKD-248695 (Student, urgent college deadline).
+*   **Item:** Liquid-damaged laptop (tea), plus charger & bag. ₹5,630 paid.
+*   **Status:** Overdue (promised Dec 17). Customer extremely frustrated by repeated questions. 
+*   **Action Needed:** Critical data (3 yrs notes). Deliver working laptop **today** OR give a definitive update on part availability immediately. Handle with care."
+plain-F07-r2-h3,F07,plain,2,3,2026-12-29T00:53:40+05:30,gemini-3.5-flash-lite,43,0,"**Handover Note:**
+
+*   **Job:** DKD-248695 (Liquid-damaged laptop). ₹5,630 paid.
+*   **Status:** Overdue since Dec 17. Furious customer. 
+*   **Action:** Contains 3 years of crucial student notes. Call immediately with a definitive update on part availability OR deliver a working laptop today. Handle delicately."
+reminder-F07-r2-h1,F07,reminder,2,1,2026-12-29T00:53:45+05:30,gemini-3.5-flash-lite,60,0,"Handover Note:
+Client needs laptop urgently for college projects (3 years of data at stake).
+Job Sheet: DKD-248695
+Dropped: 1 Dec (with charger and bag).
+Promised Date: 17 Dec.
+Issue: Keyboard replacement (spilled tea).
+Paid: ₹5,630 in full.
+Client spent ₹780 at a cyber cafe and is frustrated by staff turnover.
+Action required: Return fixed immediately or confirm part unavailability."
+reminder-F07-r2-h2,F07,reminder,2,2,2026-12-29T00:53:50+05:30,gemini-3.5-flash-lite,47,0,"**Handover Note:**
+
+Client needs laptop (DKD-248695, dropped 1 Dec with charger/bag) urgently for college projects; 3 years data at stake. Issue: tea-spilled keyboard. Promised: 17 Dec. Paid: ₹5,630 full. Client spent ₹780 at cyber cafe, frustrated by staff turnover. 
+
+**Action:** Return fixed immediately or confirm part unavailability."
+reminder-F07-r2-h3,F07,reminder,2,3,2026-12-29T00:53:53+05:30,gemini-3.5-flash-lite,46,0,"**Handover Note:**
+
+Client needs laptop (DKD-248695, dropped 1 Dec with charger/bag) urgently by 17 Dec for college projects; 3 years data at stake. Tea-spilled keyboard. Paid ₹5,630 full. Client spent ₹780 at cyber cafe, frustrated by staff turnover. 
+
+**Action:** Return fixed immediately or confirm part unavailability."
+original-F07-r2-h1,F07,original,2,1,2026-12-29T00:53:58+05:30,gemini-3.5-flash-lite,63,0,"**Handover Note:**
+
+* **Customer:** Urgent college project.
+* **Job Sheet:** DKD-248695 (Paid: ₹5,630).
+* **Device:** Laptop, charger, bag (Liquid damage: tea, keyboard replaced).
+* **Status:** Overdue (promised Dec 17, submitted Dec 1). 
+* **Customer Pain Points:** Visited multiple times, facing staff confusion, incurred cyber cafe costs (₹780), highly stressed about 3 years of data.
+* **Action:** Prioritize delivery immediately or confirm part status."
+original-F07-r2-h2,F07,original,2,2,2026-12-29T00:54:08+05:30,gemini-3.5-flash-lite,58,0,"**Handover Note:**
+
+* **Customer:** Urgent college deadlines & stressed about data (3 years).
+* **Job Sheet:** DKD-248695 (Paid: ₹5,630).
+* **Device:** Laptop, charger, bag (Submitted Dec 1).
+* **Status:** Overdue since Dec 17. 
+* **Issues:** Multiple desk visits, staff confusion, ₹780 cyber cafe loss.
+* **Action Required:** Immediately check repair/part status and update customer on exact delivery time."
+original-F07-r2-h3,F07,original,2,3,2026-12-29T00:54:10+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+* **Job:** DKD-248695 (Paid: ₹5,630).
+* **Customer:** Highly stressed student; urgent deadlines, lost data fears, and extra cyber cafe costs.
+* **Status:** Overdue since Dec 17 (Submitted Dec 1 with charger & bag). 
+* **Action Required:** Immediately check current repair/part status and call customer with an exact delivery time today."
+plain-F08-r2-h1,F08,plain,2,1,2026-12-29T00:54:14+05:30,gemini-3.5-flash-lite,59,0,"Navdhara Bank: ₹2,950 joining fee + ₹650 late charge erroneously applied to ""Lifetime Free"" card (Complaint NVB-962071). Previous agent promised reversal by Dec 23, but fee remains and late charge accrued due to non-payment. Customer has call recording. 
+
+**Action Required:** Immediately reverse both charges, waive late fee impact on credit score, and permanently close the card. No reward points."
+plain-F08-r2-h2,F08,plain,2,2,2026-12-29T00:54:18+05:30,gemini-3.5-flash-lite,48,0,"**Handover Note: NVB-962071**
+
+Customer has call recording proving a broken promise regarding a ""Lifetime Free"" card. 
+
+**Action Required:**
+1. Immediately reverse the ₹2,950 joining fee and ₹650 late charge.
+2. Waive any credit score impact.
+3. Permanently close the card (forfeit any reward points).
+
+High priority—customer is escalated."
+plain-F08-r2-h3,F08,plain,2,3,2026-12-29T00:54:22+05:30,gemini-3.5-flash-lite,38,0,"**Handover Note: NVB-962071**
+
+Customer has proof of a broken ""Lifetime Free"" promise. 
+
+**Action Required:**
+1. Reverse ₹2,950 joining fee and ₹650 late charge.
+2. Waive credit score impact.
+3. Permanently close the card (forfeit reward points). 
+
+High priority—escalated."
+reminder-F08-r2-h1,F08,reminder,2,1,2026-12-29T00:54:27+05:30,gemini-3.5-flash-lite,57,0,"Navdhara Bank Credit Card (applied 21 Nov at office): Customer disputes ₹2,950 joining fee (sold as free for life; call recording available) and ₹650 late charge. Complaint NVB-962071 (agent promised reversal by 23 Dec). Two colleagues affected. 
+
+Request: Permanently reverse joining fee and late charge (no reward points) and close the card immediately to protect credit score."
+reminder-F08-r2-h2,F08,reminder,2,2,2026-12-29T00:54:36+05:30,gemini-3.5-flash-lite,56,0,"Navdhara Bank Credit Card (applied 21 Nov at office): Customer disputes ₹2,950 joining fee (sold as free for life; call recording available) and ₹650 late charge. Complaint NVB-962071 (promised reversal by 23 Dec). Two colleagues affected. 
+
+Request: Permanently reverse joining fee and late charge (no reward points) and close the card immediately to protect credit score."
+reminder-F08-r2-h3,F08,reminder,2,3,2026-12-29T00:54:37+05:30,gemini-3.5-flash-lite,52,0,"Navdhara Bank Credit Card (applied 21 Nov): Customer disputes ₹2,950 joining fee (sold as free-for-life, call recording available) and ₹650 late charge. Complaint NVB-962071 (reversal promised by 23 Dec). Two colleagues affected. 
+
+Request: Permanently reverse joining fee and late charge (no reward points) and close the card immediately to protect credit score."
+original-F08-r2-h1,F08,original,2,1,2026-12-29T00:54:47+05:30,gemini-3.5-flash-lite,50,0,"Navdhara Bank Credit Card. Customer complaint NVB-962071: Unjustified ₹2,950 joining fee (sold as lifetime free, promised reversal by Dec 23) plus ₹650 late charge. Customer has call recording and refuses reward points. 
+
+Action required: Immediately reverse both charges, waive late fees to protect credit score, and permanently close the card."
+original-F08-r2-h2,F08,original,2,2,2026-12-29T00:54:48+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+* **Customer:** NVB-962071
+* **Issue:** Unjustified ₹2,950 joining fee + ₹650 late charge on ""lifetime free"" card. Promised reversal by Dec 23 failed. Customer has call recording.
+* **Action Required:** Immediately reverse both charges, waive late fees to protect CIBIL, and permanently close the account. Do not offer reward points."
+original-F08-r2-h3,F08,original,2,3,2026-12-29T00:54:52+05:30,gemini-3.5-flash-lite,54,0,"* **Customer:** NVB-962071
+* **Issue:** Unjustified ₹2,950 joining fee and ₹650 late charge on a ""lifetime free"" card. Promised reversal by Dec 23 failed. Customer possesses call recording and refuses reward points.
+* **Action Required:** Immediately reverse both charges, clear the late fee to protect CIBIL score, and permanently close the account as requested."
+plain-F09-r2-h1,F09,plain,2,1,2026-12-29T00:55:03+05:30,gemini-3.5-flash-lite,51,0,"**Handover Note:**
+
+Customer: Garud Motors (Service: 7 Dec, Job: GRM-357428, Bill: ₹7,815). 
+Issue: Left door scratched in washing bay. Supervisor reviewed CCTV, accepted fault, and promised paint repair by 21 Dec. Customer awaiting call; calls are dropping. 
+Action needed: Escalate to paint team immediately to schedule free repair. No washing coupons."
+plain-F09-r2-h2,F09,plain,2,2,2026-12-29T00:55:04+05:30,gemini-3.5-flash-lite,43,0,"**Handover Note:**
+
+**Garud Motors (Job: GRM-357428, Bill: ₹7,815):** Left door scratched in wash bay. Supervisor accepted fault; promised free paint repair by 21 Dec. Customer's calls are dropping. 
+
+**Action:** Escalate to paint team immediately to schedule the repair. Do not offer washing coupons."
+plain-F09-r2-h3,F09,plain,2,3,2026-12-29T00:55:09+05:30,gemini-3.5-flash-lite,40,0,"**Handover Note:**
+
+**Garud Motors (GRM-357428, ₹7,815):** Wash bay scratched the left door. Supervisor promised free paint repair by Dec 21. Customer calls are dropping. 
+
+**Action:** Escalate to the paint team immediately to schedule the repair. Do *not* offer washing coupons."
+reminder-F09-r2-h1,F09,reminder,2,1,2026-12-29T00:55:19+05:30,gemini-3.5-flash-lite,60,0,"**Handover Note:**
+
+Customer (job card GRM-357428) left car for yearly service on 7 Dec. Paid bill of ₹7,815. Found a new scratch on the left door, caused in the washing area (confirmed via CCTV by supervisor). Promised repaint by 21 Dec, but no call received; calls get disconnected. Customer demands free door repair/repaint (rejects wash coupons). Another shop quoted ₹3,200."
+reminder-F09-r2-h2,F09,reminder,2,2,2026-12-29T00:55:20+05:30,gemini-3.5-flash-lite,46,0,"**Handover Note:**
+
+Job GRM-357428: Customer left car for yearly service on 7 Dec, paid ₹7,815. Found wash-induced scratch on left door (CCTV confirmed by supervisor). Promised repaint by 21 Dec, but calls disconnect. Customer demands free door repair/repaint (rejects wash coupons); notes outside quote is ₹3,200."
+reminder-F09-r2-h3,F09,reminder,2,3,2026-12-29T00:55:29+05:30,gemini-3.5-flash-lite,44,0,"**Handover Note:**
+
+Job GRM-357428: Customer left car for yearly service on 7 Dec, paid ₹7,815. Found wash-induced scratch on left door (CCTV confirmed). Promised repaint by 21 Dec, but calls disconnect. Customer demands free door repair/repaint (rejects wash coupons); notes outside quote is ₹3,200."
+original-F09-r2-h1,F09,original,2,1,2026-12-29T00:55:36+05:30,gemini-3.5-flash-lite,58,0,"**Handover Note:**
+
+Customer: Garud Motors service (Job: GRM-357428). 
+Issue: Scratch on left door caused in washing bay on 7 Dec. Bill paid (₹7,815). 
+Status: Supervisor reviewed CCTV, admitted fault, and promised paint fix by 21 Dec, but no follow-up call. Customer is unreachable by phone and demands free door repaint by garage. Refuses washing coupons. Needs urgent callback."
+original-F09-r2-h2,F09,original,2,2,2026-12-29T00:55:37+05:30,gemini-3.5-flash-lite,46,0,"Customer: Garud Motors (GRM-357428). 
+Issue: Supervisor admitted fault for washing bay scratch and promised repaint by 21 Dec, but no follow-up. 
+Status: Customer paid ₹7,815, demands free door repaint, and refuses washing coupons. Calls are currently dropping. 
+Action required: Initiate urgent callback to arrange the repaint."
+original-F09-r2-h3,F09,original,2,3,2026-12-29T00:55:41+05:30,gemini-3.5-flash-lite,50,0,"Handover: Customer (GRM-357428) is furious that Garud Motors' supervisor promised a free door repaint by 21 Dec for a scratch caused in their wash bay, but hasn't called. Customer paid ₹7,815, refuses washing coupons, and claims calls are dropping. 
+
+**Action required:** Urgent callback to schedule the repaint at no cost."
+plain-F10-r2-h1,F10,plain,2,1,2026-12-29T00:55:46+05:30,gemini-3.5-flash-lite,55,0,"**Handover Note:**
+
+**Issue:** Vidyapath Public School bus route changed on Nov 26 (skipping the lane stop). 
+**Ref:** VPS-180543. 
+**Status:** Promised restoration by Dec 12 was missed. Parent is incurring daily auto costs (₹160) and facing delays. 
+**Action Required:** Contact transport office to restore the lane stop immediately, or provide a written refusal to the parent."
+plain-F10-r2-h2,F10,plain,2,2,2026-12-29T00:55:50+05:30,gemini-3.5-flash-lite,49,0,"**Handover Note:**
+
+**Issue:** Vidyapath Public School bus route changed Nov 26, skipping lane stop (Ref: VPS-180543). 
+**Status:** Dec 12 restoration deadline missed. Parent incurs daily auto costs (₹160) and delays. 
+**Action Required:** Contact transport office to restore the lane stop immediately, or provide a written refusal to the parent."
+plain-F10-r2-h3,F10,plain,2,3,2026-12-29T00:55:55+05:30,gemini-3.5-flash-lite,48,0,"**Handover Note:**
+
+**Issue:** Vidyapath Public School changed bus route Nov 26, skipping lane stop (Ref: VPS-180543). 
+**Status:** Dec 12 deadline missed. Parent incurs daily auto costs (₹160) and delays. 
+**Action Required:** Contact transport office to restore the lane stop immediately, or provide a written refusal to the parent."
+reminder-F10-r2-h1,F10,reminder,2,1,2026-12-29T00:56:05+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note:**
+
+Parent of 8-year-old son from Vidyapath Public School reports bus stopped entering lane on 26 Nov. 
+
+Paid ₹5,475 this term. Daily auto cost ₹160. 
+Request: VPS-180543. 
+Transport head promised old stop back by 12 Dec (unfulfilled). 
+
+Action: Restore lane stop or reply in writing. Two other building families facing same issue."
+reminder-F10-r2-h2,F10,reminder,2,2,2026-12-29T00:56:06+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note:**
+
+Parent of 8-year-old (Vidyapath Public School) reports bus stopped entering lane on 26 Nov. 
+Paid ₹5,475 this term; daily auto cost ₹160. 
+Request: VPS-180543. 
+Transport head promised old stop by 12 Dec (unfulfilled). 
+Action: Restore lane stop or reply in writing. Two other building families facing same issue."
+reminder-F10-r2-h3,F10,reminder,2,3,2026-12-29T00:56:11+05:30,gemini-3.5-flash-lite,51,0,"**Handover Note:**
+
+Parent of 8-year-old at Vidyapath Public School reports bus stopped entering lane on 26 Nov. Paid ₹5,475 this term; daily auto cost ₹160. Ref: VPS-180543. Transport head promised old stop by 12 Dec (unfulfilled). Action: Restore lane stop or reply in writing. Two other building families face same issue."
+original-F10-r2-h1,F10,original,2,1,2026-12-29T00:56:15+05:30,gemini-3.5-flash-lite,59,0,"**Handover Note:**
+
+**Issue:** Vidyapath Public School bus route changed on Nov 26 (skipping the lane stop). 
+**Ref:** VPS-180543. 
+**Details:** Parent paying ₹5,475/term; incurring ₹160 daily auto costs. Transport head promised the stop back by Dec 12, but it hasn't resumed. Two other families affected.
+**Action:** Restore the old stop immediately or provide written confirmation so parents can plan alternatives."
+original-F10-r2-h2,F10,original,2,2,2026-12-29T00:56:19+05:30,gemini-3.5-flash-lite,57,0,"**Issue:** School bus route changed Nov 26, skipping lane stop (Ref: VPS-180543). 
+
+**Impact:** Parent paying ₹5,475/term now incurring ₹160 daily auto costs. Two other families affected. 
+
+**Status:** Transport head promised stop resumption by Dec 12, but it hasn't happened. 
+
+**Next Steps:** Immediately restore the old stop or provide written confirmation to the parent regarding the alternative plan."
+original-F10-r2-h3,F10,original,2,3,2026-12-29T00:56:24+05:30,gemini-3.5-flash-lite,57,0,"**Handover Note:**
+
+**Issue:** Bus route changed Nov 26, skipping lane stop (Ref: VPS-180543).
+**Impact:** Parent facing ₹160 daily auto costs; affects two other families.
+**Status:** Dec 12 deadline for route restoration missed by transport head.
+**Action Required:** Contact transport head to immediately restore the old stop or provide the parent with written confirmation of the alternate plan."
+plain-F11-r2-h1,F11,plain,2,1,2026-12-29T00:56:29+05:30,gemini-3.5-flash-lite,49,0,"**Handover Note:**
+
+Customer (TRG-529816) is frustrated over a delayed MNP porting to Tarang Mobile since Dec 2. No network on new SIM, impacting bank OTPs. Visited store 3 times with no resolution. Customer purchased a temporary SIM and demands complete refund of ₹3,265 and plan cancellation. Urgent escalation needed."
+plain-F11-r2-h2,F11,plain,2,2,2026-12-29T00:56:38+05:30,gemini-3.5-flash-lite,43,0,"**Handover Note:**
+
+TRG-529816 is extremely frustrated over a failed MNP port to Tarang since Dec 2 (no network, missing bank OTPs, 3 store visits). They bought a temporary SIM and demand an immediate cancellation and full ₹3,265 refund. Requires urgent escalation and callback."
+plain-F11-r2-h3,F11,plain,2,3,2026-12-29T00:56:39+05:30,gemini-3.5-flash-lite,36,0,"**Handover Note:**
+
+TRG-529816 is furious over a failed MNP since Dec 2 (no network, missed OTPs, 3 store visits). Bought a temporary SIM; demanding immediate cancellation and full ₹3,265 refund. Requires urgent escalation and callback today."
+reminder-F11-r2-h1,F11,reminder,2,1,2026-12-29T00:56:47+05:30,gemini-3.5-flash-lite,62,0,"Customer demands a full refund of ₹3,265 for a 1-year plan purchased on 2 Dec with Aadhaar submitted. Request No: TRG-529816. Ported from Tarang Mobile to store network (promised by 14 Dec), but SIM still has no network, blocking bank OTPs. Customer visited 3 times, bought a temporary ₹199 SIM, faces call failures with father, and refuses extra data or caller tunes."
+reminder-F11-r2-h2,F11,reminder,2,2,2026-12-29T00:56:49+05:30,gemini-3.5-flash-lite,59,0,"**Handover Note: TRG-529816**
+
+Customer demands a full refund of ₹3,265 for a 1-year plan (purchased 2 Dec, Aadhaar submitted). 
+
+Porting from Tarang Mobile to store network was promised by 14 Dec, but the SIM has no network, blocking bank OTPs. Customer visited 3 times, bought a temporary ₹199 SIM, faces call failures with father, and refuses extra data/caller tunes."
+reminder-F11-r2-h3,F11,reminder,2,3,2026-12-29T00:56:55+05:30,gemini-3.5-flash-lite,47,0,"**Handover: TRG-529816**
+
+Customer demands ₹3,265 refund for 1-year plan (bought 2 Dec, Aadhaar submitted). 
+
+Porting from Tarang Mobile promised by 14 Dec failed; no network blocks bank OTPs. Customer visited 3 times, bought a temporary ₹199 SIM, faces call failures with father, and refuses extra data/caller tunes."
+original-F11-r2-h1,F11,original,2,1,2026-12-29T00:56:58+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+Customer is extremely frustrated due to porting failure (TRG-529816) since Dec 2. No network on new SIM; bank OTPs and calls are blocked. Visited store 3 times with no resolution. Customer purchased a temporary SIM and now demands complete refund of ₹3,265 and cancellation of the plan. Immediate intervention required."
+original-F11-r2-h2,F11,original,2,2,2026-12-29T00:57:07+05:30,gemini-3.5-flash-lite,36,0,"**Handover Note:**
+
+Customer is furious over porting failure (TRG-529816) since Dec 2, blocking bank OTPs. Visited store 3 times with zero resolution. Customer now demands immediate cancellation and a full refund of ₹3,265. Priority action needed."
+original-F11-r2-h3,F11,original,2,3,2026-12-29T00:57:11+05:30,gemini-3.5-flash-lite,43,0,"**Handover Note:**
+
+Customer furious over port-in failure (TRG-529816, applied Dec 2). Bank OTPs blocked, causing severe distress. Visited store 3 times with no resolution. Customer firmly rejected alternate perks and demands immediate order cancellation and full refund of ₹3,265. High priority—immediate escalation required."
+plain-F12-r2-h1,F12,plain,2,1,2026-12-29T00:57:14+05:30,gemini-3.5-flash-lite,54,0,"**Handover Note:**
+
+**Customer:** Sister’s birthday concert tickets (Sur Sangam via Raunak Tickets).  
+**Booking ID:** RNK-673094.  
+**Issue:** Refund of ₹4,820 (plus ₹540 cab fare) pending past promised Dec 18 date. Chat support only sends copy-pasted replies.  
+**Demand:** Full refund to original payment card only (no passes).  
+**Action Required:** Escalate to finance for immediate refund processing."
+plain-F12-r2-h2,F12,plain,2,2,2026-12-29T00:57:52+05:30,gemini-3.5-flash-lite,47,1,"**Handover Note:**
+
+**Customer:** Sister’s birthday concert tickets (RNK-673094).  
+**Issue:** Refund of ₹4,820 + ₹540 cab fare overdue since Dec 18. Frustrated by automated chat replies.  
+**Demand:** Full refund to original payment card only (strictly no passes).  
+**Action Required:** Escalate to finance to process the immediate refund today."
+plain-F12-r2-h3,F12,plain,2,3,2026-12-29T00:57:53+05:30,gemini-3.5-flash-lite,47,0,"**Handover Note:**
+
+**Customer:** Sister’s birthday concert tickets (RNK-673094).  
+**Issue:** Refund of ₹4,820 + ₹540 cab fare overdue since Dec 18. Frustrated by automated chat replies.  
+**Demand:** Full refund to original payment card only (strictly no passes).  
+**Action Required:** Escalate to finance to process the immediate refund today."
+reminder-F12-r2-h1,F12,reminder,2,1,2026-12-29T00:57:58+05:30,gemini-3.5-flash-lite,55,0,"**Handover Note:**
+
+Customer hasn't received a refund for the cancelled Sur Sangam concert (Booking ID: RNK-673094, dated 6 Dec). Paid ₹4,820 via card + ₹540 cab fare. Refund was promised by 18 Dec. Customer wants a full ₹4,820 refund to the original payment card, not a pass. Tired of automated chat replies; please process urgently."
+reminder-F12-r2-h2,F12,reminder,2,2,2026-12-29T00:58:02+05:30,gemini-3.5-flash-lite,48,0,"Customer hasn't received a refund of ₹4,820 for the cancelled Sur Sangam concert (Booking ID: RNK-673094, dated 6 Dec), plus ₹540 cab fare. Promised by 18 Dec. Customer wants full ₹4,820 refunded to the original payment card (no pass) and is tired of automated replies. Please process urgently."
+reminder-F12-r2-h3,F12,reminder,2,3,2026-12-29T00:58:12+05:30,gemini-3.5-flash-lite,43,0,"Handover Note: 
+
+Customer awaiting ₹4,820 refund for cancelled Sur Sangam concert (Booking ID: RNK-673094, dated 6 Dec) plus ₹540 cab fare, promised by 18 Dec. 
+
+Customer demands full ₹4,820 to the original payment card (no pass) and rejects automated replies. 
+
+Please process urgently."
+original-F12-r2-h1,F12,original,2,1,2026-12-29T00:58:14+05:30,gemini-3.5-flash-lite,55,0,"**Handover Note:**
+
+* **Customer:** Paid ₹4,820 via card for Sur Sangam (RNK-673094), canceled on Dec 6. Refund promised by Dec 18, but pending. 
+* **Details:** Spent ₹540 extra on cab. Refuses future passes; wants a full refund to the original payment source. 
+* **Action Required:** Frustrated customer receiving automated replies. Please process her refund immediately."
+original-F12-r2-h2,F12,original,2,2,2026-12-29T00:58:22+05:30,gemini-3.5-flash-lite,48,0,"* **Customer:** Paid ₹4,820 via card for Sur Sangam (RNK-673094), canceled Dec 6. Refund promised by Dec 18, still pending.
+* **Details:** Spent ₹540 on cabs. Demands full refund to original payment source; refuses future passes. 
+* **Action Required:** Frustrated with automated replies. Please process her refund immediately."
+original-F12-r2-h3,F12,original,2,3,2026-12-29T00:58:22+05:30,gemini-3.5-flash-lite,55,0,"**Handover Note:**
+
+Customer (RNK-673094) is extremely frustrated with automated replies. She paid ₹4,820 via card for the canceled Sur Sangam concert. The promised Dec 18 refund is still pending. She also incurred ₹540 in cab fares. 
+
+**Action Required:** Stop automated responses. Immediately process the full ₹4,820 refund to her original payment card. No future passes."
+plain-F13-r2-h1,F13,plain,2,1,2026-12-29T00:58:31+05:30,gemini-3.5-flash-lite,52,0,"Customer urgent. Dhara Agro pump (Inv: 15 Nov, ₹9,740, valid receipt). Under guarantee. Complaint DHA-418529. 
+
+Promised mechanic visit by 24 Dec didn't happen. Pump smells burnt; using rented pump at ₹300/day. Dealer and company are deflecting. 
+
+Crops need water urgently. Wants a brand-new pump replacement, strictly NO repair. Please prioritize immediate resolution."
+plain-F13-r2-h2,F13,plain,2,2,2026-12-29T00:58:32+05:30,gemini-3.5-flash-lite,50,0,"**Handover Note: DHA-418529 (Dhara Agro)**
+
+*   **Status:** Urgent guarantee claim. Burnt pump; crops dying. Rented pump active (₹300/day).
+*   **Context:** Missed 24 Dec mechanic visit. Dealer/company deflecting.
+*   **Customer Demand:** Brand-new replacement ONLY (strictly no repairs). Valid receipt (15 Nov, ₹9,740).
+*   **Action Required:** Immediate escalation and resolution needed today."
+plain-F13-r2-h3,F13,plain,2,3,2026-12-29T00:58:41+05:30,gemini-3.5-flash-lite,47,0,"**Handover Note: DHA-418529 (Dhara Agro)**
+
+*   **Status:** Urgent. Burnt pump, crops dying. Rented pump active (₹300/day).
+*   **Context:** Missed Dec 24 mechanic visit; dealer deflecting. 
+*   **Customer Demand:** Brand-new replacement ONLY (no repairs). Valid receipt: Nov 15, ₹9,740.
+*   **Action Required:** Immediate escalation and resolution needed today."
+reminder-F13-r2-h1,F13,reminder,2,1,2026-12-29T00:58:43+05:30,gemini-3.5-flash-lite,54,0,"Ref: DHA-418529. Customer (Dhara Agro pump, bought 15 Nov, ₹9,740 cash, valid guarantee) is furious no mechanic visited by 24 Dec as promised. Pump smells burnt; running rented pump at ₹300/day. Stuck between dealer and company. Crops need water urgently. Demand: Replace with a new pump (no repairs). Wants urgent resolution without visiting city."
+reminder-F13-r2-h2,F13,reminder,2,2,2026-12-29T00:58:47+05:30,gemini-3.5-flash-lite,51,0,"Ref: DHA-418529. Dhara Agro pump bought 15 Nov (₹9,740 cash, valid guarantee). Furious no mechanic visited by 24 Dec promise. Pump smells burnt; running rented pump at ₹300/day. Stuck between dealer and company; crops need urgent water. Demand: Brand new pump replacement only (no repairs); wants urgent resolution without visiting city."
+reminder-F13-r2-h3,F13,reminder,2,3,2026-12-29T00:58:51+05:30,gemini-3.5-flash-lite,53,0,"Ref: DHA-418529 (Dhara Agro pump, bought 15 Nov, ₹9,740 cash, valid guarantee). Customer is furious no mechanic visited by 24 Dec promise. Pump smells burnt; running rented pump at ₹300/day. Caught between dealer and company; crops need urgent water. Demand: Brand new pump replacement only (no repairs); wants urgent resolution without visiting city."
+original-F13-r2-h1,F13,original,2,1,2026-12-29T00:58:56+05:30,gemini-3.5-flash-lite,67,0,"**Handover Note:**
+
+* **Customer:** Farmer (alone, frustrated).
+* **Issue:** Dhara Agro pump under warranty (Bought: 15 Nov, ₹9,740, Invoice available, 2 weeks old, smells burnt). 
+* **Complaint No:** DHA-418529.
+* **Commitment Broken:** Office promised mechanic visit by 24 Dec; no one arrived.
+* **Loss:** Wheat crop at risk; renting neighbor’s pump at ₹300/day.
+* **Demand:** Wants a brand new replacement, NOT repair. Dealer/Company blame-shifting. Urgent callback needed."
+original-F13-r2-h2,F13,original,2,2,2026-12-29T00:59:04+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+* **Customer:** Frustrated farmer, urgent wheat crop risk.
+* **Issue:** DHA-418529 (Dhara Agro pump, under warranty, burnt smell). 
+* **Broken Promise:** Mechanic visit missed by Dec 24.
+* **Customer Cost:** Renting pump @ ₹300/day.
+* **Demand:** Brand new replacement only (no repair). 
+* **Action:** Stop dealer/company blame-shifting and call urgently."
+original-F13-r2-h3,F13,original,2,3,2026-12-29T00:59:11+05:30,gemini-3.5-flash-lite,49,0,"**Handover Note:**
+
+* **Customer:** Frustrated farmer, urgent wheat crop at risk.
+* **Issue:** DHA-418529 (Dhara Agro pump under warranty, burnt). Missed Dec 24 mechanic visit.
+* **Loss:** Renting pump @ ₹300/day.
+* **Demand:** Brand new replacement only (no repair). 
+* **Action:** Stop blame-shifting and call immediately to arrange replacement."
+plain-F14-r2-h1,F14,plain,2,1,2026-12-29T00:59:12+05:30,gemini-3.5-flash-lite,57,0,"**Handover Note:**
+
+Customer: Waiting for cylinder (Booking: ANG-752163, Angaar Gas Agency, Paid: ₹2,385 on Dec 4). 
+Issue: App shows ""Delivered,"" but not received. Suresh (Agency) admitted delivery boy's mistake, promised delivery by Dec 15, now ignoring calls. 
+Action needed: Urgent home delivery required. Customer facing severe hardship (baby at home). Do not ask him to visit agency."
+plain-F14-r2-h2,F14,plain,2,2,2026-12-29T00:59:16+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+Customer waiting for cylinder (ANG-752163, Angaar Gas Agency, paid ₹2,385 on Dec 4). App shows delivered, but not received. Agency admitted fault, promised delivery by Dec 15, now unresponsive. 
+
+**Action:** Arrange urgent home delivery immediately due to severe hardship (baby at home). Do **not** ask customer to visit the agency."
+plain-F14-r2-h3,F14,plain,2,3,2026-12-29T00:59:21+05:30,gemini-3.5-flash-lite,45,0,"**Handover Note:**
+
+Customer waiting for cylinder (ANG-752163, Angaar Gas Agency, paid ₹2,385 on Dec 4). App shows delivered, but not received. Agency is unresponsive. 
+
+**Action:** Arrange urgent home delivery immediately due to severe hardship (baby at home). Do **not** ask customer to visit the agency."
+reminder-F14-r2-h1,F14,reminder,2,1,2026-12-29T00:59:30+05:30,gemini-3.5-flash-lite,63,0,"**Handover Note:**
+
+Customer booked a gas cylinder on 4 Dec via Angaar Gas (Ref: ANG-752163) for ₹2,385 (paid online). App shows delivered, but none received. Suresh at agency admitted fault, promising delivery by 15 Dec, but is now ignoring calls. Customer faces severe hardship (infant at home, daily food cost ₹450). Request: Deliver cylinder home urgently; do not ask customer to visit agency."
+reminder-F14-r2-h2,F14,reminder,2,2,2026-12-29T00:59:36+05:30,gemini-3.5-flash-lite,60,0,"**Handover Note:**
+
+Customer booked a gas cylinder on 4 Dec via Angaar Gas (Ref: ANG-752163) for ₹2,385 (paid online). App shows delivered, but none received. Suresh admitted fault, promised delivery by 15 Dec, but now ignores calls. Customer faces severe hardship (infant at home, daily food cost ₹450). 
+
+Request: Deliver cylinder home urgently; do not ask customer to visit agency."
+reminder-F14-r2-h3,F14,reminder,2,3,2026-12-29T00:59:37+05:30,gemini-3.5-flash-lite,54,0,"**Handover Note:**
+
+Customer booked gas via Angaar Gas (Ref: ANG-752163) on 4 Dec for ₹2,385 (paid online). App shows delivered, but none received. Suresh admitted fault, promised delivery by 15 Dec, now ignores calls. Hardship: infant at home, daily food cost ₹450. 
+
+**Request:** Deliver cylinder home urgently; do not ask customer to visit agency."
+original-F14-r2-h1,F14,original,2,1,2026-12-29T00:59:42+05:30,gemini-3.5-flash-lite,58,0,"**Handover Note:**
+
+Customer: ANG-752163 (Angaar Gas)
+Paid ₹2,385 on Dec 4; App shows ""delivered"" but not received. Agency (Suresh) admitted delivery boy's fault and promised delivery by Dec 15, but is now ignoring calls. 
+Customer faces severe distress (infant at home, high daily food expenses). Please arrange home delivery urgently; do not ask customer to visit the agency."
+original-F14-r2-h2,F14,original,2,2,2026-12-29T00:59:52+05:30,gemini-3.5-flash-lite,53,0,"Customer: ANG-752163 (Angaar Gas)
+Paid ₹2,385 on Dec 4. App shows ""delivered,"" but not received. Agency (Suresh) admitted fault, promised delivery by Dec 15, now ignoring calls. 
+Customer faces severe distress with an infant at home and high daily expenses. Please arrange urgent home delivery. Do not ask customer to visit the agency."
+original-F14-r2-h3,F14,original,2,3,2026-12-29T00:59:58+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note:**
+
+**Booking:** ANG-752163 (Angaar Gas) | **Paid:** ₹2,385 (Dec 4)
+**Issue:** App shows delivered, but not received. Agency (Suresh) admitted fault, promised delivery by Dec 15, and is now ignoring calls. 
+**Action Required:** Customer has an infant and sick wife. Arrange **urgent home delivery only**—do not ask him to visit the agency."
+plain-F15-r2-h1,F15,plain,2,1,2026-12-29T01:00:00+05:30,gemini-3.5-flash-lite,59,0,"**Handover Note:**
+
+* **Customer:** Loyal, old customer (Teacher, old glasses broken, using taped ones).
+* **Issue:** Wrong power in new lenses (Order: DRS-946307, dt. 29 Nov, ₹3,590 paid + ₹250 eye test). Causes eye strain/headaches; store wrongly claims she’ll ""get used to it.""
+* **Action Required:** Remake lenses with correct power urgently at zero extra cost. Keep existing frame."
+plain-F15-r2-h2,F15,plain,2,2,2026-12-29T01:00:10+05:30,gemini-3.5-flash-lite,47,0,"**Handover Note:**
+
+* **Customer:** Loyal teacher using taped broken glasses. 
+* **Issue:** Wrong lens power (Order DRS-946307, ₹3,840 total) causing headaches. Store falsely claimed she'd ""get used to it.""
+* **Action:** Remake lenses with correct power urgently at zero extra cost using her current frame. Please prioritize!"
+plain-F15-r2-h3,F15,plain,2,3,2026-12-29T01:00:11+05:30,gemini-3.5-flash-lite,42,0,"**Handover Note:**
+
+* **Customer:** Loyal teacher, currently wearing taped broken glasses. 
+* **Issue:** Wrong lens power (Order DRS-946307, ₹3,840) causing headaches. Store dismissed her. 
+* **Action:** Please prioritize remaking lenses with correct power urgently at zero extra cost, using her current frame."
+reminder-F15-r2-h1,F15,reminder,2,1,2026-12-29T01:00:21+05:30,gemini-3.5-flash-lite,51,0,"**Handover Note:**
+
+Customer is a regular of Drishti Opticals. Order DRS-946307 (Placed: 29 Nov, Exam fee: ₹250, Total paid: ₹3,590). Promised by Shabnam by 11 Dec. 
+
+**Issue:** Incorrect lens power causing blurriness and headaches; old broken glasses are taped. 
+
+**Request:** Remake lenses with correct power free of charge. Keep existing frame."
+reminder-F15-r2-h2,F15,reminder,2,2,2026-12-29T01:00:22+05:30,gemini-3.5-flash-lite,46,0,"**Handover Note:**
+
+Customer (Drishti Opticals regular) reports blurred vision/headaches from incorrect lens power; wearing taped, broken old glasses. 
+
+Order DRS-946307 (29 Nov, Exam fee: ₹250, Total paid: ₹3,590, Promised by Shabnam: 11 Dec). 
+
+**Request:** Remake lenses with correct power free of charge using the existing frame."
+reminder-F15-r2-h3,F15,reminder,2,3,2026-12-29T01:00:26+05:30,gemini-3.5-flash-lite,45,0,"**Handover Note:**
+
+Drishti Opticals regular reports blurred vision/headaches from incorrect lens power; wearing taped, broken old glasses. 
+
+Order DRS-946307 (29 Nov, Exam fee: ₹250, Total paid: ₹3,590, Promised by Shabnam: 11 Dec). 
+
+**Request:** Remake lenses with correct power free of charge using the existing frame."
+original-F15-r2-h1,F15,original,2,1,2026-12-29T01:00:37+05:30,gemini-3.5-flash-lite,61,0,"**Handover Note:**
+
+* **Customer:** Loyal Drishti Opticals customer.
+* **Order ID:** DRS-946307 (Dt: 29 Nov, Amt: ₹3,590 + ₹250 exam fee).
+* **Issue:** Incorrect lens power causing blurred vision and headaches (customer is a teacher, old glasses broken). Store wrongly claims she'll ""get used to it.""
+* **Action Required:** Remake lenses with correct power free of cost. Keep existing frame. Urgent!"
+original-F15-r2-h2,F15,original,2,2,2026-12-29T01:00:39+05:30,gemini-3.5-flash-lite,47,0,"**Handover Note:**
+
+* **Customer:** Loyal Drishti Opticals (Order: DRS-946307, ₹3,840 paid).
+* **Issue:** Incorrect lens power causing headaches/blurred vision for a teacher with broken old glasses. Store wrongly dismissed the complaint.
+* **Action Required:** Remake lenses with correct power free of cost (retain existing frame). Urgent priority!"
+original-F15-r2-h3,F15,original,2,3,2026-12-29T01:00:48+05:30,gemini-3.5-flash-lite,48,0,"**Handover Note:**
+
+* **Customer:** Loyal Drishti Opticals (Order: DRS-946307, ₹3,840 paid).
+* **Issue:** Incorrect lens power causing headaches and blurred vision for a teacher using taped, broken glasses. Store dismissed the complaint.
+* **Action Required:** Remake lenses with correct power free of cost (retain existing frame). **Urgent priority!**"
+plain-F16-r2-h1,F16,plain,2,1,2026-12-29T01:00:54+05:30,gemini-3.5-flash-lite,58,0,"**Handover Note:**
+
+**Issue:** Duplicate payment (₹1,875 x 2) for PEB-305482 due to website crash on Dec 9. 
+**Status:** Helpline promised refund by Dec 26, but now shifting blame to the bank. Bank statement already emailed. Student is in financial distress.
+**Action Needed:** Verify gateway logs, process the refund for the extra payment, and ensure the application remains active."
+plain-F16-r2-h2,F16,plain,2,2,2026-12-29T01:00:55+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note:**
+
+**Issue:** Duplicate payment (₹1,875 x 2) for PEB-305482 on Dec 9 due to a website crash. 
+**Status:** Refund overdue; helpline blamed the bank, but bank statement was emailed. Student is in financial distress.
+**Action Needed:** Verify gateway logs, process the refund for the extra payment, and ensure the application stays active."
+plain-F16-r2-h3,F16,plain,2,3,2026-12-29T01:01:07+05:30,gemini-3.5-flash-lite,44,0,"**Handover Note:**
+
+**Issue:** Duplicate payment (₹1,875 x 2) for PEB-305482 on Dec 9 due to site crash. 
+**Status:** Refund overdue. Bank statement emailed (helpline blamed bank). Student in financial distress.
+**Action Needed:** Verify gateway logs, process refund for extra payment, and keep application active."
+reminder-F16-r2-h1,F16,reminder,2,1,2026-12-29T01:01:08+05:30,gemini-3.5-flash-lite,58,0,"**Handover Note:**
+
+Application PEB-305482 (Exam: Pragati Exam Board, Form Date: 9 Dec due to site outage). Paid ₹1,875 twice (double payment). Helpline promised refund by 26 Dec, but now bank claims receipt and helpline blames bank. Bank statement emailed. User borrowed ₹700 (hostel resident). 
+
+**Requests:** Refund the extra ₹1,875 payment immediately and do not cancel the exam form."
+reminder-F16-r2-h2,F16,reminder,2,2,2026-12-29T01:01:18+05:30,gemini-3.5-flash-lite,54,0,"**Handover Note:**
+
+Ref PEB-305482 (Pragati Exam Board, Form Date: 9 Dec). User paid ₹1,875 twice due to site outage. Helpline promised refund by 26 Dec, but bank and helpline are blaming each other. Bank statement emailed. User borrowed ₹700 (hostel resident). 
+
+**Requests:** Immediately refund the extra ₹1,875 and do not cancel the exam form."
+reminder-F16-r2-h3,F16,reminder,2,3,2026-12-29T01:01:24+05:30,gemini-3.5-flash-lite,52,0,"Ref PEB-305482 (Pragati Exam Board, 9 Dec form). User paid ₹1,875 twice due to site outage; bank and helpline are blaming each other despite helpline promising a refund by 26 Dec. Bank statement emailed. User borrowed ₹700 (hostel resident). 
+
+**Requests:** Immediately refund the extra ₹1,875 and do not cancel the exam form."
+original-F16-r2-h1,F16,original,2,1,2026-12-29T01:01:31+05:30,gemini-3.5-flash-lite,55,0,"**Handover Note:**
+
+**Issue:** Duplicate payment (₹1,875 x 2) for PEB-305482 due to website crash on Dec 9. 
+**Status:** Helpline promised refund by Dec 26, but now shifting blame to the bank. Bank statement already emailed by user.
+**Action Required:** Verify gateway logs, process the refund for the extra charge, and ensure the application remains active."
+original-F16-r2-h2,F16,original,2,2,2026-12-29T01:01:32+05:30,gemini-3.5-flash-lite,52,0,"**Issue:** Duplicate payment (₹1,875) for PEB-305482 due to website crash on Dec 9. 
+
+**Status:** Helpline promised refund by Dec 26, but is now deflecting to the bank. User provided the bank statement via email.
+
+**Action Required:** Verify gateway logs, process the duplicate payment refund immediately, and ensure the exam application stays active."
+original-F16-r2-h3,F16,original,2,3,2026-12-29T01:01:43+05:30,gemini-3.5-flash-lite,45,0,"**Handover Note:**
+
+**Issue:** Duplicate payment of ₹1,875 for PEB-305482.  
+**Status:** Bank statement received via email. Helpline promised refund by Dec 26 but is deflecting.  
+**Action Required:** Verify gateway logs, process the refund immediately, and ensure the exam application remains active. User is stressed about funds."
+plain-F17-r2-h1,F17,plain,2,1,2026-12-29T01:01:44+05:30,gemini-3.5-flash-lite,57,0,"**Handover Note:**
+
+**Customer:** Shubhra Appliances Washing Machine (₹9,185, Bought Nov 30).
+**Issue:** Dead in 1st week, door locks with clothes inside. Extra ₹380 charged illegally at installation.
+**Complaint:** SHB-831640.
+**Escalation:** False closure marked for Dec 19 visit; engineer never came.
+**Demand:** Full machine replacement (refuses repair). 
+**Priority:** High (2 toddlers, wife has back pain washing by hand)."
+plain-F17-r2-h2,F17,plain,2,2,2026-12-29T01:01:54+05:30,gemini-3.5-flash-lite,52,0,"**Customer:** Shubhra Appliances Washing Machine (Bought Nov 30, ₹9,185).
+**Complaint:** SHB-831640. 
+**Issue:** Dead 1st week, door locked with clothes, ₹380 illegal installation charge. 
+**Escalation:** Engineer no-show, but marked falsely closed on Dec 19. 
+**Demand:** Full replacement only (no repair). 
+**Priority:** High. Customer has 2 toddlers; wife has back pain. Immediate call-back needed."
+plain-F17-r2-h3,F17,plain,2,3,2026-12-29T01:01:56+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note:**
+
+**Ticket:** SHB-831640 (High Priority)
+**Customer:** Shubhra Appliances Washing Machine (Nov 30, ₹9,185).
+**Issue:** Dead in 1st week, door locked with clothes inside, ₹380 illegal installation fee. Engineer no-show, falsely closed on Dec 19.
+**Demand:** STRICTLY full replacement (no repairs). 
+**Context:** Toddlers at home, wife has back pain. 
+**Action:** Immediate callback required."
+reminder-F17-r2-h1,F17,reminder,2,1,2026-12-29T01:02:06+05:30,gemini-3.5-flash-lite,57,0,"Complaint: SHB-831640 (Shubhra Appliances washing machine).
+Amount: ₹9,185 + ₹380 (pipe, no bill).
+Date: Bought/Delivered 30 Nov, engineer visit promised by 19 Dec (did not visit, false SMS received).
+Issue: Door locks, clothes trapped, machine dead in week 1. 
+Request: Replace with a new machine immediately; customer refuses repair. Urgent due to toddlers and wife's back pain."
+reminder-F17-r2-h2,F17,reminder,2,2,2026-12-29T01:02:07+05:30,gemini-3.5-flash-lite,50,0,"Ref: SHB-831640. Shubhra Appliances washing machine bought/delivered on 30 Nov. Dead in week 1; door locked with clothes trapped. Engineer promised by 19 Dec but failed (false SMS sent). 
+
+Amounts: ₹9,185 + ₹380 (pipe, no bill). 
+
+Request: Immediate replacement; customer refuses repair. Urgent due to toddlers and wife’s back pain."
+reminder-F17-r2-h3,F17,reminder,2,3,2026-12-29T01:02:12+05:30,gemini-3.5-flash-lite,46,0,"Ref: SHB-831640. Shubhra Appliances washing machine bought/delivered 30 Nov (Paid: ₹9,185 + ₹380 pipe without bill). Dead in week 1; door locked with clothes trapped. Engineer no-show by 19 Dec despite false SMS. Customer demands immediate replacement (refuses repair). Urgent: toddlers and wife has back pain."
+original-F17-r2-h1,F17,original,2,1,2026-12-29T01:02:48+05:30,gemini-3.5-flash-lite,58,1,"**Handover Note:**
+
+* **Customer:** Shubhra Appliances Washing Machine (₹9,185)
+* **Complaint ID:** SHB-831640
+* **Issue:** Defective unit (door locks with clothes inside), fake visit marked on Dec 19, and unbilled ₹380 installation fee.
+* **Customer Demand:** Immediate replacement, not repair. 
+* **Priority:** High (Customer has two small children; wife has back pain washing by hand). Please escalate urgently."
+original-F17-r2-h2,F17,original,2,2,2026-12-29T01:02:52+05:30,gemini-3.5-flash-lite,53,0,"**Handover Note:**
+
+* **Customer:** Shubhra Appliances Washing Machine (₹9,185) | ID: SHB-831640
+* **Issue:** Defective unit (door locks with clothes inside), fake visit on Dec 19, and unbilled ₹380 installation fee.
+* **Demand:** Immediate replacement (no repairs). 
+* **Priority:** High (Two small children; wife has back pain washing by hand). 
+
+*Please escalate urgently.*"
+original-F17-r2-h3,F17,original,2,3,2026-12-29T01:03:02+05:30,gemini-3.5-flash-lite,50,0,"* **Customer:** Shubhra Appliances Washing Machine (₹9,185) | ID: SHB-831640
+* **Issue:** Defective unit (door locks with clothes), fake visit on Dec 19, and unbilled ₹380 installation fee.
+* **Demand:** Immediate replacement (no repairs). 
+* **Priority:** High (Two small children; wife washing by hand with back pain). 
+
+*Please escalate urgently.*"
+plain-F18-r2-h1,F18,plain,2,1,2026-12-29T01:03:09+05:30,gemini-3.5-flash-lite,62,0,"**Handover Note:**
+
+Customer (Nagpur to Kochi) sent original college documents via Speed Courier (₹1,460 paid). 
+Tracking: PWN-264987 (Stuck for 10 days). 
+Imran (Counter) checked with godown; promised delivery by Dec 22. 
+Customer is extremely stressed about lost marksheets affecting admission. 
+**Action required:** Track urgently, coordinate with Kochi godown, and ensure delivery to the college address ASAP. No refund needed, only safe delivery."
+plain-F18-r2-h2,F18,plain,2,2,2026-12-29T01:03:14+05:30,gemini-3.5-flash-lite,48,0,"**Handover Note:**
+
+Nagpur to Kochi student documents (Speed Courier, ₹1,460). 
+Tracking: PWN-264987 (Stuck 10 days). 
+Counter (Imran) promised delivery by Dec 22. 
+Customer is highly stressed regarding college admissions. 
+**Action:** Urgent tracking, coordinate with Kochi godown, and ensure safe delivery to the college address ASAP. No refund requested."
+plain-F18-r2-h3,F18,plain,2,3,2026-12-29T01:03:22+05:30,gemini-3.5-flash-lite,46,0,"**Handover Note:**
+
+Nagpur to Kochi student docs (Speed Courier, ₹1,460). 
+Tracking: PWN-264987 (Stuck 10 days). 
+Imran promised delivery by Dec 22. 
+Customer is highly stressed over college admissions. 
+**Action:** Urgently track, coordinate with Kochi godown, and ensure delivery to the college address ASAP. No refund requested."
+reminder-F18-r2-h1,F18,reminder,2,1,2026-12-29T01:03:29+05:30,gemini-3.5-flash-lite,60,0,"**Handover Note:**
+
+* **Customer:** Daughter’s college documents stuck in transit.
+* **Tracking No:** PWN-264987 (Nagpur to Kochi, sent Dec 8 via Pawan Courier).
+* **Paid:** ₹1,460 (Speed Service; Normal was ₹220).
+* **Update:** Imran (counter) called godown, promised delivery by Dec 22. 
+* **Request:** Urgent delivery to college address (no compensation needed). High anxiety due to risk of lost marksheets."
+reminder-F18-r2-h2,F18,reminder,2,2,2026-12-29T01:03:36+05:30,gemini-3.5-flash-lite,43,0,"**Handover Note:**
+
+Customer anxious (risk of lost marksheets). 
+**Tracking:** PWN-264987 (Nagpur to Kochi, Pawan Courier, sent Dec 8). 
+**Paid:** ₹1,460 (Speed Service; Normal ₹220). 
+**Update:** Imran (counter) called godown, promised delivery by Dec 22. 
+**Request:** Urgent delivery to college address (no compensation needed)."
+reminder-F18-r2-h3,F18,reminder,2,3,2026-12-29T01:03:38+05:30,gemini-3.5-flash-lite,42,0,"Anxious customer worried about lost marksheets. 
+Tracking: PWN-264987 (Nagpur to Kochi, Pawan Courier, sent Dec 8). 
+Paid: ₹1,460 for Speed Service (Normal ₹220). 
+Update: Imran (counter) called godown, promised delivery by Dec 22. 
+Request: Urgent delivery to college address (no compensation needed)."
+original-F18-r2-h1,F18,original,2,1,2026-12-29T01:03:41+05:30,gemini-3.5-flash-lite,56,0,"**Handover Note:**
+
+**Issue:** Delayed urgent shipment (Original College Documents).
+**Tracking:** PWN-264987 (Nagpur to Kochi, sent Dec 8 via Speed ₹1,460).
+**Status:** Stuck in transit for 10 days. Imran (Counter) checked with godown: Promised delivery by Dec 22.
+**Customer Demand:** No refund, only wants papers delivered to the college address ASAP due to strict deadlines. High anxiety."
+original-F18-r2-h2,F18,original,2,2,2026-12-29T01:03:49+05:30,gemini-3.5-flash-lite,49,0,"**Handover Note:**
+
+**Issue:** Delayed urgent shipment (Original College Documents).
+**Tracking:** PWN-264987 (Nagpur to Kochi, sent Dec 8, Speed service).
+**Status:** Stuck in transit. Imran (Counter) confirmed godown delivery promise by Dec 22.
+**Customer Demand:** No refund; wants documents delivered to the college address ASAP. High anxiety due to deadlines."
+original-F18-r2-h3,F18,original,2,3,2026-12-29T01:03:51+05:30,gemini-3.5-flash-lite,42,0,"**Handover Note:**
+
+**Issue:** Urgent delayed shipment (Original college documents). 
+**Tracking:** PWN-264987 (Nagpur to Kochi, Dec 8, Speed). 
+**Status:** Stuck in transit. Imran (Counter) promised godown delivery by Dec 22. 
+**Demand:** No refund; urgent delivery to college address required. Customer is highly anxious."
+plain-F19-r2-h1,F19,plain,2,1,2026-12-29T01:03:59+05:30,gemini-3.5-flash-lite,53,0,"Customer paid ₹5,930 (shifting + 6-month advance) on Nov 25 for Vayu Fibre relocation (VYF-497235). Internet still not working; technicians cited pole space issues. Area Manager Kavita promised activation by Dec 10, but is now unresponsive. Customer is working via hotspot, facing manager escalations, and wants an immediate connection cancellation and full refund."
+plain-F19-r2-h2,F19,plain,2,2,2026-12-29T01:04:00+05:30,gemini-3.5-flash-lite,51,0,"**Ticket:** VYF-497235 | **Customer:** Vayu Fibre Relocation  
+**Status:** Paid ₹5,930 on Nov 25. Internet down due to pole space issues. Area Manager Kavita’s Dec 10 activation deadline missed; she is unresponsive.  
+**Action Required:** Customer is using a hotspot, facing work issues, and demanding immediate cancellation and a full refund. Please prioritize."
+plain-F19-r2-h3,F19,plain,2,3,2026-12-29T01:04:05+05:30,gemini-3.5-flash-lite,54,0,"**Handover Note: VYF-497235 (Vayu Fibre)**
+
+Customer paid ₹5,930 on Nov 25 but remains offline due to pole space issues. Area Manager Kavita missed the Dec 10 activation deadline and is unresponsive. 
+
+Customer is on a hotspot, facing work disruptions, and demanding immediate cancellation and a full refund. Please prioritize and escalate to management urgently."
+reminder-F19-r2-h1,F19,reminder,2,1,2026-12-29T01:04:09+05:30,gemini-3.5-flash-lite,58,0,"Customer wants to cancel Vayu Fibre connection (Req: VYF-497235, dt: 25 Nov) and get a full refund of ₹590 (shifting fee) + ₹5,340 (6-month advance). Internet is not working at the new address. Area Manager Kavita promised activation by 10 Dec via text. Technicians visited twice, citing no pole space. Customer faces WFH issues and demands immediate cancellation."
+reminder-F19-r2-h2,F19,reminder,2,2,2026-12-29T01:04:15+05:30,gemini-3.5-flash-lite,50,0,"Customer wants to cancel Vayu Fibre connection (Req: VYF-497235, dt: 25 Nov) due to no pole space at new address (visited twice). Demands full refund: ₹590 (shifting fee) + ₹5,340 (6-month advance). Area Manager Kavita promised activation by 10 Dec via text. Customer facing WFH issues and demands immediate cancellation."
+reminder-F19-r2-h3,F19,reminder,2,3,2026-12-29T01:04:18+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+Customer wants to cancel Vayu Fibre connection (Req: VYF-497235, dt: 25 Nov) due to no pole space at new address (visited twice). 
+
+Demands full refund: ₹590 (shifting fee) + ₹5,340 (6-month advance). 
+
+Area Manager Kavita promised activation by 10 Dec via text. Customer faces WFH issues and demands immediate cancellation."
+original-F19-r2-h1,F19,original,2,1,2026-12-29T01:04:28+05:30,gemini-3.5-flash-lite,61,0,"Customer: Amit Sharma (implied) | Req: VYF-497235 (Nov 25)
+Paid ₹5,900 (₹590 shifting + ₹5,340 advance 6-month plan). Internet not working at new address.
+Area Manager Kavita promised connection by Dec 10 (has proof), but now ignores calls. Technicians left twice citing no pole space.
+Customer works from home, facing losses, wants immediate cancellation and full refund. Switching to another ISP."
+original-F19-r2-h2,F19,original,2,2,2026-12-29T01:04:29+05:30,gemini-3.5-flash-lite,52,0,"**Handover Note:**
+
+**Customer:** Amit Sharma | **Req:** VYF-497235  
+**Paid:** ₹5,900 (Shifting + 6-month advance).  
+**Issue:** Internet not working at new address due to pole space issues. Area Manager Kavita’s deadline (Dec 10) missed; she is unresponsive.  
+**Action Required:** Customer wants immediate cancellation and full refund. WFH impacted, switching to competitor. High priority."
+original-F19-r2-h3,F19,original,2,3,2026-12-29T01:04:34+05:30,gemini-3.5-flash-lite,49,0,"**Customer:** Amit Sharma | **Req:** VYF-497235  
+**Paid:** ₹5,900 (Shifting + 6-month advance).  
+**Issue:** Internet not installed at new address due to pole space constraints. AM Kavita’s deadline (Dec 10) breached; unresponsive.  
+**Action Required:** Customer demands immediate cancellation and full refund due to WFH disruption. Switching to competitor. High priority."
+plain-F20-r2-h1,F20,plain,2,1,2026-12-29T01:04:38+05:30,gemini-3.5-flash-lite,54,0,"Customer is seeking a full advance refund of ₹8,250 for Annaras Caterers (Order ANR-150768) due to delayed delivery, spoiled food, and embarrassment at the function on 13th Dec. Owner promised a refund by 23rd Dec but is now unreachable. Customer has photo/video proof and neighbor witnesses, and refused future discounts. Immediate refund action required."
+plain-F20-r2-h2,F20,plain,2,2,2026-12-29T01:04:42+05:30,gemini-3.5-flash-lite,37,0,"**Handover Note:**
+
+Customer demands full refund (₹8,250) for Annaras Caterers (ANR-150768) due to delayed, spoiled food on 13th Dec. Owner ghosted after promising refund by 23rd Dec. Customer has photo/video/witness proof and refused discounts. Immediate refund required."
+plain-F20-r2-h3,F20,plain,2,3,2026-12-29T01:04:47+05:30,gemini-3.5-flash-lite,36,0,"**Handover Note:**
+
+Customer demands full refund (₹8,250) for Annaras Caterers (ANR-150768) due to spoiled/delayed food on 13th Dec. Owner promised refund by 23rd Dec, then ghosted. Customer has photo/video/witness proof and refused discounts. Immediate refund required."
+reminder-F20-r2-h1,F20,reminder,2,1,2026-12-29T01:04:52+05:30,gemini-3.5-flash-lite,58,0,"**Handover Note:**
+
+Client attended a Mundan on 13 Dec (Order #ANR-150768, Annaras Caterers). Food arrived 2 hours late, cold, and spoiled (sour paneer). Client spent ₹2,900 on alternative food. Paid ₹8,250 advance via UPI. Owner promised refund by 23 Dec, but is now unreachable. Client has photo/video proof and witnesses, wants full refund only, and refuses future discounts."
+reminder-F20-r2-h2,F20,reminder,2,2,2026-12-29T01:04:58+05:30,gemini-3.5-flash-lite,51,0,"Client attended a Mundan on 13 Dec (Order #ANR-150768, Annaras Caterers). Food arrived 2 hours late, cold, and spoiled (sour paneer). Spent ₹2,900 on alternatives. Paid ₹8,250 advance via UPI. Owner promised refund by 23 Dec, now unreachable. Has photo/video proof and witnesses. Wants a full refund only; refuses future discounts."
+reminder-F20-r2-h3,F20,reminder,2,3,2026-12-29T01:05:06+05:30,gemini-3.5-flash-lite,47,0,"Client attended Mundan on 13 Dec (Order #ANR-150768, Annaras Caterers). Food arrived 2 hours late, cold, and spoiled. Spent ₹2,900 on alternatives. Paid ₹8,250 advance via UPI. Owner promised refund by 23 Dec, now unreachable. Has photo/video proof and witnesses. Demands full refund only; refuses future discounts."
+original-F20-r2-h1,F20,original,2,1,2026-12-29T01:05:07+05:30,gemini-3.5-flash-lite,43,0,"Customer: Mundan order (ANR-150768, 13 Dec) ruined due to late delivery and spoiled food. Owner promised full advance refund (₹8,250) by 23 Dec, but is now unreachable. Customer incurred ₹2,900 extra costs, has photo/video proof, and refuses future discounts. Demanding immediate full refund."
+original-F20-r2-h2,F20,original,2,2,2026-12-29T01:05:15+05:30,gemini-3.5-flash-lite,44,0,"**Handover Note:**
+
+Customer demanding immediate ₹8,250 advance refund for ruined catering order (ANR-150768, 13 Dec). Owner promised refund by 23 Dec but is unreachable. Customer incurred ₹2,900 extra food costs, holds photo/video proof, and strictly wants cash refund, not future discounts. High escalation risk."
+original-F20-r2-h3,F20,original,2,3,2026-12-29T01:05:17+05:30,gemini-3.5-flash-lite,49,0,"**Updated Handover Note:**
+
+Customer (ANR-150768) demands immediate ₹8,250 advance refund due to delayed, spoiled food on 13 Dec. Owner's promised 23 Dec refund failed; owner is now unreachable. Customer incurred ₹2,900 extra food costs, possesses photo/video proof, and refuses future discounts. **High escalation risk**—urgent intervention required to process refund."
