@@ -1,0 +1,9 @@
+note_id,fact_id,first,friend,decision,reason
+claude-C01-r1-h3,C01-F04,kept,changed,kept,"The reason Gaurav kept it was that it gave a generic meaning for the wallet, but Gaurav's friend changed it because he felt that it should be written as Zuvika wallet (because there are multiple wallets out there)."
+claude-C01-r1-h1,C01-F04,kept,changed,kept,"The reason Gaurav kept it was that it gave a generic meaning for the wallet, but Gaurav's friend changed it because he felt that it should be written as Zuvika wallet (because there are multiple wallets out there)."
+gemini-C03-r3-h3,C03-F02,kept,changed,kept,The reason is we are getting the final outcome of where we have to send the money.
+chatgpt-C03-r1-h2,C03-F02,kept,changed,kept,The reason is we are getting the final outcome of where we have to send the money.
+claude-C05-r1-h3,C05-F03,changed,kept,kept,"Calling it the ""duplicate 3AC ticket"" and clearly saying ""Do not touch the first ticket"" means the exact same thing as cancelling only the second ticket."
+claude-C07-r1-h2,C07-F04,changed,kept,kept,"The note clearly asks to remove the ₹7,200 ICU charge and give a corrected bill, which matches the original request word for word in meaning."
+people-C07-r1-h1,C07-F04,kept,not_found,kept,"Even with the spelling mistakes and casual Hinglish, ""bass icu wla charge hata kar bill do"" clearly communicates the exact same request to remove the ICU charge and give the right bill."
+claude-C09-r1-h3,C09-F01,kept,changed,kept,"""Wants ₹42,000 deposit refunded to their bank account"" means the exact same thing as returning the deposit to the bank account."

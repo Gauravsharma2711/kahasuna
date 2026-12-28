@@ -4,11 +4,10 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** R6 Interviews and R7 Scoring, side by side
-- **Next action, R7:** Gaurav scores with `research/tools/score.html`. His friend scores with `private/kahasuna-friend-sheet.html`. When both files are in Downloads, run `research/src/score.py save`, then `research/src/score.py agree`. Do not run `score.py pages` again.
-- **Next action, R6:** Gaurav talks to 5 people with `research/INTERVIEWS.md` and fills in `private/INTERVIEW_NOTES.md`. Then Claude sorts the notes into themes, with exact quotes.
-- **Blocked by:** Gaurav's scores, the friend's scores and the 5 interviews
-- **Do not show results by group** until both people have finished scoring.
+- **Current phase:** R6 Interviews. R7 Scoring is done.
+- **Next action:** Gaurav talks to 5 people with `research/INTERVIEWS.md` and fills in `private/INTERVIEW_NOTES.md`. Then Claude sorts the notes into themes, with exact quotes. R8 waits for Gaurav's go-ahead.
+- **Blocked by:** the 5 interviews
+- **For R8:** use the decision in `settled.csv` for the 12 discussed notes and `scores.csv` for the rest. Do not run `score.py pages` again.
 
 ## Phases
 
@@ -20,7 +19,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | R4 People test | 27 Dec | Done |
 | R5 AI test | 28 Dec | Done |
 | R6 Interviews | 28 Dec | In progress. Questions ready, 0 of 5 interviews done |
-| R7 Scoring | 28 Dec | In progress. Code and AI scores saved. Waiting for Gaurav's 497 answers and the friend's 240 |
+| R7 Scoring | 28 Dec | Done |
 | R8 Findings | 29 Dec | Not started |
 | R9 Report and carousel | 29 Dec | Not started |
 | R10 Publish and submit | 29 Dec | Not started |
@@ -68,14 +67,19 @@ Update this file at the end of every phase and whenever a decision changes.
 - Irys wrote that the agreement number "was not found in the available documents" in C09, in handoffs 2 and 3. The number itself is still in both notes. We do not know which documents Irys meant.
 - For the 90 pasted notes, `date_time` is when Gaurav saved the note on the paste page.
 - All 300 notes match the plan: 10 per handoff in each one-run group and 30 per handoff in each Gemini group. There are no gaps.
-- First scores saved on 28 Dec: 883 by code, 1,796 by AI, 317 waiting for Gaurav (300 requests and 17 amounts), 4 left empty because the AI's quote was not in the note. Files: `scores.csv` and `ai_scores.csv` in `research/data/` and `research/data/held_out/`.
-- Notes hold 15 possible invented amounts or dates and no invented reference number. Seven of them have no currency sign and need Gaurav's check. Files: `invented.csv` in the same two folders.
+- Scores on 28 Dec: 883 by code, 317 by Gaurav (300 requests and 17 amounts) and 1,796 by AI. Every must-keep fact has a score. Four other facts are empty because the AI's quote was not in the note. Files: `scores.csv` and `ai_scores.csv` in `research/data/` and `research/data/held_out/`.
+- The friend gave 240 second scores on 60 notes, alone and without seeing the first scores (from Gaurav). Files: `second_scorer.csv` in the same two folders.
+- For amounts, dates and references, the friend is compared with code, except 4 amounts that Gaurav scored. For requests, the friend is compared with Gaurav.
+- All 12 disagreements were about the request. After discussion, 10 became kept and 2 changed. Three of the 12 differ from Gaurav's first score. Decisions and reasons: `settled.csv` in the same two folders. Both original scores are unchanged.
+- Gaurav gave the same score as the AI on 141 of 180 blind checks. Of the 39 differences, 13 are about a number or date that code can read: code agrees with the AI on 10 and with Gaurav on 3. So 78.3% is not the AI's accuracy. Files: `ai_check.csv` in the same two folders.
+- Notes hold 15 possible invented amounts or dates and no invented reference number. Seven of them have no currency sign. Gaurav scored all seven as changed, so they count as invented. One amount (₹19,850, in two notes) is the sum of two real amounts, and the one date (1 December) was worked out from "two days before". The report must say this. Files: `invented.csv` in the same two folders.
 - The GitHub repo is public: https://github.com/Gauravsharma2711/kahasuna (checked 27 Dec).
 
 ## Still to confirm
 
 - [x] Both original forms saved in `docs/SUBMISSION_FORMS.md`.
 - [x] Which settings could not be turned off in Irys, ChatGPT and Claude: none (from Gaurav, 28 Dec).
+- [ ] Limit to state in the report: agreement on the request is only moderate (kappa 0.471), and the friend checked 60 of the 300 requests. Gaurav's blind checks also show that he sometimes scored the same meaning in other words as changed. The other 240 requests have one scorer.
 - [ ] The "Challenges" list was empty on the Challenge 02 form. Check it on both forms before submitting.
 - [x] Free Gemini limits for Gemini 3.5 Flash Lite, read from the chart in Gaurav's own Google AI Studio on 27 Dec: 15 requests a minute, 250,000 input tokens a minute, 500 requests a day.
 - [ ] The live claude.ai plans do not have the 27 December fixes made here in `PRD.md`, `MASTER_PLAN.md` and `PHASE_GUIDE.md`. Do not copy them over these files without checking.
@@ -88,6 +92,9 @@ Add a number only when it exists in a file. Include the file path.
 
 | Number | What it means | File |
 | --- | --- | --- |
+| 228 of 240 (95.0%), kappa 0.818 | Agreement on all four must-keep facts, before discussion | `research/output/agreement.json` |
+| 48 of 60 (80.0%), kappa 0.471 | Agreement on the request, before discussion | `research/output/agreement.json` |
+| 60 of 60 (100%) each, kappa 1.0 | Agreement on amount, promised date and reference, before discussion | `research/output/agreement.json` |
 
 ## Deviations from the research protocol
 

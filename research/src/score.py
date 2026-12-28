@@ -5,6 +5,7 @@
     .venv\\Scripts\\python research\\src\\score.py save         save the newest answers from Gaurav and the friend
     .venv\\Scripts\\python research\\src\\score.py status       count scores by who gave them
     .venv\\Scripts\\python research\\src\\score.py agree        percent agreement and Cohen's kappa, when both are finished
+    .venv\\Scripts\\python research\\src\\score.py settle       save the decisions from private/DISAGREEMENTS.md in settled.csv
 
 Nothing here prints a result by group.
 """
@@ -13,6 +14,7 @@ import argparse
 import hashlib
 import json
 import random
+import re
 import shutil
 import sys
 from collections import Counter
@@ -25,6 +27,7 @@ from ai_notes import DATA, GROUPS, PRIVATE, ROOT, Problem, all_notes, load_compl
 from score_ai import ai_scores
 
 COLUMNS = ["note_id", "fact_id", "status", "scored_by", "needs_check", "comment"]
+SETTLED_COLUMNS = ["note_id", "fact_id", "first", "friend", "decision", "reason"]
 CHECK_COLUMNS = ["note_id", "fact_id", "ai_status", "gaurav_status"]
 INVENTED_COLUMNS = ["note_id", "type", "value", "written_as", "needs_check", "comment"]
 STATUSES = ("kept", "changed", "not_found")
@@ -248,6 +251,32 @@ def agreement(data=DATA):
     return result
 
 
+def settle(text, data=DATA, private=PRIVATE):
+    """Save what the two scorers decided. The original scores and the agreement numbers are not touched."""
+    key = read_key(private)["friend"]
+    open_cases = {(r["note_id"], r["fact_id"]): r for r in agreement(data)["disagreements"]}
+    rows = []
+    for part in re.split(r"(?m)^## ", text)[1:]:
+        code = re.match(r"\d+\. (Q\d{4})", part)[1]
+        said = re.search(r"(?ms)^- Decision:(.*?)^- Reason:(.*)", part)
+        words, reason = (" ".join(w.split()) for w in said.groups())
+        found = [s for s, w in (("kept", r"\bkept\b"), ("changed", r"\bchanged\b"), ("not_found", r"\bnot found\b")) if re.search(w, words, re.I)]
+        if len(found) != 1 or not reason:
+            raise Problem(f"{code} needs one clear decision and a reason.")
+        case = open_cases.pop(tuple(key[code]), None)
+        if case is None:
+            raise Problem(f"{code} is not an open disagreement.")
+        rows.append({"note_id": case["note_id"], "fact_id": case["fact_id"], "first": case["first"], "friend": case["friend"],
+                     "decision": found[0], "reason": reason})
+    if open_cases:
+        raise Problem(f"{len(open_cases)} disagreements have no decision yet.")
+    old = both(data, "settled.csv")
+    if old and sorted(old, key=pair) != sorted(rows, key=pair):
+        raise Problem("Different decisions are already saved. They are never replaced.")
+    write_both(data, "settled.csv", SETTLED_COLUMNS, rows)
+    return rows
+
+
 def status(data=DATA):
     rows = all_scores(data)
     count = Counter(r["scored_by"] or "empty" for r in rows)
@@ -263,7 +292,7 @@ def status(data=DATA):
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser()
-    parser.add_argument("command", choices=["tables", "pages", "save", "status", "agree"])
+    parser.add_argument("command", choices=["tables", "pages", "save", "status", "agree", "settle"])
     command = parser.parse_args().command
     try:
         if command == "tables":
@@ -288,9 +317,15 @@ def main():
             result = agreement()
             wrong = result.pop("disagreements")
             (ROOT / "research" / "output" / "agreement.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8", newline="\n")
-            write_csv(PRIVATE / "disagreements.csv", ["note_id", "fact_id", "fact", "first", "first_scored_by", "friend"], wrong)
+            code = {tuple(v): k for k, v in read_key(PRIVATE)["friend"].items()}  # a note ID would show the group
+            wrong = sorted(({"question": code[pair(r)], **{k: v for k, v in r.items() if k != "note_id"}} for r in wrong), key=lambda r: (r["fact_id"], r["question"]))
+            write_csv(PRIVATE / "disagreements.csv", ["question", "fact_id", "fact", "first", "first_scored_by", "friend"], wrong)
             print(json.dumps(result, indent=2))
             print(f"{len(wrong)} disagreements are listed in private/disagreements.csv.")
+        elif command == "settle":
+            rows = settle((PRIVATE / "DISAGREEMENTS.md").read_text(encoding="utf-8"))
+            print(f"Saved {len(rows)} decisions:", dict(Counter(r["decision"] for r in rows)))
+            print("Different from Gaurav's first score:", sum(r["decision"] != r["first"] for r in rows))
         else:
             print(status())
         return 0

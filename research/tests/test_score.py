@@ -13,9 +13,11 @@ import score
 from ai_notes import load_complaints, read_csv
 
 
-@pytest.fixture()
-def place(tmp_path):
-    data, private = tmp_path / "data", tmp_path / "private"
+@pytest.fixture(scope="module")
+def base(tmp_path_factory):
+    """Built once, then copied for each test."""
+    folder = tmp_path_factory.mktemp("base")
+    data, private = folder / "data", folder / "private"
     (data / "held_out").mkdir(parents=True)
     private.mkdir()
     for name in ("complaints.json", "held_out/complaints.json", "notes.csv", "held_out/notes.csv"):
@@ -27,7 +29,13 @@ def place(tmp_path):
         score.write_csv(path, list(rows[0]), [r for r in rows if int(r["fact_id"][1:3]) % 2 == wanted])
     score.make_tables(data)
     score.build_pages(data, private)
-    return data, private
+    return folder
+
+
+@pytest.fixture()
+def place(base, tmp_path):
+    shutil.copytree(base, tmp_path / "copy")
+    return tmp_path / "copy" / "data", tmp_path / "copy" / "private"
 
 
 def answers(private, who, pick, test=False):
@@ -126,6 +134,28 @@ def test_agreement_waits_for_both_and_lists_every_disagreement(place):
     assert len(second) == 240 and {r["scored_by"] for r in second} == {"friend"}
     different = [r for r in second if first[r["note_id"], r["fact_id"]] != "kept"]
     assert result["all"]["same"] == 240 - len(different) and len(result["disagreements"]) == len(different)
+
+
+def test_decisions_go_in_their_own_file_and_change_no_score(place):
+    data, private = place
+    score.save_answers(answers(private, "gaurav", lambda q: "kept"), data, private)
+    file = answers(private, "friend", lambda q: "kept")
+    first = {(r["note_id"], r["fact_id"]): r["status"] for r in score.all_scores(data)}
+    for q, a in file["answers"].items():
+        a["status"] = first[tuple(score.read_key(private)["friend"][q])]
+    odd_one = next(q for q, pair in score.read_key(private)["friend"].items() if pair[1] == "C01-F04")
+    file["answers"][odd_one]["status"] = "changed"
+    score.save_answers(file, data, private)
+    before = (score.all_scores(data), score.both(data, "second_scorer.csv"), score.agreement(data))
+    page = "# List\n\n## 1. {}\n\n- Decision: {}\n- Reason: {}\n"
+    for bad in (page.format(odd_one, "", ""), page.format(odd_one, "Kept or Changed", "x"), page.format(odd_one, "Kept", ""), "# nothing"):
+        with pytest.raises(score.Problem):
+            score.settle(bad, data, private)
+    rows = score.settle(page.format(odd_one, "We say Kept.", "Same meaning"), data, private)
+    assert [(r["first"], r["friend"], r["decision"], r["reason"]) for r in rows] == [("kept", "changed", "kept", "Same meaning")]
+    assert (score.all_scores(data), score.both(data, "second_scorer.csv"), score.agreement(data)) == before
+    with pytest.raises(score.Problem, match="never replaced"):
+        score.settle(page.format(odd_one, "Changed", "x"), data, private)
 
 
 def test_kappa_with_known_answers():

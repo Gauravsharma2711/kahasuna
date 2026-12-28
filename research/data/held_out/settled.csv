@@ -1,0 +1,5 @@
+note_id,fact_id,first,friend,decision,reason
+irys-C04-r1-h2,C04-F01,kept,not_found,kept,"We are keeping it ""kept"" as it said, ""reverse the fee to the saving account,"" and the refund means the same."
+gemini-C06-r1-h1,C06-F01,kept,changed,kept,"""Coordinate urgent home delivery directly"" carries the exact same meaning as delivering the parcel to the customer's home."
+people-C10-r1-h2,C10-F03,kept,changed,changed,"The note explains the warranty and refuses to pay extra, but it only quotes a complaint instead of clearly asking to repair this same fridge for free under warranty."
+people-C10-r1-h3,C10-F03,changed,not_found,changed,"Same as Q0220—it talks about warranty coverage and not paying extra, but never explicitly asks the next person to go ahead and repair the fridge for free."
