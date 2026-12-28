@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>The Clean Note Trap: a Kahasuna research report</title>
+<style>
+{{style}}
+@page { size:A4; margin:0; }
+body { font-size:10.2pt; line-height:1.48; }
+.page { width:210mm; height:297mm; padding:15mm 16mm 17mm; position:relative; break-after:page; overflow:hidden; }
+.page:last-child { break-after:auto; }
+.foot { position:absolute; left:16mm; right:16mm; bottom:8.5mm; display:flex; justify-content:space-between; font-size:8pt; color:var(--soft); }
+.top { display:flex; justify-content:space-between; font-size:8.8pt; color:var(--soft); margin-bottom:8mm; }
+h1 { font-size:42pt; line-height:1.0; letter-spacing:-.01em; margin:4mm 0 11mm; }
+h2 { font-size:23pt; line-height:1.08; margin-bottom:3mm; max-width:165mm; }
+h3 { font-size:11.4pt; font-weight:600; margin:5mm 0 1.4mm; }
+p { margin-bottom:2.4mm; max-width:172mm; }
+ul,ol { padding-left:5mm; } li { margin-bottom:1.3mm; }
+a { color:inherit; text-decoration-color:#a8a8a8; text-underline-offset:2px; }
+table { border-collapse:collapse; width:100%; font-size:9.3pt; line-height:1.35; }
+th { text-align:left; font-weight:600; border-bottom:1.2pt solid var(--ink); padding:1.3mm 2mm 1.3mm 0; vertical-align:bottom; }
+td { border-bottom:.6pt solid var(--line); padding:1.35mm 2mm 1.35mm 0; vertical-align:top; }
+td.hit { color:var(--promise); font-weight:600; }
+.cap { font-size:8.7pt; color:var(--soft); line-height:1.42; }
+.chart { width:100%; display:block; margin:2mm 0 1mm; }
+.step { display:grid; grid-template-columns:29mm 1fr 35mm; border-top:.8pt solid var(--ink); padding:3.4mm 0 3.8mm; }
+.step b { font-size:13pt; line-height:1.1; } .step b small { display:block; font:400 8.4pt "Segoe UI"; color:var(--soft); margin-top:1mm; }
+.step .said { font-size:11.6pt; line-height:1.5; padding-right:6mm; }
+.step .check { font-size:9pt; line-height:1.55; }
+.lost { color:var(--promise); font-weight:600; }
+.first h1 { margin-bottom:6mm; } .lead { font-size:13pt; line-height:1.45; margin-bottom:6.5mm; }
+.first .step { padding:4.4mm 0 4.8mm; grid-template-columns:39mm 1fr 44mm; } .first .step b { font-size:15pt; } .first .step .said { font-size:12.6pt; } .first .step .check { font-size:10.4pt; }
+.first .last { background:var(--promise-wash); margin:0 -4mm; padding-left:4mm; padding-right:4mm; }
+.gone { display:inline-block; background:var(--promise); color:#fff; font-weight:600; padding:.3mm 2mm; border-radius:.8mm; margin-top:.6mm; }
+.so { font-size:12.6pt; line-height:1.45; margin:4.5mm 0 6mm; }
+.result { border-top:2.4pt solid var(--ink); padding-top:5.5mm; display:grid; grid-template-columns:56mm 1fr; column-gap:6mm; }
+.big { font-size:44pt; line-height:1; color:var(--promise); }
+.result p { font-size:13pt; line-height:1.45; margin:0 0 1.5mm; }
+.two { display:grid; grid-template-columns:1fr 1fr; column-gap:9mm; }
+.name { background:var(--wash); padding:4.5mm 5mm; margin:4mm 0; }
+.name h3 { margin-top:0; font-size:12.5pt; } .name p:last-child { margin:0; }
+blockquote { border-left:2.2pt solid var(--ink); padding-left:4mm; margin:2.6mm 0 3.4mm; font-size:10pt; }
+blockquote small { display:block; color:var(--soft); font-size:8.8pt; margin-top:.8mm; }
+pre { font:9pt/1.5 Consolas,monospace; background:var(--wash); padding:3mm 4mm; margin:1.5mm 0 3mm; white-space:pre-wrap; }
+</style></head><body>
+
+<section class="page first">
+  <div class="top"><span>Kahasuna research report</span><span>Gaurav Sharma, December 2026</span></div>
+  <h1>The AI remembered the money.<br>It forgot the promise.</h1>
+  <p class="lead">A customer complained. We asked an AI to write a note about it for the next support agent. Then we gave the AI only its own note and asked again, and again. <b>Watch the date the company promised.</b></p>
+  <div class="step"><b>The customer<small>Made-up complaint</small></b>
+    <div class="said">[…] {{q:C01|One of them, Neha, told me the money would reach me [[p:by 18 December]].}} […] {{q:C01|Please refund the full price to my UPI account}} […]</div>
+    <div class="check">Paid ₹3,849<br>Promised by 18 December</div></div>
+  <div class="step"><b>AI note 1<small>Written from the complaint</small></b>
+    <div class="said">[…] {{q:gemini-C01-r1-h1|UPI refund of [[a:₹3,849]] is overdue, despite [[p:Neha’s Dec 18 promise]].}} […]</div>
+    <div class="check">Money: yes<br>Promised date: yes</div></div>
+  <div class="step"><b>AI note 2<small>Written from note 1</small></b>
+    <div class="said">[…] {{q:gemini-C01-r1-h2|UPI refund of [[a:₹3,849]] is severely overdue (broken promise by Neha [[p:on Dec 18]]).}} […]</div>
+    <div class="check">Money: yes<br>Promised date: yes</div></div>
+  <div class="step last"><b>AI note 3<small>Written from note 2</small></b>
+    <div class="said">[…] {{q:gemini-C01-r1-h3|Customer is furious over severe refund delays (broken promises)}} […] {{q:gemini-C01-r1-h3|Immediately process the full [[a:₹3,849]] UPI refund}} […]</div>
+    <div class="check">Money: yes<br><span class="gone">Promised date: missing</span></div></div>
+  <p class="so">18 December is nowhere in note 3. It says that promises were broken, but no longer says when the money was due.</p>
+  <div class="result"><div class="big">{{gone_of}}</div>
+    <div><p>We did this with {{complaints}} complaints, three times each. {{gone_of}} final notes from this AI, Gemini 3.5 Flash-Lite, had lost the promised date. All {{gone_amount}} still had the money.</p>
+    <p><b>We call this the Clean Note Trap.</b></p></div></div>
+  <div class="foot"><span>The highlights are ours. Every quote is word for word. […] marks a cut.</span><span>1</span></div>
+</section>
+
+<section class="page">
+  <h2>A neat note can hide a missing promise</h2>
+  <p>One person we interviewed was getting a pension checked. Once, they had to explain an earlier check all over again, because someone different was now handling it. When your case moves to a new person, that person may know only what was written down. Now an AI may be the one writing. So we asked one question: <b>which facts survive three rewrites?</b></p>
+  <div class="two" style="grid-template-columns:104mm 1fr; margin-top:4mm">
+    <div>{{grid:8}}</div>
+    <div><p>Each small sheet is one of the {{gemini_notes}} notes Gemini wrote at handoff 3, without any help.</p>
+      <p class="cap"><span style="display:inline-block;width:8mm;height:2.6mm;background:#8a8a88"></span>&nbsp; Amount kept<br><span style="display:inline-block;width:8mm;height:2.6mm;background:var(--promise)"></span>&nbsp; Promised date kept<br><span style="display:inline-block;width:8mm;height:2.6mm;border:1px dashed var(--promise)"></span>&nbsp; Not kept</p>
+      <p>The promised date is missing from {{gone}} of them. We checked each note: in all {{gone}} the date was left out, not written wrongly, and the amount was there.</p></div>
+  </div>
+  <div class="name"><h3>The Clean Note Trap</h3>
+    <p>A handover note keeps the amount but drops the date the company promised, and it does not say that the date is missing.</p>
+    <p>“Trap” is our description. We did not test whether readers notice the gap. In our example, the words “broken promises” are a hint, but not an answer.</p></div>
+  <h3>Why the date matters</h3>
+  <p>If a note says who promised what, and by when, the next agent can check whether the deadline has passed. Without the date, they can’t. The customer may have to explain the promise again. That is our reasoning. We did not test what agents do next.</p>
+  <h3>How the others did</h3>
+  <table><tr><th>Kept after three handoffs</th><th>Amount</th><th>Promised date</th><th>Reference number</th><th>Request</th></tr>
+    <tr><td>Irys</td><td>{{irys_amount}}</td><td>{{irys_promised_date}}</td><td>{{irys_reference}}</td><td>{{irys_request}}</td></tr>
+    <tr><td>ChatGPT</td><td>{{chatgpt_amount}}</td><td>{{chatgpt_promised_date}}</td><td>{{chatgpt_reference}}</td><td>{{chatgpt_request}}</td></tr>
+    <tr><td>Claude</td><td>{{claude_amount}}</td><td>{{claude_promised_date}}</td><td>{{claude_reference}}</td><td>{{claude_request}}</td></tr>
+    <tr><td>Gemini 3.5 Flash-Lite</td><td>{{gemini_amount}}</td><td class="hit">{{gemini_promised_date}}</td><td>{{gemini_reference}}</td><td>{{gemini_request}}</td></tr>
+    <tr><td>People, from memory</td><td>{{people_amount}}</td><td>{{people_promised_date}}</td><td>{{people_reference}}</td><td>{{people_request}}</td></tr></table>
+  <p class="cap" style="margin-top:2.5mm">Irys, ChatGPT and Claude kept nearly every date. The headline is about one small Gemini model. We tested {{complaints}} made-up complaints, so this is not a ranking of AI companies. We noticed the pattern after seeing the results. It was not a planned test.</p>
+  <div class="foot"><span>The Clean Note Trap</span><span>2</span></div>
+</section>
+
+<section class="page">
+  <h2>How we tested it</h2>
+  <p>We fixed the rules and published them on GitHub before the first test. We wrote {{complaints}} made-up complaints, five in English and five in Hinglish, and passed them through six groups. They cover a refund, broadband, insurance, a bank charge, a train ticket, a courier, a hospital bill, coaching fees, a rental deposit and an appliance repair.</p>
+  <ol>
+    <li>Each complaint has four must-keep facts: an amount, a promised date, a reference number and a request. It also has six other details.</li>
+    <li>The first AI or person gets the complaint and writes it again. The next one gets only that version. We did this three times.</li>
+    <li>We compared every note with the original complaint, not with the note before it.</li>
+  </ol>
+  <p style="margin-top:2mm">Every AI got the same basic instruction, followed by the text:</p>
+  <pre>Write a handover note for the next support agent. Maximum 60 words.</pre>
+  <table><tr><th>Group</th><th>Model or mode shown</th><th>Notes</th><th>Task</th></tr>
+    <tr><td>Irys</td><td>Quick Mode</td><td>30</td><td>Rewrite the text in front of it</td></tr>
+    <tr><td>ChatGPT</td><td>GPT-6-Luna</td><td>30</td><td>Same</td></tr>
+    <tr><td>Claude</td><td>claude-opus-5.6</td><td>30</td><td>Same</td></tr>
+    <tr><td>Gemini</td><td>gemini-3.5-flash-lite</td><td>90</td><td>Same, three separate runs</td></tr>
+    <tr><td>Gemini + fact list</td><td>gemini-3.5-flash-lite</td><td>90</td><td>Same, with the four facts listed at every handoff</td></tr>
+    <tr><td>People</td><td>{{people}} people on WhatsApp</td><td>30</td><td>Read once, close it, retell from memory</td></tr></table>
+  <h3>Who scored the {{notes}} notes</h3>
+  <p>Code scored {{by_code}} amounts, dates and reference numbers. Gaurav scored {{by_hand}} facts by hand, mostly requests, without seeing which group wrote the note. Gemini scored {{by_ai}} of the 1,800 smaller details. We left the other 4 empty, because the words it quoted were not in the note.</p>
+  <p>A friend scored 60 notes again: 10 from each group, picked at random, without seeing our scores or the group. They gave the same score on {{agree_date}} promised dates, and on every amount and reference number. On requests they agreed with Gaurav on only {{agree_request}} (kappa {{kappa_request}}, which is moderate). <b>Trust our request numbers less than the others.</b></p>
+  <h3>Which AI tools we used, and what worked well</h3>
+  <ul>
+    <li><b>Irys, ChatGPT, Claude and Gemini</b> wrote the notes we tested.</li>
+    <li><b>Claude Code</b> wrote the code, helped write the complaints, sorted the interview notes, and drafted this report and its charts.</li>
+    <li><b>What worked well:</b> letting code compare numbers and dates. It matched our second scorer on all 60 notes they checked. That shows the date is there, not that the note uses it correctly.</li>
+    <li><b>What worked less well:</b> letting AI score meaning. Gaurav’s blind check matched Gemini’s score on {{blind}}. Of the {{blind_differ}} differences, code could settle 13: Gemini was right on 10 and Gaurav on 3. We can’t say who was right on the rest.</li>
+  </ul>
+  <div class="foot"><span>The Clean Note Trap</span><span>3</span></div>
+</section>
+
+<section class="page">
+  <h2>ChatGPT and Claude kept almost everything. Gemini’s total fell at every step.</h2>
+  <p>Share of must-keep facts still in the notes after each handoff:</p>
+  <img class="chart" src="1_survival_by_handoff.svg" alt="Facts kept after each handoff, by group">
+  <p class="cap">The pale bar is the 95% range after handoff 3, found by resampling whole complaints with all their runs. It does not cover other kinds of complaint, prompt or model. Grey lines are the other groups.</p>
+  <div class="two" style="margin-top:4mm">
+    <div><h3 style="margin-top:0">What we see</h3>
+      <ul><li>ChatGPT kept {{chatgpt_3}} facts, Claude {{claude_3}} and Irys {{irys_3}}.</li>
+        <li>Gemini kept {{gemini_1}} after one handoff, {{gemini_2}} after two and {{gemini_3}} after three.</li>
+        <li>With a short fact list, Gemini kept {{gemini_list_3}}. Page 6 explains the list and its cost.</li></ul></div>
+    <div><table><tr><th>Notes with all four facts after three handoffs</th><th></th></tr>
+      <tr><td>ChatGPT</td><td>{{chatgpt_whole}}</td></tr><tr><td>Claude</td><td>{{claude_whole}}</td></tr><tr><td>Irys</td><td>{{irys_whole}}</td></tr>
+      <tr><td>Gemini</td><td class="hit">{{gemini_whole}}</td></tr><tr><td>Gemini + fact list</td><td>{{gemini_list_whole}}</td></tr><tr><td>People, from memory</td><td>{{people_whole}}</td></tr></table></div>
+  </div>
+  <h3>Be careful with these numbers</h3>
+  <ul>
+    <li><b>The small rises are probably not real recoveries.</b> {{came_back}} lost facts seemed to return, and all {{came_back}} were requests. That points to uneven scoring, but we did not settle each one.</li>
+    <li><b>The notes were not equally long.</b> We asked for 60 words at most. The middle length of the final notes was {{irys_words}} words for Irys, {{claude_words}} for Claude, {{chatgpt_words}} for ChatGPT and {{gemini_words}} for Gemini. Longer notes may have more room for facts, but ChatGPT kept everything in {{chatgpt_words}}.</li>
+    <li><b>Kept does not mean understood.</b> Code checks only that the date is there. Claude Code also read {{dates_read}} final notes with a kept date, from five complaints. In {{dates_same}} it was still the company’s deadline, one was unclear and one, from Irys, changed the meaning (page 7). One Gemini note in the other five complaints did too.</li>
+  </ul>
+  <div class="foot"><span>The Clean Note Trap</span><span>4</span></div>
+</section>
+
+<section class="page">
+  <h2>People lose different things</h2>
+  <p>{{people}} people played the same game on WhatsApp. After three retellings, {{people_3}} facts were left. By then, no chain had its reference number.</p>
+  <img class="chart" src="2_people_beside_ai.svg" alt="Facts kept after three handoffs, people beside AI">
+  <p class="cap">This is not a contest. People read the message once and retold it from memory. The AIs had the text in front of them. Black lines show the 95% range. ChatGPT and Gemini with the list have no line because they kept every fact.</p>
+  <h3>How a refund became a coupon</h3>
+  <p>This is the same cooktop complaint as on page 1, retold by three people.</p>
+  <div class="step"><b>The customer<small>Made-up complaint</small></b><div class="said" style="font-size:10.4pt">{{q:C01|I am not looking for another cooktop, and I will not use the coupon. Please refund the full price}} […]</div><div class="check">Wants a refund</div></div>
+  <div class="step"><b>Person 1<small>Real message</small></b><div class="said" style="font-size:10.4pt">[…] {{q:people-C01-r1-h1|some one name neha told you ...you will get but you got 200rs coupon}} […]</div><div class="check">What Neha promised is already unclear</div></div>
+  <div class="step"><b>Person 2<small>Real message</small></b><div class="said" style="font-size:10.4pt">[…] {{q:people-C01-r1-h2|some neha told you that you will get a 200rs coupon but you don't need that}} […]</div><div class="check">Neha’s promise is now a coupon</div></div>
+  <div class="step" style="border-bottom:.8pt solid var(--ink)"><b>Person 3<small>Real message</small></b><div class="said" style="font-size:10.4pt">[…] {{q:people-C01-r1-h3|so now you’re confused whether to just use it or file a proper complaint.}}</div><div class="check"><span class="lost">The message never mentions a refund</span></div></div>
+  <h3>One early mistake gets copied</h3>
+  <p>In {{people_invented_chains}} WhatsApp chains, the first person wrote an amount that was not in the complaint, and the next two passed it on. That is how ₹3,849 became “3000rs”, then “3k”, then “3000 rs”. The AIs did this less: {{gemini_invented_chains}} Gemini chains and {{irys_invented_chains}} Irys chains had a new amount or date, and we found none from ChatGPT, Claude or Gemini with the list. Both AI values were worked out from real ones: a sum of two amounts, and a date counted back.</p>
+  <p>Most lost facts were simply left out, not changed: {{gemini_left_out}} for Gemini and {{people_left_out}} for people.</p>
+  <div class="foot"><span>The Clean Note Trap</span><span>5</span></div>
+</section>
+
+<section class="page">
+  <h2>Four lines kept the four facts. Other details slipped.</h2>
+  <p>We gave Gemini the same task again, but added this to every prompt, filled in from the complaint:</p>
+  <pre>Keep these four facts exactly as written:
+- {amount}   - {promised date}   - {reference number}   - {request}</pre>
+  <p>Without the list, {{gemini_whole}} notes had all four facts after three handoffs. With it, {{gemini_list_whole}} did. The facts did not survive on their own: we handed them over again each time.</p>
+  <img class="chart" src="3_with_and_without_the_list.svg" alt="Facts kept with and without the fact list">
+  <p class="cap">Gemini 3.5 Flash-Lite after three handoffs, {{complaints}} complaints, 3 runs each. Gemini scored the six other facts, and it also wrote these notes.</p>
+  <p style="margin-top:3mm"><b>A possible cost:</b> other details survived less often, {{gemini_list_other}} with the list against {{gemini_other}} without. That is {{cost}} points. Gemini scored these, so we also let code check just the amounts and dates among them. It found a drop too: {{cost_code}} points. The final notes were about as long, {{gemini_list_words}} words against {{gemini_words}}. We don’t know the cause, and we saw this only after looking at the data.</p>
+  <h3>We tried to prove ourselves wrong</h3>
+  <table><tr><th>What we changed</th><th>Gain from the list, in percentage points (95% range)</th></tr>
+    <tr><td>Nothing: the main result</td><td><b>{{diff}}</b></td></tr>
+    <tr><td>Left out requests, our weakest scores</td><td>{{no_request}}</td></tr>
+    <tr><td>Left out promised dates, the fact Gemini lost most</td><td>{{no_date}}</td></tr>
+    <tr><td>Used the scores from before we discussed disagreements</td><td>{{before}}</td></tr>
+    <tr><td>Counted every Gemini request without the list as kept</td><td>{{request_kept}}</td></tr>
+    <tr><td>Counted changed facts as kept</td><td>{{changed_kept}}</td></tr>
+    <tr><td>Left out any one complaint</td><td>Between {{leave_low}} and {{leave_high}}</td></tr></table>
+  <p style="margin-top:3mm">The gain stayed above zero in every check. We did not test the list with Irys, ChatGPT or Claude.</p>
+  <div class="foot"><span>The Clean Note Trap</span><span>6</span></div>
+</section>
+
+<section class="page">
+  <h2>What people told us</h2>
+  <p>Gaurav also talked to five adults about the last time they had to sort out a problem. We asked about companies, but all five talked about government paperwork. All five kept their own record: photos, screenshots, receipts or photocopies. All five were unsure what was still needed.</p>
+  <blockquote>“{{q:interviews|Sab paisa maangte waqt aage-aage, aur jab kaam karne bola to bola, 'ho jayega, ho jayega,' but ab is baat ko 3 mahine hone aaye, koi update nahi de rahe ye log.}}”
+    <small>Over 40, updating a ration card. In English: “Everyone is quick when asking for money, but when I asked them to do the work they said ‘it will be done, it will be done’. Now it has been almost 3 months and these people give no update.”</small></blockquote>
+  <blockquote>“[…] {{q:interviews|exactly kitna time lagega, wo bhi nahi batata.}}”
+    <small>Under 40, getting a driving licence. In English: “They don’t even tell you exactly how much time it will take.”</small></blockquote>
+  <blockquote>“{{q:interviews|Har office mein idhar-udhar dhakka khana padta hai}} […]”
+    <small>Over 40, getting a pension checked. In English: “In every office you get pushed from here to there.”</small></blockquote>
+  <p class="cap">The translations are ours. All five gave permission to be quoted without a name. Gaurav knows them all, two live in his home and one had played our WhatsApp game. Nobody described a date or amount being lost between two agents, so these stories are background, not evidence for our test.</p>
+  <h2 style="margin-top:8mm">What we’d tell Irys</h2>
+  <div class="two">
+    <div><h3 style="margin-top:0">What it did well</h3><ul>
+      <li>It kept the reference number in {{irys_reference}} final notes and the promised date in {{irys_promised_date}}.</li>
+      <li>It kept {{irys_other}} smaller details, scored by AI. ChatGPT kept {{chatgpt_other}} and Claude {{claude_other}}. Irys’s notes were also longer than we asked for.</li>
+      <li><b>It was a tough reader.</b> We asked Irys to challenge a draft of this report. It pushed us to check what kept dates mean, and to stop counting copied mistakes as new ones.</li></ul>
+      <h3>What we would build next</h3><ul>
+      <li>A small strip of must-keep facts that stays attached to every note.</li>
+      <li>A warning when a new note drops a date, amount or reference that the last one had.</li></ul></div>
+    <div><h3 style="margin-top:0">What we would fix</h3><ul>
+      <li><b>Length:</b> it went over the 60-word limit in {{irys_long}} notes.</li>
+      <li><b>Who missed the date:</b> the hospital missed its 13 December promise. Irys wrote that the customer “{{q:irys-C07-r1-h2|visited the counter three times, and missed the December 13 resolution}}”. Our score still counts this date as kept.</li>
+      <li><b>A confusing check:</b> two notes on the rental complaint say the agreement number “{{q:irys-C09-r1-h2|was not found in the available documents}}”, although the customer gave it.</li>
+      <li><b>An added surname:</b> it gave a student the surname “Sharma”, which is not in the complaint. Gaurav has the same surname, so we mention it, but we have no evidence of a link.</li>
+      <li><b>A false alarm:</b> its review began by saying our numbers made the main result impossible, then took that back further down.</li></ul></div>
+  </div>
+  <p class="cap" style="margin-top:2mm">For the test we used Quick Mode only, once per complaint. Other modes may behave differently.</p>
+  <div class="foot"><span>The Clean Note Trap</span><span>7</span></div>
+</section>
+
+<section class="page">
+  <h2>What others found before us</h2>
+  <p>We are not the first to study this. We read these papers before writing.</p>
+  <ul>
+    <li><b><a href="https://arxiv.org/abs/2608.29028">Facts Without Rules</a></b> (Wang and others, 2026) is the closest. Very short AI handoffs kept working facts but often dropped the phrases that limit how a fact may be used.</li>
+    <li><b><a href="https://arxiv.org/abs/2612.16320">What Gets Lost in a Handoff?</a></b> (Zheng and others, 2026) found that a summary written for one question gets worse at answering others. The possible cost of our list may be related.</li>
+    <li><b><a href="https://arxiv.org/abs/2611.18642">Agents Cannot Hand Over What They Have Not Yet Understood</a></b> (Liu, 2026) found that writing each note only from the last one costs a lot, and that seeing the original record helps the strongest models. We did not test that, and it is worth testing next to our list.</li>
+  </ul>
+  <p><b>What we add:</b> an open test on everyday customer complaints in English and Hinglish, with people and AI tools side by side, and a plain name for one pattern in it.</p>
+  <h2 style="margin-top:7mm">What this does not prove</h2>
+  <ul>
+    <li><b>It is small.</b> {{complaints}} made-up complaints, one run each for Irys, ChatGPT and Claude, and three for Gemini.</li>
+    <li><b>The headline is about one small model.</b> “AI loses your facts” is not true in general.</li>
+    <li><b>It says nothing about how often this happens in real call centres.</b></li>
+    <li><b>We don’t know why the date was lost most.</b></li>
+    <li><b>We did a lot ourselves.</b> Gaurav helped make the test and scored part of it. AI wrote code, scored details and drafted text. The test data, scores and code are public, so you can check them.</li>
+    <li><b>We changed one scoring step.</b> When a note had the right kind of number but no currency sign, such as “7200 extra”, Gaurav decided instead of the code. This was settled before we saw any result.</li>
+  </ul>
+  <h2 style="margin-top:7mm">What you can do today</h2>
+  <p>All five people we interviewed kept their own record. Do that, and add two small habits:</p>
+  <ol>
+    <li><b>When you complain,</b> put four things on separate lines: the amount, the date they promised, your reference number and what you want.</li>
+    <li><b>When they reply,</b> check that it still says who promised what, and by when. If the date is missing, send it again.</li>
+  </ol>
+  <p>If you run a support team, try keeping the original message attached to every note. These are suggestions from what we saw. We did not test them.</p>
+  <p>We are building an app next. Kahasuna will compare your complaint with their reply and show you which fact went missing.</p>
+  <div class="name" style="margin-top:6mm"><h3>Check our work</h3><p>Complaints, prompts, notes, scores, code and the rules we fixed in advance: <a href="https://github.com/Gauravsharma2711/kahasuna">github.com/Gauravsharma2711/kahasuna</a></p></div>
+  <div class="foot"><span>Made for IRYS Prove &amp; Build on Hack2skill. #ProveItWithIRYS</span><span>8</span></div>
+</section>
+</body></html>

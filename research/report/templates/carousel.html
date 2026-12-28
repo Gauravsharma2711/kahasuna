@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>The Clean Note Trap: carousel</title>
+<style>
+{{style}}
+@page { size:1080px 1350px; margin:0; }
+.slide { width:1080px; height:1350px; padding:84px 84px 74px; position:relative; break-after:page; overflow:hidden; display:flex; flex-direction:column; font-size:42px; line-height:1.42; }
+.slide:last-child { break-after:auto; }
+h1 { font-size:132px; line-height:.98; letter-spacing:-.01em; }
+h2 { font-size:84px; line-height:1.02; margin-bottom:44px; }
+.said { font-size:54px; line-height:1.44; border-left:8px solid var(--ink); padding-left:38px; }
+.who { font-size:36px; color:var(--soft); margin-bottom:16px; }
+.said + .who { margin-top:54px; }
+.small { font-size:32px; line-height:1.45; color:var(--soft); }
+.foot { margin-top:auto; display:flex; justify-content:space-between; align-items:flex-end; gap:60px; font-size:30px; line-height:1.4; color:var(--soft); }
+.foot span:last-child { white-space:nowrap; }
+.big { font-size:150px; line-height:1; color:var(--promise); }
+p + p { margin-top:26px; }
+.dark { background:var(--ink); color:#fff; } .dark .foot, .dark .small { color:#bdbdbd; }
+.dark em { font-style:normal; color:#ff7ba6; }
+ol.four { list-style:none; margin:6px 0 44px; } ol.four li { font-size:48px; font-weight:600; padding:19px 0; border-top:3px solid var(--ink); } ol.four li:last-child { border-bottom:3px solid var(--ink); }
+.pair { display:grid; grid-template-columns:1fr 1fr; gap:48px; margin-bottom:36px; } .pair .big { font-size:124px; } .pair p { font-size:33px; line-height:1.35; margin-top:12px; }
+svg.notes { width:100%; }
+</style></head><body>
+
+<section class="slide dark"><div style="margin-top:10px"><h1 style="font-size:124px">The AI remembered the money.<br><br><em>It forgot the promise.</em></h1>
+  <p style="font-size:44px;margin-top:56px">It rewrote one complaint three times. By the third note, the date the company had promised was gone.</p></div>
+  <div class="foot"><span>We passed {{complaints}} made-up complaints through AI tools and people. This headline is about one of the AIs, Gemini 3.5 Flash-Lite.</span><span>1 / 8</span></div></section>
+
+<section class="slide"><h2>It starts with a complaint</h2>
+  <div class="who">The customer wrote:</div>
+  <div class="said">{{q:C01|I bought an induction cooktop from Zuvika on 2 December and paid [[a:₹3,849]] by UPI.}} […]<br><br>{{q:C01|One of them, Neha, told me the money would reach me [[p:by 18 December]].}}</div>
+  <p style="margin-top:60px"><b>Watch the date the company promised.</b></p>
+  <div class="foot"><span>The complaint is made up. The AI notes on the next slides are real, word for word. […] marks a cut.</span><span>2 / 8</span></div></section>
+
+<section class="slide"><h2>An AI writes a note. Then it rewrites its own note.</h2>
+  <div class="who">AI note 1</div>
+  <div class="said">[…] {{q:gemini-C01-r1-h1|UPI refund of [[a:₹3,849]] is overdue, despite [[p:Neha’s Dec 18 promise]].}}</div>
+  <div class="who">AI note 2, written from note 1</div>
+  <div class="said">[…] {{q:gemini-C01-r1-h2|UPI refund of [[a:₹3,849]] is severely overdue (broken promise by Neha [[p:on Dec 18]]).}}</div>
+  <p style="margin-top:56px">So far, 18 December is still there.</p>
+  <div class="foot"><span>Gemini 3.5 Flash-Lite. Parts of longer notes.</span><span>3 / 8</span></div></section>
+
+<section class="slide"><h2>AI note 3: 18 December is missing</h2>
+  <div class="said">[…] {{q:gemini-C01-r1-h3|Customer is furious over severe refund delays [[x:(broken promises)]] and a rejected ₹200 coupon.}} […]<br><br>{{q:gemini-C01-r1-h3|Immediately process the full [[a:₹3,849]] UPI refund}} […]</div>
+  <p style="margin-top:60px">The money is still there. The word “furious”, which the customer never used, is there too.</p>
+  <p><b>But which promise? By when?</b> The note no longer says.</p>
+  <div class="foot"><span>Gemini 3.5 Flash-Lite. Parts of a longer note.</span><span>4 / 8</span></div></section>
+
+<section class="slide"><div class="big">{{gone_of}}</div>
+  <p style="font-size:42px;margin:14px 0 34px">final Gemini notes had lost the promised date. <b>All {{gone_amount}} still had the amount.</b></p>
+  {{grid:10}}
+  <p class="small" style="margin-top:22px">Each sheet is one note. Grey bar: amount. Red bar: promised date. Dashed: not kept.</p>
+  <p style="margin-top:30px"><b>We call it the Clean Note Trap.</b> The note keeps the money, drops the promised date, and doesn’t say so.</p>
+  <div class="foot"><span>{{complaints}} complaints, 3 runs each. ChatGPT and Claude kept the date in {{chatgpt_promised_date}} final notes, and Irys in {{irys_promised_date}}.</span><span>5 / 8</span></div></section>
+
+<section class="slide"><h2>One WhatsApp chain turned a refund into a coupon</h2>
+  <div class="who">The customer wrote:</div>
+  <div class="said" style="font-size:48px">{{q:C01|I will not use the coupon. Please refund the full price}} […]</div>
+  <div class="who">The third person passed on:</div>
+  <div class="said" style="font-size:48px">[…] {{q:people-C01-r1-h3|so now you’re confused whether to just use it or file a proper complaint.}}</div>
+  <p style="margin-top:54px">After three retellings, people had kept {{people_3}} key facts across all our chains. No chain still had its reference number.</p>
+  <div class="foot"><span>Not a contest: people retold from memory, while the AIs had the text in front of them.</span><span>6 / 8</span></div></section>
+
+<section class="slide"><h2>Four lines kept the facts</h2>
+  <ol class="four"><li>The amount</li><li>The date they promised</li><li>Your reference number</li><li>What you want</li></ol>
+  <div class="pair"><div><div class="big" style="color:var(--ink)">{{gemini_whole}}</div><p>Gemini notes kept all four facts without the list</p></div>
+    <div><div class="big" style="color:var(--blue)">{{gemini_list_whole}}</div><p>kept all four when we added the list every time</p></div></div>
+  <p style="font-size:34px"><b>A possible cost:</b> other details survived less often, {{gemini_list_other}} with the list against {{gemini_other}} without it.</p>
+  <div class="foot"><span>Gemini 3.5 Flash-Lite, after three handoffs. AI scored the other details.</span><span>7 / 8</span></div></section>
+
+<section class="slide dark"><h2 style="font-size:112px;margin-top:40px">Which fact went <em>missing</em> from your last complaint?</h2>
+  <p style="font-size:42px">Before you trust a reply or a ticket summary, check that it still says who promised what, and by when.</p>
+  <p class="small" style="margin-top:44px">This was a small test: {{complaints}} made-up complaints, and the headline is about one small Gemini model. It does not show how often this happens in real support teams.</p>
+  <p style="font-size:36px;margin-top:44px">Every complaint, note and score is public:<br><b>github.com/Gauravsharma2711/kahasuna</b></p>
+  <div class="foot"><span>Gaurav Sharma. #ProveItWithIRYS</span><span>8 / 8</span></div></section>
+</body></html>

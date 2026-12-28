@@ -8,6 +8,7 @@ Kept is the only status that counts as survived. Ranges resample whole complaint
 import json
 import sys
 from collections import Counter
+from statistics import median
 from pathlib import Path
 
 import numpy as np
@@ -84,6 +85,8 @@ def results(data=DATA):
                             "notes": sum(n["group"] == g for n in notes.values())} for g in GROUPS}}
     out["whole_notes_after_3"] = {g: whole_notes(pick(last, group=g)) for g in GROUPS}
     out["promised_date_not_kept_after_3"] = {g: date_gone(pick(last, group=g)) for g in GROUPS}
+    out["invented_by_chain"] = {g: invented_chains(g, invented, notes) for g in GROUPS}
+    out["median_words_after_3"] = {g: median(r["words"] for r in pick(last, group=g, type="amount")) for g in GROUPS}
     out["checks"] = checks(rows, data)
     out["other_six_facts"] = other_facts(data)
     return out
@@ -108,6 +111,13 @@ def date_gone(rows):
     gone = [n for n in notes if n["promised_date"] != "kept"]
     return {"notes": len(notes), "date_not_kept": len(gone), "date_not_found": sum(n["promised_date"] == "not_found" for n in gone),
             "amount_still_kept": sum(n["amount"] == "kept" for n in gone)}
+
+
+def invented_chains(group, invented, notes):
+    """A value that is copied from note to note is one mistake, not three. Added after Irys questioned the count."""
+    chain = lambda n: (n["complaint_id"], n["run"])
+    seen = {(*chain(notes[i["note_id"]]), i["type"], i["value"]) for i in invented if notes[i["note_id"]]["group"] == group}
+    return {"different_values": len(seen), "chains_with_one": len({s[:2] for s in seen}), "chains": len({chain(n) for n in notes.values() if n["group"] == group})}
 
 
 def others(data):

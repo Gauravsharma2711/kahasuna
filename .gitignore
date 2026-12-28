@@ -16,3 +16,6 @@ private/
 
 # Local Claude Code settings
 .claude/settings.local.json
+
+# Working files for the report and carousel
+research/report/build/

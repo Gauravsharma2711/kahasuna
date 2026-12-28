@@ -4,9 +4,10 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** R8 is done. R9 Report and carousel is next and waits for Gaurav's go-ahead.
-- **Next action:** Read the three related papers in `research/FINDINGS.md`, then write the report.
+- **Current phase:** R9 is done. R10 Publish and submit is next and waits for Gaurav's go-ahead.
+- **Next action:** Prepare the form answers and the LinkedIn post. Gaurav posts, thanks the players and submits Challenge 01.
 - **Blocked by:** nothing
+- **Report and carousel:** `research/report/`. Edit the text in `research/report/templates/`, then run `research/src/report.py`. It fills in the numbers from the result files and stops if a quote is not word for word.
 - **Results:** `research/output/results.json`, made by `research/src/findings.py`. Charts: `research/src/charts.py`. The 12 discussed notes use the decision in `settled.csv`. Do not run `score.py pages` again.
 
 ## Phases
@@ -21,7 +22,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | R6 Interviews | 28 Dec | Done |
 | R7 Scoring | 28 Dec | Done |
 | R8 Findings | 29 Dec | Done (28 Dec) |
-| R9 Report and carousel | 29 Dec | Not started |
+| R9 Report and carousel | 29 Dec | Done (29 Dec) |
 | R10 Publish and submit | 29 Dec | Not started |
 | P1 App setup | 30 Dec | Not started |
 | P2 Fact engine | 30 Dec | Not started |
@@ -54,6 +55,8 @@ Update this file at the end of every phase and whenever a decision changes.
 | 28 Dec | Gaurav checks a random 10% of the AI scores (180, random seed 2026) without seeing the AI's answer. |
 | 28 Dec | R8 headline: "The AI remembered the money. It forgot the promise." The Gemini numbers must stay beside it: 16 of 30 notes lost the promised date, and all 16 still had the amount. |
 | 28 Dec | The finding is named The Clean Note Trap. The example is Gemini, C01, run 1. Details and limits: `research/FINDINGS.md`. |
+| 29 Dec | Gaurav asked Claude to write the report's opening and ending from our own data instead of writing them himself. They use only the interviews and results. No personal story was invented. |
+| 29 Dec | The headline stays "It forgot the promise." Claude suggested "date" after two reader tests, and Gaurav did not take it up. |
 
 ## Facts we have checked
 
@@ -78,6 +81,11 @@ Update this file at the end of every phase and whenever a decision changes.
 - Five interviews are done (28 Dec, in person, from Gaurav). Themes and three quotes: `research/INTERVIEW_THEMES.md`. Notes stay in `private/`. All five agreed to be quoted without their name. Only the words of I2, I4 and I5 are exact, so only those are quoted.
 - Gaurav first sent an illustrative draft about the same five situations. It was not used. He first dated the interviews 18 to 22 December, then corrected this to 28 December.
 - Gaurav recounted the promised dates in the 30 Gemini notes after handoff 3, without the list: 14 yes and 16 no. This matches the code. He already knew our figure when he counted, so do not call it a blind check.
+- In C07, handoffs 2 and 3, Irys wrote that the customer "missed the December 13 resolution". In the complaint, the hospital's accounts person promised that date. Our score still counts the date as kept.
+- First page 1 test (29 Dec): a friend thought the AI had kept the date and the company broke its promise. So the first version failed. Page 1 now explains the setup and marks where the date goes missing. It needs a new reader, because the first friend now knows the story.
+- Second page 1 test (29 Dec, new friend, new version): they said things get filtered at every handoff and the context is lost. They understood the main idea, but did not name the promised date. Neither of the two readers did what the headline needs: say that the AI's note lost the date.
+- Irys questioned 29 statements in the draft (29 Dec, from Gaurav). What it caught and what we changed: `research/IRYS_REVIEW.md`.
+- Gaurav checked the report's numbers against `research/FINDINGS.md` on 29 Dec: all match.
 - The GitHub repo is public: https://github.com/Gauravsharma2711/kahasuna (checked 27 Dec).
 
 ## Still to confirm
@@ -87,7 +95,7 @@ Update this file at the end of every phase and whenever a decision changes.
 - [ ] Limits to state in the report about the interviews: all five stories are about government paperwork, not companies. The five are people Gaurav knows, two from his household, and one played the WhatsApp game. The notes were written from memory.
 - [ ] Limit to state in the report: agreement on the request is only moderate (kappa 0.471), and the friend checked 60 of the 300 requests. Gaurav's blind checks also show that he sometimes scored the same meaning in other words as changed. The other 240 requests have one scorer.
 - [ ] Limits to state in the report about the results: the main finding is about one small model; ChatGPT and Claude kept almost everything without a list; the list was added at every handoff; the cost to other facts was noticed after seeing the data; a kept date can still be misused in the note. Full list in `research/FINDINGS.md`.
-- [ ] Read the related papers listed in `research/FINDINGS.md` before R9. Do not claim that nobody has studied this.
+- [x] Related papers read on 28 Dec: `research/RELATED_WORK.md`. Do not claim that nobody has studied this, or that we know why the date is lost.
 - [ ] The "Challenges" list was empty on the Challenge 02 form. Check it on both forms before submitting.
 - [x] Free Gemini limits for Gemini 3.5 Flash Lite, read from the chart in Gaurav's own Google AI Studio on 27 Dec: 15 requests a minute, 250,000 input tokens a minute, 500 requests a day.
 - [ ] The live claude.ai plans do not have the 27 December fixes made here in `PRD.md`, `MASTER_PLAN.md` and `PHASE_GUIDE.md`. Do not copy them over these files without checking.

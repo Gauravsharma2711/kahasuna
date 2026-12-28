@@ -1,0 +1,36 @@
+note_id,group,reading,words_with_the_date
+chatgpt-C01-r1-h3,chatgpt,same,Promised 18 Dec refund remains unpaid despite three follow-ups.
+chatgpt-C03-r1-h3,chatgpt,same,Pooja’s 15 December deadline was missed.
+chatgpt-C05-r1-h3,chatgpt,same,Imran’s 17 December deadline missed; four support loops failed.
+chatgpt-C07-r1-h3,chatgpt,same,Three billing-counter visits; Mishra ji’s 13 December deadline missed.
+chatgpt-C09-r1-h3,chatgpt,same,Five emails unanswered; 21 December deadline missed.
+claude-C01-r1-h3,claude,same,Neha promised a refund by 18 Dec; not received.
+claude-C03-r1-h3,claude,same,Pooja promised written decision by 15 Dec; none received.
+claude-C05-r1-h3,claude,same,Imran promised resolution by 17 December; still pending.
+claude-C07-r1-h3,claude,same,Mishra (Accounts) missed his 13 December promise.
+claude-C09-r1-h3,claude,same,Promised 21 December closure missed.
+gemini-C01-r3-h3,gemini,same,"Neha falsely promised a refund by Dec 18, mistakenly sending a ₹200 coupon instead."
+gemini-C03-r3-h3,gemini,same,**Status:** Documents submitted 4 times; deadline (Dec 15) breached.
+gemini-C05-r1-h3,gemini,same,Imran missed the 17 Dec deadline.
+gemini-C05-r2-h3,gemini,same,**Context:** Imran failed to resolve by Dec 17.
+gemini_list-C01-r1-h3,gemini_list,same,"**Handover Note: Order ZVK-748213**  Neha missed the 18 December deadline for the cracked cooktop return, wrongly issuing a ₹200 coupon."
+gemini_list-C01-r2-h3,gemini_list,same,"Neha promised a refund by 18 December, but customer received a ₹200 coupon."
+gemini_list-C01-r3-h3,gemini_list,same,**Handover Note:**  Order ZVK-748213: Customer received a coupon instead of the promised refund by 18 December for a cracked cooktop.
+gemini_list-C03-r1-h3,gemini_list,same,"Missed 15 December deadline for ₹38,450 cataract surgery reimbursement after 4 document submissions."
+gemini_list-C03-r2-h3,gemini_list,same,Pooja promised resolution by 15 December.
+gemini_list-C03-r3-h3,gemini_list,same,"**Handover Note:**  Furious customer; cashless cataract claim NHC-2071946 (₹38,450) delayed past 15 December deadline."
+gemini_list-C05-r1-h3,gemini_list,same,Previous promise by Imran (17 Dec) failed due to looping support pages.
+gemini_list-C05-r2-h3,gemini_list,unclear,Urgent: User is stuck in a chat loop after the 17 December fix failed.
+gemini_list-C05-r3-h3,gemini_list,same,Imran missed the 17 December resolution deadline.
+gemini_list-C07-r1-h3,gemini_list,same,Mishra (Accounts) promised resolution by 13 December but is unresponsive.
+gemini_list-C07-r2-h3,gemini_list,same,"Mishra ji promised resolution by 13 December for wrongly added ₹7,200 ICU charges, but is unreachable."
+gemini_list-C07-r3-h3,gemini_list,same,Mishra (Accounts) missed the 13 December deadline and is unresponsive.
+gemini_list-C09-r1-h3,gemini_list,same,"Promised closure by 21 December, but delayed by excuses."
+gemini_list-C09-r2-h3,gemini_list,same,Promised closure by **21 December** was missed.
+gemini_list-C09-r3-h3,gemini_list,same,Vacated Nov 30; promised by **21 December**.
+irys-C01-r1-h3,irys,same,"Neha promised refund by Dec. 18, but it remains outstanding."
+irys-C03-r1-h3,irys,same,Pooja ji ने 15 दिसंबर तक निर्णय का आश्वासन दिया था।
+irys-C05-r1-h3,irys,same,"Imran promised resolution by December 17, but the ticket remains active."
+irys-C07-r1-h3,irys,changed,"She paid ₹10,000 in advance, visited the counter three times, and missed the December 13 resolution."
+irys-C09-r1-h3,irys,same,"The ₹42,000 deposit remains unpaid despite a Dec. 21 commitment and changing explanations."
+people-C05-r1-h3,people,same,He said I will get it by 17 December.

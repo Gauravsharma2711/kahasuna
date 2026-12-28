@@ -21,7 +21,7 @@ NAMES = {"irys": "Irys", "chatgpt": "ChatGPT", "claude": "Claude", "gemini": "Ge
 FACTS = {"amount": "Amount", "promised_date": "Promised date", "reference": "Reference number", "request": "Request"}
 plt.rcParams.update({"font.family": ["Segoe UI", "DejaVu Sans"], "font.size": 12, "text.color": INK, "axes.edgecolor": AXIS, "axes.labelcolor": SOFT,
                      "xtick.color": SOFT, "ytick.color": SOFT, "axes.spines.top": False, "axes.spines.right": False, "axes.axisbelow": True,
-                     "xtick.major.size": 0, "ytick.major.size": 0, "svg.fonttype": "path"})
+                     "xtick.major.size": 0, "ytick.major.size": 0, "svg.fonttype": "path", "svg.hashsalt": "kahasuna"})
 
 
 def frame(fig, title, subtitle, note):
@@ -39,9 +39,9 @@ def of(s):
     return f"{s['kept']} of {s['facts']}"
 
 
-def survival(r):
-    """Small multiples: one group in colour, the others in grey for context."""
-    fig, axes = plt.subplots(2, 3, figsize=(11, 7.6), sharex=True, sharey=True)
+def survival(r, bare=False):
+    """Small multiples: one group in colour, the others in grey for context. A bare chart has no title or note, for the report."""
+    fig, axes = plt.subplots(2, 3, figsize=(8.6, 5.3) if bare else (11, 7.6), sharex=True, sharey=True)
     data = {g: [100] + [r["kept_by_handoff"][g][h]["percent"] for h in "123"] for g in NAMES}
     for ax, g in zip(axes.flat, NAMES):
         for other in NAMES:
@@ -59,6 +59,12 @@ def survival(r):
         percent_axis(ax.yaxis)
         ax.grid(axis="y", color=GRID, lw=0.8)
         ax.spines["left"].set_visible(False)
+    if bare:
+        for ax in axes.flat:
+            ax.tick_params(axis="x", pad=9)
+        fig.supxlabel("Handoffs", fontsize=12, color=SOFT, y=0.005)
+        fig.subplots_adjust(left=0.075, right=0.985, top=0.93, bottom=0.13, hspace=0.36, wspace=0.12)
+        return fig
     fig.supxlabel("Handoffs", fontsize=12, color=SOFT, y=0.125)
     frame(fig, "How many must-keep facts survived each handoff", "Share of amounts, promised dates, reference numbers and requests kept, compared with the original complaint",
           "10 made-up complaints, 4 facts each. Gemini ran 3 times. The pale bar is the 95% range after handoff 3. Grey lines are the other groups.\n"
@@ -67,8 +73,8 @@ def survival(r):
     return fig
 
 
-def people_beside_ai(r):
-    fig, ax = plt.subplots(figsize=(11, 5.6))
+def people_beside_ai(r, bare=False):
+    fig, ax = plt.subplots(figsize=(8.6, 3.1) if bare else (11, 5.6))
     for i, g in enumerate(NAMES):
         s = r["kept_by_handoff"][g]["3"]
         ax.barh(i, s["percent"], height=0.42, color=ORANGE if g == "people" else BLUE, zorder=2)
@@ -83,6 +89,9 @@ def people_beside_ai(r):
     percent_axis(ax.xaxis)
     ax.grid(axis="x", color=GRID, lw=0.8)
     ax.spines["bottom"].set_visible(False)
+    if bare:
+        fig.subplots_adjust(left=0.215, right=0.875, top=0.985, bottom=0.105)
+        return fig
     frame(fig, "Facts kept after three handoffs: people beside AI", "Not a contest: people read the message once and retold it from memory, while AIs had the text in front of them",
           "10 made-up complaints, 4 must-keep facts each; all 10 WhatsApp chains finished. Gemini ran 3 times. Black lines show the 95% range.\n"
           "Where no line is shown, every fact was kept, so the range has no width. This does not rank the AI companies.")
@@ -90,8 +99,8 @@ def people_beside_ai(r):
     return fig
 
 
-def fact_list(r):
-    fig, (top, low) = plt.subplots(2, 1, figsize=(11, 7.4), gridspec_kw={"height_ratios": [4, 1.25]})
+def fact_list(r, bare=False):
+    fig, (top, low) = plt.subplots(2, 1, figsize=(8.6, 4.5) if bare else (11, 7.4), gridspec_kw={"height_ratios": [4, 1.25]})
     without, given = r["by_fact_after_3"]["gemini"], r["by_fact_after_3"]["gemini_list"]
     other = r["other_six_facts"]["ai_scored_by_handoff"]
     rows = {top: [(FACTS[t], without[t], given[t]) for t in FACTS], low: [("Six other facts", other["gemini"]["3"], other["gemini_list"]["3"])]}
@@ -110,7 +119,10 @@ def fact_list(r):
     top.tick_params(labelbottom=False)
     top.set_title("The four facts on the list", loc="left", fontsize=13, fontweight="semibold", pad=10)
     low.set_title("Everything else in the complaint (scored by AI)", loc="left", fontsize=13, fontweight="semibold", pad=10)
-    fig.legend(*top.get_legend_handles_labels(), loc="upper left", bbox_to_anchor=(0.02, 0.875), ncols=2, frameon=False, fontsize=12, handletextpad=0.2)
+    fig.legend(*top.get_legend_handles_labels(), loc="upper left", bbox_to_anchor=(0.0, 1.0) if bare else (0.02, 0.875), ncols=2, frameon=False, fontsize=12, handletextpad=0.2)
+    if bare:
+        fig.subplots_adjust(left=0.20, right=0.985, top=0.83, bottom=0.075, hspace=0.42)
+        return fig
     frame(fig, "The list protected its four facts, but other details survived less often", "Share of facts kept after three Gemini handoffs, with and without a four-line fact list added to every prompt",
           "Gemini 3.5 Flash-Lite, 10 made-up complaints, 3 runs each. The list was added again at every handoff.\n"
           "Code scored most amounts, dates and reference numbers. A person scored the requests. Gemini scored the six other facts.")
@@ -118,10 +130,13 @@ def fact_list(r):
     return fig
 
 
+CHARTS = (("1_survival_by_handoff", survival), ("2_people_beside_ai", people_beside_ai), ("3_with_and_without_the_list", fact_list))
+
+
 def main():
     result = json.loads(RESULTS.read_text(encoding="utf-8"))
     FOLDER.mkdir(exist_ok=True)
-    for name, draw in (("1_survival_by_handoff", survival), ("2_people_beside_ai", people_beside_ai), ("3_with_and_without_the_list", fact_list)):
+    for name, draw in CHARTS:
         fig = draw(result)
         for kind in ("png", "svg"):
             fig.savefig(FOLDER / f"{name}.{kind}", dpi=200, facecolor="white", metadata={"Date": None} if kind == "svg" else None)

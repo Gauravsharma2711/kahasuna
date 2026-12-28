@@ -535,6 +535,46 @@
    "amount_still_kept": 3
   }
  },
+ "invented_by_chain": {
+  "irys": {
+   "different_values": 1,
+   "chains_with_one": 1,
+   "chains": 10
+  },
+  "chatgpt": {
+   "different_values": 0,
+   "chains_with_one": 0,
+   "chains": 10
+  },
+  "claude": {
+   "different_values": 0,
+   "chains_with_one": 0,
+   "chains": 10
+  },
+  "gemini": {
+   "different_values": 1,
+   "chains_with_one": 1,
+   "chains": 30
+  },
+  "gemini_list": {
+   "different_values": 0,
+   "chains_with_one": 0,
+   "chains": 30
+  },
+  "people": {
+   "different_values": 4,
+   "chains_with_one": 4,
+   "chains": 10
+  }
+ },
+ "median_words_after_3": {
+  "irys": 66.0,
+  "chatgpt": 50.0,
+  "claude": 58.0,
+  "gemini": 45.0,
+  "gemini_list": 49.0,
+  "people": 81.5
+ },
  "checks": {
   "without_the_request": {
    "points": 23.3,

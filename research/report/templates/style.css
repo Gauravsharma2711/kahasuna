@@ -1,0 +1,15 @@
+:root { --ink:#191919; --soft:#5c5c5c; --line:#dcdcdc; --wash:#f4f4f3; --blue:#257de0; --promise:#c4124f; --promise-wash:#fde6ee; --amount-wash:#e3e3e1; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+body { font-family:"Segoe UI",sans-serif; color:var(--ink); background:#fff; }
+h1,h2,.big,.tag,.step b { font-family:"Bahnschrift","Segoe UI",sans-serif; font-weight:700; font-stretch:condensed; }
+mark { background:none; color:inherit; font-weight:600; padding:0 .15em; border-radius:.15em; }
+mark.a, mark.p { white-space:nowrap; }
+mark.a { background:var(--amount-wash); }
+mark.p { background:var(--promise-wash); color:var(--promise); }
+mark.x { border-bottom:.12em dashed var(--promise); border-radius:0; padding:0; }
+svg.notes .sheet { fill:#fff; stroke:#bdbdbd; stroke-width:1; }
+svg.notes .amount { fill:#8a8a88; }
+svg.notes .promise { fill:var(--promise); }
+svg.notes .gap { fill:none; stroke:#b0b0b0; stroke-width:1; stroke-dasharray:2.5 2; }
+svg.notes .gap.promise { stroke:var(--promise); }

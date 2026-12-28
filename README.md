@@ -6,7 +6,7 @@ Kahasuna (from *kaha*, "said", and *suna*, "heard") checks whether the important
 
 It is for anyone in India with an unresolved complaint handled by chat, email or ticket.
 
-> **Status: early draft.** The WhatsApp test with people is finished. The AI test and the scoring are not done, and the app is not built yet. There are no results to show. This page will be updated when there are.
+> **Status: early draft.** The research test is finished and scored: see [`research/FINDINGS.md`](research/FINDINGS.md). Read the [report](research/report/Kahasuna-The-Clean-Note-Trap.pdf). The app is not built yet.
 
 ## What is here
 

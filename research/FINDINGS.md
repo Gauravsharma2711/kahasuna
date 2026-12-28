@@ -28,6 +28,7 @@ The complaint never uses the word "furious". It first appears in handoff 2, whil
 - "The promise" means the promised date. Some notes still say that a promise was broken, as in the example, but not which date.
 - Gaurav recounted the 30 notes by hand and also found 14 with the date and 16 without. He knew our figure before he counted.
 - We counted these patterns after seeing the results. They describe our 30 notes. They were not a planned test.
+- On the 35 final notes with a kept date from five complaints, Claude Code read what the note says about it: 33 still mean the company's promise, 1 is unclear and 1, from Irys, changed it. This was done after the results and nobody has checked it: `research/output/date_meaning.csv`.
 - We did not test whether readers notice a missing fact. "Trap" is our description, not a measured result.
 
 ## The main finding in one sentence
@@ -80,7 +81,7 @@ We chose this count after seeing the results.
 ## Changed and invented facts
 
 - After three handoffs, facts that were changed: Irys 2, ChatGPT 0, Claude 0, Gemini 5, Gemini with the list 0, people 6.
-- Invented values in all notes: people 12, in 12 of 30 notes; Gemini 2, in 2 of 90; Irys 1, in 1 of 30; the others 0. "Invented" includes values worked out from real ones, such as the sum of two amounts.
+- Invented values in all notes: people 12, in 12 of 30 notes; Gemini 2, in 2 of 90; Irys 1, in 1 of 30; the others 0. "Invented" includes values worked out from real ones, such as the sum of two amounts. Copies are counted each time: the 12 from people are 4 mistakes, each made by the first person and passed on twice.
 
 ## Charts
 
@@ -112,8 +113,4 @@ We chose this count after seeing the results.
 
 ## Before we claim the name is new
 
-One web search on 28 December found nobody using "Clean Note Trap" for this. That is not proof. "AI amnesia" and "promise gap" are already used, so we avoid them. Other people have studied information lost between AI agents, so do not say nobody has. Read these before R9; we have seen only search extracts:
-
-- "What Gets Lost in a Handoff?", https://arxiv.org/abs/2612.16320. It seems to report a similar trade-off.
-- "Facts Without Rules", https://arxiv.org/abs/2608.29028
-- "Agents Cannot Hand Over What They Have Not Yet Understood", https://arxiv.org/abs/2611.18642
+One web search on 28 December found nobody using "Clean Note Trap" for this. That is not proof. "AI amnesia" and "promise gap" are already used, so we avoid them. Other people have studied information lost between AI agents, so do not say nobody has. We read the closest papers on 28 December. Notes, and what we can and cannot claim: `research/RELATED_WORK.md`.
