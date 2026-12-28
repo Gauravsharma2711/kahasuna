@@ -4,9 +4,9 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** R6 Interviews. R7 Scoring is done.
-- **Next action:** Gaurav talks to 5 people with `research/INTERVIEWS.md` and fills in `private/INTERVIEW_NOTES.md`. Then Claude sorts the notes into themes, with exact quotes. R8 waits for Gaurav's go-ahead.
-- **Blocked by:** the 5 interviews
+- **Current phase:** R6 and R7 are done. R8 Findings is next and waits for Gaurav's go-ahead.
+- **Next action:** Claude calculates the results by group and makes the charts. Gaurav picks the headline.
+- **Blocked by:** nothing
 - **For R8:** use the decision in `settled.csv` for the 12 discussed notes and `scores.csv` for the rest. Do not run `score.py pages` again.
 
 ## Phases
@@ -18,7 +18,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | R3 Ten complaints | 27 Dec | Done |
 | R4 People test | 27 Dec | Done |
 | R5 AI test | 28 Dec | Done |
-| R6 Interviews | 28 Dec | In progress. Questions ready, 0 of 5 interviews done |
+| R6 Interviews | 28 Dec | Done |
 | R7 Scoring | 28 Dec | Done |
 | R8 Findings | 29 Dec | Not started |
 | R9 Report and carousel | 29 Dec | Not started |
@@ -73,12 +73,15 @@ Update this file at the end of every phase and whenever a decision changes.
 - All 12 disagreements were about the request. After discussion, 10 became kept and 2 changed. Three of the 12 differ from Gaurav's first score. Decisions and reasons: `settled.csv` in the same two folders. Both original scores are unchanged.
 - Gaurav gave the same score as the AI on 141 of 180 blind checks. Of the 39 differences, 13 are about a number or date that code can read: code agrees with the AI on 10 and with Gaurav on 3. So 78.3% is not the AI's accuracy. Files: `ai_check.csv` in the same two folders.
 - Notes hold 15 possible invented amounts or dates and no invented reference number. Seven of them have no currency sign. Gaurav scored all seven as changed, so they count as invented. One amount (₹19,850, in two notes) is the sum of two real amounts, and the one date (1 December) was worked out from "two days before". The report must say this. Files: `invented.csv` in the same two folders.
+- Five interviews are done (28 Dec, in person, from Gaurav). Themes and three quotes: `research/INTERVIEW_THEMES.md`. Notes stay in `private/`. All five agreed to be quoted without their name. Only the words of I2, I4 and I5 are exact, so only those are quoted.
+- Gaurav first sent an illustrative draft about the same five situations. It was not used. He first dated the interviews 18 to 22 December, then corrected this to 28 December.
 - The GitHub repo is public: https://github.com/Gauravsharma2711/kahasuna (checked 27 Dec).
 
 ## Still to confirm
 
 - [x] Both original forms saved in `docs/SUBMISSION_FORMS.md`.
 - [x] Which settings could not be turned off in Irys, ChatGPT and Claude: none (from Gaurav, 28 Dec).
+- [ ] Limits to state in the report about the interviews: all five stories are about government paperwork, not companies. The five are people Gaurav knows, two from his household, and one played the WhatsApp game. The notes were written from memory.
 - [ ] Limit to state in the report: agreement on the request is only moderate (kappa 0.471), and the friend checked 60 of the 300 requests. Gaurav's blind checks also show that he sometimes scored the same meaning in other words as changed. The other 240 requests have one scorer.
 - [ ] The "Challenges" list was empty on the Challenge 02 form. Check it on both forms before submitting.
 - [x] Free Gemini limits for Gemini 3.5 Flash Lite, read from the chart in Gaurav's own Google AI Studio on 27 Dec: 15 requests a minute, 250,000 input tokens a minute, 500 requests a day.
@@ -99,6 +102,7 @@ Add a number only when it exists in a file. Include the file path.
 ## Deviations from the research protocol
 
 - 28 Dec, R7: `TECH_SPEC.md` tells code to ignore a number without a currency sign. That would score a note such as "7200 extra" as not found. When the right amount is not there with a currency sign, and such a number of 100 or more is, code now leaves the score empty and Gaurav decides. This was fixed before any result was seen. It affects 12 of the 300 notes. What counts as kept, changed or not found did not change.
+- 28 Dec, R6: the first question asks about a problem with a company, but all five people talked about government paperwork. We kept their answers and say this openly.
 
 ## Later (not for this hackathon)
 
