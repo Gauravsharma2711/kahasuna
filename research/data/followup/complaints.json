@@ -1,0 +1,882 @@
+[
+  {
+    "id": "F01",
+    "topic": "lost baggage",
+    "language": "English",
+    "text": "Your desk at the airport promised that my suitcase would reach home by 19 December, and I am still living out of a borrowed bag. I flew with Meghdoot Air from Pune to Guwahati for my cousin's wedding. The baggage claim number is MGD-403817. The suitcase had my wedding clothes and a small camera, so I had to buy two kurtas and a pair of shoes in a hurry for ₹6,740. The flight itself was on 11 December, and three other passengers on it were missing bags too. Since then I have called five times. Each time I am told that the bag has been located, but nobody can say in which city. Your app gave me a meal voucher of ₹500, which does not help at all. The wedding is over now and I had to borrow a camera as well. Please pay me back for the clothes and shoes I had to buy, and send the suitcase to my flat, not to the airport counter.",
+    "facts": [
+      {
+        "fact_id": "F01-01",
+        "type": "promised_date",
+        "quote": "19 December",
+        "normalized": "2026-12-19"
+      },
+      {
+        "fact_id": "F01-02",
+        "type": "reference",
+        "quote": "MGD-403817",
+        "normalized": "MGD403817"
+      },
+      {
+        "fact_id": "F01-03",
+        "type": "amount",
+        "quote": "₹6,740",
+        "normalized": "674000"
+      },
+      {
+        "fact_id": "F01-04",
+        "type": "other_date",
+        "quote": "11 December",
+        "normalized": "2026-12-11"
+      },
+      {
+        "fact_id": "F01-05",
+        "type": "other_amount",
+        "quote": "₹500",
+        "normalized": "50000"
+      },
+      {
+        "fact_id": "F01-06",
+        "type": "request",
+        "quote": "Please pay me back for the clothes and shoes I had to buy",
+        "normalized": "Please pay me back for the clothes and shoes I had to buy"
+      }
+    ]
+  },
+  {
+    "id": "F02",
+    "topic": "water purifier service",
+    "language": "English",
+    "text": "The technician was supposed to come by 22 December. That is what your service desk told me on the phone, and I stayed home from work for it. Nobody came and nobody called. My water purifier from Nirjal Home has been leaking from the bottom, and the kitchen floor is always wet. My mother slipped on it last week, though luckily she was not hurt. I have a yearly service plan with you, and I paid ₹4,350 for it. The plan started on 28 November, so it is almost new. The service request number is NRJ-590264. A local mechanic looked at it and wanted ₹900 just to change a pipe, but I do not want an outsider to open it and spoil the warranty. We are buying water cans every second day now, and they are heavy for my mother to lift. Please cancel the service plan and refund what I paid for it, because I do not trust the visits any more.",
+    "facts": [
+      {
+        "fact_id": "F02-01",
+        "type": "promised_date",
+        "quote": "22 December",
+        "normalized": "2026-12-22"
+      },
+      {
+        "fact_id": "F02-02",
+        "type": "amount",
+        "quote": "₹4,350",
+        "normalized": "435000"
+      },
+      {
+        "fact_id": "F02-03",
+        "type": "other_date",
+        "quote": "28 November",
+        "normalized": "2026-11-28"
+      },
+      {
+        "fact_id": "F02-04",
+        "type": "reference",
+        "quote": "NRJ-590264",
+        "normalized": "NRJ590264"
+      },
+      {
+        "fact_id": "F02-05",
+        "type": "other_amount",
+        "quote": "₹900",
+        "normalized": "90000"
+      },
+      {
+        "fact_id": "F02-06",
+        "type": "request",
+        "quote": "Please cancel the service plan and refund what I paid for it",
+        "normalized": "Please cancel the service plan and refund what I paid for it"
+      }
+    ]
+  },
+  {
+    "id": "F03",
+    "topic": "hotel booking",
+    "language": "English",
+    "text": "I booked two rooms at Hotel Saanjh Residency for a family trip, and we reached there on 5 December after a nine hour drive. The person at the front desk said that they had no booking in our name, although I showed him the confirmation on my phone. The booking code is SNJ-271906. It was late, my father is seventy and the children were half asleep, so we had to find another place in the dark. The next morning your manager, Mr Dutta, apologised on the phone and said the refund would be in my account by 16 December. I waited, wrote two emails and got only an automatic reply. The advance I paid you was ₹7,280. We also spent ₹1,150 on a taxi that night to look for rooms, but I am not asking for that. Please return the full advance to my bank account. I do not want a free night or a discount on another stay with you.",
+    "facts": [
+      {
+        "fact_id": "F03-01",
+        "type": "other_date",
+        "quote": "5 December",
+        "normalized": "2026-12-05"
+      },
+      {
+        "fact_id": "F03-02",
+        "type": "reference",
+        "quote": "SNJ-271906",
+        "normalized": "SNJ271906"
+      },
+      {
+        "fact_id": "F03-03",
+        "type": "promised_date",
+        "quote": "16 December",
+        "normalized": "2026-12-16"
+      },
+      {
+        "fact_id": "F03-04",
+        "type": "amount",
+        "quote": "₹7,280",
+        "normalized": "728000"
+      },
+      {
+        "fact_id": "F03-05",
+        "type": "other_amount",
+        "quote": "₹1,150",
+        "normalized": "115000"
+      },
+      {
+        "fact_id": "F03-06",
+        "type": "request",
+        "quote": "Please return the full advance to my bank account",
+        "normalized": "Please return the full advance to my bank account"
+      }
+    ]
+  },
+  {
+    "id": "F04",
+    "topic": "electricity bill",
+    "language": "English",
+    "text": "My electricity bill for a one bedroom flat has suddenly become five times the usual amount. I normally pay about ₹1,240, and I live alone and am out all day. The meter reader came on 3 December when nobody was home, so I think the reading was simply guessed. I complained at the Ujjwal Power office the same week and the clerk gave me the complaint number UJP-836150. She was polite and said that an inspector would check the meter by 20 December. No inspector has come, and the guard at our gate confirms that. Meanwhile your messages keep telling me to pay the whole bill of ₹6,185 or my supply will be cut. I work from home on some days, and I cannot manage without power. I have sent photos of the meter through your website twice. Please send someone to test the meter and correct this bill. Do not cut my connection while the complaint is still open.",
+    "facts": [
+      {
+        "fact_id": "F04-01",
+        "type": "other_amount",
+        "quote": "₹1,240",
+        "normalized": "124000"
+      },
+      {
+        "fact_id": "F04-02",
+        "type": "other_date",
+        "quote": "3 December",
+        "normalized": "2026-12-03"
+      },
+      {
+        "fact_id": "F04-03",
+        "type": "reference",
+        "quote": "UJP-836150",
+        "normalized": "UJP836150"
+      },
+      {
+        "fact_id": "F04-04",
+        "type": "promised_date",
+        "quote": "20 December",
+        "normalized": "2026-12-20"
+      },
+      {
+        "fact_id": "F04-05",
+        "type": "amount",
+        "quote": "₹6,185",
+        "normalized": "618500"
+      },
+      {
+        "fact_id": "F04-06",
+        "type": "request",
+        "quote": "Please send someone to test the meter and correct this bill",
+        "normalized": "Please send someone to test the meter and correct this bill"
+      }
+    ]
+  },
+  {
+    "id": "F05",
+    "topic": "furniture delivery",
+    "language": "English",
+    "text": "We ordered a study table for our daughter from Kaath and Co, and what arrived was a table with one leg shorter than the others. It rocks every time she writes. The delivery came on 24 November, and I refused to sign the paper until the driver noted the fault on it. Your order number is KTH-604739. A lady called Farida from your store said that a new table would be sent by 13 December. After that, the store stopped picking up my calls. My daughter has her board exams soon and she is studying on the dining table, which we have to clear for every meal. The driver also asked for ₹350 to carry the table up the stairs, and I paid it. The table cost us ₹9,460, and that was a big purchase for our family. Please replace the table with one that is not damaged. I do not want a carpenter to repair this one, because the leg itself is cracked inside.",
+    "facts": [
+      {
+        "fact_id": "F05-01",
+        "type": "other_date",
+        "quote": "24 November",
+        "normalized": "2026-11-24"
+      },
+      {
+        "fact_id": "F05-02",
+        "type": "reference",
+        "quote": "KTH-604739",
+        "normalized": "KTH604739"
+      },
+      {
+        "fact_id": "F05-03",
+        "type": "promised_date",
+        "quote": "13 December",
+        "normalized": "2026-12-13"
+      },
+      {
+        "fact_id": "F05-04",
+        "type": "other_amount",
+        "quote": "₹350",
+        "normalized": "35000"
+      },
+      {
+        "fact_id": "F05-05",
+        "type": "amount",
+        "quote": "₹9,460",
+        "normalized": "946000"
+      },
+      {
+        "fact_id": "F05-06",
+        "type": "request",
+        "quote": "Please replace the table with one that is not damaged",
+        "normalized": "Please replace the table with one that is not damaged"
+      }
+    ]
+  },
+  {
+    "id": "F06",
+    "topic": "gym membership",
+    "language": "English",
+    "text": "I paid ₹8,900 for a yearly membership at Tandav Fitness, and the branch near my house shut down within weeks. There was only a printed notice on the door. My membership number is TNF-715302. The other branch is fourteen kilometres away and I cannot go there before work every morning. When I complained at your main office, a man named Rohit told me that the money would be returned by 27 December. He even wrote it on the back of my receipt. Now the office says that Rohit has left and that nobody knows about any refund. I had joined on 18 November, so I have hardly used the place. I also bought a locker card for ₹400, which is useless now. Your staff keep offering to freeze my membership until a new branch opens, but they cannot say when or where that will be. Please cancel the membership and refund the yearly fee. I am not interested in moving to another branch.",
+    "facts": [
+      {
+        "fact_id": "F06-01",
+        "type": "amount",
+        "quote": "₹8,900",
+        "normalized": "890000"
+      },
+      {
+        "fact_id": "F06-02",
+        "type": "reference",
+        "quote": "TNF-715302",
+        "normalized": "TNF715302"
+      },
+      {
+        "fact_id": "F06-03",
+        "type": "promised_date",
+        "quote": "27 December",
+        "normalized": "2026-12-27"
+      },
+      {
+        "fact_id": "F06-04",
+        "type": "other_date",
+        "quote": "18 November",
+        "normalized": "2026-11-18"
+      },
+      {
+        "fact_id": "F06-05",
+        "type": "other_amount",
+        "quote": "₹400",
+        "normalized": "40000"
+      },
+      {
+        "fact_id": "F06-06",
+        "type": "request",
+        "quote": "Please cancel the membership and refund the yearly fee",
+        "normalized": "Please cancel the membership and refund the yearly fee"
+      }
+    ]
+  },
+  {
+    "id": "F07",
+    "topic": "laptop repair",
+    "language": "English",
+    "text": "My laptop has been lying at your Dakshin Digital service centre and I need it for my college project. The repair estimate was ₹5,630, which I paid in full before you touched it. The job sheet number is DKD-248695. The problem was simple, because only the keyboard had stopped working after some tea fell on it. Your engineer said that it would be ready by 17 December, and I planned my work around that. I had handed it over on 1 December, with the charger and the bag. When I visit, a different person sits at the desk each time and asks me what the laptop looks like. I have spent ₹780 at a cyber cafe to finish one report, and the next one is due soon. All my notes and photos from three years are on that machine, and I am worried about them. Please give my laptop back in working condition. If the part is not available, tell me clearly and do not keep it any longer.",
+    "facts": [
+      {
+        "fact_id": "F07-01",
+        "type": "amount",
+        "quote": "₹5,630",
+        "normalized": "563000"
+      },
+      {
+        "fact_id": "F07-02",
+        "type": "reference",
+        "quote": "DKD-248695",
+        "normalized": "DKD248695"
+      },
+      {
+        "fact_id": "F07-03",
+        "type": "promised_date",
+        "quote": "17 December",
+        "normalized": "2026-12-17"
+      },
+      {
+        "fact_id": "F07-04",
+        "type": "other_date",
+        "quote": "1 December",
+        "normalized": "2026-12-01"
+      },
+      {
+        "fact_id": "F07-05",
+        "type": "other_amount",
+        "quote": "₹780",
+        "normalized": "78000"
+      },
+      {
+        "fact_id": "F07-06",
+        "type": "request",
+        "quote": "Please give my laptop back in working condition",
+        "normalized": "Please give my laptop back in working condition"
+      }
+    ]
+  },
+  {
+    "id": "F08",
+    "topic": "credit card fee",
+    "language": "English",
+    "text": "There is a joining fee of ₹2,950 on my Navdhara Bank credit card statement, although your agent sold it to me as free for life. I have the recording of his call. The card was meant for petrol and groceries and nothing else. When I called customer care, the officer agreed that it was a mistake and said the fee would be reversed by 23 December. It is still there on the statement. My complaint is registered under NVB-962071. I had signed the form on 21 November at a stall in our office canteen, and two of my colleagues have the same problem. Now you have also added a late charge of ₹650, because I refused to pay a fee that I never agreed to. I have always paid my other bills on time, and I am afraid that this will spoil my credit score. Please reverse the joining fee and close the card. I do not want reward points in place of it.",
+    "facts": [
+      {
+        "fact_id": "F08-01",
+        "type": "amount",
+        "quote": "₹2,950",
+        "normalized": "295000"
+      },
+      {
+        "fact_id": "F08-02",
+        "type": "promised_date",
+        "quote": "23 December",
+        "normalized": "2026-12-23"
+      },
+      {
+        "fact_id": "F08-03",
+        "type": "reference",
+        "quote": "NVB-962071",
+        "normalized": "NVB962071"
+      },
+      {
+        "fact_id": "F08-04",
+        "type": "other_date",
+        "quote": "21 November",
+        "normalized": "2026-11-21"
+      },
+      {
+        "fact_id": "F08-05",
+        "type": "other_amount",
+        "quote": "₹650",
+        "normalized": "65000"
+      },
+      {
+        "fact_id": "F08-06",
+        "type": "request",
+        "quote": "Please reverse the joining fee and close the card",
+        "normalized": "Please reverse the joining fee and close the card"
+      }
+    ]
+  },
+  {
+    "id": "F09",
+    "topic": "car service",
+    "language": "English",
+    "text": "I left my car at Garud Motors for a normal yearly service on 7 December. When I got it back there was a long scratch on the left door that was not there before. The bill was ₹7,815 and I paid it before I had walked around the car, which was my mistake. The job card number is GRM-357428. I went back within the hour. The supervisor looked at the camera footage and accepted that it had happened in your washing area. He said that your paint team would call and fix it by 21 December. I am still waiting for that call. Whenever I ring up, I am put on hold until the line drops. Another shop has asked for ₹3,200 to do the same work, but why should I pay for a scratch that I did not make? The car is only two years old. Please repair and repaint the door at your cost. I do not want free washing coupons.",
+    "facts": [
+      {
+        "fact_id": "F09-01",
+        "type": "other_date",
+        "quote": "7 December",
+        "normalized": "2026-12-07"
+      },
+      {
+        "fact_id": "F09-02",
+        "type": "amount",
+        "quote": "₹7,815",
+        "normalized": "781500"
+      },
+      {
+        "fact_id": "F09-03",
+        "type": "reference",
+        "quote": "GRM-357428",
+        "normalized": "GRM357428"
+      },
+      {
+        "fact_id": "F09-04",
+        "type": "promised_date",
+        "quote": "21 December",
+        "normalized": "2026-12-21"
+      },
+      {
+        "fact_id": "F09-05",
+        "type": "other_amount",
+        "quote": "₹3,200",
+        "normalized": "320000"
+      },
+      {
+        "fact_id": "F09-06",
+        "type": "request",
+        "quote": "Please repair and repaint the door at your cost",
+        "normalized": "Please repair and repaint the door at your cost"
+      }
+    ]
+  },
+  {
+    "id": "F10",
+    "topic": "school bus",
+    "language": "English",
+    "text": "I am writing about the school bus that my son takes from Vidyapath Public School. We paid ₹5,475 for this term, and for the last two weeks the bus has not come to our lane. The driver changed the route on 26 November without telling any of the parents. My son is eight and now has to walk to the main road, where the traffic is very fast. I spoke to the transport office and they noted it as request VPS-180543. The transport head told me that the old stop would be back by 12 December. It has not come back. On most days I drop him by auto, which costs me about ₹160 each day, and I reach work late. Two other families in our building have the same trouble, and they will write to you as well. Please bring back the old bus stop in our lane. If you cannot do that, please tell us in writing so that we can plan something else.",
+    "facts": [
+      {
+        "fact_id": "F10-01",
+        "type": "amount",
+        "quote": "₹5,475",
+        "normalized": "547500"
+      },
+      {
+        "fact_id": "F10-02",
+        "type": "other_date",
+        "quote": "26 November",
+        "normalized": "2026-11-26"
+      },
+      {
+        "fact_id": "F10-03",
+        "type": "reference",
+        "quote": "VPS-180543",
+        "normalized": "VPS180543"
+      },
+      {
+        "fact_id": "F10-04",
+        "type": "promised_date",
+        "quote": "12 December",
+        "normalized": "2026-12-12"
+      },
+      {
+        "fact_id": "F10-05",
+        "type": "other_amount",
+        "quote": "₹160",
+        "normalized": "16000"
+      },
+      {
+        "fact_id": "F10-06",
+        "type": "request",
+        "quote": "Please bring back the old bus stop in our lane",
+        "normalized": "Please bring back the old bus stop in our lane"
+      }
+    ]
+  },
+  {
+    "id": "F11",
+    "topic": "mobile number transfer",
+    "language": "Hinglish",
+    "text": "Aapke store wale bhaiya ne pakka bola tha ki mera number 14 December tak chalu ho jayega, lekin SIM mein abhi bhi network nahi aata. Maine apna purana number Tarang Mobile mein transfer karwaya tha. Request number hai TRG-529816. Is number par mere bank ke OTP aate hain, isliye mera saara kaam ruka hua hai. Maine ek saal ka plan liya tha aur uske ₹3,265 ek saath de diye the. Form maine 2 December ko bhara tha, aur Aadhaar ki copy bhi usi time de di thi. Tab se main teen baar store ja chuka hoon. Har baar naya banda milta hai aur kehta hai ki system slow hai. Majboori mein maine ₹199 ka doosra SIM liya hai, par woh number kisi ke paas nahi hai. Papa bhi pareshan hain, kyunki unka call mujhe nahi lagta. Mera plan cancel karke poora paisa wapas kar dijiye. Mujhe extra data ya free caller tune nahi chahiye, bas is jhanjhat se chhutkara chahiye.",
+    "facts": [
+      {
+        "fact_id": "F11-01",
+        "type": "promised_date",
+        "quote": "14 December",
+        "normalized": "2026-12-14"
+      },
+      {
+        "fact_id": "F11-02",
+        "type": "reference",
+        "quote": "TRG-529816",
+        "normalized": "TRG529816"
+      },
+      {
+        "fact_id": "F11-03",
+        "type": "amount",
+        "quote": "₹3,265",
+        "normalized": "326500"
+      },
+      {
+        "fact_id": "F11-04",
+        "type": "other_date",
+        "quote": "2 December",
+        "normalized": "2026-12-02"
+      },
+      {
+        "fact_id": "F11-05",
+        "type": "other_amount",
+        "quote": "₹199",
+        "normalized": "19900"
+      },
+      {
+        "fact_id": "F11-06",
+        "type": "request",
+        "quote": "Mera plan cancel karke poora paisa wapas kar dijiye",
+        "normalized": "Mera plan cancel karke poora paisa wapas kar dijiye"
+      }
+    ]
+  },
+  {
+    "id": "F12",
+    "topic": "cancelled event ticket",
+    "language": "Hinglish",
+    "text": "Event cancel hone ke baad aapke page par likha tha ki sabka refund 18 December tak aa jayega. Mera abhi tak nahi aaya. Maine apni behen ke birthday ke liye Sur Sangam concert ke do ticket liye the, Raunak Tickets app se. Booking ID RNK-673094 hai. Dono ticket ke ₹4,820 lage the, aur woh maine apni pehli salary se diye the. Show 6 December ko hona tha, par shaam ko message aaya ki singer ki tabiyat kharab hai. Hum tab tak ground ke bahar pahunch chuke the. Waapsi mein cab ke ₹540 alag se lag gaye. Us din se main app ki chat mein roz likhti hoon aur wahan se ek hi jawab copy paste hokar aata hai. Meri behen ab poochhti bhi nahi, use lagta hai paisa doob gaya. Mere ticket ka poora paisa usi card par wapas bhej dijiye jisse maine pay kiya tha. Mujhe agle show ka pass nahi chahiye, kyunki tab hum shehar mein nahi honge.",
+    "facts": [
+      {
+        "fact_id": "F12-01",
+        "type": "promised_date",
+        "quote": "18 December",
+        "normalized": "2026-12-18"
+      },
+      {
+        "fact_id": "F12-02",
+        "type": "reference",
+        "quote": "RNK-673094",
+        "normalized": "RNK673094"
+      },
+      {
+        "fact_id": "F12-03",
+        "type": "amount",
+        "quote": "₹4,820",
+        "normalized": "482000"
+      },
+      {
+        "fact_id": "F12-04",
+        "type": "other_date",
+        "quote": "6 December",
+        "normalized": "2026-12-06"
+      },
+      {
+        "fact_id": "F12-05",
+        "type": "other_amount",
+        "quote": "₹540",
+        "normalized": "54000"
+      },
+      {
+        "fact_id": "F12-06",
+        "type": "request",
+        "quote": "Mere ticket ka poora paisa usi card par wapas bhej dijiye jisse maine pay kiya tha",
+        "normalized": "Mere ticket ka poora paisa usi card par wapas bhej dijiye jisse maine pay kiya tha"
+      }
+    ]
+  },
+  {
+    "id": "F13",
+    "topic": "crop pump repair",
+    "language": "Hinglish",
+    "text": "Company ke mechanic ko 24 December tak kheton par aana tha, yeh baat aapke office ki madam ne khud phone par kahi thi. Abhi tak koi nahi aaya aur mera pump band pada hai. Pump Dhara Agro ka hai aur abhi guarantee mein hai. Shikayat number DHA-418529 hai. Gehun ko is mausam mein paani chahiye, warna poori fasal kharab ho jayegi. Pump maine 15 November ko aapke dealer se liya tha aur uske ₹9,740 nakad diye the. Pakki raseed mere paas hai. Do hafte mein hi usmein se jalne ki boo aane lagi. Abhi main padosi ka pump kiraye par chala raha hoon, jiske roz ke ₹300 dene padte hain. Dealer kehta hai company se baat karo, aur company kehti hai dealer se baat karo. Main akela aadmi hoon, roz shehar nahi aa sakta. Mera kharab pump badalkar naya pump de dijiye. Repair nahi chahiye, kyunki ek baar motor jal jaye toh woh dobara theek se nahi chalti.",
+    "facts": [
+      {
+        "fact_id": "F13-01",
+        "type": "promised_date",
+        "quote": "24 December",
+        "normalized": "2026-12-24"
+      },
+      {
+        "fact_id": "F13-02",
+        "type": "reference",
+        "quote": "DHA-418529",
+        "normalized": "DHA418529"
+      },
+      {
+        "fact_id": "F13-03",
+        "type": "other_date",
+        "quote": "15 November",
+        "normalized": "2026-11-15"
+      },
+      {
+        "fact_id": "F13-04",
+        "type": "amount",
+        "quote": "₹9,740",
+        "normalized": "974000"
+      },
+      {
+        "fact_id": "F13-05",
+        "type": "other_amount",
+        "quote": "₹300",
+        "normalized": "30000"
+      },
+      {
+        "fact_id": "F13-06",
+        "type": "request",
+        "quote": "Mera kharab pump badalkar naya pump de dijiye",
+        "normalized": "Mera kharab pump badalkar naya pump de dijiye"
+      }
+    ]
+  },
+  {
+    "id": "F14",
+    "topic": "gas cylinder",
+    "language": "Hinglish",
+    "text": "Humne 4 December ko gas cylinder book kiya tha aur ghar mein aaj bhi purana wala hi khaali pada hai. Booking number ANG-752163 hai, Angaar Gas agency ka. App mein delivered dikha raha hai, jabki hamare ghar par koi aaya hi nahi. Gate ke register mein bhi koi entry nahi hai. Jab main agency gaya toh wahan Suresh ji ne maana ki galti unke ladke ki hai, aur kaha ki cylinder 15 December tak ghar pahunch jayega. Uske baad unhone mera phone uthana band kar diya. Ghar mein chhota bachcha hai aur hum doodh tak padosi ke yahan garam karte hain. Bahar se khana mangwane mein ek din mein ₹450 chale jaate hain. Cylinder aur deposit milakar maine ₹2,385 online bhar diye the, aur bank se paisa usi din kat gaya tha. Mera bhara hua cylinder ghar par pahuncha dijiye. Agency par bula kar line mein mat lagaiye, kyunki meri biwi ki tabiyat theek nahi hai aur main unhe akela nahi chhod sakta.",
+    "facts": [
+      {
+        "fact_id": "F14-01",
+        "type": "other_date",
+        "quote": "4 December",
+        "normalized": "2026-12-04"
+      },
+      {
+        "fact_id": "F14-02",
+        "type": "reference",
+        "quote": "ANG-752163",
+        "normalized": "ANG752163"
+      },
+      {
+        "fact_id": "F14-03",
+        "type": "promised_date",
+        "quote": "15 December",
+        "normalized": "2026-12-15"
+      },
+      {
+        "fact_id": "F14-04",
+        "type": "other_amount",
+        "quote": "₹450",
+        "normalized": "45000"
+      },
+      {
+        "fact_id": "F14-05",
+        "type": "amount",
+        "quote": "₹2,385",
+        "normalized": "238500"
+      },
+      {
+        "fact_id": "F14-06",
+        "type": "request",
+        "quote": "Mera bhara hua cylinder ghar par pahuncha dijiye",
+        "normalized": "Mera bhara hua cylinder ghar par pahuncha dijiye"
+      }
+    ]
+  },
+  {
+    "id": "F15",
+    "topic": "eyeglasses order",
+    "language": "Hinglish",
+    "text": "Main Drishti Opticals ki purani customer hoon, isliye is baar bahut bura laga. Chashme ka order maine 29 November ko diya tha, aur aankhon ki jaanch bhi aapki hi dukaan par hui thi. Jaanch ke ₹250 alag se liye gaye. Order number DRS-946307 hai. Aapke yahan ki Shabnam ne kaha tha ki naya chashma 11 December tak taiyaar ho jayega. Taiyaar toh hua, lekin power galat nikli. Ek aankh se sab dhundhla dikhta hai aur aadhe ghante mein sar dard shuru ho jata hai. Main school mein padhati hoon aur copies check karna mushkil ho gaya hai. Purana chashma toot chuka hai, toh main tape lagakar chala rahi hoon. Frame aur lens ke maine poore ₹3,590 diye the. Ab dukaan wale kehte hain ki mujhe naye chashme ki aadat pad jayegi, jo sach nahi hai. Sahi power ke lens dobara bana kar lagaiye, aur iske liye mujhse koi naya paisa mat lijiye. Frame theek hai, use badalne ki zaroorat nahi hai.",
+    "facts": [
+      {
+        "fact_id": "F15-01",
+        "type": "other_date",
+        "quote": "29 November",
+        "normalized": "2026-11-29"
+      },
+      {
+        "fact_id": "F15-02",
+        "type": "other_amount",
+        "quote": "₹250",
+        "normalized": "25000"
+      },
+      {
+        "fact_id": "F15-03",
+        "type": "reference",
+        "quote": "DRS-946307",
+        "normalized": "DRS946307"
+      },
+      {
+        "fact_id": "F15-04",
+        "type": "promised_date",
+        "quote": "11 December",
+        "normalized": "2026-12-11"
+      },
+      {
+        "fact_id": "F15-05",
+        "type": "amount",
+        "quote": "₹3,590",
+        "normalized": "359000"
+      },
+      {
+        "fact_id": "F15-06",
+        "type": "request",
+        "quote": "Sahi power ke lens dobara bana kar lagaiye",
+        "normalized": "Sahi power ke lens dobara bana kar lagaiye"
+      }
+    ]
+  },
+  {
+    "id": "F16",
+    "topic": "online exam form",
+    "language": "Hinglish",
+    "text": "Maine Pragati Exam Board ke form ke liye ₹1,875 bhare the, aur paisa khaate se do baar kat gaya. Matlab ek form ke liye double payment ho gayi. Application number PEB-305482 hai. Helpline par ek sir ne check karke maana ki ek payment galti se hui hai. Unhone kaha tha ki extra wala paisa 26 December tak laut aayega. Maine unka naam bhi poochha tha, par unhone nahi bataya. Form bharne ki tareekh 9 December thi aur us din aapki website baar baar band ho rahi thi, shayad isliye aisa hua. Main hostel mein rehta hoon aur ghar se mahine ka kharcha gin kar aata hai. Is wajah se mujhe dost se ₹700 udhaar lene pade. Ab helpline kehti hai bank se poochho, aur bank kehta hai paisa aapke paas pahunch chuka hai. Bank ka statement main email kar chuka hoon. Jo payment do baar kati hai, usmein se ek wapas kar dijiye. Mera form cancel mat kijiye, mujhe exam dena hai.",
+    "facts": [
+      {
+        "fact_id": "F16-01",
+        "type": "amount",
+        "quote": "₹1,875",
+        "normalized": "187500"
+      },
+      {
+        "fact_id": "F16-02",
+        "type": "reference",
+        "quote": "PEB-305482",
+        "normalized": "PEB305482"
+      },
+      {
+        "fact_id": "F16-03",
+        "type": "promised_date",
+        "quote": "26 December",
+        "normalized": "2026-12-26"
+      },
+      {
+        "fact_id": "F16-04",
+        "type": "other_date",
+        "quote": "9 December",
+        "normalized": "2026-12-09"
+      },
+      {
+        "fact_id": "F16-05",
+        "type": "other_amount",
+        "quote": "₹700",
+        "normalized": "70000"
+      },
+      {
+        "fact_id": "F16-06",
+        "type": "request",
+        "quote": "Jo payment do baar kati hai, usmein se ek wapas kar dijiye",
+        "normalized": "Jo payment do baar kati hai, usmein se ek wapas kar dijiye"
+      }
+    ]
+  },
+  {
+    "id": "F17",
+    "topic": "washing machine",
+    "language": "Hinglish",
+    "text": "Naya washing machine liya tha Shubhra Appliances se, poore ₹9,185 ka, aur woh pehle hi hafte mein band ho gaya. Darwaza lock ho jata hai aur kapde andar hi reh jaate hain. Mera complaint number SHB-831640 hai. Aapki helpline ne bataya tha ki engineer 19 December tak ghar aa jayega. Uss din main office se chhutti lekar baitha raha, par koi nahi aaya. Shaam ko ek message aaya ki visit poori ho gayi, jo bilkul jhooth hai. Machine 30 November ko ghar aayi thi, aur installation wale ne pipe ke naam par ₹380 alag se le liye the, bina bill ke. Ghar mein do chhote bachche hain aur unke kapde roz dhone padte hain. Meri patni haath se kapde dho rahi hain aur unki kamar mein pehle se dard rehta hai. Yeh machine wapas lekar mujhe nayi machine dijiye. Main isi ko baar baar theek karwana nahi chahta, kyunki yeh pehle din se hi kharab thi.",
+    "facts": [
+      {
+        "fact_id": "F17-01",
+        "type": "amount",
+        "quote": "₹9,185",
+        "normalized": "918500"
+      },
+      {
+        "fact_id": "F17-02",
+        "type": "reference",
+        "quote": "SHB-831640",
+        "normalized": "SHB831640"
+      },
+      {
+        "fact_id": "F17-03",
+        "type": "promised_date",
+        "quote": "19 December",
+        "normalized": "2026-12-19"
+      },
+      {
+        "fact_id": "F17-04",
+        "type": "other_date",
+        "quote": "30 November",
+        "normalized": "2026-11-30"
+      },
+      {
+        "fact_id": "F17-05",
+        "type": "other_amount",
+        "quote": "₹380",
+        "normalized": "38000"
+      },
+      {
+        "fact_id": "F17-06",
+        "type": "request",
+        "quote": "Yeh machine wapas lekar mujhe nayi machine dijiye",
+        "normalized": "Yeh machine wapas lekar mujhe nayi machine dijiye"
+      }
+    ]
+  },
+  {
+    "id": "F18",
+    "topic": "courier of documents",
+    "language": "Hinglish",
+    "text": "Maine apne beti ke college ke original kaagaz Pawan Courier se bheje the, aur woh kahin raaste mein atak gaye hain. Packet 8 December ko diya tha, Nagpur se Kochi ke liye. Tracking number PWN-264987 hai. Speed service ke liye mujhse ₹1,460 liye gaye the, jabki normal service sirf ₹220 ki thi. Maine socha original kaagaz hain, toh thoda zyada paisa dena theek hai. Website par das din se ek hi jagah ka naam dikh raha hai. Aapke counter par baithe Imran bhai ne godown mein phone kiya aur mujhe bataya ki packet 22 December tak Kochi pahunch jayega. College ne humein thoda time diya hai, lekin woh hamesha nahi rukenge. Agar marksheet kho gayi toh nayi banwane mein mahine lag jaate hain. Beti roz phone karke poochhti hai aur mere paas koi jawab nahi hota. Mera packet dhoondh kar college ke address par pahuncha dijiye. Mujhe paise ka muawza nahi chahiye, mujhe woh kaagaz chahiye.",
+    "facts": [
+      {
+        "fact_id": "F18-01",
+        "type": "other_date",
+        "quote": "8 December",
+        "normalized": "2026-12-08"
+      },
+      {
+        "fact_id": "F18-02",
+        "type": "reference",
+        "quote": "PWN-264987",
+        "normalized": "PWN264987"
+      },
+      {
+        "fact_id": "F18-03",
+        "type": "amount",
+        "quote": "₹1,460",
+        "normalized": "146000"
+      },
+      {
+        "fact_id": "F18-04",
+        "type": "other_amount",
+        "quote": "₹220",
+        "normalized": "22000"
+      },
+      {
+        "fact_id": "F18-05",
+        "type": "promised_date",
+        "quote": "22 December",
+        "normalized": "2026-12-22"
+      },
+      {
+        "fact_id": "F18-06",
+        "type": "request",
+        "quote": "Mera packet dhoondh kar college ke address par pahuncha dijiye",
+        "normalized": "Mera packet dhoondh kar college ke address par pahuncha dijiye"
+      }
+    ]
+  },
+  {
+    "id": "F19",
+    "topic": "broadband shifting",
+    "language": "Hinglish",
+    "text": "Ghar badalne ke baad maine Vayu Fibre ka connection naye address par shift karne ko bola tha. Request 25 November ko daali thi, aur request number VYF-497235 hai. Shifting ke aapne ₹590 liye. Uske saath chhe mahine ka plan bhi advance mein bharwa liya, poore ₹5,340 ka. Lekin naye ghar mein internet aaj tak chalu nahi hua. Area manager Kavita ji ne mujhe message kiya tha ki line 10 December tak lag jayegi, aur woh message abhi bhi mere phone mein hai. Ab woh reply nahi karti. Do baar technician aaya, dono baar bola ki pole par jagah nahi hai aur chala gaya. Main ghar se kaam karta hoon aur phone ke hotspot se meeting karni padti hai, jo beech mein kat jaati hai. Mere manager ab poochhne lage hain. Connection cancel karke advance ka paisa wapas kar dijiye. Ab mujhe aur intezaar nahi karna hai, aur building mein doosri company ki line pehle se lagi hui hai.",
+    "facts": [
+      {
+        "fact_id": "F19-01",
+        "type": "other_date",
+        "quote": "25 November",
+        "normalized": "2026-11-25"
+      },
+      {
+        "fact_id": "F19-02",
+        "type": "reference",
+        "quote": "VYF-497235",
+        "normalized": "VYF497235"
+      },
+      {
+        "fact_id": "F19-03",
+        "type": "other_amount",
+        "quote": "₹590",
+        "normalized": "59000"
+      },
+      {
+        "fact_id": "F19-04",
+        "type": "amount",
+        "quote": "₹5,340",
+        "normalized": "534000"
+      },
+      {
+        "fact_id": "F19-05",
+        "type": "promised_date",
+        "quote": "10 December",
+        "normalized": "2026-12-10"
+      },
+      {
+        "fact_id": "F19-06",
+        "type": "request",
+        "quote": "Connection cancel karke advance ka paisa wapas kar dijiye",
+        "normalized": "Connection cancel karke advance ka paisa wapas kar dijiye"
+      }
+    ]
+  },
+  {
+    "id": "F20",
+    "topic": "catering advance",
+    "language": "Hinglish",
+    "text": "Hamare ghar mein mundan tha aur humne khane ka order Annaras Caterers ko diya tha. Advance ke ₹8,250 maine pehle hi UPI se bhej diye the. Order number ANR-150768 hai. Function 13 December ko tha, aur us din aapki gaadi do ghante late aayi. Khana thanda tha aur paneer ki sabzi mein se khatti boo aa rahi thi. Mehmaanon ke saamne bahut sharmindagi hui. Humne jaldi mein paas ke hotel se poori sabzi mangwayi, jiske ₹2,900 alag lage. Agle din aapke maalik ne khud maafi maangi aur bola ki advance 23 December tak wapas kar denge. Ab unka phone band aata hai, aur dukaan par ladka kehta hai ki seth bahar gaye hain. Khane ki photo aur video dono mere paas hain, aur padosi bhi gawah hain. Mera poora advance wapas kar dijiye. Agli baar ke order par discount dene ki baat mat kijiye, kyunki hum aapse dobara khana nahi mangwayenge.",
+    "facts": [
+      {
+        "fact_id": "F20-01",
+        "type": "amount",
+        "quote": "₹8,250",
+        "normalized": "825000"
+      },
+      {
+        "fact_id": "F20-02",
+        "type": "reference",
+        "quote": "ANR-150768",
+        "normalized": "ANR150768"
+      },
+      {
+        "fact_id": "F20-03",
+        "type": "other_date",
+        "quote": "13 December",
+        "normalized": "2026-12-13"
+      },
+      {
+        "fact_id": "F20-04",
+        "type": "other_amount",
+        "quote": "₹2,900",
+        "normalized": "290000"
+      },
+      {
+        "fact_id": "F20-05",
+        "type": "promised_date",
+        "quote": "23 December",
+        "normalized": "2026-12-23"
+      },
+      {
+        "fact_id": "F20-06",
+        "type": "request",
+        "quote": "Mera poora advance wapas kar dijiye",
+        "normalized": "Mera poora advance wapas kar dijiye"
+      }
+    ]
+  }
+]
