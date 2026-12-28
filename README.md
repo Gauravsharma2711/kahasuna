@@ -57,7 +57,7 @@ Our first headline was "The AI remembered the money. It forgot the promise." **I
 
 | You want | Open |
 | --- | --- |
-| The full story, 12 pages | [Paper](research/report/Kahasuna-The-Clean-Note-Trap.pdf) |
+| The full story, 13 pages | [Paper](research/report/Kahasuna-The-Clean-Note-Trap.pdf) |
 | The short story, 8 slides | [Carousel](research/report/Kahasuna-carousel.pdf) |
 | Every complaint, note and score, and what each file is | [`research/`](research/) |
 | All results, including what we tried to disprove | [`research/FINDINGS.md`](research/FINDINGS.md) |

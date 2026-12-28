@@ -4,11 +4,12 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** R9 is done, and so is the GitHub clean-up before R10. R10 Publish and submit is next and waits for Gaurav's go-ahead.
-- **Next action:** Prepare the form answers and the LinkedIn post. Gaurav posts, thanks the players and submits Challenge 01.
+- **Current phase:** R10 Publish and submit, in progress. It is done only when Gaurav sends the LinkedIn post link and a screenshot of the submitted form.
+- **Next action:** Gaurav looks at three sample slides (1, 5 and 8) of the new carousel. After his OK: finish all 8 slides, check each one, and replace `research/report/Kahasuna-carousel.pdf`, which still opens with the old headline. Then he posts and submits.
+- **Drafts:** posts, first comment, replies, form answers, thank-you message and checklist are in `private/r10/` (not on GitHub).
 - **For Gaurav on GitHub:** add the About text and topics, and upload `assets/social-preview.png` as the social preview.
 - **Story GIF:** `assets/story.gif` is at the top of the README. It tells the real result of complaint F06, run 2, and is not an app demo. Source: `assets/story/story.html`. Run `assets/story/build.py` to build the GIF, the still picture and the social preview again.
-- **Blocked by:** nothing. Gaurav should confirm the new paper title, because the follow-up test did not support his first headline.
+- **Blocked by:** Gaurav's OK on the three sample slides.
 - **Paper and carousel:** `research/report/`. Edit the text in `research/report/templates/`, then run `research/src/report.py`. It fills in the numbers from the result files and stops if a quote is not word for word. Figures: `research/src/figures.py` makes them with Excalidraw.
 - **Results:** `research/output/results.json`, made by `research/src/findings.py`. Follow-up test: `research/output/followup.json`, made by `research/src/followup.py`. The 12 discussed notes use the decision in `settled.csv`. Do not run `score.py pages` again.
 
@@ -25,7 +26,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | R7 Scoring | 28 Dec | Done |
 | R8 Findings | 29 Dec | Done (28 Dec) |
 | R9 Report and carousel | 29 Dec | Done (29 Dec) |
-| R10 Publish and submit | 29 Dec | Not started |
+| R10 Publish and submit | 29 Dec | In progress |
 | P1 App setup | 30 Dec | Not started |
 | P2 Fact engine | 30 Dec | Not started |
 | P3 UI design | 30 Dec | Waiting for photo references |
@@ -61,13 +62,16 @@ Update this file at the end of every phase and whenever a decision changes.
 | 29 Dec | (Replaced later the same day.) The headline stays "It forgot the promise." Claude suggested "date" after two reader tests, and Gaurav did not take it up. |
 | 29 Dec | Before R10, Gaurav asked for the weak points to be fixed, a standard research paper format and Excalidraw figures. The old matplotlib charts were removed. |
 | 29 Dec | A follow-up test was added: 20 new complaints, three prompts, 360 Gemini notes. Plan: `research/FOLLOWUP_PLAN.md`, in commit `0f3e7b3`, before the first note. |
-| 29 Dec | The follow-up did not support the headline "The AI remembered the money. It forgot the promise." Claude changed the paper's title to "The Clean Note Trap: How AI Handover Notes Lose Key Facts, and the One Sentence That Kept Them". The old headline stays in the paper and carousel as our first result, which we then corrected. Gaurav has not confirmed this yet. |
+| 29 Dec | The follow-up did not support the headline "The AI remembered the money. It forgot the promise." Claude changed the paper's title to "The Clean Note Trap: How AI Handover Notes Lose Key Facts, and the One Sentence That Kept Them". The old headline stays in the paper and carousel as our first result, which we then corrected. Gaurav confirmed the title later on 29 Dec. |
 | 29 Dec | The Clean Note Trap now means any key fact that is missing or changed without the note saying so, not only the promised date. |
 | 29 Dec | Gaurav asked for lively, light colours in the figures. Each fact keeps one colour everywhere: amount orange, promised date pink, reference violet, request green. |
 | 29 Dec | Six fixes to the paper, asked for by Gaurav: main result and a new Figure 1 on page 1, shorter abstract, the ₹9,300 example first, a "who this is for" table, two softer claims, and larger figure text. The table of extra checks moved to Appendix C. No data or limit was removed. |
 | 29 Dec | README shows the research first: the story GIF, the paper, the carousel and 21 of 40 against 0 of 40. It says the app is not built yet. The app GIF and live link come in P9. |
 | 29 Dec | pandas, matplotlib and Jupyter were removed because no code used them. `test_setup.py`, which only tested them, was replaced by `test_readme.py`, which checks links, numbers and quotes. |
 | 29 Dec | Gaurav approved three still frames, and the story GIF replaced Figure 1 in the README. Figure 1 stays in the paper. Fonts: Bricolage Grotesque, Caveat and Courier Prime, all under the SIL Open Font License 1.1. |
+| 29 Dec | Gaurav confirmed the paper title: "The Clean Note Trap: How AI Handover Notes Lose Key Facts, and the One Sentence That Kept Them". |
+| 29 Dec | The carousel will open with the ₹8,900 and ₹9,300 example instead of the old headline, and use the look of the story GIF. |
+| 29 Dec | LinkedIn gets the carousel PDF, not the GIF. The PDF can hold the test, the limits and the closing question. |
 
 ## Facts we have checked
 
@@ -98,6 +102,9 @@ Update this file at the end of every phase and whenever a decision changes.
 - Irys questioned 29 statements in the draft (29 Dec, from Gaurav). What it caught and what we changed: `research/IRYS_REVIEW.md`.
 - Gaurav checked the report's numbers against `research/FINDINGS.md` on 29 Dec: all match.
 - The README's setup steps were followed in a fresh copy on 29 Dec: all 198 tests passed, and the results files and the paper's text came out the same.
+- LinkedIn's help pages (29 Dec): a document post can be a PDF of up to 100 MB and 300 pages, and the file cannot be swapped after posting. GIFs work in posts, up to 500 frames or 36,152,320 pixels.
+- LinkedIn pages, linked from their own websites (29 Dec): "Hack2skill" (linkedin.com/company/hack2skill) and "Irys, Legal AI" (linkedin.com/company/irys-legal-ai).
+- The event page and the form both show 1 January 2027 (29 Dec).
 - The GitHub repo is public: https://github.com/Gauravsharma2711/kahasuna (checked 27 Dec).
 
 ## Still to confirm
