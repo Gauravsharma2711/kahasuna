@@ -4,11 +4,16 @@ import csv
 import json
 import re
 import subprocess
+import sys
 from pathlib import Path
 
 import pytest
+from PIL import Image, ImageSequence
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "research" / "src"))
+import followup
+
 README = (ROOT / "README.md").read_text(encoding="utf-8")
 STORY = (ROOT / "assets/story/story.html").read_text(encoding="utf-8")
 RESULTS = json.loads((ROOT / "research/output/results.json").read_text(encoding="utf-8"))
@@ -60,3 +65,17 @@ def test_the_story_is_complaint_f06_run_2():
         assert part.rstrip(".") in complaint
     assert quotes[1] in note
     assert "MADE-UP COMPLAINT" in STORY
+
+
+def test_the_sentence_is_the_one_we_tested():
+    sentence = "Keep every amount, date, reference number and request."
+    assert sentence in followup.REMINDER
+    assert README.count(sentence) == 3 and sentence in re.sub(r"<[^>]+>", "", STORY)
+
+
+def test_the_gif_is_small_enough_and_loops():
+    file = ROOT / "assets/story.gif"
+    assert file.stat().st_size < 5_000_000
+    with Image.open(file) as gif:
+        seconds = sum(frame.info["duration"] for frame in ImageSequence.Iterator(gif)) / 1000
+        assert gif.size == (1200, 750) and 10 <= seconds <= 14 and gif.info["loop"] == 0

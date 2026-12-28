@@ -19,3 +19,6 @@ private/
 
 # Working files for the report and carousel
 research/report/build/
+
+# Working frames for the README story
+assets/story/frames/

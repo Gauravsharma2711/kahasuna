@@ -1,7 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>Kahasuna: the ₹8,900 story</title>
 <!-- The story in the README. A real test result, not an app demo.
-     Open story.html?scene=1 (or 3, 5) to see one scene. capture.mjs turns scenes into pictures. -->
+     Open story.html to watch it, story.html?scene=1 (to 6) to see one scene, or story.html?scene=social.
+     build.py turns it into the GIF and the pictures. Change the times in SCENES at the bottom. -->
 <link rel="stylesheet" href="node_modules/@fontsource/bricolage-grotesque/800.css">
 <link rel="stylesheet" href="node_modules/@fontsource/bricolage-grotesque/600.css">
 <link rel="stylesheet" href="node_modules/@fontsource/caveat/700.css">
@@ -10,7 +11,7 @@
 :root { --navy:#15173d; --sky:#8ed6ff; --cloud:#c9ecff; --pink:#ff8ec6; --lime:#c9f24b; --yellow:#ffdb3d; --purple:#bba4ff; --line:6px; }
 * { box-sizing:border-box; margin:0; }
 body { width:1200px; height:750px; overflow:hidden; background:var(--sky); color:var(--navy); font-family:"Bricolage Grotesque"; }
-.scene { position:absolute; inset:0; display:none; }
+.scene { position:absolute; inset:0; visibility:hidden; }
 .cloud { position:absolute; background:var(--cloud); border-radius:999px; }
 h1 { position:absolute; left:64px; font-weight:800; font-size:112px; line-height:1; letter-spacing:-.042em; white-space:nowrap; -webkit-text-stroke:5px var(--navy); paint-order:stroke fill; stroke-linejoin:round; }
 .block { display:inline-block; padding:.04em .2em .1em; border:var(--line) solid var(--navy); border-radius:26px; box-shadow:9px 9px 0 var(--navy); transform:rotate(-3deg); }
@@ -23,6 +24,10 @@ mark { color:inherit; padding:0 .14em; border-radius:10px; font-weight:800; }
 u { text-decoration-thickness:6px; text-underline-offset:9px; text-decoration-color:var(--purple); }
 svg.arrow { position:absolute; overflow:visible; fill:none; stroke:var(--navy); stroke-width:7; stroke-linecap:round; stroke-linejoin:round; }
 .number { position:absolute; font-weight:800; font-size:122px; line-height:1; letter-spacing:-.042em; white-space:nowrap; -webkit-text-stroke:5px var(--navy); paint-order:stroke fill; }
+.station { width:314px; height:236px; padding:56px 14px 20px; font-weight:800; font-size:72px; line-height:1.06; letter-spacing:-.04em; text-align:center; }
+.sum { display:inline-block; }
+.bar { display:block; height:12px; margin-bottom:12px; border-radius:8px; background:var(--navy); }
+#social { width:1280px; height:640px; } body.social { width:1280px; height:640px; }
 </style></head><body>
 <i class="cloud" style="left:-90px;top:560px;width:520px;height:250px"></i><i class="cloud" style="left:250px;top:640px;width:640px;height:220px"></i>
 <i class="cloud" style="left:880px;top:-90px;width:460px;height:210px"></i>
@@ -33,32 +38,105 @@ svg.arrow { position:absolute; overflow:visible; fill:none; stroke:var(--navy); 
     <span class="label yellow">MADE-UP COMPLAINT</span>
     “I paid <mark class="lime">₹8,900</mark> for a yearly membership […]<br>I also bought a locker card for ₹400 […]<br>Please cancel the membership and<br>refund <u>the yearly fee</u>.”
   </div>
-  <div class="hand" style="left:604px;top:640px;font-size:62px;transform:rotate(-2deg)">only the yearly fee, please</div>
-  <svg class="arrow" style="left:462px;top:584px" width="130" height="110"><path d="M128 98 C60 108 14 74 8 12"/><path d="M-14 38 L7 8 L34 32"/></svg>
+  <div class="hand" data-in="wipe 1.1" style="left:604px;top:640px;font-size:62px;transform:rotate(-2deg)">only the yearly fee, please</div>
+  <svg class="arrow" data-in="draw 1.6" style="left:462px;top:584px" width="130" height="110"><path d="M128 98 C60 108 14 74 8 12"/><path d="M-14 38 L7 8 L34 32"/></svg>
+</section>
+
+<section class="scene" id="s2">
+  <h1 style="top:62px">An AI <span class="block yellow">rewrites</span> it.</h1>
+  <svg class="arrow" style="left:388px;top:414px" width="40" height="40"><path d="M2 20 H34"/><path d="M20 4 L36 20 L20 36"/></svg>
+  <svg class="arrow" style="left:770px;top:414px" width="40" height="40"><path d="M2 20 H34"/><path d="M20 4 L36 20 L20 36"/></svg>
+  <div class="card station" style="left:52px;top:316px"><span class="label purple">NOTE 1</span><span class="sum" data-in="pop .75">₹8,900<br>+ ₹400</span></div>
+  <div class="card station" style="left:434px;top:316px"><span class="label purple">NOTE 2</span><span class="sum" data-in="pop 1.15">₹8,900<br>+ ₹400</span></div>
+  <div class="card station" style="left:816px;top:316px"><span class="label purple">NOTE 3</span><span class="sum" data-in="pop 1.55" style="font-size:150px;line-height:1">?</span></div>
+  <div id="traveller" class="card" style="left:0;top:596px;width:190px;height:112px;padding:20px 22px;border-radius:22px;box-shadow:8px 8px 0 var(--navy)"><i class="bar" style="width:128px"></i><i class="bar" style="width:88px;height:24px;background:var(--lime);border:4px solid var(--navy)"></i></div>
 </section>
 
 <section class="scene" id="s3">
-  <h1 style="top:62px">The AI wrote <span class="block pink">₹9,300.</span></h1>
+  <h1 style="top:62px">The AI wrote <span class="block pink" data-in="pop .4">₹9,300.</span></h1>
   <div class="card" style="left:64px;top:272px;width:1060px;font-size:54px">
     <span class="label purple">NOTE 3</span>
     “Demanding full refund <mark class="pink">(₹9,300)</mark> due to branch closure.”
   </div>
-  <div class="hand" style="left:96px;top:570px;font-size:92px;transform:rotate(-3deg)">nobody asked for this!</div>
-  <svg class="arrow" style="left:880px;top:420px" width="150" height="220"><path d="M-20 206 C128 196 132 74 -56 14"/><path d="M-22 0 L-62 12 L-38 48"/></svg>
+  <div class="hand" data-in="wipe .85" style="left:96px;top:570px;font-size:92px;transform:rotate(-3deg)">nobody asked for this!</div>
+  <svg class="arrow" data-in="draw 1.3" style="left:880px;top:420px" width="150" height="220"><path d="M-20 206 C128 196 132 74 -56 14"/><path d="M-22 0 L-62 12 L-38 48"/></svg>
+</section>
+
+<section class="scene" id="s4">
+  <h1 style="top:62px">Add one <span class="block purple">sentence.</span></h1>
+  <div class="card" style="left:64px;top:290px;width:1060px;padding:74px 48px 48px;font-size:78px;font-weight:800;line-height:1.24;letter-spacing:-.035em">
+    <span class="label yellow">IN THE PROMPT</span>
+    Keep every <mark class="lime">amount</mark>, <mark class="pink">date</mark>, <mark class="yellow">reference number</mark> and <mark class="purple">request</mark>.
+  </div>
 </section>
 
 <section class="scene" id="s5">
   <span class="label yellow" style="left:70px;top:70px">WITHOUT THE SENTENCE</span>
   <span class="label yellow" style="left:700px;top:70px">WITH THE SENTENCE</span>
   <div class="number block pink" style="left:64px;top:160px">21 of 40</div>
-  <div class="number block lime" style="left:700px;top:160px;transform:rotate(3deg)">0 of 40</div>
-  <svg class="arrow" style="left:600px;top:214px;stroke-width:10" width="70" height="60"><path d="M0 30 H62"/><path d="M38 4 L64 30 L38 56"/></svg>
+  <div class="number block lime" data-in="pop .95" style="left:700px;top:160px;transform:rotate(3deg)">0 of 40</div>
+  <svg class="arrow" data-in="draw .7" style="left:600px;top:214px;stroke-width:10" width="70" height="60"><path d="M0 30 H62"/><path d="M38 4 L64 30 L38 56"/></svg>
   <div style="position:absolute;left:64px;top:398px;width:1080px;font-weight:800;font-size:66px;line-height:1.05;letter-spacing:-.035em">final notes that lost or<br>changed a key fact</div>
-  <div class="hand" style="left:664px;top:474px;transform:rotate(-3deg)">one sentence did this</div>
+  <div class="hand" data-in="wipe 1.3" style="left:664px;top:474px;transform:rotate(-3deg)">one sentence did this</div>
   <div class="label" style="left:64px;top:598px;background:#fff;white-space:normal;width:1072px;line-height:1.15;padding:18px 24px 12px">Gemini 3.5 Flash-Lite, 20 made-up complaints, two runs each</div>
 </section>
+<section class="scene" id="s6">
+  <h1 style="top:120px;font-size:200px">Kahasuna.</h1>
+  <h1 style="top:372px;font-size:92px"><span class="block lime">You said it.</span></h1>
+  <h1 style="top:530px;font-size:92px"><span class="block pink" style="transform:rotate(1.5deg)" data-in="pop .55">Did they write it down?</span></h1>
+</section>
+
+<section class="scene" id="social">
+  <h1 style="top:64px;font-size:114px">You said <span class="block lime">₹8,900.</span></h1>
+  <h1 style="top:240px;font-size:114px">The AI wrote <span class="block pink">₹9,300.</span></h1>
+  <div class="hand" style="left:496px;top:444px;font-size:84px;transform:rotate(-3deg)">nobody asked for this!</div>
+  <svg class="arrow" style="left:1130px;top:396px" width="100" height="110"><path d="M66 100 C104 78 92 30 34 8"/><path d="M66 -4 L30 7 L52 38"/></svg>
+  <div style="position:absolute;left:64px;top:428px;font-weight:800;font-size:72px;letter-spacing:-.04em">Kahasuna</div>
+  <span class="label yellow" style="left:64px;top:548px;font-size:36px">MADE-UP COMPLAINT, REAL AI NOTE</span>
+</section>
 <script>
-const scene = new URLSearchParams(location.search).get("scene") ?? "1";
-document.getElementById(`s${scene}`).style.display = "block";
+// Each scene: its id and how many seconds it lasts. The next one slides in from the right.
+const SCENES = [["s1", 3.0], ["s2", 2.1], ["s3", 2.2], ["s4", 2.1], ["s5", 2.9], ["s6", 1.7]], SLIDE = 0.45;
+const SECONDS = SCENES.reduce((sum, [, length]) => sum + length, 0);
+const clamp = (v) => Math.min(1, Math.max(0, v)), $ = (id) => document.getElementById(id);
+const glide = (v) => ((v = clamp(v)) < 0.5 ? 4 * v ** 3 : 1 - (2 - 2 * v) ** 3 / 2), settle = (v) => 1 - (1 - clamp(v)) ** 3;
+for (const path of document.querySelectorAll("svg path")) path.setAttribute("pathLength", 1);
+
+const EFFECTS = {
+  pop: (e, v) => { e.style.visibility = v > 0 ? "inherit" : "hidden"; e.style.scale = 0.7 + 0.3 * settle(v / 0.3); },
+  wipe: (e, v) => { e.style.clipPath = `inset(-30% ${100 - 104 * clamp(v / 0.5)}% -30% -5%)`; },
+  draw: (e, v) => { const [line, head] = e.children; line.style.visibility = v > 0 ? "inherit" : "hidden"; line.style.strokeDasharray = `${settle(v / 0.35)} 2`; head.style.visibility = v >= 0.3 ? "inherit" : "hidden"; },
+};
+function inside(scene, v) {
+  for (const e of scene.querySelectorAll("[data-in]")) { const [effect, at] = e.dataset.in.split(" "); EFFECTS[effect](e, v - at); }
+  if (scene.id !== "s2") return;
+  $("traveller").style.visibility = v > SLIDE ? "inherit" : "hidden";
+  $("traveller").style.translate = `${-230 + 344 * glide((v - SLIDE) / 0.35) + 382 * glide((v - 0.8) / 0.35) + 382 * glide((v - 1.2) / 0.35)}px`;
+}
+// The picture at any second. Second 0 is scene 1 already in place, and the last scene slides back into it.
+function seek(second) {
+  const t = (second + SLIDE) % SECONDS;
+  let start = 0;
+  for (const [id, length] of SCENES) {
+    const v = t < start && start + length >= SECONDS ? t - start + SECONDS : t - start;
+    const x = 1200 * (1 - glide(v / SLIDE)) - 1200 * glide((v - length) / SLIDE);
+    const scene = $(id);
+    scene.style.visibility = v >= 0 && v < length + SLIDE ? "visible" : "hidden";
+    scene.style.transform = `translateX(${Math.round(x)}px)`;
+    inside(scene, v);
+    start += length;
+  }
+}
+const still = new URLSearchParams(location.search).get("scene");
+if (still) {
+  const scene = $(still === "social" ? still : `s${still}`);
+  document.body.classList.toggle("social", still === "social");
+  scene.style.visibility = "visible";
+  inside(scene, 9);
+} else if (!new URLSearchParams(location.search).has("film")) {
+  const begin = performance.now();
+  const play = (now) => { seek(((now - begin) / 1000) % SECONDS); requestAnimationFrame(play); };
+  requestAnimationFrame(play);
+}
 </script>
 </body></html>

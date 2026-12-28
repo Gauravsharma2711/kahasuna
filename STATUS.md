@@ -4,9 +4,10 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** R9 is done. The GitHub clean-up before R10 is done, except for the README story GIF. R10 Publish and submit comes after it.
-- **Next action:** Gaurav looks at three still frames of the GIF (scenes 1, 3 and 5). After his OK: animate it, put it at the top of the README in place of Figure 1, and make the social preview picture from its best frame.
-- **Story GIF:** source in `assets/story/story.html`, pictures made by `assets/story/capture.mjs`. It tells the real result of complaint F06, run 2. It is not an app demo.
+- **Current phase:** R9 is done, and so is the GitHub clean-up before R10. R10 Publish and submit is next and waits for Gaurav's go-ahead.
+- **Next action:** Prepare the form answers and the LinkedIn post. Gaurav posts, thanks the players and submits Challenge 01.
+- **For Gaurav on GitHub:** add the About text and topics, and upload `assets/social-preview.png` as the social preview.
+- **Story GIF:** `assets/story.gif` is at the top of the README. It tells the real result of complaint F06, run 2, and is not an app demo. Source: `assets/story/story.html`. Run `assets/story/build.py` to build the GIF, the still picture and the social preview again.
 - **Blocked by:** nothing. Gaurav should confirm the new paper title, because the follow-up test did not support his first headline.
 - **Paper and carousel:** `research/report/`. Edit the text in `research/report/templates/`, then run `research/src/report.py`. It fills in the numbers from the result files and stops if a quote is not word for word. Figures: `research/src/figures.py` makes them with Excalidraw.
 - **Results:** `research/output/results.json`, made by `research/src/findings.py`. Follow-up test: `research/output/followup.json`, made by `research/src/followup.py`. The 12 discussed notes use the decision in `settled.csv`. Do not run `score.py pages` again.
@@ -64,9 +65,9 @@ Update this file at the end of every phase and whenever a decision changes.
 | 29 Dec | The Clean Note Trap now means any key fact that is missing or changed without the note saying so, not only the promised date. |
 | 29 Dec | Gaurav asked for lively, light colours in the figures. Each fact keeps one colour everywhere: amount orange, promised date pink, reference violet, request green. |
 | 29 Dec | Six fixes to the paper, asked for by Gaurav: main result and a new Figure 1 on page 1, shorter abstract, the ₹9,300 example first, a "who this is for" table, two softer claims, and larger figure text. The table of extra checks moved to Appendix C. No data or limit was removed. |
-| 29 Dec | README shows the research first: Figure 1, the paper, the carousel and 21 of 40 against 0 of 40. It says the app is not built yet. The app GIF and live link come in P9. |
+| 29 Dec | README shows the research first: the story GIF, the paper, the carousel and 21 of 40 against 0 of 40. It says the app is not built yet. The app GIF and live link come in P9. |
 | 29 Dec | pandas, matplotlib and Jupyter were removed because no code used them. `test_setup.py`, which only tested them, was replaced by `test_readme.py`, which checks links, numbers and quotes. |
-| 29 Dec | A story GIF will replace Figure 1 in the README. Fonts: Bricolage Grotesque, Caveat and Courier Prime, all under the SIL Open Font License 1.1. |
+| 29 Dec | Gaurav approved three still frames, and the story GIF replaced Figure 1 in the README. Figure 1 stays in the paper. Fonts: Bricolage Grotesque, Caveat and Courier Prime, all under the SIL Open Font License 1.1. |
 
 ## Facts we have checked
 

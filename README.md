@@ -2,7 +2,12 @@
 
 **When a complaint passes from one support agent to the next, key facts can go missing. Kahasuna checks whether yours survived.**
 
-<img src="assets/one-sentence.png" width="830" alt="40 final notes without the added sentence: 21 lost or changed a key fact. 40 final notes with the added sentence: 0 did.">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/story-still.png">
+  <img src="assets/story.gif" width="720" alt="A short story from our test. A made-up complaint asks for a ₹8,900 yearly fee back and also mentions a ₹400 locker card. An AI rewrites it three times. Notes 1 and 2 still say ₹8,900 and ₹400. Note 3 asks for a full refund of ₹9,300, which nobody asked for. Then one sentence is added to the prompt: Keep every amount, date, reference number and request. Final notes that lost or changed a key fact went from 21 of 40 to 0 of 40, with Gemini 3.5 Flash-Lite, 20 made-up complaints and two runs each. It ends: Kahasuna. You said it. Did they write it down?">
+</picture>
+
+<sub>A real test result, not an app demo. [See it as a still picture](assets/story-still.png)</sub>
 
 **[Read the paper](research/report/Kahasuna-The-Clean-Note-Trap.pdf)** · **[See the carousel](research/report/Kahasuna-carousel.pdf)** · The app is not built yet.
 
@@ -79,12 +84,14 @@ To calculate the results again from the saved notes and scores:
 .venv\Scripts\python research/src/followup.py results
 ```
 
-To build the figures, paper and carousel again, you also need Node.js 22 and Microsoft Edge or Chrome:
+To build the figures, paper, carousel and the story at the top again, you also need Node.js 22 and Microsoft Edge or Chrome:
 
 ```powershell
 npm install --prefix research/tools/excalidraw
 .venv\Scripts\python research/src/figures.py
 .venv\Scripts\python research/src/report.py
+npm install --prefix assets/story
+.venv\Scripts\python assets/story/build.py
 ```
 
 ## AI tools used
