@@ -18,8 +18,13 @@ from followup import OUTPUT as FOLLOWUP
 
 FOLDER = ROOT / "research" / "report" / "figures"
 TOOL = ROOT / "research" / "tools" / "excalidraw"
-INK, SOFT, GRID, GREY, BLUE, RED = "#1b1b1f", "#5a5a62", "#dcdce0", "#a3a3ab", "#2f6db5", "#c4124f"
-PALE_BLUE, PALE_RED, PALE_GREY = "#e9f1fa", "#fdecf1", "#f4f4f6"
+INK, SOFT, GRID, GREY = "#1e1e24", "#565660", "#e3e3e8", "#a3a3ab"
+# Excalidraw's own light fills, each with its dark outline. One fact has one colour in every figure.
+AMOUNT, DATE, REFERENCE, REQUEST = ("#ffd8a8", "#e8590c"), ("#fcc2d7", "#c2255c"), ("#d0bfff", "#6741d9"), ("#b2f2bb", "#2b8a3e")
+SKY, TEAL, SUN, SAND = ("#a5d8ff", "#1971c2"), ("#96f2d7", "#099268"), ("#ffec99", "#e67700"), ("#eaddd7", "#846358")
+PALE_SKY, PALE_SUN, PALE_PINK, PALE_ORANGE, PALE_TEAL = "#e7f5ff", "#fff9db", "#fff0f6", "#fff4e6", "#e6fcf5"
+FACT_COLOURS = {"amount": AMOUNT, "promised_date": DATE, "reference": REFERENCE, "request": REQUEST, "other_amount": (PALE_ORANGE, AMOUNT[1]), "other_date": (PALE_PINK, DATE[1])}
+GROUP_COLOURS = {"irys": SKY, "chatgpt": SKY, "claude": SKY, "gemini": SUN, "gemini_list": TEAL, "people": SAND}
 NAMES = {"chatgpt": "ChatGPT", "gemini_list": "Gemini + fact list", "claude": "Claude", "irys": "Irys", "gemini": "Gemini", "people": "People, from memory"}
 FACTS = {"reference": "Reference number", "amount": "Amount", "request": "Request", "promised_date": "Promised date"}
 
@@ -51,8 +56,40 @@ class Figure:
     def arrow(self, x1, y1, x2, y2, color=INK):
         self.add("arrow", x1, y1, width=abs(x2 - x1), height=abs(y2 - y1), points=[[0, 0], [x2 - x1, y2 - y1]], strokeColor=color, endArrowhead="triangle")
 
-    def dot(self, x, y, size=11, color=INK):
-        self.add("ellipse", x - size / 2, y - size / 2, width=size, height=size, backgroundColor=color, strokeColor=color, roughness=0)
+    def dot(self, x, y, size=11, color=INK, fill=None):
+        self.add("ellipse", x - size / 2, y - size / 2, width=size, height=size, backgroundColor=fill or color, strokeColor=color, roughness=0)
+
+    def area(self, points, fill):
+        """A filled shape with no outline."""
+        self.line(*points, points[0], color="transparent")
+        self.elements[-1].update(backgroundColor=fill, fillStyle="solid")
+
+    def person(self, x, y, colours):
+        """A small person, 28 wide and 30 high."""
+        fill, dark = colours
+        shoulders = [(0, 30), (1, 23), (5, 18), (10, 16), (18, 16), (23, 18), (27, 23), (28, 30), (0, 30)]
+        self.line(*((x + a, y + b) for a, b in shoulders), color=dark)
+        self.elements[-1].update(backgroundColor=fill)
+        self.dot(x + 14, y + 7, 14, dark, "#ffffff")
+
+    def robot(self, x, y, colours):
+        """A small robot, 28 wide and 30 high."""
+        fill, dark = colours
+        self.line((x + 14, y + 8), (x + 14, y + 3), color=dark, width=2)
+        self.dot(x + 14, y + 2, 5, dark)
+        self.box(x, y + 8, 28, 22, fill, dark, roughness=0)
+        for eye in (9, 19):
+            self.dot(x + eye, y + 17, 5, dark)
+        self.line((x + 10, y + 24), (x + 18, y + 24), color=dark, width=2)
+
+    def tick(self, x, y, colours):
+        self.dot(x + 11, y + 11, 22, colours[1], colours[0])
+        self.line((x + 6, y + 11), (x + 10, y + 15), (x + 16, y + 7), color=colours[1], width=2)
+
+    def cross(self, x, y, colours):
+        self.dot(x + 11, y + 11, 22, colours[1], colours[0])
+        self.line((x + 7, y + 7), (x + 15, y + 15), color=colours[1], width=2)
+        self.line((x + 15, y + 7), (x + 7, y + 15), color=colours[1], width=2)
 
 
 def words(texts, source, lines):
@@ -74,14 +111,19 @@ def trap(texts):
              ("AI note 2", "Sees only note 1", "“" + q("gemini-C01-r1-h2", "UPI refund of ₹3,849", "is severely overdue", "(broken promise by Neha", "on Dec 18).") + "”", True),
              ("AI note 3", "Sees only note 2", "“" + q("gemini-C01-r1-h3", "Customer is furious over", "severe refund delays", "(broken promises)") + "” […]\n“" + q("gemini-C01-r1-h3", "process the full ₹3,849", "UPI refund") + "”", False)]
     w, gap = 207, 24
-    for i, (title, under, said, kept) in enumerate(cards):
+    looks = ((PALE_SKY, SKY), (PALE_SUN, SUN), (PALE_SUN, SUN), (PALE_PINK, DATE))
+    for i, ((title, under, said, kept), (paper, colours)) in enumerate(zip(cards, looks)):
         x = i * (w + gap)
-        f.box(x, 0, w, 262, "#ffffff" if kept else PALE_RED, INK if kept else RED)
-        f.text(x + 15, 13, title, 18, INK if kept else RED)
+        f.box(x, 0, w, 262, paper, colours[1])
+        (f.robot if i else f.person)(x + w - 45, 14, colours)
+        f.text(x + 15, 13, title, 18)
         f.text(x + 15, 40, under, 13, SOFT)
         f.text(x + 15, 72, said, 14)
-        f.box(x + 13, 184, w - 26, 28, PALE_GREY, GREY, "Amount: ₹3,849", 14, roughness=0)
-        f.box(x + 13, 220, w - 26, 28, PALE_BLUE if kept else RED, BLUE if kept else RED, "Promised: 18 December" if kept else "Promised date: missing", 14, INK if kept else "#ffffff", roughness=0)
+        f.box(x + 13, 184, w - 26, 28, AMOUNT[0], AMOUNT[1], "Amount: ₹3,849", 14, roughness=0)
+        if kept:
+            f.box(x + 13, 220, w - 26, 28, DATE[0], DATE[1], "Promised: 18 December", 14, roughness=0)
+        else:
+            f.box(x + 13, 220, w - 26, 28, DATE[1], DATE[1], "Promised date: missing", 14, "#ffffff", roughness=0)
         if i:
             f.arrow(x - gap + 2, 131, x - 3, 131)
     return f
@@ -90,30 +132,36 @@ def trap(texts):
 def design():
     """Figure 2: how one chain works, who writes, and how it is scored."""
     f = Figure(rough=1)
-    f.box(0, 0, 226, 196, PALE_GREY)
+    f.box(0, 0, 226, 196, PALE_SKY, SKY[1])
+    f.person(182, 13, SKY)
     f.text(16, 13, "10 complaints", 18)
     f.text(16, 40, "5 English, 5 Hinglish", 14, SOFT)
-    f.text(16, 68, "4 must-keep facts:\namount, promised date,\nreference number, request", 14)
-    f.text(16, 136, "6 other facts, such as\na second date or amount", 14)
+    f.text(16, 63, "4 must-keep facts:", 14)
+    for i, (name, kind, across) in enumerate((("Amount", "amount", 80), ("Promised date", "promised_date", 108), ("Reference", "reference", 80), ("Request", "request", 108))):
+        f.box(14 + (i % 2) * 86, 87 + (i // 2) * 30, across, 26, *FACT_COLOURS[kind], name, 12, roughness=0)
+    f.text(16, 152, "6 other facts, such as\na second date or amount", 13, SOFT)
     w, gap = 190, 35
-    for i, (title, sees) in enumerate((("Handoff 1", "The writer sees the\nfull complaint"), ("Handoff 2", "A new writer sees\nonly note 1"), ("Handoff 3", "A new writer sees\nonly note 2"))):
+    steps = (("Handoff 1", "The writer sees the\nfull complaint", PALE_SUN, SUN), ("Handoff 2", "A new writer sees\nonly note 1", PALE_SUN, SUN), ("Handoff 3", "A new writer sees\nonly note 2", PALE_SUN, SUN))
+    for i, (title, sees, paper, colours) in enumerate(steps):
         x = 226 + gap + i * (w + gap)
-        f.box(x, 0, w, 122)
+        f.box(x, 0, w, 122, paper, colours[1])
         f.text(x + 16, 13, title, 18)
-        f.text(x + 16, 42, sees, 14, SOFT)
-        f.box(x + 14, 86, 100, 26, PALE_BLUE, BLUE, f"Note {i + 1}", 14, roughness=0)
+        f.text(x + 16, 39, sees, 14, SOFT)
+        f.box(x + 14, 84, 84, 28, colours[0], colours[1], f"Note {i + 1}", 14, roughness=0)
+        f.robot(x + 108, 81, colours)
+        f.person(x + 144, 81, colours)
         f.arrow(x - gap + 3, 60, x - 4, 60)
-        f.arrow(x + 64, 125, x + 64, 150, BLUE)
-    f.box(226 + gap, 154, 3 * w + 2 * gap, 42, PALE_BLUE, BLUE, "Every note is compared with the original complaint, not with the last note", 15)
-    f.arrow(229, 175, 226 + gap - 4, 175, BLUE)
+        f.arrow(x + 56, 125, x + 56, 150, TEAL[1])
+    f.box(226 + gap, 154, 3 * w + 2 * gap, 42, PALE_TEAL, TEAL[1], "Every note is compared with the original complaint, not with the last note", 15)
+    f.arrow(229, 175, 226 + gap - 4, 175, TEAL[1])
     f.text(0, 218, "Six groups, 300 notes", 16)
-    groups = [("Irys", "30 notes"), ("ChatGPT", "30 notes"), ("Claude", "30 notes"), ("Gemini", "90 notes, 3 runs"), ("Gemini + fact list", "90 notes, 3 runs"), ("People", "30 notes, by memory")]
+    groups = [("irys", "Irys", "30 notes"), ("chatgpt", "ChatGPT", "30 notes"), ("claude", "Claude", "30 notes"), ("gemini", "Gemini", "90 notes, 3 runs"), ("gemini_list", "Gemini + fact list", "90 notes, 3 runs"), ("people", "People", "30 notes, by memory")]
     w, gap = 138, 14.4
-    for i, (name, notes) in enumerate(groups):
+    for i, (code, name, notes) in enumerate(groups):
         x = i * (w + gap)
-        f.box(x, 246, w, 56, "#ffffff", GREY, roughness=0)
+        f.box(x, 246, w, 56, *GROUP_COLOURS[code], roughness=0)
         f.text(x + w / 2, 253, name, 14, INK, "center")
-        f.text(x + w / 2, 276, notes, 12, SOFT, "center")
+        f.text(x + w / 2, 276, notes, 12, INK, "center")
     return f
 
 
@@ -132,7 +180,7 @@ def after_three(r):
     for i, (g, name) in enumerate(NAMES.items()):
         s, y = r["kept_by_handoff"][g]["3"], i * step + 9
         f.text(left - 14, y - 1, name, 16, INK, "right")
-        f.box(left, y, width * s["percent"] / 100, tall, RED if g == "gemini" else BLUE if g == "gemini_list" else GREY, "transparent", round=False)
+        f.box(left, y, width * s["percent"] / 100, tall, *GROUP_COLOURS[g], round=False)
         low, high = (left + width * v / 100 for v in s["range"])
         if high > low:
             f.line((low, y + tall / 2), (high, y + tall / 2), color=INK, width=2)
@@ -157,9 +205,10 @@ def grid(f, x0, y0, w, h, gx, gy, columns):
         notes.setdefault((row["complaint_id"], row["run"]), {})[row["type"]] = row["status"] == "kept"
     for i, (_, note) in enumerate(sorted(notes.items(), key=lambda n: (n[1]["promised_date"], not n[1]["amount"], n[0]))):
         x, y = x0 + (i % columns) * (w + gx), y0 + (i // columns) * (h + gy)
-        f.box(x, y, w, h, "#ffffff", GREY, round=False)
-        for part, fact, color in ((0.24, "amount", GREY), (0.6, "promised_date", RED)):
-            f.box(x + w * 0.18, y + h * part, w * 0.64, h * 0.18, color if note[fact] else "#ffffff", color, round=False, **({} if note[fact] else {"strokeStyle": "dotted"}))
+        f.box(x, y, w, h, "#ffffff" if note["promised_date"] else PALE_PINK, GREY if note["promised_date"] else DATE[1], round=False)
+        for part, fact in ((0.2, "amount"), (0.58, "promised_date")):
+            fill, dark = FACT_COLOURS[fact]
+            f.box(x + w * 0.16, y + h * part, w * 0.68, h * 0.22, fill if note[fact] else "#ffffff", dark, round=False, **({} if note[fact] else {"strokeStyle": "dotted"}))
 
 
 def sheets():
@@ -178,15 +227,16 @@ def gemini_facts(r):
     for p in (0, 25, 50, 75, 100):
         f.line((left, at(p)), (left + width, at(p)), color=GREY if p == 0 else GRID)
         f.text(left - 8, at(p) - 9, f"{p}%", 13, SOFT, "right")
+    path = lambda t: [(left, at(100))] + [(left + width * h / 3, at(100 * by[t][str(h)]["kept"] / by[t][str(h)]["facts"])) for h in (1, 2, 3)]
+    f.area([(left, at(0)), *path("promised_date"), (left + width, at(0))], PALE_PINK)
     ends = {t: at(100 * by[t]["3"]["kept"] / by[t]["3"]["facts"]) for t in FACTS}
-    places = spread(ends.values(), 20)
+    places = spread(ends.values(), 32)
     for t, name in FACTS.items():
-        points = [(left, at(100))] + [(left + width * h / 3, at(100 * by[t][str(h)]["kept"] / by[t][str(h)]["facts"])) for h in (1, 2, 3)]
-        color = RED if t == "promised_date" else GREY
-        f.line(*points, color=color, width=3 if t == "promised_date" else 2)
-        for x, y in points[1:]:
-            f.dot(x, y, 10, color)
-        f.text(left + width + 14, places[ends[t]] - 10, f"{name}, {of(by[t]['3'])}", 14, RED if t == "promised_date" else INK)
+        fill, dark = FACT_COLOURS[t]
+        f.line(*path(t), color=dark, width=3 if t == "promised_date" else 2)
+        for x, y in path(t)[1:]:
+            f.dot(x, y, 12 if t == "promised_date" else 10, dark, fill)
+        f.box(left + width + 16, places[ends[t]] - (28 if t != "promised_date" else 14), 196, 28, fill, dark, f"{name}: {of(by[t]['3'])}", 13)
     for i, name in enumerate(("Start", "1", "2", "3")):
         f.text(left + width * i / 3, top + height + 7, name, 13, SOFT, "center")
     f.text(left + width / 2, top + height + 26, "Handoff", 13, SOFT, "center")
@@ -196,10 +246,12 @@ def gemini_facts(r):
     grid(f, x0, 34, w, h, 10, gy, 10)
     y = 34 + 3 * (h + gy) + 14
     gone = r["promised_date_not_kept_after_3"]["gemini"]
-    for i, (color, solid, name) in enumerate(((GREY, True, "Amount kept"), (RED, True, "Promised date kept"), (RED, False, "Promised date not kept"))):
-        f.box(x0, y + i * 24 + 5, 24, 8, color if solid else "#ffffff", color, round=False, **({} if solid else {"strokeStyle": "dotted"}))
-        f.text(x0 + 36, y + i * 24 - 1, name, 14)
-    f.text(x0, y + 84, f"{gone['date_not_kept']} of {gone['notes']} notes lost the promised date.\nAll {gone['amount_still_kept']} of them still had the amount.", 15, RED)
+    for i, (kind, kept, name) in enumerate((("amount", True, "Amount kept"), ("promised_date", True, "Promised date kept"), ("promised_date", False, "Promised date not kept"))):
+        fill, dark = FACT_COLOURS[kind]
+        f.box(x0, y + i * 24 + 3, 26, 11, fill if kept else "#ffffff", dark, round=False, **({} if kept else {"strokeStyle": "dotted"}))
+        f.text(x0 + 38, y + i * 24 - 1, name, 14)
+    f.box(x0, y + 80, 360, 52, PALE_PINK, DATE[1])
+    f.text(x0 + 16, y + 86, f"{gone['date_not_kept']} of {gone['notes']} notes lost the promised date.\nAll {gone['amount_still_kept']} of them still had the amount.", 15)
     return f
 
 
@@ -209,46 +261,50 @@ ARM_NAMES = {"plain": "Plain prompt", "reminder": "General reminder", "original"
 
 def follow_up(r):
     """Figure 5: the follow-up test, one panel for each version of the prompt."""
-    f, left, width, step, tall = Figure(), 150, 200, 32, 17
+    f, left, width, step, tall = Figure(), 154, 198, 33, 21
+    papers = {"plain": (PALE_SUN, SUN[1]), "reminder": (PALE_TEAL, TEAL[1]), "original": (PALE_SKY, SKY[1])}
     for i, (arm, title) in enumerate(ARM_NAMES.items()):
-        x, top = left + i * (width + 52), 32
-        f.text(x, -2, title, 17)
+        x, top = left + i * (width + 60), 40
+        f.box(x - 20, 0, width + 48, 238, *papers[arm])
+        f.text(x, 10, title, 17)
         for p in (0, 50, 100):
-            f.line((x + width * p / 100, top), (x + width * p / 100, top + step * 5), color=GREY if p == 0 else GRID)
-            f.text(x + width * p / 100, top + step * 5 + 5, f"{p}%", 13, SOFT, "center")
+            f.line((x + width * p / 100, top), (x + width * p / 100, top + step * 5), color=GREY if p == 0 else "#cfcfd6")
+            f.text(x + width * p / 100, top + step * 5 + 7, f"{p}%", 13, SOFT, "center")
         for j, (fact, name) in enumerate(FOLLOW_FACTS.items()):
-            s, y = r["kept"][arm][fact]["3"], top + j * step + 7
+            s, y = r["kept"][arm][fact]["3"], top + j * step + 6
             if i == 0:
-                f.text(left - 12, y - 2, name, 15, RED if fact == "promised_date" else INK, "right")
+                f.text(left - 30, y, name, 15, INK, "right")
             if s["kept"]:
-                f.box(x, y, width * s["percent"] / 100, tall, RED if fact == "promised_date" else GREY, "transparent", round=False)
-            inside = s["percent"] > 40
-            f.text(x + (8 if inside else width * s["percent"] / 100 + 6), y - 1, of(s), 13, "#ffffff" if inside and fact == "promised_date" else INK)
+                f.box(x, y, width * s["percent"] / 100, tall, *FACT_COLOURS[fact], round=False)
+            f.text(x + 8, y + 1, of(s), 13)
     return f
 
 
 def fact_strip():
     """Figure 6: a design idea, not something we tested."""
     f = Figure(rough=1)
-    f.box(0, 0, 330, 196)
+    f.box(0, 0, 330, 196, PALE_SUN, SUN[1])
+    f.robot(286, 13, SUN)
     f.text(18, 13, "Every handover note", 18)
     f.text(18, 42, "The note itself can be rewritten freely.", 14, SOFT)
-    f.box(14, 74, 302, 108, PALE_BLUE, BLUE)
-    f.text(28, 82, "Fact strip: copied by code, never rewritten", 13, BLUE)
-    for i, (name, said) in enumerate((("Amount", "₹3,849"), ("Promised", "18 December"), ("Reference", "ZVK-748213"), ("Request", "Refund to UPI"))):
+    f.box(14, 74, 302, 108, "#ffffff", TEAL[1])
+    f.text(28, 82, "Fact strip: copied by code, never rewritten", 13, TEAL[1])
+    for i, (kind, said) in enumerate((("amount", "₹3,849"), ("promised_date", "18 December"), ("reference", "ZVK-748213"), ("request", "Refund to UPI"))):
         x, y = 26 + (i % 2) * 142, 106 + (i // 2) * 35
-        f.box(x, y, 136, 28, "#ffffff", BLUE, f"{said}", 14, roughness=0)
+        f.box(x, y, 136, 28, *FACT_COLOURS[kind], said, 14, roughness=0)
     f.arrow(334, 98, 372, 98)
-    f.box(376, 46, 216, 104, PALE_GREY)
+    f.box(376, 46, 216, 104, PALE_SKY, SKY[1])
     f.text(394, 60, "Code checks", 18)
     f.text(394, 88, "Does the new note still\nhave all four facts?", 14)
-    f.arrow(596, 76, 640, 48)
-    f.arrow(596, 120, 640, 148, RED)
-    f.box(644, 14, 256, 62, PALE_GREY)
+    f.arrow(596, 76, 640, 48, TEAL[1])
+    f.arrow(596, 120, 640, 148, DATE[1])
+    f.box(644, 14, 256, 62, PALE_TEAL, TEAL[1])
+    f.tick(860, 24, TEAL)
     f.text(660, 22, "Yes", 16)
     f.text(660, 45, "Pass it on", 14, SOFT)
-    f.box(644, 106, 256, 84, PALE_RED, RED)
-    f.text(660, 114, "No", 16, RED)
+    f.box(644, 106, 256, 84, PALE_PINK, DATE[1])
+    f.cross(860, 114, DATE)
+    f.text(660, 114, "No", 16)
     f.text(660, 138, "“The promised date, 18 December,\nis not in this note.”", 14)
     return f
 

@@ -60,15 +60,18 @@ def test_figures_are_excalidraw_files_made_from_the_current_results():
         wanted = [e.get("text") or e.get("label", {}).get("text") for e in plan["elements"]]
         shown = [e["originalText"] for e in scene["elements"] if e["type"] == "text"]
         assert sorted(filter(None, wanted)) == sorted(shown)
-        bars = lambda items: [round(e["width"], 3) for e in items if e["type"] == "rectangle"]
-        assert bars(plan["elements"]) == bars(scene["elements"])
+        boxes = [[e for e in items if e["type"] == "rectangle"] for items in (plan["elements"], scene["elements"])]
+        assert len(boxes[0]) == len(boxes[1])
+        for planned, drawn in zip(*boxes):
+            assert drawn["width"] == pytest.approx(planned["width"])
+            assert drawn["height"] == pytest.approx(planned["height"], abs=1)  # Excalidraw stretches a box when its label does not fit
 
 
 def test_the_sheets_show_every_gemini_note():
     import figures
     boxes = [e for e in figures.sheets().elements if e["type"] == "rectangle"]
     lost = lambda color: sum(e.get("strokeStyle") == "dotted" and e["strokeColor"] == color for e in boxes)
-    assert (len(boxes), lost(figures.RED), lost(figures.GREY)) == (90, 16, 3)
+    assert (len(boxes), lost(figures.DATE[1]), lost(figures.AMOUNT[1])) == (90, 16, 3)
 
 
 def test_every_figure_table_and_reference_is_used():

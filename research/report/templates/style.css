@@ -1,4 +1,4 @@
-:root { --ink:#191919; --soft:#5c5c5c; --line:#dcdcdc; --wash:#f4f4f3; --blue:#257de0; --promise:#c4124f; --promise-wash:#fde6ee; --amount-wash:#e3e3e1; }
+:root { --ink:#191919; --soft:#5c5c5c; --line:#dcdcdc; --wash:#f4f4f3; --blue:#257de0; --promise:#c2255c; --promise-wash:#fcc2d7; --amount-wash:#ffd8a8; }
 * { box-sizing:border-box; margin:0; padding:0; }
 html { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
 body { font-family:"Segoe UI",sans-serif; color:var(--ink); background:#fff; }
