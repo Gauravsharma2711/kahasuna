@@ -18,7 +18,7 @@ Wang, Goyal, Chandrasekharan and Sundaram, August 2026. https://arxiv.org/abs/26
 - When AI agents wrote very short handoff notes (25 words), working facts such as times, names and decisions almost always survived. Phrases that limited how a fact may be used, such as who may see it, were often dropped.
 - Between 25% and 39% of those limits were missing at 25 words, across three models. A larger model showed the same pattern.
 - They tested one reason, that AI treats the limits as background, and their data did not support it.
-- **What it means for us:** this is the closest match to the Clean Note Trap. A note can keep the working facts and quietly lose the part that protects someone. In their test, times were among the facts that survived. In ours, the promised date was the one Gemini lost most. We must not claim to know why.
+- **What it means for us:** this is the closest match to the Clean Note Trap. A note can keep the working facts and quietly lose the part that protects someone. In their test, times were among the facts that survived. In our first test, the promised date was the one Gemini lost most. Our follow-up test did not confirm that as a rule. We must not claim to know why.
 
 ## 3. Agents Cannot Hand Over What They Have Not Yet Understood
 
@@ -26,7 +26,7 @@ Liu, November 2026. https://arxiv.org/abs/2611.18642
 
 - AI agents played small puzzle worlds and passed on what they learned in 300-character notes. All six models did worse with notes than with their full history.
 - On the hardest worlds, the biggest cause was writing each note only from the note before. For the two strongest models, letting the writer see the original record won back 44% to 83% of the loss. Changing only the instructions did little.
-- **What it means for us:** passing on the original message may be a better fix than a list. We did not test that. Our list is different from changing the instructions, because it carries the facts themselves.
+- **What it means for us:** passing on the original message may be a better fix than a list. We tested that on 29 December, and attaching the original did not clearly help our small model (`research/FINDINGS.md`). Our list is different from changing the instructions, because it carries the facts themselves.
 
 ## 4. Compress the Context, Keep the Commitments (abstract only)
 

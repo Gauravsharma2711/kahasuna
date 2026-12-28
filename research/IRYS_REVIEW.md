@@ -22,7 +22,7 @@ On 29 December 2026 Gaurav gave the draft report to Irys and asked it to list we
 ## Where we did not agree
 
 - **"Its own totals make that impossible."** Irys opened with this about our main result, then withdrew it further down. The notes confirm the result: all 16 notes without the promised date still have the amount.
-- **The headline is too broad.** We kept it, because page 1 names the model and gives the count.
+- **The headline is too broad.** We kept it at first, because page 1 named the model and gave the count. It is now marked as a first result, not confirmed (see the end of this page).
 - **Leave out the author's surname.** We kept it, because readers will see that it matches. We now say there is no evidence of a link.
 
 Irys worked from the report's text only. It said it had not seen the scores, the papers or the chart images.

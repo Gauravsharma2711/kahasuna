@@ -1,0 +1,11 @@
+{
+  "name": "kahasuna-story",
+  "private": true,
+  "description": "The animated story in the README. Fonts only; Node and Edge or Chrome do the rest.",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/bricolage-grotesque": "6.0.2",
+    "@fontsource/caveat": "6.0.1",
+    "@fontsource/courier-prime": "6.0.0"
+  }
+}

@@ -1,5 +1,7 @@
 # Findings
 
+**Read this first:** the newest result is the update just below. The R8 part after it is our first write-up. Its headline is a **first result, not confirmed**. We keep it here so that anyone can see what changed.
+
 ## Update, 29 December: the follow-up test changed the story
 
 We tested our own headline on 20 new complaints with a plan written first (`research/FOLLOWUP_PLAN.md`). Numbers: `research/output/followup.json`, made by `research/src/followup.py`. All of it is Gemini 3.5 Flash-Lite, after three handoffs, scored only by code.
@@ -20,17 +22,17 @@ We also checked the main test again (the `audit` part of `results.json`). The ga
 
 Everything below is the first write-up from R8, about the main test only.
 
-# R8 findings: the main test
+# R8 findings: the main test (first write-up)
 
 Every number here comes from `research/output/results.json`, made by `research/src/findings.py`. Gaurav chose the headline, the name and the example on 28 December.
 
-## Headline, name and example
+## First headline, name and example
 
-**Headline:** "The AI remembered the money. It forgot the promise."
+**First headline (first result, not confirmed by the follow-up test):** "The AI remembered the money. It forgot the promise."
 
 **Line that must stay with it:** "After three Gemini handoffs, 16 of 30 notes had lost the promised date. All 16 still had the amount."
 
-**Name for the finding:** The Clean Note Trap. The note looks neat and complete, so it is easy to miss that a key fact is gone. The date was missing in all 16 notes, not wrong.
+**Name for the finding:** The Clean Note Trap. The note looks neat and complete, so it is easy to miss that a key fact is gone. (Our newer, wider meaning is in the update above.) The date was missing in all 16 notes, not wrong.
 
 **Example:** Gemini, complaint C01, run 1. The date went out and "furious" came in.
 

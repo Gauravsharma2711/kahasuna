@@ -1,6 +1,6 @@
 # Kahasuna Phase Guide
 
-Copied from the [live document](https://claude.ai/artifact/XK7deMCBTirycUYJNX1Dc8) on 27 December 2026. If the live document changes, copy it here again.
+Copied from Gaurav's planning document on 27 December 2026. This copy has later fixes, so use this one.
 
 The work has 10 research phases (R1 to R10) and 10 app phases (P1 to P10). Do them in order, and move on only when the “done when” line is true.
 

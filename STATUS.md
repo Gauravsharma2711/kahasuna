@@ -53,10 +53,10 @@ Update this file at the end of every phase and whenever a decision changes.
 | 28 Dec | R6 stays open for the 5 interviews. R7 runs now, side by side. |
 | 28 Dec | Gemini (`gemini-3.5-flash-lite`) suggests the scores for the six other facts. It does not see the group names. The same model wrote the two Gemini groups, so the report must say this. |
 | 28 Dec | Gaurav checks a random 10% of the AI scores (180, random seed 2026) without seeing the AI's answer. |
-| 28 Dec | R8 headline: "The AI remembered the money. It forgot the promise." The Gemini numbers must stay beside it: 16 of 30 notes lost the promised date, and all 16 still had the amount. |
+| 28 Dec | R8 headline (first result, not confirmed, see 29 Dec): "The AI remembered the money. It forgot the promise." The Gemini numbers must stay beside it: 16 of 30 notes lost the promised date, and all 16 still had the amount. |
 | 28 Dec | The finding is named The Clean Note Trap. The example is Gemini, C01, run 1. Details and limits: `research/FINDINGS.md`. |
 | 29 Dec | Gaurav asked Claude to write the report's opening and ending from our own data instead of writing them himself. They use only the interviews and results. No personal story was invented. |
-| 29 Dec | The headline stays "It forgot the promise." Claude suggested "date" after two reader tests, and Gaurav did not take it up. |
+| 29 Dec | (Replaced later the same day.) The headline stays "It forgot the promise." Claude suggested "date" after two reader tests, and Gaurav did not take it up. |
 | 29 Dec | Before R10, Gaurav asked for the weak points to be fixed, a standard research paper format and Excalidraw figures. The old matplotlib charts were removed. |
 | 29 Dec | A follow-up test was added: 20 new complaints, three prompts, 360 Gemini notes. Plan: `research/FOLLOWUP_PLAN.md`, in commit `0f3e7b3`, before the first note. |
 | 29 Dec | The follow-up did not support the headline "The AI remembered the money. It forgot the promise." Claude changed the paper's title to "The Clean Note Trap: How AI Handover Notes Lose Key Facts, and the One Sentence That Kept Them". The old headline stays in the paper and carousel as our first result, which we then corrected. Gaurav has not confirmed this yet. |

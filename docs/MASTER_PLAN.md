@@ -1,6 +1,6 @@
 # Kahasuna Master Plan
 
-Copied from the [live document](https://claude.ai/artifact/8TKZ5Fg6fyF7iHxKCDXvrQ) on 27 December 2026. If the live document changes, copy it here again.
+Copied from Gaurav's planning document on 27 December 2026. This copy has later fixes, so use this one.
 
 Research is submitted by the evening of Dec 29, 2026. The app is submitted by 6 PM on Jan 1, 2027, well before the portal closes.
 

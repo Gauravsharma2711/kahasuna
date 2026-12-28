@@ -1,6 +1,6 @@
 # Kahasuna PRD
 
-Copied from the [live document](https://claude.ai/artifact/LePnn9a8qYqKt1a5fk1HC4) on 27 December 2026. If the live document changes, copy it here again.
+Copied from Gaurav's planning document on 27 December 2026. This copy has later fixes, so use this one.
 
 **Kahasuna** (from kaha, “said”, and suna, “heard”) checks whether the important facts in your complaint survived when someone else wrote them down. It then writes the correction for you.
 
@@ -117,7 +117,7 @@ Everything below has a free version. The only thing used beyond that is your exi
 | Irys shared memory | [Blackboard MCP](https://github.com/dl1683/irys-stateful-swarms/tree/HEAD/packages/blackboard-mcp) 0.2.4 | Free, MIT licence, no API key |
 | Irys as a test subject | [Irys 7-day trial](https://www.irys.ai/start) | No card needed |
 | Usage counter | [Supabase](https://supabase.com/pricing) | Free; pauses after a week without use |
-| Research analysis | Python, pandas, matplotlib, Jupyter | Open source |
+| Research analysis and figures | Python, Excalidraw | Open source |
 | Scoring and feedback | Google Sheets, Google Forms | Free |
 | Tests | Vitest, Playwright | Open source |
 | Video and GIF | OBS Studio, ffmpeg | Free |
@@ -162,6 +162,8 @@ Every judging point has a visible answer in the product, the README and the demo
 | Go-to-Market | Traction | Real finished checks and feedback |
 
 ### README first screen
+
+**Until the app exists (P9),** the first screen shows the research: one line, a picture or GIF of the result, links to the paper and carousel, and our strongest number. The list below is for the finished app.
 
 The first screen contains only these items, in this order:
 

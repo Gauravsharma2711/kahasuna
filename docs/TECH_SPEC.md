@@ -14,8 +14,10 @@ kahasuna/
     data/held_out/   complaints kept for the fair test in P6
     src/             Python scripts
     tests/           Python tests
-    tools/           the offline page for the WhatsApp chains
-    output/          charts and tables
+    tools/           offline pages for collecting and scoring notes, and the figure maker
+    output/          results as JSON and CSV
+    report/          the paper, the carousel and their figures
+  assets/            pictures for the README
   app/
     src/app/         pages and API routes
     src/engine/      masking, reading and comparing facts; no React here

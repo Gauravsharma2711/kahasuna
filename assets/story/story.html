@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Kahasuna: the ₹8,900 story</title>
+<!-- The story in the README. A real test result, not an app demo.
+     Open story.html?scene=1 (or 3, 5) to see one scene. capture.mjs turns scenes into pictures. -->
+<link rel="stylesheet" href="node_modules/@fontsource/bricolage-grotesque/800.css">
+<link rel="stylesheet" href="node_modules/@fontsource/bricolage-grotesque/600.css">
+<link rel="stylesheet" href="node_modules/@fontsource/caveat/700.css">
+<link rel="stylesheet" href="node_modules/@fontsource/courier-prime/700.css">
+<style>
+:root { --navy:#15173d; --sky:#8ed6ff; --cloud:#c9ecff; --pink:#ff8ec6; --lime:#c9f24b; --yellow:#ffdb3d; --purple:#bba4ff; --line:6px; }
+* { box-sizing:border-box; margin:0; }
+body { width:1200px; height:750px; overflow:hidden; background:var(--sky); color:var(--navy); font-family:"Bricolage Grotesque"; }
+.scene { position:absolute; inset:0; display:none; }
+.cloud { position:absolute; background:var(--cloud); border-radius:999px; }
+h1 { position:absolute; left:64px; font-weight:800; font-size:112px; line-height:1; letter-spacing:-.042em; white-space:nowrap; -webkit-text-stroke:5px var(--navy); paint-order:stroke fill; stroke-linejoin:round; }
+.block { display:inline-block; padding:.04em .2em .1em; border:var(--line) solid var(--navy); border-radius:26px; box-shadow:9px 9px 0 var(--navy); transform:rotate(-3deg); }
+.lime { background:var(--lime); } .pink { background:var(--pink); } .yellow { background:var(--yellow); } .purple { background:var(--purple); }
+.card { position:absolute; background:#fff; border:var(--line) solid var(--navy); border-radius:34px; box-shadow:13px 13px 0 var(--navy); padding:62px 48px 40px; font-weight:600; font-size:45px; line-height:1.32; letter-spacing:-.015em; }
+.label { position:absolute; font-family:"Courier Prime"; font-weight:700; font-size:40px; line-height:1; padding:13px 20px 8px; border:5px solid var(--navy); border-radius:14px; white-space:nowrap; }
+.card > .label { top:-34px; left:38px; }
+mark { color:inherit; padding:0 .14em; border-radius:10px; font-weight:800; }
+.hand { position:absolute; font-family:Caveat; font-weight:700; font-size:66px; line-height:.95; white-space:nowrap; }
+u { text-decoration-thickness:6px; text-underline-offset:9px; text-decoration-color:var(--purple); }
+svg.arrow { position:absolute; overflow:visible; fill:none; stroke:var(--navy); stroke-width:7; stroke-linecap:round; stroke-linejoin:round; }
+.number { position:absolute; font-weight:800; font-size:122px; line-height:1; letter-spacing:-.042em; white-space:nowrap; -webkit-text-stroke:5px var(--navy); paint-order:stroke fill; }
+</style></head><body>
+<i class="cloud" style="left:-90px;top:560px;width:520px;height:250px"></i><i class="cloud" style="left:250px;top:640px;width:640px;height:220px"></i>
+<i class="cloud" style="left:880px;top:-90px;width:460px;height:210px"></i>
+
+<section class="scene" id="s1">
+  <h1 style="top:62px">You said <span class="block lime">₹8,900.</span></h1>
+  <div class="card" style="left:64px;top:272px;width:1060px">
+    <span class="label yellow">MADE-UP COMPLAINT</span>
+    “I paid <mark class="lime">₹8,900</mark> for a yearly membership […]<br>I also bought a locker card for ₹400 […]<br>Please cancel the membership and<br>refund <u>the yearly fee</u>.”
+  </div>
+  <div class="hand" style="left:604px;top:640px;font-size:62px;transform:rotate(-2deg)">only the yearly fee, please</div>
+  <svg class="arrow" style="left:462px;top:584px" width="130" height="110"><path d="M128 98 C60 108 14 74 8 12"/><path d="M-14 38 L7 8 L34 32"/></svg>
+</section>
+
+<section class="scene" id="s3">
+  <h1 style="top:62px">The AI wrote <span class="block pink">₹9,300.</span></h1>
+  <div class="card" style="left:64px;top:272px;width:1060px;font-size:54px">
+    <span class="label purple">NOTE 3</span>
+    “Demanding full refund <mark class="pink">(₹9,300)</mark> due to branch closure.”
+  </div>
+  <div class="hand" style="left:96px;top:570px;font-size:92px;transform:rotate(-3deg)">nobody asked for this!</div>
+  <svg class="arrow" style="left:880px;top:420px" width="150" height="220"><path d="M-20 206 C128 196 132 74 -56 14"/><path d="M-22 0 L-62 12 L-38 48"/></svg>
+</section>
+
+<section class="scene" id="s5">
+  <span class="label yellow" style="left:70px;top:70px">WITHOUT THE SENTENCE</span>
+  <span class="label yellow" style="left:700px;top:70px">WITH THE SENTENCE</span>
+  <div class="number block pink" style="left:64px;top:160px">21 of 40</div>
+  <div class="number block lime" style="left:700px;top:160px;transform:rotate(3deg)">0 of 40</div>
+  <svg class="arrow" style="left:600px;top:214px;stroke-width:10" width="70" height="60"><path d="M0 30 H62"/><path d="M38 4 L64 30 L38 56"/></svg>
+  <div style="position:absolute;left:64px;top:398px;width:1080px;font-weight:800;font-size:66px;line-height:1.05;letter-spacing:-.035em">final notes that lost or<br>changed a key fact</div>
+  <div class="hand" style="left:664px;top:474px;transform:rotate(-3deg)">one sentence did this</div>
+  <div class="label" style="left:64px;top:598px;background:#fff;white-space:normal;width:1072px;line-height:1.15;padding:18px 24px 12px">Gemini 3.5 Flash-Lite, 20 made-up complaints, two runs each</div>
+</section>
+<script>
+const scene = new URLSearchParams(location.search).get("scene") ?? "1";
+document.getElementById(`s${scene}`).style.display = "block";
+</script>
+</body></html>
