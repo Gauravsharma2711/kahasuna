@@ -6,7 +6,7 @@
 
 **[Read the paper](research/report/Kahasuna-The-Clean-Note-Trap.pdf)** · **[See the carousel](research/report/Kahasuna-carousel.pdf)** · The app is not built yet.
 
-**21 of 40 → 0 of 40.** After three AI handoffs, 21 of 40 final notes had lost or changed a key fact: the amount, the promised date or the reference number. With one added sentence, 0 of 40 had. This was a small test of one model, Gemini 3.5 Flash-Lite, on 20 made-up complaints.
+**21 of 40 → 0 of 40.** After three AI handoffs, 21 of 40 final notes had lost or changed a key fact: the amount, the promised date or the reference number. With one added sentence, "Keep every amount, date, reference number and request.", 0 of 40 had. This was a small test of one model, Gemini 3.5 Flash-Lite, on 20 made-up complaints.
 
 ## The sentence you can copy
 
