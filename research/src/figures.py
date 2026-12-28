@@ -103,8 +103,25 @@ def of(s):
     return f"{s['kept']} of {s['facts']}"
 
 
+def one_sentence(r):
+    """Figure 1: the main finding. One small sheet for each final note, with and without the added sentence."""
+    f = Figure()
+    panels = (("plain", "Without the sentence", PALE_SUN, SUN), ("reminder", "With the sentence", PALE_TEAL, TEAL))
+    for i, (arm, title, paper, colours) in enumerate(panels):
+        after, x = r["counted_after_seeing_the_results"][arm], i * 462
+        lost = after["notes"] - after["kept_amount_promised_date_and_reference"]
+        f.box(x, 0, 438, 172, paper, colours[1])
+        f.text(x + 18, 12, title, 18)
+        f.text(x + 18, 46, f"{lost} of {after['notes']}", 38, DATE[1] if lost else TEAL[1])
+        f.text(x + 18, 104, "final notes lost or\nchanged a key fact", 15)
+        for n in range(after["notes"]):
+            bad = n < lost
+            f.box(x + 196 + (n % 10) * 23, 48 + (n // 10) * 28, 17, 21, *(DATE if bad else ("#ffffff", GREY)), round=False)
+    return f
+
+
 def trap(texts):
-    """Figure 1: one complaint, three notes."""
+    """Figure 2: one complaint, three notes."""
     f, q = Figure(rough=1), lambda source, *lines: words(texts, source, lines)
     cards = [("Customer writes", "Made-up complaint", "“" + q("C01", "Neha, told me the money", "would reach me", "by 18 December.") + "”", True),
              ("AI note 1", "Sees the complaint", "“" + q("gemini-C01-r1-h1", "UPI refund of ₹3,849", "is overdue, despite Neha’s", "Dec 18 promise.") + "”", True),
@@ -117,7 +134,7 @@ def trap(texts):
         f.box(x, 0, w, 262, paper, colours[1])
         (f.robot if i else f.person)(x + w - 45, 14, colours)
         f.text(x + 15, 13, title, 18)
-        f.text(x + 15, 40, under, 13, SOFT)
+        f.text(x + 15, 40, under, 14, SOFT)
         f.text(x + 15, 72, said, 14)
         f.box(x + 13, 184, w - 26, 28, AMOUNT[0], AMOUNT[1], "Amount: ₹3,849", 14, roughness=0)
         if kept:
@@ -130,7 +147,7 @@ def trap(texts):
 
 
 def design():
-    """Figure 2: how one chain works, who writes, and how it is scored."""
+    """Figure 3: how one chain works, who writes, and how it is scored."""
     f = Figure(rough=1)
     f.box(0, 0, 226, 196, PALE_SKY, SKY[1])
     f.person(182, 13, SKY)
@@ -138,8 +155,8 @@ def design():
     f.text(16, 40, "5 English, 5 Hinglish", 14, SOFT)
     f.text(16, 63, "4 must-keep facts:", 14)
     for i, (name, kind, across) in enumerate((("Amount", "amount", 80), ("Promised date", "promised_date", 108), ("Reference", "reference", 80), ("Request", "request", 108))):
-        f.box(14 + (i % 2) * 86, 87 + (i // 2) * 30, across, 26, *FACT_COLOURS[kind], name, 12, roughness=0)
-    f.text(16, 152, "6 other facts, such as\na second date or amount", 13, SOFT)
+        f.box(14 + (i % 2) * 86, 84 + (i // 2) * 32, across, 29, *FACT_COLOURS[kind], name, 14, roughness=0)
+    f.text(16, 152, "6 other facts, such as\na second date or amount", 14, SOFT)
     w, gap = 190, 35
     steps = (("Handoff 1", "The writer sees the\nfull complaint", PALE_SUN, SUN), ("Handoff 2", "A new writer sees\nonly note 1", PALE_SUN, SUN), ("Handoff 3", "A new writer sees\nonly note 2", PALE_SUN, SUN))
     for i, (title, sees, paper, colours) in enumerate(steps):
@@ -155,13 +172,13 @@ def design():
     f.box(226 + gap, 154, 3 * w + 2 * gap, 42, PALE_TEAL, TEAL[1], "Every note is compared with the original complaint, not with the last note", 15)
     f.arrow(229, 175, 226 + gap - 4, 175, TEAL[1])
     f.text(0, 218, "Six groups, 300 notes", 16)
-    groups = [("irys", "Irys", "30 notes"), ("chatgpt", "ChatGPT", "30 notes"), ("claude", "Claude", "30 notes"), ("gemini", "Gemini", "90 notes, 3 runs"), ("gemini_list", "Gemini + fact list", "90 notes, 3 runs"), ("people", "People", "30 notes, by memory")]
+    groups = [("irys", "Irys", "30 notes"), ("chatgpt", "ChatGPT", "30 notes"), ("claude", "Claude", "30 notes"), ("gemini", "Gemini", "90 notes, 3 runs"), ("gemini_list", "Gemini + fact list", "90 notes, 3 runs"), ("people", "People", "30 notes")]
     w, gap = 138, 14.4
     for i, (code, name, notes) in enumerate(groups):
         x = i * (w + gap)
         f.box(x, 246, w, 56, *GROUP_COLOURS[code], roughness=0)
         f.text(x + w / 2, 253, name, 14, INK, "center")
-        f.text(x + w / 2, 276, notes, 12, INK, "center")
+        f.text(x + w / 2, 276, notes, 14, INK, "center")
     return f
 
 
@@ -170,11 +187,11 @@ def scale(f, left, width, top, bottom):
     for p in (0, 25, 50, 75, 100):
         x = left + width * p / 100
         f.line((x, top), (x, bottom), color=GREY if p == 0 else GRID)
-        f.text(x, bottom + 5, f"{p}%", 13, SOFT, "center")
+        f.text(x, bottom + 5, f"{p}%", 14, SOFT, "center")
 
 
 def after_three(r):
-    """Figure 3: must-keep facts kept after three handoffs, with the 95% range."""
+    """Figure 4: must-keep facts kept after three handoffs, with the 95% range."""
     f, left, width, step, tall = Figure(), 190, 540, 38, 20
     scale(f, left, width, 0, step * len(NAMES))
     for i, (g, name) in enumerate(NAMES.items()):
@@ -219,14 +236,14 @@ def sheets():
 
 
 def gemini_facts(r):
-    """Figure 4: which fact Gemini lost, by handoff (left) and in every final note (right)."""
+    """Figure 5: which fact Gemini lost, by handoff (left) and in every final note (right)."""
     f, by = Figure(), r["audit"]["gemini_by_type_and_handoff"]
     left, top, width, height = 44, 34, 250, 250
     f.text(0, -4, "(a) Kept after each handoff", 16)
     at = lambda p: top + height * (1 - p / 100)
     for p in (0, 25, 50, 75, 100):
         f.line((left, at(p)), (left + width, at(p)), color=GREY if p == 0 else GRID)
-        f.text(left - 8, at(p) - 9, f"{p}%", 13, SOFT, "right")
+        f.text(left - 8, at(p) - 9, f"{p}%", 14, SOFT, "right")
     path = lambda t: [(left, at(100))] + [(left + width * h / 3, at(100 * by[t][str(h)]["kept"] / by[t][str(h)]["facts"])) for h in (1, 2, 3)]
     f.area([(left, at(0)), *path("promised_date"), (left + width, at(0))], PALE_PINK)
     ends = {t: at(100 * by[t]["3"]["kept"] / by[t]["3"]["facts"]) for t in FACTS}
@@ -236,10 +253,10 @@ def gemini_facts(r):
         f.line(*path(t), color=dark, width=3 if t == "promised_date" else 2)
         for x, y in path(t)[1:]:
             f.dot(x, y, 12 if t == "promised_date" else 10, dark, fill)
-        f.box(left + width + 16, places[ends[t]] - (28 if t != "promised_date" else 14), 196, 28, fill, dark, f"{name}: {of(by[t]['3'])}", 13)
+        f.box(left + width + 16, places[ends[t]] - (28 if t != "promised_date" else 14), 196, 28, fill, dark, f"{name}: {of(by[t]['3'])}", 14)
     for i, name in enumerate(("Start", "1", "2", "3")):
-        f.text(left + width * i / 3, top + height + 7, name, 13, SOFT, "center")
-    f.text(left + width / 2, top + height + 26, "Handoff", 13, SOFT, "center")
+        f.text(left + width * i / 3, top + height + 7, name, 14, SOFT, "center")
+    f.text(left + width / 2, top + height + 26, "Handoff", 14, SOFT, "center")
 
     x0, w, h, gy = 540, 27, 33, 12
     f.text(x0, -4, "(b) The 30 notes after handoff 3", 16)
@@ -260,7 +277,7 @@ ARM_NAMES = {"plain": "Plain prompt", "reminder": "General reminder", "original"
 
 
 def follow_up(r):
-    """Figure 5: the follow-up test, one panel for each version of the prompt."""
+    """Figure 6: the follow-up test, one panel for each version of the prompt."""
     f, left, width, step, tall = Figure(), 154, 198, 33, 21
     papers = {"plain": (PALE_SUN, SUN[1]), "reminder": (PALE_TEAL, TEAL[1]), "original": (PALE_SKY, SKY[1])}
     for i, (arm, title) in enumerate(ARM_NAMES.items()):
@@ -269,26 +286,26 @@ def follow_up(r):
         f.text(x, 10, title, 17)
         for p in (0, 50, 100):
             f.line((x + width * p / 100, top), (x + width * p / 100, top + step * 5), color=GREY if p == 0 else "#cfcfd6")
-            f.text(x + width * p / 100, top + step * 5 + 7, f"{p}%", 13, SOFT, "center")
+            f.text(x + width * p / 100, top + step * 5 + 7, f"{p}%", 14, SOFT, "center")
         for j, (fact, name) in enumerate(FOLLOW_FACTS.items()):
             s, y = r["kept"][arm][fact]["3"], top + j * step + 6
             if i == 0:
                 f.text(left - 30, y, name, 15, INK, "right")
             if s["kept"]:
                 f.box(x, y, width * s["percent"] / 100, tall, *FACT_COLOURS[fact], round=False)
-            f.text(x + 8, y + 1, of(s), 13)
+            f.text(x + 8, y, of(s), 14)
     return f
 
 
 def fact_strip():
-    """Figure 6: a design idea, not something we tested."""
+    """Figure 7: a design idea, not something we tested."""
     f = Figure(rough=1)
     f.box(0, 0, 330, 196, PALE_SUN, SUN[1])
     f.robot(286, 13, SUN)
     f.text(18, 13, "Every handover note", 18)
     f.text(18, 42, "The note itself can be rewritten freely.", 14, SOFT)
     f.box(14, 74, 302, 108, "#ffffff", TEAL[1])
-    f.text(28, 82, "Fact strip: copied by code, never rewritten", 13, TEAL[1])
+    f.text(28, 81, "Fact strip: copied by code, never rewritten", 14, TEAL[1])
     for i, (kind, said) in enumerate((("amount", "₹3,849"), ("promised_date", "18 December"), ("reference", "ZVK-748213"), ("request", "Refund to UPI"))):
         x, y = 26 + (i % 2) * 142, 106 + (i // 2) * 35
         f.box(x, y, 136, 28, *FACT_COLOURS[kind], said, 14, roughness=0)
@@ -309,8 +326,9 @@ def fact_strip():
     return f
 
 
-FIGURES = {"1-clean-note-trap": lambda r, t: trap(t), "2-study-design": lambda r, t: design(), "3-after-three-handoffs": lambda r, t: after_three(r), "4-which-fact-gemini-lost": lambda r, t: gemini_facts(r), "5-follow-up-test": lambda r, t: follow_up(json.loads(FOLLOWUP.read_text(encoding="utf-8"))),
-           "6-fact-strip": lambda r, t: fact_strip(), "carousel-notes": lambda r, t: sheets()}
+FIGURES = {"1-one-sentence": lambda r, t: one_sentence(json.loads(FOLLOWUP.read_text(encoding="utf-8"))),
+           "2-clean-note-trap": lambda r, t: trap(t), "3-study-design": lambda r, t: design(), "4-after-three-handoffs": lambda r, t: after_three(r), "5-which-fact-gemini-lost": lambda r, t: gemini_facts(r), "6-follow-up-test": lambda r, t: follow_up(json.loads(FOLLOWUP.read_text(encoding="utf-8"))),
+           "7-fact-strip": lambda r, t: fact_strip(), "carousel-notes": lambda r, t: sheets()}
 
 
 def plans():

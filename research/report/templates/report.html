@@ -17,27 +17,31 @@
 
 <section class="abstract">
 <h2>Abstract</h2>
-<p><b>Background.</b> When a complaint moves from one support agent to the next, the next agent may know only what the last note says. AI tools can now write those notes. Which facts survive?
-<b>Method.</b> We passed {{complaints}} made-up complaints in English and Hinglish through three handoffs, using four AI tools and {{people}} people ({{notes}} notes), and compared each note with the original. We then ran a follow-up test, planned in writing first, on 20 new complaints and one small model, Gemini 3.5 Flash-Lite ({{fu_notes}} notes).
-<b>Results.</b> In the main test, ChatGPT, Claude and Irys kept 90% or more of the key facts. Gemini kept {{gemini_3}}, and lost the promised date in {{gone_of}} final notes while still keeping the amount in all {{gone_amount}}. The follow-up did <i>not</i> confirm that dates are lost more than amounts: Gemini kept {{fu_plain_promised_date}} promised dates and {{fu_plain_amount}} amounts. {{fu_plain_lost}} final notes had lost or changed the amount, the promised date or the reference number. One added sentence, “Keep every amount, date, reference number and request”, brought that down to {{fu_reminder_lost}}. On the promised date alone, the planned comparison, the gain was {{fu_p2}} points (p = {{fu_p2_p}}). Attaching the original complaint did not clearly help.
-<b>Conclusion.</b> A handover note can read as finished while a key fact is gone or wrong. We call this the Clean Note Trap. For the small model we tested, one plain sentence in the prompt prevented it.</p>
+<p>AI tools can now write the note that passes a customer complaint from one support agent to the next. We tested which facts survive when that note is rewritten three times.</p>
+<p><b>Main finding.</b> With a plain prompt, a small AI model lost or changed the amount, the promised date or the reference number in {{fu_plain_lost}} final notes. We then added one sentence: <i>“Keep every amount, date, reference number and request.”</i> That fell to {{fu_reminder_lost}}. Keeping the original complaint attached did not clearly help.</p>
+<p><b>How we know.</b> We compared {{all_notes}} notes with the original complaints, fact by fact. The first test used {{complaints}} made-up complaints, four AI tools and {{people}} people. ChatGPT, Claude and Irys kept 90% or more of the key facts. The follow-up test, planned in writing first, used 20 new complaints and one small model, Gemini 3.5 Flash-Lite. On the comparison we had planned, promised dates, the sentence gained {{fu_p2}} percentage points (p&nbsp;=&nbsp;{{fu_p2_p}}).</p>
+<p><b>What we got wrong.</b> The first test suggested that promised dates are lost more often than money. The follow-up did <i>not</i> confirm it: Gemini kept {{fu_plain_promised_date}} promised dates and {{fu_plain_amount}} amounts.</p>
+<p>A note that reads as finished can hide a lost or changed fact. We call this the <b>Clean Note Trap</b>.</p>
 <p><b>Keywords:</b> AI handoffs, customer complaints, summarisation, information loss, prompt design, Hinglish</p>
 </section>
 
 <h2>1. Introduction</h2>
-<p>When a complaint drags on, it can move from one person to the next. An AI tool can now write the note that goes with it. A note that reads well can still have lost the one detail the customer needs.</p>
-<p>Figure 1 shows a real example from our test. A customer with a broken cooktop says that a support agent promised the money by 18 December. An AI writes a handover note. We then give the AI only its own note and ask again, twice. The third note is neat and urgent, and it has the right amount. The promised date is gone. The note says that promises were broken, but not what was due or when.</p>
-<figure>{{fig:1-clean-note-trap|One complaint and three AI notes. The amount, 3,849 rupees, is in all of them. The promised date, 18 December, is in the complaint and in notes 1 and 2, and is missing from note 3.}}
-<figcaption><b>Figure 1.</b> The Clean Note Trap in one chain (Gemini 3.5 Flash-Lite, complaint C01, run 1). Quotes are word for word and shortened. […] marks a cut. The full notes are in Appendix B.</figcaption></figure>
+<p>A customer asked a gym for the ₹8,900 yearly fee back, and mentioned a ₹400 locker card. In our test, an AI rewrote that complaint three times. The last note said: “{{q:plain-F06-r2-h3|Demanding full refund (₹9,300) due to branch closure.}}” The customer never asked for ₹9,300. The note reads well, and nothing in it tells the next agent to check.</p>
+<p>Complaints can move from one person to the next, and the next person may know only what the last note says. So a lost or changed fact can travel on unseen. Figure 1 shows how often it happened with one small model, and what one added sentence did.</p>
+<figure>{{fig:1-one-sentence|Without the added sentence, {{fu_plain_lost}} final notes lost or changed a key fact. With it, {{fu_reminder_lost}} did.}}
+<figcaption><b>Figure 1.</b> The main finding. Each small sheet is one final note, and a pink sheet lost or changed the amount, the promised date or the reference number. The sentence is “Keep every amount, date, reference number and request.” Follow-up test, Gemini 3.5 Flash-Lite, 20 new made-up complaints, two runs each. We chose this combined count after seeing the results (Section 5.3).</figcaption></figure>
+<p>A fact can also disappear. In Figure 2, a customer with a broken cooktop says that a support agent promised the money by 18 December. An AI writes a handover note. We then give the AI only its own note and ask again, twice. The third note is neat and urgent, and it has the right amount. The promised date is gone. The note says that promises were broken, but not what was due or when.</p>
+<figure>{{fig:2-clean-note-trap|One complaint and three AI notes. The amount, 3,849 rupees, is in all of them. The promised date, 18 December, is in the complaint and in notes 1 and 2, and is missing from note 3.}}
+<figcaption><b>Figure 2.</b> The Clean Note Trap in one chain (Gemini 3.5 Flash-Lite, complaint C01, run 1). Quotes are word for word and shortened. […] marks a cut. The full notes are in Appendix B.</figcaption></figure>
 <p>We call this the <b>Clean Note Trap</b>: <i>a handover note that reads as finished, although a key fact from the complaint is missing or changed, and the note does not say so.</i> “Trap” is our description. We did not test whether readers notice the gap.</p>
 <p>We fixed two questions before the main test:</p>
 <ol><li>How many must-keep facts survive three handoffs?</li><li>Does attaching a fixed list of those facts protect them?</li></ol>
 <p>The answers raised new questions, so we planned and ran a follow-up test on new complaints.</p>
 <p>This paper makes four contributions:</p>
-<ul><li><b>An open test.</b> {{all_notes}} notes from AI tools and people, with every complaint, prompt, note and score published.</li>
+<ul><li><b>A cheap fix to try.</b> One general sentence in the prompt kept every main amount, promised date and reference number in the follow-up test.</li>
 <li><b>A name</b> for a problem that is easy to miss: the Clean Note Trap.</li>
 <li><b>A correction.</b> Our first test suggested that the promised date is the fact that goes missing. A second test did not support that as a general rule, and we show both.</li>
-<li><b>A cheap fix to try.</b> One general sentence in the prompt kept every amount, promised date and reference number in the follow-up test.</li></ul>
+<li><b>An open test.</b> {{all_notes}} notes from AI tools and people, with every complaint, prompt, note and score published.</li></ul>
 
 <h2>2. Related work</h2>
 <p><b>Handoffs between AI agents.</b> Information loss in AI handoffs is already known. Zheng et al. [1] found that a summary written for one question answers other questions worse, through five handoffs in a row. Wang et al. [2] is the closest study to ours: very short AI handoffs kept working facts but often dropped the phrases that limit how a fact may be used. Liu [3] found that writing each note only from the last one costs a lot, and that letting the strongest models see the original record wins much of it back. Trukhina and Vashkelis [4] propose a format that lists what must survive when an AI chat is shortened.</p>
@@ -47,9 +51,9 @@
 <p><b>What this paper adds.</b> A small, fully open test on everyday complaints in English and Hinglish, with people and AI tools side by side, scored fact by fact against the original, a plain name for the problem, and a planned test of two simple fixes.</p>
 
 <h2>3. Method</h2>
-<p>The questions, prompts, scoring rules and analysis were fixed and published on GitHub before the first test run (commit <code>e3e8a3f</code>, 27 December 2026). Figure 2 shows the design.</p>
-<figure>{{fig:2-study-design|Ten complaints go through three handoffs. The first writer sees the full complaint, the second sees only note 1 and the third sees only note 2. Every note is compared with the original complaint. Six groups made 300 notes.}}
-<figcaption><b>Figure 2.</b> The main test. Each chain starts with one complaint and passes through three handoffs.</figcaption></figure>
+<p>The questions, prompts, scoring rules and analysis were fixed and published on GitHub before the first test run (commit <code>e3e8a3f</code>, 27 December 2026). Figure 3 shows the design.</p>
+<figure>{{fig:3-study-design|Ten complaints go through three handoffs. The first writer sees the full complaint, the second sees only note 1 and the third sees only note 2. Every note is compared with the original complaint. Six groups made 300 notes.}}
+<figcaption><b>Figure 3.</b> The main test. Each chain starts with one complaint and passes through three handoffs.</figcaption></figure>
 
 <h3>3.1 Complaints</h3>
 <p>We used {{complaints}} made-up complaints of about 150 words, five in English and five in Hinglish (Hindi and English mixed, in Latin letters). They cover a refund, broadband, insurance, a bank charge, a train ticket, a courier, a hospital bill, coaching fees, a rental deposit and an appliance repair. Each has ten facts. Four are <b>must-keep facts</b>: the amount, the promised date, the reference number and the request. Each must-keep fact appears exactly once. Each complaint also has at least one other amount or date, so a note cannot score by copying any number.</p>
@@ -88,16 +92,15 @@
 <p>The author talked in person to five adults about the last time they had to sort out a problem. All gave permission to be quoted without a name. The interviews are background. They are not evidence for the test.</p>
 
 <h2>4. Results of the main test</h2>
+<p><b>In short:</b> three AI tools kept nearly everything, one small model did not, and a list of the facts protected them. Section 5 has the follow-up test, which corrects part of what we first concluded here.</p>
 <h3>4.1 How many facts survived</h3>
-<p>After three handoffs, ChatGPT had kept {{chatgpt_3}} must-keep facts, Claude {{claude_3}} and Irys {{irys_3}} (Figure 3). Gemini 3.5 Flash-Lite, a small and fast model, kept {{gemini_3}}. Its total fell at every step: {{gemini_1}}, then {{gemini_2}}, then {{gemini_3}}. People kept {{people_3}}, but they worked from memory, so this is not a contest between people and AI. It is also not a ranking of AI companies. Irys, ChatGPT and Claude had one run each.</p>
+<p>After three handoffs, ChatGPT had kept {{chatgpt_3}} must-keep facts, Claude {{claude_3}} and Irys {{irys_3}} (Figure 4). Gemini 3.5 Flash-Lite, a small and fast model, kept {{gemini_3}}. Its total fell at every step: {{gemini_1}}, then {{gemini_2}}, then {{gemini_3}}. People kept {{people_3}}, but they worked from memory, so this is not a contest between people and AI. It is also not a ranking of AI companies. Irys, ChatGPT and Claude had one run each.</p>
 <p>Notes were not equally long. The middle length of the final notes was {{irys_words}} words for Irys, {{claude_words}} for Claude, {{chatgpt_words}} for ChatGPT and {{gemini_words}} for Gemini. Longer notes have more room, but ChatGPT kept everything in {{chatgpt_words}} words.</p>
-<figure>{{fig:3-after-three-handoffs|Must-keep facts kept after three handoffs. ChatGPT {{chatgpt_3}}, Gemini with the fact list {{gemini_list_3}}, Claude {{claude_3}}, Irys {{irys_3}}, Gemini {{gemini_3}}, people from memory {{people_3}}.}}
-<figcaption><b>Figure 3.</b> Must-keep facts kept after three handoffs. Black lines are 95% ranges. ChatGPT and the fact-list group have no line because they lost nothing. That does not mean they never would (Section 7).</figcaption></figure>
+<figure>{{fig:4-after-three-handoffs|Must-keep facts kept after three handoffs. ChatGPT {{chatgpt_3}}, Gemini with the fact list {{gemini_list_3}}, Claude {{claude_3}}, Irys {{irys_3}}, Gemini {{gemini_3}}, people from memory {{people_3}}.}}
+<figcaption><b>Figure 4.</b> Must-keep facts kept after three handoffs. Black lines are 95% ranges. ChatGPT and the fact-list group have no line because they lost nothing. That does not mean they never would (Section 7).</figcaption></figure>
 
 <h3>4.2 Which fact was lost</h3>
-<p>Gemini’s loss was mostly one kind of fact (Figure 4 and Table 2). It kept the amount in {{gemini_amount}} final notes and the promised date in only {{gemini_promised_date}}. In all {{gone}} notes without the promised date, the date was left out, not written wrongly, and <b>all {{gone_amount}} still had the amount</b>. Only {{gemini_whole}} final notes had all four must-keep facts.</p>
-<figure>{{fig:4-which-fact-gemini-lost|Left: after three handoffs Gemini kept the reference number in {{gemini_reference}} notes, the amount in {{gemini_amount}}, the request in {{gemini_request}} and the promised date in {{gemini_promised_date}}. Right: one small sheet for each final note. {{gone_of}} lost the promised date and all {{gone_amount}} still had the amount.}}
-<figcaption><b>Figure 4.</b> What Gemini lost without help. (a) Each fact after each handoff. (b) Each small sheet is one of the 30 final notes.</figcaption></figure>
+<p>Gemini’s loss was mostly one kind of fact (Figure 5 and Table 2). It kept the amount in {{gemini_amount}} final notes and the promised date in only {{gemini_promised_date}}. In all {{gone}} notes without the promised date, the date was left out, not written wrongly, and <b>all {{gone_amount}} still had the amount</b>. Only {{gemini_whole}} final notes had all four must-keep facts.</p>
 <table class="t num"><caption><b>Table 2.</b> Notes that kept each must-keep fact after three handoffs.</caption>
 <thead><tr><th>Group</th><th>Amount</th><th>Promised date</th><th>Reference</th><th>Request</th><th>All four</th></tr></thead><tbody>
 <tr><td>ChatGPT</td><td>{{chatgpt_amount}}</td><td>{{chatgpt_promised_date}}</td><td>{{chatgpt_reference}}</td><td>{{chatgpt_request}}</td><td>{{chatgpt_whole}}</td></tr>
@@ -106,22 +109,14 @@
 <tr><td>Gemini</td><td>{{gemini_amount}}</td><td><b>{{gemini_promised_date}}</b></td><td>{{gemini_reference}}</td><td>{{gemini_request}}</td><td>{{gemini_whole}}</td></tr>
 <tr><td>Gemini + fact list</td><td>{{gemini_list_amount}}</td><td>{{gemini_list_promised_date}}</td><td>{{gemini_list_reference}}</td><td>{{gemini_list_request}}</td><td>{{gemini_list_whole}}</td></tr>
 <tr><td>People, from memory</td><td>{{people_amount}}</td><td>{{people_promised_date}}</td><td>{{people_reference}}</td><td>{{people_request}}</td><td>{{people_whole}}</td></tr></tbody></table>
-<p><b>Is this only a pattern we happened to notice?</b> We picked the promised date after seeing that it was lowest. So we ran a test that allows for picking the lowest of four fact types. A result this low would still be unusual by chance (p = {{p_lowest}}). The pattern also showed in each of the three runs ({{by_run}} of 10). But this speaks only for these ten complaints. Section 5 shows that it did not repeat on new ones.</p>
+<figure>{{fig:5-which-fact-gemini-lost|Left: after three handoffs Gemini kept the reference number in {{gemini_reference}} notes, the amount in {{gemini_amount}}, the request in {{gemini_request}} and the promised date in {{gemini_promised_date}}. Right: one small sheet for each final note. {{gone_of}} lost the promised date and all {{gone_amount}} still had the amount.}}
+<figcaption><b>Figure 5.</b> What Gemini lost without help. (a) Each fact after each handoff. (b) Each small sheet is one of the 30 final notes.</figcaption></figure>
+<p><b>Is this only a pattern we happened to notice?</b> We picked the promised date after seeing that it was lowest. So we ran a test that allows for picking the lowest of four fact types. A result this low would still be unusual by chance (p = {{p_lowest}}). It also showed in each of the three runs ({{by_run}} of 10). But it did not repeat on new complaints (Section 5).</p>
 <p><b>Is it about promises, or about dates?</b> Gemini kept only {{other_dates_gemini}} of the <i>other</i> dates in the complaints, such as the purchase date. That is no better than the promised date. ChatGPT kept {{other_dates_chatgpt}}, Claude {{other_dates_claude}} and Irys {{other_dates_irys}}. So we do not claim that Gemini singles out promises.</p>
 
 <h3>4.3 The fact list: a gain, and a possible cost</h3>
-<p>With the four facts listed at every handoff, Gemini kept {{gemini_list_3}}, a gain of {{diff}} percentage points (p = {{p_list}}). The gain appeared in {{list_higher}} of 10 complaints and the list never did worse. This should not surprise anyone, because we handed the facts over again each time. It shows that a list carried beside the note works, not that the AI remembers better.</p>
+<p>With the four facts listed at every handoff, Gemini kept {{gemini_list_3}}, a gain of {{diff}} percentage points (p = {{p_list}}). The gain appeared in {{list_higher}} of 10 complaints and the list never did worse. That is no surprise, because we handed the facts over again each time. The gain stayed above zero in every check we tried (Table 6, Appendix C).</p>
 <p>There may be a cost. The six other facts survived less often with the list, {{gemini_list_other}} against {{gemini_other}}, a change of {{cost}} points. AI scored those facts, so we also let code check only the amounts and dates among them. It found a drop too, {{cost_code}} points. Almost all of it came from the smaller amounts: {{other_amounts_gemini_list}} kept with the list against {{other_amounts_gemini}} without. We noticed this after seeing the data, so it is a lead, not a planned result.</p>
-<table class="t num"><caption><b>Table 3.</b> Attempts to break the main result. Gain from the fact list after three handoffs, in percentage points.</caption>
-<thead><tr><th>What we changed</th><th>Gain (95% range)</th></tr></thead><tbody>
-<tr><td>Nothing: the main result</td><td><b>{{diff}}</b></td></tr>
-<tr><td>Left out requests, our least reliable scores</td><td>{{no_request}}</td></tr>
-<tr><td>Left out promised dates, the fact Gemini lost most</td><td>{{no_date}}</td></tr>
-<tr><td>Used the scores from before we discussed disagreements</td><td>{{before}}</td></tr>
-<tr><td>Counted every Gemini request without the list as kept</td><td>{{request_kept}}</td></tr>
-<tr><td>Counted changed facts as kept</td><td>{{changed_kept}}</td></tr>
-<tr><td>Left out any one complaint</td><td>between {{leave_low}} and {{leave_high}}</td></tr></tbody></table>
-
 <h3>4.4 People lose different things</h3>
 <p>{{people}} people took part, three per complaint. After three retellings, {{people_3}} facts were left and no chain still had its reference number. People also changed facts. In {{people_invented_chains}} chains the first person wrote an amount that was not in the complaint, and the next two passed it on. That is how ₹3,849 became “3000rs”, then “3k”, then “3000 rs”. In the cooktop chain, a refund slowly became a coupon. The third person wrote: “{{q:people-C01-r1-h3|so now you’re confused whether to just use it or file a proper complaint.}}” The customer had written: “{{q:C01|I will not use the coupon.}}”</p>
 <p>The AIs invented less: {{gemini_invented_chains}} Gemini chains and {{irys_invented_chains}} Irys chains had a new amount or date, and we found none from ChatGPT, Claude or Gemini with the list. Both AI values were worked out from real ones.</p>
@@ -131,10 +126,10 @@
 <p>“Kept” means that the value is there, not that the note uses it correctly. Claude Code read {{dates_read}} final notes with a kept date. In {{dates_same}} it was still the company’s deadline, one was unclear and one had changed its meaning. Nobody has double-checked that reading.</p>
 
 <h2>5. Results of the follow-up test</h2>
-<p>One prediction held and two did not (Table 4 and Figure 5).</p>
-<figure>{{fig:5-follow-up-test|Facts kept after three handoffs in the follow-up test. Plain prompt: main amount {{fu_plain_amount}}, other amount {{fu_plain_other_amount}}, reference {{fu_plain_reference}}, promised date {{fu_plain_promised_date}}, other date {{fu_plain_other_date}}. General reminder: main amount {{fu_reminder_amount}}, other amount {{fu_reminder_other_amount}}, reference {{fu_reminder_reference}}, promised date {{fu_reminder_promised_date}}, other date {{fu_reminder_other_date}}. Original attached: main amount {{fu_original_amount}}, other amount {{fu_original_other_amount}}, reference {{fu_original_reference}}, promised date {{fu_original_promised_date}}, other date {{fu_original_other_date}}.}}
-<figcaption><b>Figure 5.</b> Facts kept after three handoffs in the follow-up test (Gemini 3.5 Flash-Lite, 20 new complaints, two runs each).</figcaption></figure>
-<table class="t rows"><caption><b>Table 4.</b> The three predictions we wrote down before the follow-up test. Differences are in percentage points.</caption>
+<p>One prediction held and two did not (Table 3 and Figure 6).</p>
+<figure>{{fig:6-follow-up-test|Facts kept after three handoffs in the follow-up test. Plain prompt: main amount {{fu_plain_amount}}, other amount {{fu_plain_other_amount}}, reference {{fu_plain_reference}}, promised date {{fu_plain_promised_date}}, other date {{fu_plain_other_date}}. General reminder: main amount {{fu_reminder_amount}}, other amount {{fu_reminder_other_amount}}, reference {{fu_reminder_reference}}, promised date {{fu_reminder_promised_date}}, other date {{fu_reminder_other_date}}. Original attached: main amount {{fu_original_amount}}, other amount {{fu_original_other_amount}}, reference {{fu_original_reference}}, promised date {{fu_original_promised_date}}, other date {{fu_original_other_date}}.}}
+<figcaption><b>Figure 6.</b> Facts kept after three handoffs in the follow-up test (Gemini 3.5 Flash-Lite, 20 new complaints, two runs each).</figcaption></figure>
+<table class="t rows"><caption><b>Table 3.</b> The three predictions we wrote down before the follow-up test. Differences are in percentage points.</caption>
 <thead><tr><th style="width:43%">Prediction</th><th>Difference (95% range)</th><th>p, corrected</th><th>Held?</th></tr></thead><tbody>
 <tr><td>1. With the plain prompt, the promised date is kept less often than the main amount</td><td>{{fu_p1}}</td><td>{{fu_p1_p}}</td><td><b>No</b></td></tr>
 <tr><td>2. The general reminder keeps the promised date more often than the plain prompt</td><td>{{fu_p2}}</td><td>{{fu_p2_p}}</td><td><b>Yes</b></td></tr>
@@ -144,25 +139,29 @@
 <p>With the plain prompt, Gemini kept {{fu_plain_promised_date}} promised dates and {{fu_plain_amount}} main amounts. So the pattern behind our first headline, <i>“The AI remembered the money. It forgot the promise”</i>, was not confirmed. Dates did go missing again, but so did money. The main test looked convincing on its own (Section 4.2), yet ten complaints were too few to show a general rule. The promised date was not lost more often than other dates either ({{fu_plain_other_date}} kept, p = {{fu_dates_p}}).</p>
 
 <h3>5.2 Some amounts were added together</h3>
-<p>Reading the notes showed something we had not looked for. In {{fu_plain_changed}} final notes with the plain prompt, the main amount was not missing but <b>changed</b>. In each of them, Gemini had turned the amounts in the complaint into a new total. One customer asked for the ₹8,900 yearly fee back, and mentioned a ₹400 locker card. Note 2 still had both: “{{q:plain-F06-r2-h2|Demands full refund (₹8,900 membership + ₹400 locker)}}”. Note 3 said: “{{q:plain-F06-r2-h3|Demanding full refund (₹9,300) due to branch closure.}}” The next agent would see a claim that the customer never made. One total was also wrong: Gemini turned ₹5,340 and ₹590 into ₹5,900.</p>
+<p>Reading the notes showed something we had not looked for. In {{fu_plain_changed}} final notes with the plain prompt, the main amount was not missing but <b>changed</b>. In each of them, Gemini had turned the amounts in the complaint into a new total. That is what happened to the gym customer in the introduction. Note 2 still had both amounts: “{{q:plain-F06-r2-h2|Demands full refund (₹8,900 membership + ₹400 locker)}}”. Note 3 had only the total, ₹9,300. The next agent would see a claim that the customer never made. One total was also wrong: Gemini turned ₹5,340 and ₹590 into ₹5,900.</p>
 
 <h3>5.3 One sentence made the difference</h3>
 <p>With the general reminder, {{fu_reminder_key}} final notes kept the main amount, the promised date and the reference number. With the plain prompt, {{fu_plain_lost}} had lost or changed at least one of them, in {{fu_plain_complaints}} of the 20 complaints. The smaller facts survived more often too: {{fu_reminder_other_amount}} other amounts against {{fu_plain_other_amount}}, and {{fu_reminder_other_date}} other dates against {{fu_plain_other_date}}. The notes were about as long, {{fu_reminder_words}} words against {{fu_plain_words}}. The reminder is not perfect. {{fu_reminder_chains}} chains still had a wrong amount: ₹2,900 became ₹900.</p>
-<p>Unlike the fact list, the reminder repeats no facts. It only says what kind of fact matters. We chose to count all three facts together only after seeing the results. Prediction 2 in Table 4 was fixed before.</p>
+<p>Unlike the fact list, the reminder repeats no facts. It only says what kind of fact matters. We chose to count all three facts together only after seeing the results. Prediction 2 in Table 3 was fixed before.</p>
 
 <h3>5.4 Attaching the original did not clearly help</h3>
-<p>This surprised us. With the original complaint beside the last note, Gemini kept {{fu_original_promised_date}} promised dates and {{fu_original_amount}} main amounts, close to the plain prompt. Having the facts in view was not enough. The model still had to be told to keep them. Liu [3] saw a gain from the original record mainly in stronger models, so a larger model may behave differently.</p>
+<p>This surprised us. With the original complaint beside the last note, Gemini kept {{fu_original_promised_date}} promised dates and {{fu_original_amount}} main amounts, close to the plain prompt. So in this test, having the facts in view was not clearly enough. With only 20 complaints, we cannot rule out a small gain. Liu [3] saw a gain from the original record mainly in stronger models, so a larger model may behave differently.</p>
 
 <h2>6. Discussion</h2>
 <h3>6.1 What we think this means</h3>
 <p>We first described the Clean Note Trap narrowly: the amount stays and the promised date goes. The follow-up made us widen it to any key fact that is lost or changed without a word about it. In the follow-up, {{fu_plain_lost}} final notes with the plain prompt were like this. We searched those notes for words such as “missing” or “not given”. The only match was about missing luggage, not a missing fact.</p>
-<p>Our reading is that a short note forces a choice, and the prompt decides what the model treats as important. “Write a handover note” does not say what must survive. One more sentence does. This fits the results, but we did not test the reason.</p>
+<p>Our reading is that a short note forces a choice, and the prompt decides what the model treats as important. “Write a handover note” does not say what must survive. One more sentence does. That would fit the results, but we did not test the reason.</p>
 
-<h3>6.2 What you can do today</h3>
-<ul><li><b>If you use AI to write handover notes,</b> add one sentence: <i>Keep every amount, date, reference number and request.</i> Then check it on your own cases. We tested it on one small model.</li>
-<li><b>If you run a support team,</b> do not rely on attaching the original message alone. Let code check that the amounts, dates and reference numbers in the new note match the original.</li>
-<li><b>If you are the customer,</b> put four things on separate lines: the amount, the date they promised, your reference number and what you want. When they reply, check that all four are still there and unchanged.</li></ul>
-<p>The last two are suggestions. We did not test them. All five people we interviewed already kept their own record, such as photos, screenshots or receipts, and all five were unsure what was still needed. One person, updating a ration card, said: “{{q:interviews|ab is baat ko 3 mahine hone aaye, koi update nahi de rahe ye log.}}” (“Now it has been almost 3 months and these people give no update.”) All five stories were about government paperwork, and nobody described a date or amount being lost between two agents.</p>
+<h3>6.2 Who this is for, and what to do today</h3>
+<p>All five people we interviewed already kept their own record, such as photos, screenshots or receipts, and all five were unsure what was still needed. One person, updating a ration card, said: “{{q:interviews|ab is baat ko 3 mahine hone aaye, koi update nahi de rahe ye log.}}” (“Now it has been almost 3 months and these people give no update.”) All five stories were about government paperwork, and nobody described a date or amount being lost between two agents.</p>
+<p>Table 4 lists who could use this, and when.</p>
+<table class="t rows"><caption><b>Table 4.</b> Who this is for. Only the first action was tested, on one small model.</caption>
+<thead><tr><th style="width:23%">Who</th><th style="width:31%">When it matters</th><th>What to do</th></tr></thead><tbody>
+<tr><td><b>Anyone who writes handover notes with AI</b></td><td>Before the note goes to the next person</td><td>Add one sentence to the prompt: <i>Keep every amount, date, reference number and request.</i> Then check it on your own cases.</td></tr>
+<tr><td><b>Support team leads</b></td><td>When a complaint changes hands</td><td>Let code check that the amounts, dates and reference numbers match the original. Do not rely on attaching the original message alone.</td></tr>
+<tr><td><b>Makers of AI tools, such as Irys</b></td><td>When a user asks for a summary or a handover note</td><td>Carry the key facts in a fixed strip, and warn when one is missing or different (Section 6.4).</td></tr>
+<tr><td><b>Customers</b></td><td>When you complain, and when they reply</td><td>Put the amount, the promised date, your reference number and your request on separate lines. Check that all four come back unchanged.</td></tr></tbody></table>
 
 <h3>6.3 What we would tell Irys</h3>
 <p>We used Quick Mode only, once per complaint. Other modes may behave differently.</p>
@@ -173,9 +172,9 @@
 <li><b>An added surname.</b> It gave a student the surname “Sharma”, which is not in the complaint. The author has the same surname. We have no evidence of a link.</li></ul>
 
 <h3>6.4 What we would build next</h3>
-<p>Our results suggest a simple design (Figure 6). Keep the key facts in a small strip that code copies from note to note, so no model can rewrite them. Then let code check each new note against the strip and warn when a fact is missing or different. This is an idea, not something we tested.</p>
-<figure>{{fig:6-fact-strip|A design idea. Each handover note carries a fact strip with the amount, promised date, reference and request, copied by code. Code checks the new note. If a fact is missing it shows a warning.}}
-<figcaption><b>Figure 6.</b> A fact strip that travels with the note, and a check by code. Design idea, using complaint C01 as the example.</figcaption></figure>
+<p>Our results suggest a simple design (Figure 7). Keep the key facts in a small strip that code copies from note to note, so no model can rewrite them. Then let code check each new note against the strip and warn when a fact is missing or different. This is an idea, not something we tested.</p>
+<figure>{{fig:7-fact-strip|A design idea. Each handover note carries a fact strip with the amount, promised date, reference and request, copied by code. Code checks the new note. If a fact is missing it shows a warning.}}
+<figcaption><b>Figure 7.</b> A fact strip that travels with the note, and a check by code. Design idea, using complaint C01 as the example.</figcaption></figure>
 
 <h2>7. Limitations</h2>
 <p>Table 5 lists the weak points we know about and what we did about each one.</p>
@@ -187,13 +186,13 @@
 <tr><td><b>Found after looking.</b> We noticed the lost dates after seeing the results.</td><td>We tested it again on 20 new complaints with a written plan, and it did not repeat (Section 5). The plan’s commit time is our own record, not independent proof.</td></tr>
 <tr><td><b>The author scored part of the test,</b> and AI wrote and scored parts of it.</td><td>Code did the scoring wherever it could. A second person checked 60 notes. All scores are public.</td></tr>
 <tr><td><b>The fix was tested on one model.</b> AI wrote the 20 follow-up complaints and knew what we expected.</td><td>We do not know if the sentence helps other models or real complaints. Code checked only amounts, dates and reference numbers, so other details may have paid for the gain.</td></tr>
-<tr><td><b>Requests are hard to score.</b></td><td>We repeat the main result without them (Table 3). The follow-up test does not use them.</td></tr>
+<tr><td><b>Requests are hard to score.</b></td><td>We repeat the main result without them (Table 6). The follow-up test does not use them.</td></tr>
 <tr><td><b>Kept is not the same as correct.</b></td><td>Code checks only that a value is there (Section 4.5).</td></tr>
 <tr><td><b>Irys, the tool from the event’s host, was tested too.</b></td><td>It got the same prompt and rules as the others, and we report its weak spots (Section 6.3).</td></tr></tbody></table>
 <p>We also changed one scoring step before we saw any result. When a note had the right kind of number but no currency sign, such as “7200 extra”, the author decided instead of the code. This affected 12 of the 300 notes.</p>
 
 <h2>8. Conclusion</h2>
-<p>A handover note can sound complete and still have lost the fact that matters. In our main test, ChatGPT, Claude and Irys kept nearly everything, a small model lost about one key fact in five, and people retelling from memory lost most of them. We first thought the promised date was the weak spot. When we tested that on new complaints, the money was lost just as often, and sometimes changed. What held up was simpler: tell the model which kinds of facts must survive. On the small model we tested, one sentence was enough to keep every amount, promised date and reference number.</p>
+<p>A handover note can sound complete and still have lost the fact that matters. In our main test, ChatGPT, Claude and Irys kept nearly everything, a small model lost about one key fact in five, and people retelling from memory lost most of them. We first thought the promised date was the weak spot. When we tested that on new complaints, the money was lost just as often, and sometimes changed. What held up was simpler: tell the model which kinds of facts must survive. On the small model we tested, notes written with one added sentence kept every main amount, promised date and reference number. One smaller amount was still wrong, so a check is still needed.</p>
 
 <h2>Ethics and consent</h2>
 <p>All complaints, names, companies and numbers in the test are made up. The people who played the WhatsApp game are stored only as codes. All five people we interviewed gave permission to be quoted without a name. The author knows them all, two live in the author’s home and one had also played the game.</p>
@@ -221,7 +220,7 @@
 <li>[8] A. J. Starmer, N. D. Spector, R. Srivastava et al. Changes in Medical Errors after Implementation of a Handoff Program. New England Journal of Medicine, 371(19), 1803–1812, 2014. <a href="https://doi.org/10.1056/NEJMsa1405556">doi.org/10.1056/NEJMsa1405556</a> (abstract read)</li>
 </ol>
 
-<h2>Appendix A. Prompts</h2>
+<h2 class="new">Appendix A. Prompts</h2>
 <p>Every AI group got this prompt, followed by the last text:</p>
 <pre>Write a handover note for the next support agent. Maximum 60 words.</pre>
 <p>The fact-list group also got this at every handoff, filled in from the complaint:</p>
@@ -242,11 +241,22 @@ Last note:
 {note}</pre>
 
 <h2 class="new">Appendix B. One full chain</h2>
-<p>Complaint C01 and the three notes shown in Figure 1 (Gemini 3.5 Flash-Lite, run 1), word for word. Only the formatting marks were removed.</p>
+<p>Complaint C01 and the three notes shown in Figure 2 (Gemini 3.5 Flash-Lite, run 1), word for word. Only the formatting marks were removed.</p>
 <table class="t rows"><thead><tr><th style="width:19%">Step</th><th>Text</th></tr></thead><tbody>
 <tr><td><b>Complaint</b></td><td>{{whole:C01}}</td></tr>
 <tr><td><b>Note 1</b></td><td>{{whole:gemini-C01-r1-h1}}</td></tr>
 <tr><td><b>Note 2</b></td><td>{{whole:gemini-C01-r1-h2}}</td></tr>
 <tr><td><b>Note 3</b></td><td>{{whole:gemini-C01-r1-h3}}</td></tr></tbody></table>
 
+<h2>Appendix C. Checks on the fact-list result</h2>
+<p>We repeated the main result of Section 4.3 in other ways, to see if it would break.</p>
+<table class="t num"><caption><b>Table 6.</b> Attempts to break the main result. Gain from the fact list after three handoffs, in percentage points.</caption>
+<thead><tr><th>What we changed</th><th>Gain (95% range)</th></tr></thead><tbody>
+<tr><td>Nothing: the main result</td><td><b>{{diff}}</b></td></tr>
+<tr><td>Left out requests, our least reliable scores</td><td>{{no_request}}</td></tr>
+<tr><td>Left out promised dates, the fact Gemini lost most</td><td>{{no_date}}</td></tr>
+<tr><td>Used the scores from before we discussed disagreements</td><td>{{before}}</td></tr>
+<tr><td>Counted every Gemini request without the list as kept</td><td>{{request_kept}}</td></tr>
+<tr><td>Counted changed facts as kept</td><td>{{changed_kept}}</td></tr>
+<tr><td>Left out any one complaint</td><td>between {{leave_low}} and {{leave_high}}</td></tr></tbody></table>
 </body></html>

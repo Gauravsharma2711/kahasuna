@@ -174,8 +174,8 @@
       "type": "text",
       "x": 15,
       "y": 40,
-      "width": 114.76387023925781,
-      "height": 17.55,
+      "width": 123.59185791015625,
+      "height": 18.900000000000002,
       "angle": 0,
       "strokeColor": "#565660",
       "backgroundColor": "transparent",
@@ -197,7 +197,7 @@
       "link": null,
       "locked": false,
       "text": "Made-up complaint",
-      "fontSize": 13,
+      "fontSize": 14,
       "fontFamily": 6,
       "textAlign": "left",
       "verticalAlign": "top",
@@ -271,7 +271,7 @@
       "boundElements": [
         {
           "type": "text",
-          "id": "DqLnCWJOwl5tPmYb96s5S"
+          "id": "nmYVHSfdnqfgnXHnL87Sd"
         }
       ],
       "updated": 1,
@@ -306,7 +306,7 @@
       "boundElements": [
         {
           "type": "text",
-          "id": "nQiNrchTEB5srKWAfHXee"
+          "id": "jjKh0gxM41ClTbzjNpG7W"
         }
       ],
       "updated": 1,
@@ -585,8 +585,8 @@
       "type": "text",
       "x": 246,
       "y": 40,
-      "width": 112.15084838867188,
-      "height": 17.55,
+      "width": 120.77787780761719,
+      "height": 18.900000000000002,
       "angle": 0,
       "strokeColor": "#565660",
       "backgroundColor": "transparent",
@@ -608,7 +608,7 @@
       "link": null,
       "locked": false,
       "text": "Sees the complaint",
-      "fontSize": 13,
+      "fontSize": 14,
       "fontFamily": 6,
       "textAlign": "left",
       "verticalAlign": "top",
@@ -682,7 +682,7 @@
       "boundElements": [
         {
           "type": "text",
-          "id": "mAFotoYWMtr1jFhd7qp3d"
+          "id": "e-TDE_KfDO6dhjphq8yzT"
         }
       ],
       "updated": 1,
@@ -717,7 +717,7 @@
       "boundElements": [
         {
           "type": "text",
-          "id": "c2ZX0DYO4AqsmC4_QmmRn"
+          "id": "fgiG_zfLhgR5jL-FAM_Hr"
         }
       ],
       "updated": 1,
@@ -1040,8 +1040,8 @@
       "type": "text",
       "x": 477,
       "y": 40,
-      "width": 97.55184936523438,
-      "height": 17.55,
+      "width": 105.05589294433594,
+      "height": 18.900000000000002,
       "angle": 0,
       "strokeColor": "#565660",
       "backgroundColor": "transparent",
@@ -1063,7 +1063,7 @@
       "link": null,
       "locked": false,
       "text": "Sees only note 1",
-      "fontSize": 13,
+      "fontSize": 14,
       "fontFamily": 6,
       "textAlign": "left",
       "verticalAlign": "top",
@@ -1137,7 +1137,7 @@
       "boundElements": [
         {
           "type": "text",
-          "id": "fWLyQiA0Cco0awiLyskY-"
+          "id": "MP-exRjl7OoZ6LFlHDmb1"
         }
       ],
       "updated": 1,
@@ -1172,7 +1172,7 @@
       "boundElements": [
         {
           "type": "text",
-          "id": "K-0WICwUfeZhuFxCG5riH"
+          "id": "5Wj0Un47tQrbGIhvkmMD6"
         }
       ],
       "updated": 1,
@@ -1495,8 +1495,8 @@
       "type": "text",
       "x": 708,
       "y": 40,
-      "width": 97.55184936523438,
-      "height": 17.55,
+      "width": 105.05589294433594,
+      "height": 18.900000000000002,
       "angle": 0,
       "strokeColor": "#565660",
       "backgroundColor": "transparent",
@@ -1518,7 +1518,7 @@
       "link": null,
       "locked": false,
       "text": "Sees only note 2",
-      "fontSize": 13,
+      "fontSize": 14,
       "fontFamily": 6,
       "textAlign": "left",
       "verticalAlign": "top",
@@ -1592,7 +1592,7 @@
       "boundElements": [
         {
           "type": "text",
-          "id": "PFMdsIncyp1ZEzlY5_3gF"
+          "id": "lVt63UUj2ush1JuFGoDDx"
         }
       ],
       "updated": 1,
@@ -1627,7 +1627,7 @@
       "boundElements": [
         {
           "type": "text",
-          "id": "z8IyQx53Xa6vkts3FZIyw"
+          "id": "slhSXI1dhIJnsyHQIZtbD"
         }
       ],
       "updated": 1,
@@ -1679,7 +1679,7 @@
       "elbowed": false
     },
     {
-      "id": "DqLnCWJOwl5tPmYb96s5S",
+      "id": "nmYVHSfdnqfgnXHnL87Sd",
       "type": "text",
       "x": 51.861045837402344,
       "y": 189.05,
@@ -1716,7 +1716,7 @@
       "lineHeight": 1.35
     },
     {
-      "id": "nQiNrchTEB5srKWAfHXee",
+      "id": "jjKh0gxM41ClTbzjNpG7W",
       "type": "text",
       "x": 27.76708221435547,
       "y": 225.05,
@@ -1753,7 +1753,7 @@
       "lineHeight": 1.35
     },
     {
-      "id": "mAFotoYWMtr1jFhd7qp3d",
+      "id": "e-TDE_KfDO6dhjphq8yzT",
       "type": "text",
       "x": 282.86104583740234,
       "y": 189.05,
@@ -1790,7 +1790,7 @@
       "lineHeight": 1.35
     },
     {
-      "id": "c2ZX0DYO4AqsmC4_QmmRn",
+      "id": "fgiG_zfLhgR5jL-FAM_Hr",
       "type": "text",
       "x": 258.76708221435547,
       "y": 225.05,
@@ -1827,7 +1827,7 @@
       "lineHeight": 1.35
     },
     {
-      "id": "fWLyQiA0Cco0awiLyskY-",
+      "id": "MP-exRjl7OoZ6LFlHDmb1",
       "type": "text",
       "x": 513.8610458374023,
       "y": 189.05,
@@ -1864,7 +1864,7 @@
       "lineHeight": 1.35
     },
     {
-      "id": "K-0WICwUfeZhuFxCG5riH",
+      "id": "5Wj0Un47tQrbGIhvkmMD6",
       "type": "text",
       "x": 489.76708221435547,
       "y": 225.05,
@@ -1901,7 +1901,7 @@
       "lineHeight": 1.35
     },
     {
-      "id": "PFMdsIncyp1ZEzlY5_3gF",
+      "id": "lVt63UUj2ush1JuFGoDDx",
       "type": "text",
       "x": 744.8610458374023,
       "y": 189.05,
@@ -1938,7 +1938,7 @@
       "lineHeight": 1.35
     },
     {
-      "id": "z8IyQx53Xa6vkts3FZIyw",
+      "id": "slhSXI1dhIJnsyHQIZtbD",
       "type": "text",
       "x": 723.1960906982422,
       "y": 225.05,

@@ -62,6 +62,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | 29 Dec | The follow-up did not support the headline "The AI remembered the money. It forgot the promise." Claude changed the paper's title to "The Clean Note Trap: How AI Handover Notes Lose Key Facts, and the One Sentence That Kept Them". The old headline stays in the paper and carousel as our first result, which we then corrected. Gaurav has not confirmed this yet. |
 | 29 Dec | The Clean Note Trap now means any key fact that is missing or changed without the note saying so, not only the promised date. |
 | 29 Dec | Gaurav asked for lively, light colours in the figures. Each fact keeps one colour everywhere: amount orange, promised date pink, reference violet, request green. |
+| 29 Dec | Six fixes to the paper, asked for by Gaurav: main result and a new Figure 1 on page 1, shorter abstract, the ₹9,300 example first, a "who this is for" table, two softer claims, and larger figure text. The table of extra checks moved to Appendix C. No data or limit was removed. |
 
 ## Facts we have checked
 

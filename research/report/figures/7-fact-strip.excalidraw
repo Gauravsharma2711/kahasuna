@@ -341,9 +341,9 @@
       "id": "e10",
       "type": "text",
       "x": 28,
-      "y": 82,
-      "width": 244.08766174316406,
-      "height": 17.55,
+      "y": 81,
+      "width": 262.8636474609375,
+      "height": 18.900000000000002,
       "angle": 0,
       "strokeColor": "#099268",
       "backgroundColor": "transparent",
@@ -365,7 +365,7 @@
       "link": null,
       "locked": false,
       "text": "Fact strip: copied by code, never rewritten",
-      "fontSize": 13,
+      "fontSize": 14,
       "fontFamily": 6,
       "textAlign": "left",
       "verticalAlign": "top",
@@ -402,7 +402,7 @@
       "boundElements": [
         {
           "type": "text",
-          "id": "b9xSb5SL2XUz0GlCLwcyx"
+          "id": "_Hh0MmpJz6oQbph10FVqN"
         }
       ],
       "updated": 1,
@@ -437,7 +437,7 @@
       "boundElements": [
         {
           "type": "text",
-          "id": "DzQuGa6wSJLI6dJ8CA2qb"
+          "id": "I9b7F4q1F76qyB_J925FQ"
         }
       ],
       "updated": 1,
@@ -472,7 +472,7 @@
       "boundElements": [
         {
           "type": "text",
-          "id": "0owaJU3eI212KkGbSVZq7"
+          "id": "YiVdSHsxhMpxNGWZjf0rW"
         }
       ],
       "updated": 1,
@@ -507,7 +507,7 @@
       "boundElements": [
         {
           "type": "text",
-          "id": "uqu9IgqErjEu18gWm9sEr"
+          "id": "1d9-GLzLc0upiu4OwmK2X"
         }
       ],
       "updated": 1,
@@ -1148,7 +1148,7 @@
       "lineHeight": 1.35
     },
     {
-      "id": "b9xSb5SL2XUz0GlCLwcyx",
+      "id": "_Hh0MmpJz6oQbph10FVqN",
       "type": "text",
       "x": 71.3690185546875,
       "y": 111.05,
@@ -1185,7 +1185,7 @@
       "lineHeight": 1.35
     },
     {
-      "id": "DzQuGa6wSJLI6dJ8CA2qb",
+      "id": "I9b7F4q1F76qyB_J925FQ",
       "type": "text",
       "x": 193.45404052734375,
       "y": 111.05,
@@ -1222,7 +1222,7 @@
       "lineHeight": 1.35
     },
     {
-      "id": "0owaJU3eI212KkGbSVZq7",
+      "id": "YiVdSHsxhMpxNGWZjf0rW",
       "type": "text",
       "x": 52.64403533935547,
       "y": 146.05,
@@ -1259,7 +1259,7 @@
       "lineHeight": 1.35
     },
     {
-      "id": "uqu9IgqErjEu18gWm9sEr",
+      "id": "1d9-GLzLc0upiu4OwmK2X",
       "type": "text",
       "x": 191.73904418945312,
       "y": 146.05,
