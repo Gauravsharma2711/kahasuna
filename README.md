@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/story-still.png">
-  <img src="assets/story.gif" width="720" alt="A short story from our test. A made-up complaint asks for a ₹8,900 yearly fee back and also mentions a ₹400 locker card. An AI rewrites it three times. Notes 1 and 2 still say ₹8,900 and ₹400. Note 3 asks for a full refund of ₹9,300, which nobody asked for. Then one sentence is added to the prompt: Keep every amount, date, reference number and request. Final notes that lost or changed a key fact went from 21 of 40 to 0 of 40, with Gemini 3.5 Flash-Lite, 20 made-up complaints and two runs each. It ends: Kahasuna. You said it. Did they write it down?">
+  <img src="assets/story.gif" width="100%" alt="A short story from our test. A made-up complaint asks for a ₹8,900 yearly fee back and also mentions a ₹400 locker card. An AI rewrites it three times. Notes 1 and 2 still say ₹8,900 and ₹400. Note 3 asks for a full refund of ₹9,300, which nobody asked for. Then one sentence is added to the prompt: Keep every amount, date, reference number and request. Final notes that lost or changed a key fact went from 21 of 40 to 0 of 40, with Gemini 3.5 Flash-Lite, 20 made-up complaints and two runs each. It ends: Kahasuna. You said it. Did they write it down?">
 </picture>
 
 <sub>A real test result, not an app demo. [See it as a still picture](assets/story-still.png)</sub>
