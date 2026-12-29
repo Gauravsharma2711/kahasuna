@@ -177,6 +177,30 @@ test("when Google says the limit is used up, we rest as long as it asks", async 
   expect(await ask(3)).toBe("ai");
 });
 
+test("several server copies share one count in Supabase", async () => {
+  vi.stubEnv("SUPABASE_URL", "https://example.supabase.co/");
+  vi.stubEnv("SUPABASE_SERVICE_KEY", "test-secret");
+  const before = fetch;
+  let wait: () => unknown = () => 0;
+  const asked: RequestInit[] = [];
+  vi.stubGlobal("fetch", async (url: string, init: RequestInit) => {
+    if (!url.startsWith("https://example.supabase.co")) return before(url, init);
+    expect(url).toBe("https://example.supabase.co/rest/v1/rpc/take_ai_place");
+    asked.push(init);
+    return Response.json(wait());
+  });
+  gemini = nothing;
+  expect([await ask(1), toGemini()]).toEqual(["ai", 1]);
+  expect(asked[0].body).toBe('{"most":15}'); // no text and no visitor address
+  wait = () => { throw new Error("down"); };
+  expect([await ask(2), toGemini()]).toEqual(["ai", 2]); // Supabase is down: this copy counts alone
+  wait = () => ({ message: "no such function" });
+  expect([await ask(3), toGemini()]).toEqual(["ai", 3]);
+  wait = () => 42_000;
+  expect([await ask(4), toGemini()]).toEqual(["basic", 3]);
+  expect(Math.round((aiReadyAt() - Date.now()) / 1000)).toBe(42);
+});
+
 test("the resting time is read from Google's answer", () => {
   const day = { error: { details: [{ violations: [{ quotaId: "GenerateRequestsPerDayPerProjectPerModel-FreeTier" }] }, { retryDelay: "5s" }] } };
   expect([restTime(day), restTime({ error: { details: [{ retryDelay: "5s" }] } }), restTime(null), restTime({ error: { details: [{ retryDelay: "soon" }] } })]).toEqual([3_600_000, 5000, 60_000, 60_000]);

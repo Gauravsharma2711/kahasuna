@@ -1,6 +1,9 @@
 // Keeps us inside Gemini's free limit of 15 requests a minute, which all visitors share, and gives each visitor a fair part of it.
 // Every answer is a waiting time in milliseconds; 0 means "go ahead". Only times and visitor addresses are kept, in memory.
-// Each server copy counts on its own, so Google's own "too many requests" (429) also starts the cooldown.
+// Vercel runs several copies of the server, so the exact count is in Supabase (scripts/counter.sql). Without it, each copy counts on its own.
+// Google's own "too many requests" (429) also starts the cooldown.
+import { readSettings } from "../settings";
+
 export const GEMINI_LIMIT = 15;
 export const VISITOR_LIMIT = 10;
 const WINDOW = 61_000; // a minute, and a second for the trip to Google
@@ -23,8 +26,35 @@ export function geminiWait(now = Date.now()): number {
   return Math.max(wait(sent, GEMINI_LIMIT, now), blockedUntil - now, 0);
 }
 
-/** Call this right before each request to Gemini, also for a second try. */
 export const countGemini = (now = Date.now()) => void state().sent.push(now);
+
+/** Call this right before each request to Gemini, also for a second try. False means the limit is full, and the cooldown has started. */
+export async function takePlace(): Promise<boolean> {
+  if (geminiWait()) return false;
+  countGemini(); // before the first "await", so two requests in this copy cannot take the same place
+  const ms = await sharedWait();
+  if (ms > 0) restGemini(ms);
+  return ms <= 0;
+}
+
+/** Asks Supabase for a place among all server copies. If Supabase is missing, slow or broken, this copy's own count decides. */
+async function sharedWait(): Promise<number> {
+  const { supabaseUrl, supabaseKey } = readSettings();
+  if (!supabaseUrl || !supabaseKey) return 0;
+  try {
+    const response = await fetch(`${supabaseUrl.replace(/\/+$/, "")}/rest/v1/rpc/take_ai_place`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", apikey: supabaseKey },
+      body: JSON.stringify({ most: GEMINI_LIMIT }),
+      signal: AbortSignal.timeout(1500),
+      cache: "no-store",
+    });
+    const ms: unknown = response.ok ? await response.json() : 0;
+    return typeof ms === "number" ? ms : 0;
+  } catch {
+    return 0;
+  }
+}
 
 /** Google said "too many requests". Rest for as long as it asks. */
 export function restGemini(ms: number, now = Date.now()) {

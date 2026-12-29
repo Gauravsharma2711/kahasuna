@@ -1,7 +1,7 @@
 // The only file that talks to Gemini. Server only. It never logs text, and every failure returns null: the app then uses its rules.
 import { z } from "zod";
 import { readSettings } from "../settings";
-import { countGemini, geminiWait, restGemini } from "./limit";
+import { restGemini, takePlace } from "./limit";
 
 const TIMEOUT_MS = 8000;
 
@@ -11,12 +11,11 @@ const envelope = z.object({
 
 export async function askGemini<T>(prompt: { system: string; user: string }, schema: z.ZodType<T>): Promise<T | null> {
   const { geminiKey, geminiModel } = readSettings();
-  if (!geminiKey || geminiWait()) return null;
+  if (!geminiKey || !(await takePlace())) return null;
   try {
     const signal = AbortSignal.timeout(TIMEOUT_MS); // for both tries together
-    const send = () => {
-      countGemini();
-      return fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(geminiModel)}:generateContent`, {
+    const send = () =>
+      fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(geminiModel)}:generateContent`, {
         method: "POST",
         headers: { "Content-Type": "application/json", "x-goog-api-key": geminiKey },
         body: JSON.stringify({
@@ -27,11 +26,10 @@ export async function askGemini<T>(prompt: { system: string; user: string }, sch
         signal,
         cache: "no-store",
       });
-    };
     let response = await send();
     if (response.status === 503) {
       await new Promise((done) => setTimeout(done, 700)); // Google was busy; one more try
-      if (geminiWait()) return null;
+      if (!(await takePlace())) return null;
       response = await send();
     }
     if (response.status === 429) restGemini(restTime(await response.json().catch(() => null)));

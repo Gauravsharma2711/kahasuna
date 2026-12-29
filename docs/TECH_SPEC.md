@@ -47,8 +47,8 @@ The app may read files in `research/` to build or test something. It never chang
 | --- | --- | --- |
 | `GEMINI_API_KEY` | Server only | Free Gemini key |
 | `GEMINI_MODEL` | Server only | Default `gemini-3.5-flash-lite` |
-| `SUPABASE_URL` | Server only | Usage counter, optional |
-| `SUPABASE_SERVICE_KEY` | Server only | Usage counter, optional |
+| `SUPABASE_URL` | Server only | Usage counter and shared AI limit, optional |
+| `SUPABASE_SERVICE_KEY` | Server only | Usage counter and shared AI limit, optional |
 
 Never use the `NEXT_PUBLIC_` prefix for any of these. The app must start and work with all four missing.
 
@@ -250,10 +250,10 @@ Request: `{ "event": "check_finished" | "correction_copied" | "whatsapp_opened" 
 
 - Give Gemini 8 seconds. On a timeout, error, bad JSON, missing key or used-up free limit, answer `{ "mode": "basic" }` with status 200. The browser then uses the rules.
 - If Gemini says it is busy (503), try once more inside the same 8 seconds.
-- Gemini's free limit is 15 requests a minute for the whole app, not for each visitor. The server counts every request it sends, also a second try, and never sends more than 15 in a minute. Each visitor gets at most 10 of them, so one person cannot use up everything.
+- Gemini's free limit is 15 requests a minute for the whole app, not for each visitor. The server counts every request it sends, also a second try. Vercel runs several copies of the server, so they count together in Supabase with `take_ai_place` (`app/scripts/counter.sql`), which keeps only the time of each call. Each visitor gets about 10 of them; that part is counted by each copy on its own.
 - After that there is a cooldown. The route answers `{ "mode": "basic", "waitSeconds": number }`. The page shows a countdown, the rules do the check at once, and the browser sends no AI request until the time is over.
 - If Google itself says the limit is used up (429), rest for as long as it asks: a minute if it gives no time, an hour if the day's limit is used up.
-- Each Vercel server copy counts on its own, so the 429 rule is the safety net. The fallback must always work.
+- If Supabase is missing, slow (1.5 seconds) or broken, each copy counts on its own, so more than 15 can go out. The fallback must always work.
 - The browser keeps the last 20 AI answers in memory, so asking the same thing again costs nothing. They are gone when the page is closed.
 - Validate every request and every AI answer with Zod.
 - Never log request bodies.

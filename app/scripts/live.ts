@@ -31,6 +31,7 @@ const real = globalThis.fetch;
 const times: number[] = [];
 let visitor = 0;
 vi.stubGlobal("fetch", async (url: string, init: RequestInit) => {
+  if (url.includes("/rpc/")) return real(url, init); // the shared limit in Supabase
   if (!url.startsWith("/api/")) {
     const start = Date.now();
     const answer = await real(url, init);
