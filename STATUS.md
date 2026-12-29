@@ -12,7 +12,7 @@ Update this file at the end of every phase and whenever a decision changes.
 - **What P5 made:** a list to pick what you are checking, "Add a fact we missed", the "Not in the original" box, polite, firm and facts-only messages, the AI off switch, the usage counter, and a safety check.
 - **What P4 made:** the rules show the facts at once and the AI improves them after, a "please confirm" message for people with no reply yet, a tick box to add an unsure fact to the message, sending to a number, sending the original text, and "Share another way". The test page `/try` is gone.
 - **What P3 made:** the intro, the first screen with the checker, How it works, Our research, Other uses and the sticker footer. The design is in `docs/DESIGN.md`. The polite correction, WhatsApp and Copy already work.
-- **Next action:** P6 waits for Gemini's free daily limit, which resets at about 1:30 PM on 30 December. Then `npm run proof` in `app/` goes on by itself from the saved answers (8 of 40 notes are complete).
+- **Next action:** P6 waits for Gemini's free daily limit, which resets at about 1:30 PM on 30 December. Nothing runs until Gaurav says so, after 1:30 PM. Then run `npm run proof` in `app/`: it goes on from the saved answers (8 of 40 notes are complete).
 - **Run the app:** in `app/`, `npm install`, then `npm run dev`. Tests: `npm test`, and `npm run build` followed by `npm run test:e2e` (uses Microsoft Edge).
 - **Still open in R10:** Gaurav's LinkedIn post link and form screenshot. `research/report/Kahasuna-carousel.pdf` still opens with the old headline; the new version has three sample slides (1, 5 and 8) waiting for his OK.
 - **Drafts:** posts, first comment, replies, form answers, thank-you message and checklist are in `private/r10/` (not on GitHub).
