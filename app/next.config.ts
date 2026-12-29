@@ -7,6 +7,7 @@ import type { NextConfig } from "next";
 if (existsSync("../.env")) process.loadEnvFile("../.env");
 
 const nextConfig: NextConfig = {
+  agentRules: false, // do not write an AGENTS.md file; our rules are in CLAUDE.md
   turbopack: {
     rules: {
       "*.css": {

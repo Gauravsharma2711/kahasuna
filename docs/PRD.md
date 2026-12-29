@@ -45,7 +45,9 @@ The app opens on a complaint, because that is what we tested. A judge who opens 
 5. The user presses **Check their reply**. Facts that did not survive fade out of their message, then the score appears: “You said 4 things. Their reply has 2.”
 6. The user presses **Send to WhatsApp** or **Copy my correction**, picks the chat and sends it.
 
-The first screen has one main button. The other uses are small links below it, never a grid of features.
+The first screen has one main button and shows only the complaint. The other uses are cards further down the page (Gaurav's choice on 29 December).
+
+The page itself says: "You said it. Did they hear it?"
 
 ### What each result means
 
@@ -264,7 +266,7 @@ These are goals, not predictions. Only numbers we actually reach go into the sub
 | Risk | What we do |
 | --- | --- |
 | AIs keep nearly all the facts (research) | Report it and focus on where people lose them |
-| The wider app confuses new visitors | The first screen shows only the complaint; other uses are small links |
+| The wider app confuses new visitors | The first screen shows only the complaint; other uses are cards further down |
 | Someone trusts it for a use we did not test | The page says what we tested and what it does not check |
 | Asking an AI directly works as well as our app (P6) | Publish it; our case becomes consistency, privacy and the ready message |
 | Free AI limit runs out | Basic rules take over |

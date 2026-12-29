@@ -1,14 +1,26 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
+import { Anek_Devanagari, Newsreader } from "next/font/google";
 import "./globals.css";
 
+const newsreader = Newsreader({ subsets: ["latin"], axes: ["opsz"], variable: "--font-newsreader" });
+const anek = Anek_Devanagari({ subsets: ["latin", "devanagari"], variable: "--font-anek" }); // English and Hindi in one family
+
 export const metadata: Metadata = {
-  title: "Kahasuna",
-  description: "AI rewrote it. Did your facts survive?",
+  title: "Kahasuna: you said it. Did they hear it?",
+  description: "Paste your message and their reply. See which amounts, dates and order numbers survived, even when AI rewrote it.",
 };
+export const viewport: Viewport = { themeColor: "#0b3d2e" };
+
+// Runs before the first paint, so the intro never flashes: it plays once per visit, and never for people who asked for less motion.
+const INTRO = `try{if(sessionStorage.getItem("intro")||matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.dataset.intro="skip"}catch{document.documentElement.dataset.intro="skip"}`;
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${newsreader.variable} ${anek.variable}`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: INTRO }} />
+        <noscript><style>{".intro{display:none}"}</style></noscript>
+      </head>
       <body>{children}</body>
     </html>
   );

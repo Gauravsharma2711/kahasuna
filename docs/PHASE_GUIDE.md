@@ -267,7 +267,7 @@ The order protects one thing: the main flow works on the live link before anythi
 
 **Screens to design**
 
-1. Start: headline, sample complaint, one main button, and small links to the other uses.
+1. Start: headline, sample complaint, one main button, and the other uses as cards further down the page.
 2. Your facts: cards that can be edited. Four for a complaint, up to 8 for other texts.
 3. The result: the headline score, with the original and the rewrite side by side, and what was added.
 4. The message: polite or firm, with **Send to WhatsApp** and a copy button, and the note that tells the user to pick the chat.
@@ -282,7 +282,7 @@ The order protects one thing: the main flow works on the live link before anythi
 You are the lead designer for "Kahasuna", a web app for ordinary people in India.
 Its one line: "AI rewrote it. Did your facts survive?"
 It checks whether the important facts in a text survived when a person or an AI rewrote it.
-It opens with a complaint and a company's reply. Other uses, such as an AI note, an AI summary, a forwarded notice or a quote, are small links.
+It opens with a complaint and a company's reply. Other uses, such as an AI note, an AI summary, a forwarded notice or a quote, are cards further down the page.
 
 I have attached reference photos. My notes on each:
 1. [photo 1]: I like this because ...
@@ -298,7 +298,7 @@ Step 3. Build the chosen direction for the six groups of screens in docs/PHASE_G
 
 Rules:
 - Phone first, 360 px wide. One main button per screen.
-- The sample complaint is already filled in. No login, no menu, no feature grid. Other uses are small links below the main button.
+- The sample complaint is already filled in. No login, no menu, no feature grid. Other uses are cards further down the page.
 - On the message screen, Send to WhatsApp is the main button and Copy is the second.
 - Signature moment: facts that did not survive fade out of the user's own text one by one, then the score appears. Respect the reduced-motion setting.
 - Never use colour alone. Kept, Changed, Not found and Not sure each need a word and an icon.

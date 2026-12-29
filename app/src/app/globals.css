@@ -1,1 +1,66 @@
 @import "tailwindcss";
+
+/* The look. Reasons and rules: docs/DESIGN.md */
+@theme {
+  --color-paper: #f7f3ea;
+  --color-line: #e3dccb;
+  --color-ink: #17231c;
+  --color-soft: #55604f;
+  --color-leaf: #0b3d2e;
+  --color-leafy: #17614a;
+  --color-parrot: #3aa868;
+  --color-beak: #cf3a1b;
+  --color-marigold: #ffcb3d;
+  --color-sky: #a8d8f0;
+  --color-lotus: #f5b8d8;
+  --color-plum: #3b1023;
+  --font-sans: var(--font-anek), system-ui, sans-serif;
+  --font-display: var(--font-newsreader), var(--font-anek), Georgia, serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+  body { background: var(--color-paper); color: var(--color-ink); font-size: 1.0625rem; line-height: 1.5; overflow-wrap: anywhere; }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 400; letter-spacing: -0.035em; line-height: 1.04; text-wrap: balance; }
+  a, button, summary, select, textarea, input { outline-offset: 3px; }
+  :focus-visible { outline: 3px solid var(--color-beak); }
+  .on-dark :focus-visible { outline-color: var(--color-marigold); }
+  button, summary, select { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+}
+
+/* A little paper grain over the drawings */
+.grain::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.4; mix-blend-mode: soft-light;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.6 0 0 0 -.4'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* The lined page of the intro */
+.ruled { background: #ebe7da repeating-linear-gradient(transparent 0 34px, #d6d1bf 34px 36px); }
+
+/* A small label, like a paper flag */
+.flag { display: inline-block; padding: 0.3rem 0.6rem 0; font-size: 0.875rem; font-weight: 500; line-height: 1.5; clip-path: polygon(0 0, 100% 0, calc(100% - 0.45rem) 50%, 100% 100%, 0 100%); padding-right: 1.1rem; }
+
+.intro { position: fixed; inset: 0; z-index: 60; overflow: hidden; animation: intro-gone 0s 9s forwards; } /* if a script fails, the intro still leaves */
+html[data-intro="skip"] .intro { display: none; }
+@keyframes intro-gone { to { visibility: hidden; } }
+@keyframes float { from { transform: translateY(-5px) rotate(-1.2deg); } to { transform: translateY(5px) rotate(1.2deg); } }
+
+/* The result: a fact that did not survive fades out of the user's own words, then stays as a pale, crossed-out gap */
+@keyframes fade-fact {
+  0% { opacity: 1; background: #ffcb3d; color: #17231c; border-color: transparent; text-decoration-color: transparent; }
+  50% { opacity: 0; background: #ffcb3d; color: #17231c; border-color: transparent; text-decoration-color: transparent; }
+  51% { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes appear { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+.appear { animation: appear 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .intro { display: none; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; transition-duration: 0.01ms !important; }
+}
+
+/* Anek leaves more room below the letters than above. This puts one-line labels back in the middle. */
+.mid { position: relative; top: 0.13em; }

@@ -489,7 +489,7 @@ The look is decided in phase P3 and recorded in `docs/DESIGN.md`. Until then, us
 - Work with a keyboard, and show where the focus is.
 - Show each status with a word and an icon, not colour alone.
 - Respect the reduced-motion setting.
-- Keep one main button on the first screen. Other kinds and tools are small links below it.
+- Keep one main button on the first screen. Other kinds are cards further down the page, and each opens the checker with its own sample.
 
 Two lines are always on the page:
 
