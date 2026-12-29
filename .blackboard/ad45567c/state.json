@@ -281,6 +281,32 @@
       "contradicts_entries": [],
       "supersedes_entries": [],
       "addresses_signals": []
+    },
+    {
+      "id": "e14",
+      "type": "observation",
+      "label": "Public link works",
+      "content": "The app is live at https://kahasuna.vercel.app/ and Gaurav opened it on his phone on 29 December.",
+      "source": {
+        "document": "STATUS.md",
+        "section": "",
+        "evidence": "https://kahasuna.vercel.app/"
+      },
+      "confidence": 1,
+      "status": "active",
+      "tags": [
+        "p1",
+        "app"
+      ],
+      "created_by": "claude-code",
+      "iteration": 0,
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": [
+        "s4"
+      ]
     }
   ],
   "signals": [
@@ -320,8 +346,8 @@
       "content": "Does the public Vercel link open on Gaurav's phone on mobile data?",
       "origin_entry": "e13",
       "priority": "medium",
-      "status": "open",
-      "addressed_by": null,
+      "status": "addressed",
+      "addressed_by": "e14",
       "iteration_created": 0
     }
   ],
@@ -330,5 +356,5 @@
     "name": "kahasuna"
   },
   "created_at": "2026-12-27T10:16:42.397Z",
-  "updated_at": "2026-12-29T10:49:57.136Z"
+  "updated_at": "2026-12-29T11:10:27.545Z"
 }

@@ -4,16 +4,17 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** P1 App setup, started 29 December in a new chat.
+- **Current phase:** P1 App setup is done (29 December). P2 Fact engine starts when Gaurav says go.
+- **Live link:** https://kahasuna.vercel.app/ (every push to `main` updates it).
 - **R10 Publish and submit** is still open. It is done only when Gaurav sends the LinkedIn post link and a screenshot of the submitted form.
-- **P1 so far (29 Dec):** the app is in `app/` with a plain start page. It builds and runs with all four settings missing. One Vitest test and one browser test (at 360 px and 1366 px) pass.
-- **Next action:** Gaurav connects Vercel, types the Gemini key there, makes the Supabase project, and opens the public link on his phone on mobile data. P1 is done only when he confirms that. Then P2, when he says go.
+- **What P1 made:** the app is in `app/` with a plain start page. It builds and runs with all four settings missing. One Vitest test and one browser test (at 360 px and 1366 px) pass.
+- **Next action:** P2, the fact engine, when Gaurav says go. Steps: `docs/PHASE_GUIDE.md`, P2.
 - **Run the app:** in `app/`, `npm install`, then `npm run dev`. Tests: `npm test`, and `npm run build` followed by `npm run test:e2e` (uses Microsoft Edge).
 - **Still open in R10:** Gaurav's LinkedIn post link and form screenshot. `research/report/Kahasuna-carousel.pdf` still opens with the old headline; the new version has three sample slides (1, 5 and 8) waiting for his OK.
 - **Drafts:** posts, first comment, replies, form answers, thank-you message and checklist are in `private/r10/` (not on GitHub).
 - **For Gaurav on GitHub:** add the topics, and upload `assets/social-preview.png` as the social preview. The About text is live.
 - **Story GIF:** `assets/story.gif` is at the top of the README. It tells the real result of complaint F06, run 2, and is not an app demo. Source: `assets/story/story.html`. Run `assets/story/build.py` to build the GIF, the still picture and the social preview again.
-- **Blocked by:** P1 waits for Gaurav's Vercel login. P3 waits for 5 to 8 photo references. R10 waits for the post link and the form screenshot.
+- **Blocked by:** nothing for P2. P3 waits for 5 to 8 photo references. R10 waits for the post link and the form screenshot.
 - **Paper and carousel:** `research/report/`. Edit the text in `research/report/templates/`, then run `research/src/report.py`. It fills in the numbers from the result files and stops if a quote is not word for word. Figures: `research/src/figures.py` makes them with Excalidraw.
 - **Results:** `research/output/results.json`, made by `research/src/findings.py`. Follow-up test: `research/output/followup.json`, made by `research/src/followup.py`. The 12 discussed notes use the decision in `settled.csv`. Do not run `score.py pages` again.
 
@@ -31,7 +32,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | R8 Findings | 29 Dec | Done (28 Dec) |
 | R9 Report and carousel | 29 Dec | Done (29 Dec) |
 | R10 Publish and submit | 29 Dec | In progress |
-| P1 App setup | 30 Dec | In progress |
+| P1 App setup | 30 Dec | Done (29 Dec) |
 | P2 Fact engine | 30 Dec | Not started |
 | P3 UI design | 30 Dec | Waiting for photo references |
 | P4 Main flow | 30 Dec | Not started |
@@ -119,6 +120,8 @@ Update this file at the end of every phase and whenever a decision changes.
 - The event page and the form both show 1 January 2027 (29 Dec).
 - Vercel help pages (29 Dec): the main address of a project is public by default; preview addresses may ask for a login. New settings apply only from the next deployment.
 - Supabase help pages (29 Dec): a free project pauses after 7 days of low activity and can be resumed from the dashboard.
+- The live link opened on Gaurav's phone (from Gaurav, 29 Dec). It also opens without a login (checked by Claude the same day).
+- Vercel has the settings `GEMINI_API_KEY`, `SUPABASE_URL` and `SUPABASE_SERVICE_KEY` (from Gaurav's screenshot, 29 Dec). It also has `SUPABASE_PUBLISHABLE_KEY`, which the app does not use. The keys and the counter's table are not tested yet.
 - The GitHub repo is public: https://github.com/Gauravsharma2711/kahasuna (checked 27 Dec).
 
 ## Still to confirm
