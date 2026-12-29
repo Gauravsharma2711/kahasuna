@@ -58,7 +58,7 @@ The first screen has one main button. The other uses are small links below it, n
 
 The app never says a company or an AI lied or lost something. It only describes the text it was given.
 
-It checks amounts, fixed dates, reference numbers and one request. The page says this, and asks the user to read the rest themselves.
+It checks amounts, dates, times, reference numbers and one request. The page says this, and asks the user to read the rest themselves.
 
 ### What the app must do
 

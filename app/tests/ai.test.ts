@@ -30,7 +30,7 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 
-const quotes = (facts: { quote: string }[]) => facts.map((f) => f.quote);
+const quotes = (facts: { quote: string; included: boolean }[]) => facts.filter((f) => f.included).map((f) => f.quote);
 
 test("the AI picks, and code reads the values", async () => {
   gemini = () => ({ main_amount: "₹200", promised_date: "12 December", request: "refund it to my bank" });
@@ -42,11 +42,11 @@ test("the AI picks, and code reads the values", async () => {
 test("a quote that is not in the text is dropped", async () => {
   gemini = () => ({ main_amount: "₹5,000", promised_date: "31 December", request: "send me a gift" });
   const { facts } = await findFacts("complaint", TEXT);
-  expect(quotes(facts)).toEqual(["₹4,999", "KH-48213"]);
+  expect(quotes(facts)).toEqual(["₹4,999", "KH-48213", "12 December"]);
   gemini = () => ({ status: "kept", quote: "we refunded your bank" });
   const all = (await findFacts("complaint", TEXT, false)).facts;
   const { results } = await checkRewrite("complaint", TEXT, "Your concern is noted.", all);
-  expect(results.at(-1)).toMatchObject({ status: "not_sure", rewriteQuote: null });
+  expect(results.find((r) => r.factId.startsWith("request"))).toMatchObject({ status: "not_sure", rewriteQuote: null });
 });
 
 test("nothing private leaves the browser or reaches Gemini", async () => {

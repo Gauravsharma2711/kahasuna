@@ -28,6 +28,34 @@ test.each([
   else expect(results[0].rewriteQuote).toBeNull();
 });
 
+test.each([
+  ["5:30 pm", "17:30", "kept"], ["5:30 pm", "6:30 pm", "changed"], ["6 baje", "6 pm", "kept"], ["5:30 pm", "in the evening", "not_found"], ["5 pm", "10 am or 11 am", "not_sure"],
+  ["Friday", "on Friday", "kept"], ["Friday", "on Monday", "changed"], ["Friday", "2 January", "not_sure"], ["Friday", "soon", "not_found"],
+  ["tomorrow", "tomorrow", "not_sure"], ["26 tarikh", "26 tarikh", "kept"], ["12 December", "on Monday", "not_sure"],
+  ["I paid 850", "850 will be refunded", "kept"], ["I paid 850", "You paid 580", "changed"], ["$120", "₹120", "changed"],
+])("%s / %s is %s", (original, rewrite, expected) => expect(check(original, rewrite).results.map((r) => r.status)).toEqual([expected]));
+
+// Gaurav's first test on 29 December: only the booking number was found. These messages are made up in the same way.
+const ALL: [Kind, string, string[]][] = [
+  ["complaint", "Uber charged me 640 instead of 410 on 27th Dec at around 9:20 in the night. Trip id UB-88213X. please correct the fare", ["640", "UB-88213X", "27th Dec", "9:20 in the night", "correct the fare"]],
+  ["complaint", "gym ne 6000 liye the, ab bol rahe class band. receipt no 3341. monday ko milne gaya tha", ["6000", "3341", "monday"]],
+  ["complaint", "My salary for November, 32000, has not come. HR said by 5th January. Employee ID EMP00417.", ["32000", "by 5th January", "EMP00417"]],
+  ["complaint", "I booked a cab for tomorrow 5:30 pm, booking ID CRN5521904. I paid 850 and the driver cancelled. Refund my money.", ["850", "CRN5521904", "tomorrow", "5:30 pm", "Refund my money"]],
+  ["complaint", "My flight PNR X7K9LM on 28 December at 6:45 AM was cancelled. I paid 6500 for the ticket.", ["6500", "X7K9LM", "28 December", "6:45 AM"]],
+  ["complaint", "Order ID 407-1234567-8901234. Delivered on 25 December, the phone is dead. It cost me 12,999.", ["12,999", "407-1234567-8901234", "25 December"]],
+  ["complaint", "Hotel booking HTL-99821 cost $120. They said they would pay on Monday.", ["$120", "Monday", "HTL-99821"]],
+  ["complaint", "Bhai order id OD43091234 ka 2499 kat gaya, 26 tarikh ko delivery thi sham 6 baje tak. paisa wapas karo", ["2499", "OD43091234", "26 tarikh", "sham 6 baje", "paisa wapas karo"]],
+  ["other", "Meeting on Friday at 4:30 pm, booking ref MTG-20931. Entry fee 500 per person.", ["500", "Friday", "4:30 pm", "MTG-20931"]],
+  ["notice", "Train 12951 leaves at 17:00 on 30-12-2026. Reach by 4:15 pm. Ticket no 8821993. Fare 1450.", ["1450", "30-12-2026", "17:00", "4:15 pm", "8821993"]],
+];
+test.each(ALL)("everything is found in a %s: %s", (kind, text, expected) =>
+  expect(chooseFacts(kind, text, null, TODAY).filter((f) => f.included).map((f) => f.quote)).toEqual(expected));
+
+test("with a promised date, the other facts are listed but not ticked", () => {
+  const facts = chooseFacts("complaint", "I paid ₹4,999 on 2 December at 5 pm and got a ₹200 coupon. You promised it by 12 December.", null, TODAY);
+  expect(facts.map((f) => [f.quote, f.included])).toEqual([["₹4,999", true], ["by 12 December", true], ["₹200", false], ["2 December", false], ["5 pm", false]]);
+});
+
 test("a complaint's other amounts and dates are not a change", () => {
   const text = "I paid ₹4,999 on 2 December and got a ₹200 coupon. You promised it by 12 December.";
   expect(check(text, "You have a ₹200 coupon from 2 December.", "complaint").show).toEqual({ "₹4,999": "not_found", "by 12 December": "not_found" });

@@ -12,10 +12,11 @@ const REQUEST = `request: the one thing the writer asks someone to do, such as r
 export function factsPrompt(kind: Kind, text: string, marker: string) {
   const mustKeep =
     kind === "complaint" || kind === "note"
-      ? `main_amount: the amount of money the problem is about, such as the price to be refunded or the wrong charge. Not a coupon, a side cost or a fee that the writer does not dispute. Copy only the amount, with its currency sign or word.
-promised_date: the date by which the company or its agent promised to act. Not the date of buying, visiting or writing. Copy only the date.
+      ? `main_amount: the amount of money the problem is about, such as the price to be refunded or the wrong charge. Not a coupon, a side cost or a fee that the writer does not dispute. Copy only the amount, with its currency sign or word if it has one. People often write just a number, such as "I paid 850".
+promised_date: the date by which the company or its agent promised to act. Not the date of buying, visiting or writing. It can also be a day, such as "Monday" or "26 tarikh". Copy only the date.
 `
-      : "";
+      : `amounts: every amount of money in the text, also when it has no currency sign, such as "Entry fee 500". Not times, dates, counts, or train, phone and ticket numbers. Copy only the amount.
+`;
   return { system: `${RULES}\n\nFind:\n${mustKeep}${REQUEST}`, user: wrap("TEXT", text, marker) };
 }
 

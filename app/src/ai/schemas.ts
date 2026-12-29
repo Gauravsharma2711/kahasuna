@@ -13,12 +13,12 @@ export const mustKeepAnswer = z.object({
   promised_date: z.string().nullable(),
   request: z.string().nullable(),
 });
-export const requestOnlyAnswer = z.object({ request: z.string().nullable() });
+export const otherAnswer = z.object({ amounts: z.array(z.string()), request: z.string().nullable() });
 export const requestAnswer = z.object({ status: z.enum(["kept", "changed", "not_found", "not_sure"]), quote: z.string().nullable() });
 
 // What our routes answer. "basic" means: no AI, use the rules.
 export const factsResponse = z.discriminatedUnion("mode", [
-  z.object({ mode: z.literal("ai"), facts: z.array(z.object({ type: z.enum(["amount", "promised_date", "date", "reference", "request"]), quote: z.string() })) }),
+  z.object({ mode: z.literal("ai"), facts: z.array(z.object({ type: z.enum(["amount", "promised_date", "date", "time", "reference", "request"]), quote: z.string() })) }),
   z.object({ mode: z.literal("basic") }),
 ]);
 export const requestCheckResponse = z.union([requestAnswer, z.object({ mode: z.literal("basic") })]);

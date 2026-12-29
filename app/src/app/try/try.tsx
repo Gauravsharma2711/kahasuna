@@ -10,7 +10,7 @@ import { KINDS, type CheckResult, type Fact, type Kind, type Mode } from "@/engi
 const KIND_NAMES: Record<Kind, string> = {
   complaint: "Complaint and reply", note: "Customer message and note", summary: "Text and AI summary", notice: "Notice and forward", other: "Anything else",
 };
-const TYPE_NAMES = { amount: "Amount", promised_date: "Promised date", date: "Date", reference: "Reference number", request: "Request" };
+const TYPE_NAMES = { amount: "Amount", promised_date: "Promised date", date: "Date", time: "Time", reference: "Reference number", request: "Request" };
 const STATUS_NAMES = { kept: "✓ Kept", changed: "≠ Changed", not_found: "✗ Not found", not_sure: "? Not sure" };
 const box = "mt-1 w-full rounded border border-gray-500 p-2";
 const button = "mt-3 rounded bg-black px-4 py-2 text-white disabled:opacity-60";
@@ -63,6 +63,7 @@ export function Try() {
       {found && (
         <section className="mt-6">
           <h2 className="text-xl font-bold">Facts found ({found.mode === "ai" ? "with AI" : "without AI"})</h2>
+          {found.facts.some((f) => !f.included) && <p>We ticked the main ones. Tick any other fact you want to check.</p>}
           {found.facts.length === 0 && <p>No fact found.</p>}
           <ul>
             {found.facts.map((f) => (
@@ -99,7 +100,7 @@ export function Try() {
               <b>Not in the original:</b> {a.quote}{a.sumOf && <>. It equals {a.sumOf.join(" + ")}. They may have been added together.</>}
             </p>
           ))}
-          <p className="mt-3">We check amounts, dates, reference numbers and one request. Please read the rest yourself.</p>
+          <p className="mt-3">We check amounts, dates, times, reference numbers and one request. Please read the rest yourself.</p>
         </section>
       )}
     </main>

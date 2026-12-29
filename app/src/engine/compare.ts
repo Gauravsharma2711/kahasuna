@@ -1,6 +1,7 @@
 // Compares the facts with the rewrite. Code decides about amounts, dates and references. Rules: docs/TECH_SPEC.md, section 5.
 import {
-  findAmounts, findDates, findPlainNumbers, findReferences, findThisReference, hasOpenDate, similarity, unique, type Found,
+  amountSize, findAmounts, findDates, findOpenDays, findPlainNumbers, findReferences, findThisReference, findTimes, hasOpenDate, similarity, unique,
+  type Found,
 } from "./read";
 import type { AddedItem, CheckResult, Fact, FactResult, Kind, Mode, RequestAnswer, Status } from "./types";
 
@@ -21,15 +22,17 @@ export function compareFacts(input: {
   const from = {
     amount: { original: findAmounts(original), rewrite: unique(findAmounts(rewrite)) },
     date: { original: dates, rewrite: unique(sameYears(findDates(rewrite, today), dates, facts)) },
+    time: { original: findTimes(original), rewrite: unique(sameHalves(findTimes(rewrite), [...findTimes(original).map((f) => f.value), ...facts.filter((f) => f.type === "time").map((f) => f.normalized)])) },
     reference: { original: findReferences(original, today), rewrite: unique(findReferences(rewrite, today)) },
   };
-  const group = (fact: Fact) => (fact.type === "promised_date" ? "date" : fact.type) as "amount" | "date" | "reference" | "request";
+  const group = (fact: Fact) => (fact.type === "promised_date" ? "date" : fact.type) as "amount" | "date" | "time" | "reference" | "request";
 
   const results = shown.map((fact): FactResult => {
     const type = group(fact);
     if (type === "request") return requestResult(fact, input.request, rewrite);
+    if (isOpenDay(fact)) return { factId: fact.id, ...compareOpenDay(fact, rewrite, today) };
     const known = new Set([...from[type].original.map((f) => f.value), ...facts.filter((f) => group(f) === type).map((f) => f.normalized)]);
-    const same = shown.filter((f) => group(f) === type);
+    const same = shown.filter((f) => group(f) === type && !isOpenDay(f));
     const answer =
       type === "reference"
         ? compareReference(fact, same, from.reference.rewrite, known, rewrite)
@@ -49,12 +52,12 @@ type Answer = Omit<FactResult, "factId">;
 const answer = (status: Status, reason: string, rewriteQuote: string | null = null): Answer => ({ status, rewriteQuote, reason });
 
 /** Amounts and dates. */
-function compareValue(fact: Fact, same: Fact[], found: Found[], known: Set<string>, noun: "amount" | "date", rewrite: string, today: Date): Answer {
+function compareValue(fact: Fact, same: Fact[], found: Found[], known: Set<string>, noun: "amount" | "date" | "time", rewrite: string, today: Date): Answer {
   const match = found.find((f) => f.value === fact.normalized);
   if (match) return answer("kept", `The same ${noun} is there.`, match.quote);
   if (noun === "amount" && findPlainNumbers(rewrite, today).some((f) => f.value === fact.normalized))
     return answer("not_sure", "The same number is there, but without a currency sign.");
-  if (noun === "date" && !found.length && hasOpenDate(rewrite)) return answer("not_sure", "There is a time, but no fixed date.");
+  if (noun === "date" && !found.length && hasOpenDate(rewrite, today)) return answer("not_sure", "There is a time, but no fixed date.");
 
   const fresh = found.filter((f) => !known.has(f.value));
   if (same.length === 1) {
@@ -67,6 +70,25 @@ function compareValue(fact: Fact, same: Fact[], found: Found[], known: Set<strin
   if (!fresh.length) return answer("not_found", `This ${noun} is not there.`);
   if (missing.length === 1 && fresh.length === 1) return answer("changed", `The ${noun} is different.`, fresh[0].quote);
   return answer("not_sure", `More than one ${noun} could belong to this fact.`);
+}
+
+const isOpenDay = (fact: Fact) => /^(?:week|word|day):/.test(fact.normalized);
+
+/** "Friday", "26 tarikh" or "tomorrow". Never guessed: only the same words, or a clearly different day, get an answer. */
+function compareOpenDay(fact: Fact, rewrite: string, today: Date): Answer {
+  const kind = fact.normalized.split(":")[0];
+  const days = unique(findOpenDays(rewrite, today)).filter((d) => d.value.startsWith(`${kind}:`));
+  const dates = unique(findDates(rewrite, today));
+  if (kind === "word") {
+    return days.length || dates.length || hasOpenDate(rewrite, today)
+      ? answer("not_sure", "Words like this depend on the day they were written. Please check the day yourself.")
+      : answer("not_found", "There is no date.");
+  }
+  const match = days.find((d) => d.value === fact.normalized);
+  if (match) return answer("kept", "The same day is there.", match.quote);
+  if (days.length === 1 && !dates.length) return answer("changed", "The day is different.", days[0].quote);
+  if (days.length || dates.length || hasOpenDate(rewrite, today)) return answer("not_sure", "There is a date, but the original gives only the day.");
+  return answer("not_found", "There is no date.");
 }
 
 function compareReference(fact: Fact, same: Fact[], found: Found[], known: Set<string>, rewrite: string): Answer {
@@ -102,15 +124,24 @@ function sameYears(found: Found[], original: Found[], facts: Fact[]): Found[] {
   });
 }
 
+/** "6 baje" and "6 pm" are the same time when one of them does not say morning or evening. */
+function sameHalves(found: Found[], known: string[]): Found[] {
+  const clock = (value: string) => `${Number(value.slice(0, 2)) % 12}${value.slice(2, 5)}`;
+  return found.map((f) => {
+    const twin = known.includes(f.value) ? f.value : known.find((k) => clock(k) === clock(f.value) && (k.endsWith("?") || f.value.endsWith("?")));
+    return twin ? { ...f, value: twin } : f;
+  });
+}
+
 /** F24: what the rewrite has and the original does not. A value already shown as changed is left out. */
 function findAdded(
-  from: Record<"amount" | "date" | "reference", { original: Found[]; rewrite: Found[] }>,
+  from: Record<"amount" | "date" | "time" | "reference", { original: Found[]; rewrite: Found[] }>,
   facts: Fact[],
   group: (f: Fact) => string,
   results: FactResult[],
 ): AddedItem[] {
   const changed = new Set(results.filter((r) => r.status === "changed").map((r) => r.rewriteQuote));
-  return (["amount", "date", "reference"] as const).flatMap((type) => {
+  return (["amount", "date", "time", "reference"] as const).flatMap((type) => {
     const known = new Set([...from[type].original.map((f) => f.value), ...facts.filter((f) => group(f) === type).map((f) => f.normalized)]);
     return from[type].rewrite
       .filter((f) => !known.has(f.value) && !changed.has(f.quote))
@@ -118,14 +149,16 @@ function findAdded(
   });
 }
 
+const currency = (value: string) => (value.includes(":") ? value.split(":")[0] : "inr");
+
 /** F15: the fewest amounts from the original that add up to this one. */
 export function findSum(value: string, amounts: Found[]): string[] | null {
   if (amounts.length < 2 || amounts.length > 6) return null;
   let best: Found[] | null = null;
   for (let bits = 1; bits < 1 << amounts.length; bits++) {
     const part = amounts.filter((_, i) => bits & (1 << i));
-    const sum = part.reduce((total, a) => total + Number(a.value), 0);
-    if (part.length >= 2 && sum === Number(value) && (!best || part.length < best.length)) best = part;
+    const sum = part.reduce((total, a) => total + amountSize(a.value), 0);
+    if (part.length >= 2 && sum === amountSize(value) && part.every((a) => currency(a.value) === currency(value)) && (!best || part.length < best.length)) best = part;
   }
   return best && best.map((a) => a.quote);
 }

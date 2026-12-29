@@ -60,7 +60,7 @@ On your own computer they live in one Git-ignored file, `.env` in the repo root.
 
 ```ts
 type Kind = "complaint" | "note" | "summary" | "notice" | "other";
-type FactType = "amount" | "promised_date" | "date" | "reference" | "request";
+type FactType = "amount" | "promised_date" | "date" | "time" | "reference" | "request";
 type Status = "kept" | "changed" | "not_found" | "not_sure";
 type Mode = "ai" | "basic" | "sample";
 
@@ -81,7 +81,7 @@ interface FactResult {
 }
 
 interface AddedItem {
-  type: "amount" | "date" | "reference";
+  type: "amount" | "date" | "time" | "reference";
   quote: string;            // exact words from the rewrite
   sumOf: string[] | null;   // quotes from the original, when F15 finds a sum
 }
@@ -111,7 +111,8 @@ A kind changes only the labels, the sample and the message templates. The engine
 | `notice` | Official notice / Forwarded message | Up to 8 | The notice has {total} facts. The forward has {kept}. |
 | `other` | Original / Rewritten version | Up to 8 | The original has {total} facts. The rewrite has {kept}. |
 
-- "Up to 8" means every amount, fixed date and reference number, plus one request or action if there is one. If there are more than 8, say so and let the user choose.
+- For `complaint` and `note`, everything else that was read is listed too, but not ticked. If nobody promised a date, the ordinary dates and times are ticked.
+- "Up to 8" means every amount, date, time and reference number, plus one request or action if there is one. If there are more than 8, say so and let the user choose.
 - Under the headline, always show the count for each status, such as "3 kept, 2 not sure, 1 not found".
 - Use "thing" or "fact" in the singular when the total is 1.
 - If no fact is found, say so and let the user type one. Never show "0 of 0".
@@ -133,7 +134,9 @@ A kind changes only the labels, the sample and the message templates. The engine
 
 - Read: `₹4,999`, `Rs 4999`, `Rs. 4,999.00`, `INR 4999`, `4999 rupees`, `5k`, `1.5 lakh`, `2 hazaar`.
 - Store as whole paise, so ₹4,999 becomes `499900`.
-- Ignore plain numbers with no currency word or sign, except when the user types one into the amount card, or when the rewrite has exactly the same number (then the status is `not_sure`).
+- Also read a plain number as an amount when it has commas (`5,499`), when it is beside a money word (`I paid 850`, `fee 500`, `2499 kat gaya`), when the AI picks it, or when the user types it into the amount card. In a complaint or note with no other amount, offer the largest plain number.
+- Read `$`, `€`, `£` and AED too. The currency is part of the value, so $120 is not ₹120.
+- Ignore other plain numbers. If the rewrite has exactly the same number without a money word, the status is `not_sure`.
 
 | In the rewrite | Status |
 | --- | --- |
@@ -153,6 +156,7 @@ These rules are for every fixed date.
 - If the year is missing, choose the year that puts the date closest to today. If only one of the two texts gives the year, the same day and month is the same date.
 - Store as `YYYY-MM-DD`.
 - Relative words such as `kal`, `parso`, `tomorrow`, `soon` or `in 5 days` have no fixed date.
+- `Friday`, `26 tarikh` and `tomorrow` are shown as facts, but code never turns them into a date. The same weekday or day number is `kept`, and one other weekday is `changed`. Against a full date, the status is `not_sure`. `Tomorrow`, `kal` and similar words are `not_sure` if the rewrite has any date.
 
 | In the rewrite | Status |
 | --- | --- |
@@ -164,9 +168,17 @@ These rules are for every fixed date.
 
 *Kal* can mean yesterday or tomorrow. Never guess it.
 
+### Time
+
+Added on 29 December, after Gaurav's first test.
+
+- Read: `5:30 pm`, `6:45 AM`, `17:00`, `6 baje`, `sham 6 baje`, `9:20 in the night`. Store as `HH:MM`.
+- `6 baje` does not say morning or evening, so it matches both 6 am and 6 pm.
+- Use the same table as for dates.
+
 ### Reference number
 
-- A reference has at least 5 characters and contains a digit. It follows a word such as order, ticket, complaint, booking, PNR, policy or ref, or it mixes letters and digits.
+- A reference has at least 5 characters and contains a digit. After words such as "receipt no", 4 digits are enough. It follows a word such as order, ticket, complaint, booking, PNR, policy or ref, or it mixes letters and digits.
 - Compare in capitals without spaces or hyphens.
 
 | In the rewrite | Status |
@@ -469,7 +481,7 @@ The look is decided in phase P3 and recorded in `docs/DESIGN.md`. Until then, us
 
 Two lines are always on the page:
 
-- "We check amounts, dates, reference numbers and one request. Please read the rest yourself."
+- "We check amounts, dates, times, reference numbers and one request. Please read the rest yourself."
 - On every kind except `complaint`: "We tested this on complaints only. Do not use it for medical or legal documents."
 
 ## 13. Feature rules
@@ -550,7 +562,7 @@ Make an `.ics` file in the browser: a whole-day event on the promised date, titl
 
 ### F24. What was added
 
-- List each amount, fixed date and reference number in the rewrite that is not in the original. Use the same cleaning as section 5.
+- List each amount, fixed date, time and reference number in the rewrite that is not in the original. Use the same cleaning as section 5.
 - Leave out a value already shown as `changed`, so nothing appears twice.
 - Use the words "Not in the original". Do not call it wrong or invented: a new ticket number can be correct.
 - It does not change the score. Show the F15 line with it when an amount looks added up.

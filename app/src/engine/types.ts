@@ -1,6 +1,6 @@
 export const KINDS = ["complaint", "note", "summary", "notice", "other"] as const;
 export type Kind = (typeof KINDS)[number];
-export type FactType = "amount" | "promised_date" | "date" | "reference" | "request";
+export type FactType = "amount" | "promised_date" | "date" | "time" | "reference" | "request";
 export type Status = "kept" | "changed" | "not_found" | "not_sure";
 export type Mode = "ai" | "basic" | "sample";
 
@@ -21,7 +21,7 @@ export interface FactResult {
 }
 
 export interface AddedItem {
-  type: "amount" | "date" | "reference";
+  type: "amount" | "date" | "time" | "reference";
   quote: string;
   sumOf: string[] | null; // quotes from the original
 }

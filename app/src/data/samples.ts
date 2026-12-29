@@ -103,5 +103,6 @@ export function checkSample(kind: Kind, today = new Date()): CheckResult {
   const { original, rewrite, request, requestAnswer } = SAMPLES[kind];
   const facts = chooseFacts(kind, original, null, today).filter((f) => f.type !== "request");
   if (request) facts.push({ id: `request-${facts.length + 1}`, type: "request", quote: request, normalized: request, included: true, editedByUser: false });
+  facts.sort((a, b) => Number(b.included) - Number(a.included)); // the ticked ones first
   return compareFacts({ kind, mode: "sample", facts, original, rewrite, request: requestAnswer, today });
 }

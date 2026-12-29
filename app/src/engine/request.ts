@@ -2,7 +2,7 @@
 import type { RequestAnswer } from "./types";
 
 const ACTIONS: Record<string, RegExp> = {
-  refund: /refund|reimburs|money back|pay (?:me|us) back|\b(?:return|send back)\b[^.]*\b(?:money|deposit|advance|amount|fee|payment)|(?:paisa|paise|payment|advance|deposit|ek)\b[^.]*\b(?:wapas|bhej)|रिफंड|पैसे? वापस/i,
+  refund: /refund|give (?:it|my money|the money) back|reimburs|money back|pay (?:me|us) back|\b(?:return|send back)\b[^.]*\b(?:money|deposit|advance|amount|fee|payment)|(?:paisa|paise|payment|advance|deposit|ek)\b[^.]*\b(?:wapas|bhej)|रिफंड|पैसे? वापस/i,
   replace: /replac|exchange|badal|\b(?:naya|nayi|new)\b[^.]*\b(?:de do|dijiye|dedo|chahiye)|बदल/i,
   repair: /repair|\bfix(?:ed|ing)?\b|theek kar|thik kar|working condition|lens dobara|ठीक कर/i,
   cancel: /cancel|\bclose the\b|band kar|रद्द/i,
@@ -13,9 +13,10 @@ const ACTIONS: Record<string, RegExp> = {
   send: /\bsen[dt]\b|\bsending\b|deliver|bhej|pahuncha|भेज/i,
   submit: /submit|jama kar|जमा/i,
   check: /\b(?:check|test|inspect)\b (?:kar|the meter)|जांच|जाँच/i,
+  release: /releas/i,
   confirm: /\bconfirm|\breply\b|\bshare\b/i,
 };
-const ASK = /\b(?:please|pls|plz|kindly|request you|want you to|i want|i need|we need|wants?|chahiye|dijiye|dijiyega|kijiye|kar ?do|de ?do|karo|karao|karwao|karwa ?do|bhejo|kripya|lagaiye)\b|कृपया|दीजिए|चाहिए|करें/i;
+const ASK = /\b(?:please|pls|plz|kindly|request you|want you to|i want|i need|we need|need|give (?:it|me)|wants?|chahiye|dijiye|dijiyega|kijiye|kar ?do|de ?do|karo|karao|karwao|karwa ?do|bhejo|kripya|lagaiye)\b|कृपया|दीजिए|चाहिए|करें/i;
 const IMPERATIVE = /^(?:refund|return|replace|repair|fix|cancel|correct|reverse|restore|send|deliver|submit|confirm|share|call|close|bring|pay)\b/i;
 const REFUSE = /\b(?:not looking for|do not want|don'?t want|not asking for|nahi chahiye|nahin chahiye|mat)\b/i;
 const NEGATIVE = /\b(?:not|cannot|can'?t|unable|won'?t|declin\w*|reject\w*|nahi|nahin|refus\w*)\b|नहीं/i;

@@ -2,7 +2,7 @@
 // Started as a copy of research/src/scoring.py; a test checks that both agree on our research notes.
 
 export interface Found {
-  value: string; // paise, YYYY-MM-DD, or a cleaned reference
+  value: string; // paise, YYYY-MM-DD, a time such as 17:30, or a cleaned reference
   start: number;
   end: number;
   quote: string; // exact words from the text
@@ -23,7 +23,20 @@ const AMOUNT = new RegExp(
     `|(?<![\\p{L}\\p{M}\\p{N}_.,-])(?<c>${NUMBER})\\s?(?:(?:rs|inr|rupees?|rupaye|rupaiye)(?!${W})|रु\\.|रुपये|रुपए|रुपया|/-)`,
   "giu",
 );
-const PLAIN = new RegExp(`(?<![\\p{L}\\p{M}\\p{N}_.,#/-])${NUMBER}(?![\\p{L}\\p{M}\\p{N}_%/-])`, "gu");
+const PLAIN = new RegExp(`(?<![\\p{L}\\p{M}\\p{N}_.,#/-])\\d(?:,?\\d)*(?:\\.\\d+)?(?![\\p{L}\\p{M}\\p{N}_%/-])`, "gu");
+
+const FOREIGN = new RegExp(
+  `(?<s1>us\\$|\\$|€|£|\\b(?:usd|eur|gbp|aed)\\b)\\s*(?<n1>${NUMBER})|(?<![\\p{L}\\p{M}\\p{N}_.,-])(?<n2>${NUMBER})\\s?(?<s2>\\$|€|£|usd|dollars?|eur|euros?|gbp|pounds?|aed|dirhams?)(?!${W})`,
+  "giu",
+);
+// A money word, then at most three small words, then the number: "charged me 3200", "bill of 3,200", "fare: 1450"
+const MONEY_BEFORE =
+  /\b(?:paid|pay|paying|costs?|charged?|charges|fees?|fare|price|priced|bill|amount|total|refund(?:ed)?|worth|deducted|debited|credited|spent|advance|deposit|balance|emi|rent|salary|budget|fine|penalty|paise|paisa|kharcha|keemat|kimat|instead of|up from|down from)\b(?:[\s:=-]+(?:me|us|you|them|him|her|is|was|of|a|an|the|about|around|only|just|extra|total|full|already|nearly|almost|approx|approximately|back|hai|tha|thi|ka|ke|ki|ko)\b){0,3}[\s:=-]+$/i;
+// Or the number first: "2499 kat gaya", "500 per person", "850 will be refunded"
+const MONEY_AFTER =
+  /^\s*(?:(?:only|extra|total)\s+)?(?:ka|ke|ki|kat|kate|kaat|diye|diya|de diye|bhare|bhara|lage|lag|liye|pay|paid|jama|wapas|refund|deducted|debited|charged|credited|advance|per (?:person|head|month|day|night|ticket)|each|in cash|(?:will|has|have|was|were|is) (?:be |been )?(?:refund|return|credit|debit|deduct|charg|paid|pay))/i;
+const NOT_MONEY =
+  /^\s*(?:%|percent|days?|weeks?|months?|years?|hours?|hrs?|min(?:ute)?s?|times?|people|persons|rooms?|tickets?|items?|nights?|seats?|copies|km|kms|kg|kgs|gm|ml|gb|mb|points?|marks|pages?|steps|users|followers|views|words|units|sq|din|mahine|saal|baar|log|baje|bje|tarikh|tareekh|tak)\b/i;
 
 const MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
 const HINDI_MONTHS: Record<string, number> = {
@@ -60,11 +73,11 @@ const MIXED = new RegExp(
 );
 const MEASURE = /^\d+(?:ml|l|ltr|gb|mb|tb|km|kms|kg|kgs|gm|gms|g|mg|w|kw|v|mah|hz|mhz|cm|mm|ft|sqft|inch|px|hrs?|mins?|days?|am|pm)$/i;
 const AFTER_WORD = new RegExp(
-  "(?:\\b(?:(?:order|ticket|complaint|booking|pnr|policy|ref|reference|tracking|agreement|application|registration|service request|sr|docket|awb)\\b" +
+  "(?:\\b(?:(?:order|ticket|complaint|booking|pnr|policy|ref|reference|tracking|agreement|application|registration|service request|sr|docket|awb|trip|token|admission|employee|enrol+ment)\\b" +
     "(?:\\s+(?:id|no|number|num))?|(?:bill|receipt|case|claim|request|invoice|form|job|consumer|membership|roll)\\s+(?:id|no|number|num))\\b" +
     "|(?:ऑर्डर|बुकिंग|टिकट|शिकायत|पॉलिसी|पीएनआर)(?:\\s+(?:नंबर|नम्बर|संख्या|आईडी))?)" +
     "(?:\\s+(?:is|was|hai|tha))?[\\s.:#*]*" +
-    `(?<ref>(?:[A-Za-z]{1,5}[\\s-])?\\d{5,}|(?=[A-Za-z]*\\d)(?=\\d*[A-Za-z])[A-Za-z0-9]{5,}|(?=[A-Za-z0-9/-]*\\d)[A-Za-z0-9]+(?:[/-][A-Za-z0-9]+)+)(?!${W}|,\\d)`,
+    `(?<ref>(?<=(?:id|no|number|num|नंबर)[\\s.:#*]*)\\d{4,}(?![\\d/-])|(?:[A-Za-z]{1,5}[\\s-])?\\d{5,}|(?=[A-Za-z]*\\d)(?=\\d*[A-Za-z])[A-Za-z0-9]{5,}|(?=[A-Za-z0-9/-]*\\d)[A-Za-z0-9]+(?:[/-][A-Za-z0-9]+)+)(?!${W}|,\\d)`,
   "giu",
 );
 
@@ -139,8 +152,38 @@ export function findDates(text: string, today: Date): Found[] {
   }
 }
 
-/** Every amount with a currency word, sign or size word, in paise. */
+/** Every amount: with a currency sign, with a size word such as "5k", with commas such as "5,499", or beside a money word, as in "I paid 850". In paise. */
 export function findAmounts(text: string): Found[] {
+  const signed = [...findSigned(text), ...findForeign(text)];
+  const plain = blank(plainDigits(text), [...signed, ...findTimes(text), ...[...plainDigits(text).matchAll(AFTER_WORD)].map((m) => ({ start: m.index, end: m.index + m[0].length }))]);
+  const money = [...plain.matchAll(PLAIN)]
+    .map((m) => ({ value: paise(m[0]), start: m.index, end: m.index + m[0].length, quote: text.slice(m.index, m.index + m[0].length) }))
+    .filter((f) => {
+      const rupees = Number(f.value) / 100;
+      const before = plain.slice(0, f.start);
+      const after = plain.slice(f.end);
+      if (rupees < 10 || rupees >= 1e8 || NOT_MONEY.test(after)) return false;
+      const year = /^(?:19|20)\d\d$/.test(f.quote);
+      return MONEY_BEFORE.test(before) || /^\d{1,3}(?:,\d{2,3})+/.test(f.quote) || (rupees >= 100 && !year && MONEY_AFTER.test(after));
+    });
+  return [...signed, ...money].sort((a, b) => a.start - b.start);
+}
+
+// Another currency keeps its name in the value, so $120 is never the same as ₹120.
+function findForeign(text: string): Found[] {
+  return [...plainDigits(text).matchAll(FOREIGN)].map((m) => {
+    const g = m.groups!;
+    const sign = (g.s1 ?? g.s2).toLowerCase();
+    const code = /^(?:\$|us|dol)/.test(sign) ? "usd" : /^(?:€|eur)/.test(sign) ? "eur" : /^(?:£|gbp|pound)/.test(sign) ? "gbp" : "aed";
+    const words = withoutStop(m[0]);
+    return { value: `${code}:${paise(g.n1 ?? g.n2)}`, start: m.index, end: m.index + words.length, quote: text.slice(m.index, m.index + words.length) };
+  });
+}
+
+/** The size of an amount without its currency, for sorting. */
+export const amountSize = (value: string) => Number(value.replace(/^\w+:/, ""));
+
+function findSigned(text: string): Found[] {
   return [...plainDigits(text).matchAll(AMOUNT)].map((match) => {
     const g = match.groups!;
     const size = SIZES[(g.as ?? g.bs ?? "").toLowerCase()] ?? 1;
@@ -156,9 +199,71 @@ const paise = (number: string, size = 1) => String(Math.round(Number(number.repl
 
 export const cleanReference = (reference: string) => plainDigits(reference).replace(/[\s/-]/g, "").toUpperCase();
 
+const TIME = new RegExp(
+  `(?<![\\p{L}\\p{M}\\p{N}_:.,/-])(?:(?<part>subah|savere|dopahar|dopaher|shaam|sham|raat|सुबह|दोपहर|शाम|रात)(?: ke| ko| को| के)?\\s+)?` +
+    `(?:(?<h1>\\d{1,2})[:.](?<n1>\\d\\d)\\s?(?<ap1>[ap]\\.?m\\b\\.?)|(?<h2>\\d{1,2})\\s?(?<ap2>[ap]\\.?m\\b\\.?)` +
+    `|(?<h3>\\d{1,2})(?:[:.](?<n3>\\d\\d))?\\s?(?:baje|bje|o'?clock|बजे)|(?<h4>\\d{1,2}):(?<n4>\\d\\d)(?::\\d\\d)?)` +
+    `(?:\\s+(?:in the |at )?(?<late>morning|afternoon|evening|night|subah|dopahar|shaam|sham|raat))?(?![\\p{L}\\p{N}_:])`,
+  "giu",
+);
+
+/** Every clock time, as HH:MM. "6 baje" does not say morning or evening, so its value ends with "?". */
+export function findTimes(text: string): Found[] {
+  const found: Found[] = [];
+  for (const m of plainDigits(text).matchAll(TIME)) {
+    const g = m.groups!;
+    let hour = Number(g.h1 ?? g.h2 ?? g.h3 ?? g.h4);
+    const minute = Number(g.n1 ?? g.n3 ?? g.n4 ?? 0);
+    if (hour > 24 || minute > 59) continue;
+    let half = (g.ap1 ?? g.ap2)?.[0].toLowerCase();
+    const part = (g.part ?? g.late)?.toLowerCase();
+    if (!half && part && hour <= 12) half = /^(?:subah|savere|सुबह|morning)$/.test(part) || (/^(?:raat|रात|night)$/.test(part) && (hour === 12 || hour < 5)) ? "a" : "p";
+    if (half && hour <= 12) hour = (hour % 12) + (half === "p" ? 12 : 0);
+    const open = !half && hour >= 1 && hour <= 12;
+    const words = m[0].trimEnd().replace(/(?<=[ap]m)\.$/i, ""); // "5 pm." at the end of a sentence
+    found.push({
+      value: `${String(hour % 24).padStart(2, "0")}:${String(minute).padStart(2, "0")}${open ? "?" : ""}`,
+      start: m.index, end: m.index + words.length, quote: text.slice(m.index, m.index + words.length),
+    });
+  }
+  return found;
+}
+
+const WEEKDAYS = ["sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday"];
+const HINDI_DAYS: Record<string, number> = {
+  ravivar: 0, itvaar: 0, itwar: 0, somvar: 1, somwar: 1, mangalvar: 2, mangalwar: 2, budhvar: 3, budhwar: 3, guruvar: 4, guruwar: 4,
+  shukravar: 5, shukrawar: 5, shanivar: 6, shaniwar: 6, "रविवार": 0, "सोमवार": 1, "मंगलवार": 2, "बुधवार": 3, "गुरुवार": 4, "शुक्रवार": 5, "शनिवार": 6,
+};
+const DAY = new RegExp(
+  `(?<!${W})(?:(?<week>${WEEKDAYS.join("|")}|${Object.keys(HINDI_DAYS).join("|")})` +
+    "|(?<!(?:till|until|by the|as of)\\s)(?<word>day after tomorrow|tomorrow|tonight|today|yesterday|parson?|kal|aaj|कल|परसों|आज)(?!\\s+(?:tak|तक))" +
+    `|(?:the\\s+)?(?<dom>\\d{1,2})(?:st|nd|rd|th|\\s+(?:tarikh|tareekh|तारीख)))(?!${W})`,
+  "giu",
+);
+
+/**
+ * Days that are not a full date: "Friday", "tomorrow", "26 tarikh". Shown to the user, but never turned into a date.
+ * A weekday written beside its date, as in "Friday, 2 January", is left out.
+ */
+export function findOpenDays(text: string, today: Date): Found[] {
+  const dates = findDates(text, today);
+  const rest = blank(plainDigits(text), dates);
+  return [...rest.matchAll(DAY)].flatMap((m) => {
+    const { week, word, dom } = m.groups!;
+    const start = m.index;
+    const end = start + m[0].length;
+    if (dates.some((d) => /^[\s,(.-]*(?:the )?$/i.test(text.slice(end, Math.max(end, d.start))) && d.start >= end) ||
+        dates.some((d) => d.end <= start && /^[\s,(.-]*$/.test(text.slice(d.end, start)))) return [];
+    if (dom && (Number(dom) < 1 || Number(dom) > 31)) return [];
+    const low = week?.toLowerCase();
+    const value = low ? `week:${HINDI_DAYS[low] ?? WEEKDAYS.indexOf(low)}` : dom ? `day:${Number(dom)}` : `word:${word.toLowerCase()}`;
+    return [{ value, start, end, quote: text.slice(start, end) }];
+  });
+}
+
 /** Every reference number, in capitals without spaces or hyphens. Pass a date so that dates are not read as references. */
 export function findReferences(text: string, today: Date): Found[] {
-  let rest = blank(plainDigits(text), [...findAmounts(text), ...findDates(text, today)]);
+  let rest = blank(plainDigits(text), [...findAmounts(text), ...findDates(text, today), ...findTimes(text)]);
   const make = (start: number, words: string): Found => {
     const end = start + words.length;
     return { value: cleanReference(words), start, end, quote: text.slice(start, end) };
@@ -166,7 +271,7 @@ export function findReferences(text: string, today: Date): Found[] {
   const after = (from: string) =>
     [...from.matchAll(AFTER_WORD)]
       .map((m) => make(m.index + m[0].length - m.groups!.ref.length, m.groups!.ref))
-      .filter((f) => f.value.length >= 5);
+      .filter((f) => f.value.length >= 4);
   const slashed = after(rest).filter((f) => f.quote.includes("/"));
   rest = blank(rest, slashed);
   const mixed = [...rest.matchAll(MIXED)].filter((m) => !MEASURE.test(m[0])).map((m) => make(m.index, m[0])).filter((f) => f.value.length >= 5);
@@ -179,9 +284,12 @@ export function mainReference(text: string, references: Found[]): Found | undefi
   return references.find((r) => named.test(text.slice(0, r.start))) ?? references[0];
 }
 
+/** Runs of 8 or more digits, such as phone and account numbers, also when they are split by spaces. */
+export const LONG_NUMBER = /\+?\d(?:[\s().-]{0,2}\d){7,}/g;
+
 /** Numbers with no currency word or sign, as paise. Only used to say "not sure". */
 export function findPlainNumbers(text: string, today: Date): Found[] {
-  const spans = [...findAmounts(text), ...findDates(text, today), ...findReferences(text, today)];
+  const spans = [...findAmounts(text), ...findDates(text, today), ...findTimes(text), ...findReferences(text, today)];
   return [...blank(plainDigits(text), spans).matchAll(PLAIN)].map((m) => ({
     value: paise(m[0]),
     start: m.index,
@@ -191,7 +299,8 @@ export function findPlainNumbers(text: string, today: Date): Found[] {
 }
 
 /** "in 5 days", "kal" or "by the 18th": a time is given, but not a fixed date. */
-export const hasOpenDate = (text: string) => RELATIVE.test(plainDigits(text)) || DAY_ONLY.test(plainDigits(text));
+export const hasOpenDate = (text: string, today: Date) =>
+  RELATIVE.test(plainDigits(text)) || DAY_ONLY.test(plainDigits(text)) || findOpenDays(text, today).some((d) => !d.value.startsWith("day:"));
 
 /** Finds one known reference even when it is written with other spaces or hyphens. */
 export function findThisReference(text: string, value: string): string | null {

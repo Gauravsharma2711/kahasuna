@@ -4,7 +4,7 @@ import { realQuotes, type Suggestion } from "../engine/facts";
 import { askGemini } from "./gemini";
 import { tooMany } from "./limit";
 import { factsPrompt, requestPrompt } from "./prompts";
-import { factsRequest, mustKeepAnswer, requestAnswer, requestCheckRequest, requestOnlyAnswer } from "./schemas";
+import { factsRequest, mustKeepAnswer, requestAnswer, otherAnswer, requestCheckRequest } from "./schemas";
 
 const basic = () => Response.json({ mode: "basic" });
 
@@ -34,8 +34,9 @@ export async function handleFacts(request: Request): Promise<Response> {
     add("promised_date", answer.promised_date);
     add("request", answer.request);
   } else {
-    const answer = await askGemini(prompt, requestOnlyAnswer);
+    const answer = await askGemini(prompt, otherAnswer);
     if (!answer) return basic();
+    for (const amount of answer.amounts) add("amount", amount);
     add("request", answer.request);
   }
   return Response.json({ mode: "ai", facts: realQuotes(found, maskedText) });
