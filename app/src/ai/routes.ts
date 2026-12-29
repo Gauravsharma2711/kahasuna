@@ -1,5 +1,5 @@
 // What the two AI routes do. Rules: docs/TECH_SPEC.md, section 6. Never log a request body here.
-import type { z } from "zod";
+import { readBody } from "../body";
 import { realQuotes, type Suggestion } from "../engine/facts";
 import { askGemini } from "./gemini";
 import { geminiWait, visitorWait } from "./limit";
@@ -11,16 +11,11 @@ const basic = (wait = geminiWait()) => Response.json(wait ? { mode: "basic", wai
 /** The shared limit comes first, so a request that cannot run is not counted for the visitor. */
 const waiting = (request: Request) => geminiWait() || visitorWait(request);
 
-async function read<T>(request: Request, schema: z.ZodType<T>): Promise<T | null> {
-  const body = await request.json().catch(() => null);
-  return schema.safeParse(body).data ?? null;
-}
-
 const badRequest = () => Response.json({ error: "Please send up to 3,000 characters of text." }, { status: 400 });
 const marker = () => crypto.randomUUID().slice(0, 8);
 
 export async function handleFacts(request: Request): Promise<Response> {
-  const input = await read(request, factsRequest);
+  const input = await readBody(request, factsRequest);
   if (!input) return badRequest();
   const wait = waiting(request);
   if (wait) return basic(wait);
@@ -47,7 +42,7 @@ export async function handleFacts(request: Request): Promise<Response> {
 }
 
 export async function handleRequestCheck(request: Request): Promise<Response> {
-  const input = await read(request, requestCheckRequest);
+  const input = await readBody(request, requestCheckRequest);
   if (!input) return badRequest();
   const wait = waiting(request);
   if (wait) return basic(wait);

@@ -1,4 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
+import { SAMPLES } from "../src/data/samples";
+import { KINDS } from "../src/engine/types";
 
 const fits = (page: Page) => page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth);
 const intro = (page: Page) => page.getByRole("region", { name: "Opening animation" });
@@ -200,6 +202,119 @@ test.describe("with less motion", () => {
     await page.getByLabel("Your message", { exact: true }).fill("Hello there");
     await page.getByRole("button", { name: "Find my facts" }).click();
     await expect(page.getByRole("heading", { name: "We found no facts here" })).toBeVisible();
+  });
+
+  test("with AI off, no text leaves the browser, also after a refresh", async ({ page }) => {
+    const calls: string[] = [];
+    page.on("request", (q) => { if (q.method() === "POST") calls.push(`${new URL(q.url()).pathname} ${q.postData()}`); });
+    await page.goto("/");
+    await page.getByRole("switch", { name: /AI help/ }).click();
+    await page.reload();
+    await expect(page.getByRole("switch", { name: /AI help is off/ })).not.toBeChecked();
+    await page.getByRole("button", { name: "Use my own text" }).click();
+    await page.getByLabel("Your message", { exact: true }).fill("Order KH-48213 for ₹4,999. Please refund the money.");
+    await page.getByRole("button", { name: "Find my facts" }).click();
+    await expect(page.getByText("AI is off. Your text stays in this browser.")).toBeVisible();
+    await reply(page, "Order KH-48213 is noted.");
+    await expect(page.getByRole("heading", { name: /You said 3 things/ })).toBeVisible();
+    await expect(page.getByText("AI is off. Your text stays in this browser.")).toBeVisible();
+    await page.getByRole("button", { name: "Copy", exact: true }).click();
+    // Only the counter: one word each, with no text.
+    for (const call of calls) expect(call).toMatch(/^\/api\/event \{"event":"(check_finished|correction_copied)"\}$/);
+    expect(calls[0]).toBe('/api/event {"event":"check_finished"}');
+  });
+
+  for (const kind of KINDS)
+    test(`the ${kind} sample gives the saved result with AI off and sends nothing`, async ({ page }) => {
+      const calls: string[] = [];
+      page.on("request", (q) => { if (q.method() === "POST") calls.push(q.url()); });
+      await page.goto("/");
+      await page.getByRole("switch", { name: /AI help/ }).click();
+      await page.getByLabel("What are you checking?").selectOption(kind);
+      await page.getByRole("button", { name: "Find my facts" }).click();
+      await page.getByRole("button", { name: /^Check (their|my|the)/ }).click();
+      await expect(page.getByRole("heading", { name: SAMPLES[kind].headline })).toBeVisible();
+      for (const { quote, sumOf } of SAMPLES[kind].added) await expect(page.getByText(`${quote} equals ${sumOf!.join(" + ")}. They may have been added together.`)).toBeVisible();
+      await expect(page.getByText("We tested this on complaints only.")).toBeVisible({ visible: kind !== "complaint" });
+      expect(await fits(page)).toBe(true);
+      expect(calls).toEqual([]);
+    });
+
+  test("a new ticket number is listed and does not change the score", async ({ page }) => {
+    await own(page, "Order KH-48213 for ₹4,999.");
+    await reply(page, "Order KH-48213 for ₹4,999. Your ticket number is TKT-90077.");
+    await expect(page.getByRole("heading", { name: "You said 2 things. Their reply has 2." })).toBeVisible();
+    await expect(page.getByText("TKT-90077 (reference number)")).toBeVisible();
+    await expect(page.getByText("All your facts are there.")).toBeVisible();
+  });
+
+  test("polite, firm and only the facts", async ({ page }) => {
+    await page.goto("/");
+    await page.getByRole("button", { name: "Find my facts" }).click();
+    await page.getByRole("button", { name: "Check their reply" }).click();
+    const send = page.getByRole("link", { name: "Send to WhatsApp" });
+    await page.getByRole("radio", { name: "Polite" }).focus();
+    await page.keyboard.press("ArrowRight");
+    await expect(send).toHaveAttribute("href", /text=Your%20reply%20does%20not%20match/);
+    await page.getByText("Only the facts", { exact: true }).click();
+    await expect(send).toHaveAttribute("href", /text=Please%20also%20include/);
+    expect(await fits(page)).toBe(true);
+  });
+
+  test("a missed fact can be added, and the kind can change without losing the text", async ({ page }) => {
+    await own(page, "Hello, thanks for the call.");
+    await expect(page.getByRole("heading", { name: "We found no facts here" })).toBeVisible();
+    await page.getByText("Add a fact we missed").click();
+    const words = page.getByLabel("The fact", { exact: true });
+    await words.fill("lots");
+    await page.getByRole("button", { name: "Add", exact: true }).click();
+    await expect(page.getByText("We can’t read an amount here.")).toBeVisible();
+    await words.fill("₹750");
+    await page.getByRole("button", { name: "Add", exact: true }).click();
+    await expect(page.getByRole("checkbox", { name: /₹750/ })).toBeChecked();
+    await page.getByRole("button", { name: "Your message", exact: true }).click();
+    await page.getByLabel("What are you checking?").selectOption("summary");
+    await expect(page.getByLabel("The original", { exact: true })).toHaveValue("Hello, thanks for the call.");
+  });
+
+  test("nothing you paste breaks the page: empty, rubbish, too long, code and more than 8 facts", async ({ page }) => {
+    const problems: string[] = [];
+    page.on("pageerror", (error) => problems.push(error.message));
+    page.on("dialog", (d) => { problems.push(d.message()); void d.dismiss(); });
+    await page.goto("/");
+    await page.getByRole("button", { name: "Use my own text" }).click();
+    const text = page.getByLabel("Your message", { exact: true });
+    const find = page.getByRole("button", { name: "Find my facts" });
+    for (const empty of ["", "   \n "]) {
+      await text.fill(empty);
+      await expect(find).toBeDisabled();
+    }
+    await text.fill("Refund ₹500. " + "a".repeat(5000));
+    await expect(page.getByText("This text has 5,013 characters.")).toBeVisible();
+    await expect(find).toBeDisabled();
+    for (const rubbish of ["asdf;;;///\\\\ %%% {{}} 😀😀", "<img src=x onerror=alert(1)><script>alert(1)</script> ₹900", "﷽".repeat(200), "₹".repeat(3000), "9".repeat(3000)]) {
+      await text.fill(rubbish);
+      await find.click();
+      await expect(page.getByText("Add a fact we missed")).toBeVisible();
+      expect(await fits(page)).toBe(true);
+      await page.getByRole("button", { name: "Your message", exact: true }).click();
+    }
+    await page.getByLabel("What are you checking?").selectOption("summary");
+    await page.getByLabel("The original", { exact: true }).fill(Array.from({ length: 12 }, (_, i) => `Item ${i + 1} costs ₹${(i + 1) * 110}.`).join(" "));
+    await find.click();
+    await expect(page.getByText("We found 12 facts and ticked 8 of them.")).toBeVisible();
+    expect(problems).toEqual([]);
+  });
+
+  test("the page is protected, and its rules block nothing it needs", async ({ page }) => {
+    const problems: string[] = [];
+    page.on("console", (m) => { if (m.type() === "error") problems.push(m.text()); });
+    const headers = (await page.goto("/"))!.headers();
+    expect(headers["content-security-policy"]).toContain("connect-src 'self'");
+    expect(headers["x-content-type-options"]).toBe("nosniff");
+    expect(headers["x-powered-by"]).toBeUndefined();
+    await page.getByRole("button", { name: "Find my facts" }).click();
+    expect(problems).toEqual([]);
   });
 
   test("a card opens the checker with its own sample and its own warning", async ({ page }) => {

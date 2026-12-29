@@ -64,3 +64,15 @@ test.each([
   ["+65 9123 4567", "6591234567"], ["1800 123 4567", "18001234567"],
   ["12345", null], ["", null], ["call me", null], ["98765x43210", null], ["+", null], ["1234567890123456", null],
 ])("the phone number %s becomes %s", (typed, digits) => expect(phoneDigits(typed)).toBe(digits));
+
+test("polite and firm have the same facts, and the facts alone can be copied too", () => {
+  const result = checkSample("complaint", today);
+  const [polite, firm, facts] = (["polite", "firm", "facts"] as const).map((tone) => correction("complaint", result, new Set(), tone)!);
+  const points = (text: string) => text.split("\n").filter((line) => line.startsWith("- "));
+  expect(points(firm)).toEqual(points(polite));
+  expect(firm).toBe(`Your reply does not match what I reported.
+${points(polite).join("\n")}
+Please send the corrected details in writing and tell me the date by which this will be done.`);
+  expect(facts).toBe("Please also include:\n- by 12 December\n- refund the money to my bank account, not as wallet credit, not A wallet credit of ₹4,999 will be processed soon");
+  expect(firm).not.toMatch(/court|legal|lawyer|police|consumer|regulator|\bor else\b/i);
+});

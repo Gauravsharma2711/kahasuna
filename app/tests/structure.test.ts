@@ -14,5 +14,11 @@ test("the engine uses no React, no Next.js, no AI and no network", () => {
 });
 
 test("no secret is made public, and the held-out complaints are never used", () => {
-  for (const { name, text } of files("src")) expect(text, name).not.toMatch(/NEXT_PUBLIC_|held_out|console\.|localStorage/);
+  for (const { name, text } of files("src")) expect(text, name).not.toMatch(/NEXT_PUBLIC_|held_out|console\./);
+});
+
+test("the browser saves two small choices and never a text", () => {
+  const saved = files("src").flatMap(({ text }) => [...text.matchAll(/(?:local|session)Storage\.setItem\([^)]*\)/g)].map((m) => m[0]));
+  expect(saved.sort()).toEqual(['localStorage.setItem(KEY, "1")', 'sessionStorage.setItem("intro", "1")']);
+  for (const { name, text } of files("src")) expect(text, name).not.toMatch(/indexedDB|document\.cookie/);
 });

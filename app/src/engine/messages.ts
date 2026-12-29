@@ -11,23 +11,26 @@ export function confirmation(facts: Fact[]): string | null {
   return ["Please confirm these points so nothing is missed:", ...ticked.map((f, i) => `${i + 1}. ${LABEL[f.type]}: ${f.quote}`)].join("\n");
 }
 
+/** Polite and firm are for a company. "facts" is only the block of missing facts. */
+export type Tone = "polite" | "firm" | "facts";
+
 /**
  * The correction for a complaint, or the block of missing facts for every other kind. Null when there is nothing to correct.
  * An unsure fact goes in only when its id is in `marked`, which means the user looked and said it is wrong.
  */
-export function correction(kind: Kind, check: Pick<CheckResult, "facts" | "results">, marked: ReadonlySet<string> = new Set()): string | null {
+export function correction(kind: Kind, check: Pick<CheckResult, "facts" | "results">, marked: ReadonlySet<string> = new Set(), tone: Tone = kind === "complaint" ? "polite" : "facts"): string | null {
   const { facts } = check;
   const results = check.results.map((r) => (r.status === "not_sure" && marked.has(r.factId) ? { ...r, status: r.rewriteQuote ? "changed" : "not_found" } : r));
   const said = new Map(facts.map((f) => [f.id, f.quote]));
   const missing = results.filter((r) => r.status === "not_found").map((r) => said.get(r.factId)!);
   const changed = results.filter((r) => r.status === "changed").map((r) => ({ said: said.get(r.factId)!, now: r.rewriteQuote! }));
   if (!missing.length && !changed.length) return null;
-  if (kind !== "complaint") return ["Please also include:", ...missing.map((m) => `- ${m}`), ...changed.map((c) => `- ${c.said}, not ${c.now}`)].join("\n");
+  if (tone === "facts") return ["Please also include:", ...missing.map((m) => `- ${m}`), ...changed.map((c) => `- ${c.said}, not ${c.now}`)].join("\n");
   return [
-    "Thank you for your reply. These points need correcting:",
+    tone === "firm" ? "Your reply does not match what I reported." : "Thank you for your reply. These points need correcting:",
     ...(missing.length ? [`- Not found in your reply: ${missing.join("; ")}`] : []),
     ...changed.map((c) => `- Different in your reply: I said "${c.said}". Your reply says "${c.now}".`),
-    "Please confirm the corrected details in writing.",
+    tone === "firm" ? "Please send the corrected details in writing and tell me the date by which this will be done." : "Please confirm the corrected details in writing.",
   ].join("\n");
 }
 

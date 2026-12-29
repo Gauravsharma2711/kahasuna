@@ -6,6 +6,7 @@ import { readSettings } from "../settings";
 
 export const GEMINI_LIMIT = 15;
 export const VISITOR_LIMIT = 10;
+export const EVENT_LIMIT = 30; // counted events a minute from one visitor
 const WINDOW = 61_000; // a minute, and a second for the trip to Google
 const LONGEST = 3_600_000;
 
@@ -62,13 +63,13 @@ export function restGemini(ms: number, now = Date.now()) {
   s.blockedUntil = Math.max(s.blockedUntil, now + Math.min(Math.max(ms, 1000), LONGEST));
 }
 
-/** Counts this request and returns 0, or returns how long this visitor must wait. */
-export function visitorWait(request: Request, now = Date.now()): number {
+/** Counts this request and returns 0, or returns how long this visitor must wait. AI requests and counted events have their own limits. */
+export function visitorWait(request: Request, use: "ai" | "event" = "ai", now = Date.now()): number {
   const { visitors } = state();
-  const visitor = request.headers.get("x-forwarded-for")?.split(",")[0].trim() || "unknown";
+  const visitor = `${use} ` + (request.headers.get("x-forwarded-for")?.split(",")[0].trim() || "unknown");
   if (visitors.size > 5000) for (const [name, times] of visitors) if (wait(times, 1, now) === 0) visitors.delete(name);
   const times = visitors.get(visitor) ?? [];
-  const ms = wait(times, VISITOR_LIMIT, now);
+  const ms = wait(times, use === "ai" ? VISITOR_LIMIT : EVENT_LIMIT, now);
   if (!ms) visitors.set(visitor, [...times, now]);
   return ms;
 }

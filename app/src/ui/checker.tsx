@@ -3,11 +3,13 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { aiReadyAt, checkRewrite, findFacts } from "@/ai/client";
 import { MAX_TEXT } from "@/ai/schemas";
+import { count } from "@/count/events";
 import { SAMPLES, checkSample } from "@/data/samples";
 import { compareFacts, headline } from "@/engine/compare";
-import { typedFact } from "@/engine/facts";
-import { confirmation, correction } from "@/engine/messages";
-import type { CheckResult, Fact, FactResult, FactType, Kind, Mode, Status } from "@/engine/types";
+import { MAX_FACTS, typedFact, usesMustKeep } from "@/engine/facts";
+import { confirmation, correction, type Tone } from "@/engine/messages";
+import { KINDS, type CheckResult, type Fact, type FactResult, type FactType, type Kind, type Mode, type Status } from "@/engine/types";
+import { aiIsOn, switchAi, useAi } from "./ai-switch";
 import { Parrot } from "./art";
 import { main } from "./buttons";
 import { ArrowIcon, StatusIcon } from "./icons";
@@ -20,9 +22,9 @@ const box = "w-full resize-y rounded-xl border border-ink/25 bg-paper/60 px-3.5 
 
 /**
  * Our rules answer at once. The AI then reads the same text: it is still reading, it agreed, it changed the list,
- * it has a different list but the user already edited ours, or it could not help.
+ * it has a different list but the user already edited ours, it could not help, or the user switched it off.
  */
-type AiStep = "off" | "reading" | "agreed" | "changed" | "offer" | "failed";
+type AiStep = "off" | "reading" | "agreed" | "changed" | "offer" | "failed" | "switched-off";
 const clock = () => Date.now();
 const sameFacts = (a: Fact[], b: Fact[]) => a.length === b.length && a.every((f, i) => f.type === b[i].type && f.quote === b[i].quote && f.included === b[i].included);
 
@@ -46,6 +48,7 @@ export function Checker() {
   const words = KIND_WORDS[kind];
   const sample = SAMPLES[kind];
   const isSample = original === sample.original;
+  const useSaved = isSample && rewrite === sample.rewrite; // a check of a sample is not counted
 
   const go = (next: 1 | 2 | 3) => {
     setStep(next);
@@ -84,9 +87,10 @@ export function Checker() {
     }
     const quick = await findFacts(kind, original, false);
     setFacts(quick.facts);
-    setAi("reading");
+    setAi(aiIsOn() ? "reading" : "switched-off");
     setRestUntil(0);
     go(2);
+    if (!aiIsOn()) return;
     const better = await findFacts(kind, original);
     if (mine !== turn.current) return;
     if (better.mode !== "ai") setAi("failed");
@@ -107,16 +111,18 @@ export function Checker() {
     began.current = clock();
     const request = facts.find((f) => f.type === "request" && f.included);
     // The sample needs no AI: its answer about the request is saved.
-    if (isSample && rewrite === sample.rewrite && request?.quote === (sample.request ?? undefined)) {
+    if (!useSaved) count("check_finished");
+    if (useSaved && request?.quote === (sample.request ?? undefined)) {
       setResult(compareFacts({ kind, mode: "sample", facts, original, rewrite, request: sample.requestAnswer, today: new Date() }));
       setLate(0);
       return go(3);
     }
     // Code has compared everything except the request already. Only that one answer waits for the AI.
     setResult(await checkRewrite(kind, original, rewrite, facts, false));
-    setLate(request ? Infinity : 0);
+    const askAi = !!request && aiIsOn();
+    setLate(askAi ? Infinity : 0);
     go(3);
-    if (!request) return resting();
+    if (!askAi) return resting();
     const full = await checkRewrite(kind, original, rewrite, facts);
     if (mine !== turn.current) return;
     setResult(full);
@@ -127,6 +133,18 @@ export function Checker() {
   const change = (fact: Fact) => {
     edited.current = true;
     setFacts((all) => all.map((f) => (f.id === fact.id ? fact : f)));
+  };
+  const add = (fact: Fact) => {
+    edited.current = true;
+    setFacts((all) => [...all, fact]);
+  };
+  /** With the user's own text, only the words on the page change. With a sample, the next sample opens. */
+  const pickKind = (next: Kind) => (isSample || !original.trim() ? load(next) : setKind(next));
+  const switched = (on: boolean) => {
+    switchAi(on);
+    if (on || step !== 2 || isSample) return;
+    turn.current++; // an answer that is still on its way is dropped
+    setAi("switched-off");
   };
   const back = (to: 1 | 2 | 3) => {
     turn.current++;
@@ -154,6 +172,12 @@ export function Checker() {
       <div className="p-4 sm:p-6">
         {step === 1 ? (
           <div className="appear">
+            <label className="mb-4 flex flex-wrap items-center gap-x-3 gap-y-1">
+              <span className="text-[0.95rem] text-soft">What are you checking?</span>
+              <select value={kind} onChange={(e) => pickKind(e.target.value as Kind)} className="min-h-11 flex-1 rounded-lg border border-ink/25 bg-white px-3 font-medium">
+                {KINDS.map((k) => <option key={k} value={k}>{KIND_WORDS[k].name}</option>)}
+              </select>
+            </label>
             <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
               <label htmlFor={`${id}-original`} className="text-lg font-semibold">{words.original}</label>
               {isSample
@@ -161,42 +185,97 @@ export function Checker() {
                 : <button type="button" className="font-medium text-beak underline underline-offset-4" onClick={() => load(kind)}>Show the sample</button>}
             </div>
             {isSample && <p className="mt-1.5"><span className="flag bg-sky">{words.sample}, made up</span></p>}
-            <textarea id={`${id}-original`} className={`${box} mt-3 min-h-52`} maxLength={MAX_TEXT} value={original} onChange={(e) => setOriginal(e.target.value)} placeholder="Paste the full text here. English, Hindi or Hinglish." />
+            <textarea id={`${id}-original`} className={`${box} mt-3 min-h-52`} value={original} onChange={(e) => setOriginal(e.target.value)} placeholder="Paste the full text here. English, Hindi or Hinglish." />
+            <TooLong text={original} />
             <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-              <p className="text-[0.95rem] text-soft">Private numbers are hidden before AI reads it.</p>
-              <button type="button" className={main} disabled={!original.trim()} onClick={find}><span className="mid">Find my facts</span> <ArrowIcon /></button>
+              <AiSwitch onChange={switched} />
+              <button type="button" className={`${main} ml-auto`} disabled={!original.trim() || original.length > MAX_TEXT} onClick={find}><span className="mid">Find my facts</span> <ArrowIcon /></button>
             </div>
           </div>
         ) : step === 2 ? (
           <div className="appear">
             <h2 className="text-3xl">{facts.length ? "Is this what matters?" : ai === "reading" ? "Still looking" : "We found no facts here"}</h2>
-            <p className="mt-2 text-soft">{facts.length ? "Untick what you don't need. Fix a fact if we read it wrong." : "We look for amounts, dates, times, reference numbers and one request. Go back and paste the full message."}</p>
+            <p className="mt-2 text-soft">{facts.length ? "Untick what you don't need. Fix a fact if we read it wrong." : "We look for amounts, dates, times, reference numbers and one request. Go back and paste the full message, or type a fact yourself."}</p>
+            {!usesMustKeep(kind) && facts.length > MAX_FACTS && <p className="mt-2 font-medium">We found {facts.length} facts and ticked {MAX_FACTS} of them. Tick the ones you care about.</p>}
             <AiLine ai={ai} restUntil={restUntil} onUse={() => { setFacts(offer); setAi("changed"); }} />
             <ul className="mt-4 grid gap-2">{facts.map((f) => <FactCard key={f.id} fact={f} onChange={change} onEdit={() => { edited.current = true; }} />)}</ul>
+            <AddFact kind={kind} facts={facts} onAdd={add} />
             {facts.length > 0 && <>
               <label htmlFor={`${id}-rewrite`} className="mt-6 block text-lg font-semibold">{words.rewrite}</label>
               {isSample && rewrite === sample.rewrite && <p className="mt-1.5"><span className="flag bg-sky">Sample, made up</span></p>}
-              <textarea id={`${id}-rewrite`} className={`${box} mt-2 min-h-32`} maxLength={MAX_TEXT} value={rewrite} onChange={(e) => setRewrite(e.target.value)} placeholder="Paste it here" />
-              <div className="mt-4 flex justify-end"><button type="button" className={main} disabled={!ticked || !rewrite.trim()} onClick={check}><span className="mid">{words.check}</span> <ArrowIcon /></button></div>
+              <textarea id={`${id}-rewrite`} className={`${box} mt-2 min-h-32`} value={rewrite} onChange={(e) => setRewrite(e.target.value)} placeholder="Paste it here" />
+              <TooLong text={rewrite} />
+              <div className="mt-4 flex flex-wrap items-center justify-between gap-3"><AiSwitch onChange={switched} /><button type="button" className={`${main} ml-auto`} disabled={!ticked || !rewrite.trim() || rewrite.length > MAX_TEXT} onClick={check}><span className="mid">{words.check}</span> <ArrowIcon /></button></div>
               {kind === "complaint" && ticked && (
                 <details className="mt-5 border-t border-ink/15 pt-4">
                   <summary className="font-medium underline underline-offset-4">No reply yet? Ask them to confirm these facts</summary>
-                  <Send key={confirmation(facts)} kind={kind} title="Send this first" text={confirmation(facts)!} quiet />
+                  <Send kind={kind} title="Send this first" texts={[{ name: "Confirm", text: confirmation(facts)! }]} quiet counted={!isSample} />
                 </details>
               )}
             </>}
           </div>
-        ) : result && <Result key={shown} kind={kind} original={original} rewrite={rewrite} result={result} late={late} onSkip={() => { turn.current++; answered(); }} restUntil={restUntil} />}
+        ) : result && <Result key={shown} kind={kind} original={original} rewrite={rewrite} result={result} counted={!useSaved} late={late} onSkip={() => { turn.current++; answered(); }} restUntil={restUntil} />}
         <p className="mt-5 text-[0.95rem] text-soft">We check amounts, dates, times, reference numbers and one request. Please read the rest yourself.{kind !== "complaint" && " We tested this on complaints only. Do not use it for medical or legal documents."}</p>
       </div>
     </div>
   );
 }
 
+/** Never cut a text without telling: a fact could be in the part that is gone. */
+function TooLong({ text }: { text: string }) {
+  if (text.length <= MAX_TEXT) return null;
+  return <p role="alert" className="mt-2 font-medium text-beak">This text has {text.length.toLocaleString("en-IN")} characters. We can check {MAX_TEXT.toLocaleString("en-IN")} at a time. Please keep only the part that matters.</p>;
+}
+
+function AiSwitch({ onChange }: { onChange: (on: boolean) => void }) {
+  const on = useAi();
+  return (
+    <button type="button" role="switch" aria-checked={on} onClick={() => onChange(!on)} className="flex min-w-0 flex-1 basis-52 items-center gap-3 py-1 text-left text-[0.95rem] leading-snug">
+      <span aria-hidden="true" className={`flex h-7 w-12 shrink-0 items-center rounded-full p-1 transition-colors ${on ? "justify-end bg-leaf" : "bg-[#6f7269]"}`}><span className="size-5 rounded-full bg-white" /></span>
+      <span><b className="font-semibold">AI help is {on ? "on" : "off"}</b><span className="block text-soft">{on ? "We hide private numbers from it." : "Your text stays in this browser."}</span></span>
+    </button>
+  );
+}
+
+const ADDABLE: FactType[] = ["amount", "promised_date", "date", "time", "reference", "request"];
+
+/** For a fact we missed. Code must be able to read it. */
+function AddFact({ kind, facts, onAdd }: { kind: Kind; facts: Fact[]; onAdd: (fact: Fact) => void }) {
+  const [type, setType] = useState<FactType>("amount");
+  const [words, setWords] = useState("");
+  const [problem, setProblem] = useState(false);
+  const types = ADDABLE.filter((t) => (t !== "promised_date" || usesMustKeep(kind)) && (t !== "request" || !facts.some((f) => f.type === "request"))); // we check one request
+  const chosen = types.includes(type) ? type : "amount";
+  const save = () => {
+    const typed = typedFact(`added-${facts.length + 1}`, chosen, words, new Date());
+    if (!typed) return setProblem(true);
+    onAdd(typed);
+    setWords("");
+    setProblem(false);
+  };
+  return (
+    <details className="mt-3">
+      <summary className="py-1 font-medium underline underline-offset-4">Add a fact we missed</summary>
+      <form className="mt-2 flex flex-wrap gap-2" onSubmit={(e) => { e.preventDefault(); save(); }}>
+        <select aria-label="Kind of fact" value={chosen} onChange={(e) => { setType(e.target.value as FactType); setProblem(false); }} className="min-h-11 rounded-lg border border-ink/40 bg-white px-2.5">
+          {types.map((t) => <option key={t} value={t}>{TYPE_WORDS[t]}</option>)}
+        </select>
+        <input aria-label="The fact" value={words} maxLength={300} onChange={(e) => { setWords(e.target.value); setProblem(false); }} className="min-h-11 min-w-0 flex-1 basis-36 rounded-lg border border-ink/40 bg-white px-3" />
+        <button className="min-h-11 rounded-lg bg-ink px-4 font-medium text-white"><span className="mid">Add</span></button>
+      </form>
+      {problem && <Unreadable type={chosen} />}
+    </details>
+  );
+}
+
+const Unreadable = ({ type }: { type: FactType }) => (
+  <p role="alert" className="mt-1.5 font-medium">We can&rsquo;t read {type === "amount" ? "an amount" : `a ${TYPE_WORDS[type].toLowerCase()}`} here. Please write it another way.</p>
+);
+
 /** What the AI did with the list of facts. */
 function AiLine({ ai, restUntil, onUse }: { ai: AiStep; restUntil: number; onUse: () => void }) {
   if (ai === "off") return null;
-  if (ai === "failed") return <ModeLine mode="basic" restUntil={restUntil} />;
+  if (ai === "failed" || ai === "switched-off") return <ModeLine mode="basic" restUntil={restUntil} />;
   return (
     <p role="status" className="mt-3 flex items-center gap-3 rounded-xl bg-sky/45 px-3.5 py-2.5">
       {ai === "reading" && <Parrot className="h-9 shrink-0 motion-safe:animate-[float_0.7s_ease-in-out_infinite_alternate]" />}
@@ -213,7 +292,9 @@ function ModeLine({ mode, restUntil }: { mode: Mode; restUntil: number }) {
     const timer = setInterval(() => setNow(Date.now()), 1000);
     return () => clearInterval(timer);
   }, [restUntil]);
+  const on = useAi();
   if (mode !== "basic") return null;
+  if (!on) return <p className="mt-3 rounded-xl bg-sky/45 px-3.5 py-2.5">AI is off. Your text stays in this browser. Our own rules did this check, so please look at the facts with extra care.</p>;
   const left = Math.ceil((restUntil - now) / 1000);
   return (
     <p className="mt-3 rounded-xl bg-sky/45 px-3.5 py-2.5">
@@ -248,7 +329,7 @@ function FactCard({ fact, onChange, onEdit }: { fact: Fact; onChange: (fact: Fac
           <label className="block text-[0.95rem]">{name}
             <input autoFocus className="mt-1 w-full rounded-lg border border-ink/40 bg-white px-3 py-2 font-semibold" value={draft} onChange={(e) => { setDraft(e.target.value); setProblem(false); }} />
           </label>
-          {problem && <p role="alert" className="mt-1.5 font-medium">We can&rsquo;t read {fact.type === "amount" ? "an amount" : `a ${name.toLowerCase()}`} here. Please write it another way.</p>}
+          {problem && <Unreadable type={fact.type} />}
           <div className="mt-2 flex gap-4"><button className="rounded-lg bg-ink px-4 py-1.5 font-medium text-white">Save</button><button type="button" className="font-medium underline underline-offset-4" onClick={() => { setDraft(null); setProblem(false); }}>Cancel</button></div>
         </form>
       )}
@@ -277,10 +358,11 @@ function Marked({ text, marks, fade }: { text: string; marks: Mark[]; fade: bool
   return <p className="whitespace-pre-wrap leading-[1.75]">{parts}</p>;
 }
 
-interface ResultProps { kind: Kind; original: string; rewrite: string; result: CheckResult; late: number; onSkip: () => void; restUntil: number }
+interface ResultProps { kind: Kind; original: string; rewrite: string; result: CheckResult; counted: boolean; late: number; onSkip: () => void; restUntil: number }
 
-function Result({ kind, original, rewrite, result, late, onSkip, restUntil }: ResultProps) {
+function Result({ kind, original, rewrite, result, counted, late, onSkip, restUntil }: ResultProps) {
   const words = KIND_WORDS[kind];
+  const theirs = words.rewrite[0].toLowerCase() + words.rewrite.slice(1);
   const [marked, setMarked] = useState<ReadonlySet<string>>(new Set());
   const waiting = late === Infinity; // the AI is still reading the reply for the request
   const fact = new Map(result.facts.map((f) => [f.id, f]));
@@ -294,7 +376,8 @@ function Result({ kind, original, rewrite, result, late, onSkip, restUntil }: Re
   const later = { animationDelay: `${wait}s` };
   const marks = result.results.map((r) => ({ quote: fact.get(r.factId)!.quote, status: waiting && isRequest(r) ? ("reading" as const) : r.status, delay: isRequest(r) ? requestAt : 0.5 + lost.indexOf(r) * 0.7 }));
   const replyMarks = result.results.filter((r) => r.rewriteQuote).map((r) => ({ quote: r.rewriteQuote!, status: r.status, delay: 0 }));
-  const message = correction(kind, result, marked);
+  const tones: [Tone, string][] = kind === "complaint" ? [["polite", "Polite"], ["firm", "Firm"], ["facts", "Only the facts"]] : [["facts", "Facts"]];
+  const messages = tones.flatMap(([tone, name]) => { const text = correction(kind, result, marked, tone); return text ? [{ name, text }] : []; });
   const counts = (["kept", "changed", "not_found", "not_sure"] as const).map((s) => [s, result.results.filter((r) => r.status === s).length] as const).filter(([, n]) => n);
   const mark = (id: string) => setMarked((old) => { const next = new Set(old); if (!next.delete(id)) next.add(id); return next; });
   return (
@@ -303,7 +386,7 @@ function Result({ kind, original, rewrite, result, late, onSkip, restUntil }: Re
       {waiting && (
         <div role="status" className="appear mt-5 flex items-center gap-4">
           <Parrot className="h-16 shrink-0 motion-safe:animate-[float_0.7s_ease-in-out_infinite_alternate]" />
-          <p>The AI is looking for your request in {words.rewrite.toLowerCase()}. <button type="button" className="font-medium text-beak underline underline-offset-4" onClick={onSkip}>Show the result now</button></p>
+          <p>The AI is looking for your request in {theirs}. <button type="button" className="font-medium text-beak underline underline-offset-4" onClick={onSkip}>Show the result now</button></p>
         </div>
       )}
       {!waiting && <div role="status" className="appear mt-5" style={later}>
@@ -322,9 +405,17 @@ function Result({ kind, original, rewrite, result, late, onSkip, restUntil }: Re
             </li>
           ))}
         </ul>
-        {result.added.map((a) => <p key={a.type + a.quote} className="mt-3"><b>Not in the original:</b> {a.quote}{a.sumOf && <>. It equals {a.sumOf.join(" + ")}. They may have been added together.</>}</p>)}
-        <details className="mt-4"><summary className="font-medium underline underline-offset-4">See {words.rewrite.toLowerCase()}</summary><div className="mt-2 rounded-xl bg-paper p-4"><Marked text={rewrite} marks={replyMarks} fade={false} /></div></details>
-        {message ? <Send key={message} kind={kind} title={kind === "complaint" ? "Your correction is ready" : kind === "note" ? "Before you save this, add:" : "Put the facts back"} text={message} original={original} /> : <p className="mt-5 rounded-xl bg-[#d5efda] p-4 font-semibold">{result.keptCount === result.totalCount ? "All your facts are there. Nothing to correct." : "Nothing is clearly missing. Please read the unsure ones yourself."}</p>}
+        {result.added.length > 0 && (
+          <div className="mt-4 rounded-xl border border-dashed border-ink/40 p-3">
+            <h3 className="font-sans text-base font-semibold tracking-normal">Not in the original</h3>
+            <ul className="mt-1 grid gap-1">
+              {result.added.map((a) => <li key={a.type + a.quote}>{a.sumOf ? <><b className="font-semibold">{a.quote}</b> equals {a.sumOf.join(" + ")}. They may have been added together.</> : <><b className="font-semibold">{a.quote}</b> ({TYPE_WORDS[a.type].toLowerCase()})</>}</li>)}
+            </ul>
+            <p className="mt-1 text-[0.95rem] text-soft">New things can be correct. This does not change the score.</p>
+          </div>
+        )}
+        <details className="mt-4"><summary className="font-medium underline underline-offset-4">See {theirs}</summary><div className="mt-2 rounded-xl bg-paper p-4"><Marked text={rewrite} marks={replyMarks} fade={false} /></div></details>
+        {messages.length ? <Send kind={kind} title={kind === "complaint" ? "Your correction is ready" : kind === "note" ? "Before you save this, add:" : "Put the facts back"} texts={messages} original={original} counted={counted} /> : <p className="mt-5 rounded-xl bg-[#d5efda] p-4 font-semibold">{result.keptCount === result.totalCount ? "All your facts are there. Nothing to correct." : "Nothing is clearly missing. Please read the unsure ones yourself."}</p>}
       </div>}
     </div>
   );

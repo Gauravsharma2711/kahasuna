@@ -244,7 +244,7 @@ Response: `{ "status": Status, "quote": string | null }`
 
 ### `POST /api/event`
 
-Request: `{ "event": "check_finished" | "correction_copied" | "whatsapp_opened" | "game_right" | "game_wrong" }`. It stores the event and the time, nothing else. If it fails, the user sees nothing. The samples do not send `check_finished`, so our count shows only real checks.
+Request: `{ "event": "check_finished" | "correction_copied" | "whatsapp_opened" | "game_right" | "game_wrong" }`. It stores the event and the time, nothing else. Only the live site stores events, so tests on our own computer are not counted. One visitor can send 30 a minute. If it fails, the user sees nothing. The samples send no event, so our count shows only real checks.
 
 ### Failures
 
@@ -257,7 +257,10 @@ Request: `{ "event": "check_finished" | "correction_copied" | "whatsapp_opened" 
 - If Google itself says the limit is used up (429), rest for as long as it asks: a minute if it gives no time, an hour if the day's limit is used up.
 - If Supabase is missing, slow (1.5 seconds) or broken, each copy counts on its own, so more than 15 can go out. The fallback must always work.
 - The browser keeps the last 20 AI answers in memory, so asking the same thing again costs nothing. They are gone when the page is closed.
+- Accept only JSON of up to 50 KB. Because of this, browsers stop other websites from using our routes.
 - Validate every request and every AI answer with Zod.
+- The live page has a security policy (`app/next.config.ts`): it can load files from and send data to our own site only, and no other site can show it in a frame.
+- A text of more than 3,000 characters is never cut without telling. The page asks the user to shorten it.
 - Never log request bodies.
 
 ## 7. AI instructions
@@ -558,7 +561,7 @@ For the other kinds, the first line is "Copied. Now choose who to send it to, ch
 
 ### F19. AI off switch
 
-With the switch off, `/api/facts` and `/api/request-check` are not called, and the page uses basic mode. Say: "AI is off. Your text stays in this browser."
+With the switch off, `/api/facts` and `/api/request-check` are not called, and the page uses basic mode. Say: "AI is off. Your text stays in this browser." The choice is kept in this browser (`localStorage`), so AI does not come back on after a refresh. The counter still sends its one word, and never a text.
 
 ### F20. Fact strip
 

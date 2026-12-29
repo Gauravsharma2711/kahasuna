@@ -4,20 +4,21 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** P4 Main flow. It is built and live, and waits for Gaurav's test on mobile data. P3 is done (30 December): Gaurav said the page is fine on his phone.
+- **Current phase:** P5 Wider app and safety check. It is built and live, and waits for Gaurav's test. P4 is done (30 December): Gaurav said it is fine.
 - **Live link:** https://kahasuna.vercel.app/ (every push to `main` updates it).
 - **R10 Publish and submit** is still open. It is done only when Gaurav sends the LinkedIn post link and a screenshot of the submitted form.
 - **What P1 made:** the app is in `app/` with a plain start page. It builds and runs with all four settings missing. One Vitest test and one browser test (at 360 px and 1366 px) pass.
 - **What P2 made:** `app/src/engine/` hides private numbers, finds the facts and compares them. `app/src/ai/` asks Gemini and checks its quotes. The five samples are in `app/src/data/samples.ts`. If the AI fails, basic rules take over.
+- **What P5 made:** a list to pick what you are checking, "Add a fact we missed", the "Not in the original" box, polite, firm and facts-only messages, the AI off switch, the usage counter, and a safety check.
 - **What P4 made:** the rules show the facts at once and the AI improves them after, a "please confirm" message for people with no reply yet, a tick box to add an unsure fact to the message, sending to a number, sending the original text, and "Share another way". The test page `/try` is gone.
 - **What P3 made:** the intro, the first screen with the checker, How it works, Our research, Other uses and the sticker footer. The design is in `docs/DESIGN.md`. The polite correction, WhatsApp and Copy already work.
-- **Next action:** Gaurav does the flow on his phone on mobile data, and watches one person use it without help. Then P5 starts.
+- **Next action:** Gaurav tries one real message of each kind, and pastes rubbish, a very long message and an empty reply. Then P6 starts.
 - **Run the app:** in `app/`, `npm install`, then `npm run dev`. Tests: `npm test`, and `npm run build` followed by `npm run test:e2e` (uses Microsoft Edge).
 - **Still open in R10:** Gaurav's LinkedIn post link and form screenshot. `research/report/Kahasuna-carousel.pdf` still opens with the old headline; the new version has three sample slides (1, 5 and 8) waiting for his OK.
 - **Drafts:** posts, first comment, replies, form answers, thank-you message and checklist are in `private/r10/` (not on GitHub).
 - **For Gaurav on GitHub:** add the topics, and upload `assets/social-preview.png` as the social preview. The About text is live.
 - **Story GIF:** `assets/story.gif` is at the top of the README. It tells the real result of complaint F06, run 2, and is not an app demo. Source: `assets/story/story.html`. Run `assets/story/build.py` to build the GIF, the still picture and the social preview again.
-- **Blocked by:** P4 waits for Gaurav's phone test and for one person using it without help. R10 waits for the post link and the form screenshot.
+- **Blocked by:** P5 waits for Gaurav's test. R10 waits for the post link and the form screenshot.
 - **Paper and carousel:** `research/report/`. Edit the text in `research/report/templates/`, then run `research/src/report.py`. It fills in the numbers from the result files and stops if a quote is not word for word. Figures: `research/src/figures.py` makes them with Excalidraw.
 - **Results:** `research/output/results.json`, made by `research/src/findings.py`. Follow-up test: `research/output/followup.json`, made by `research/src/followup.py`. The 12 discussed notes use the decision in `settled.csv`. Do not run `score.py pages` again.
 
@@ -38,8 +39,8 @@ Update this file at the end of every phase and whenever a decision changes.
 | P1 App setup | 30 Dec | Done (29 Dec) |
 | P2 Fact engine | 30 Dec | Done (29 Dec) |
 | P3 UI design | 30 Dec | Done (30 Dec) |
-| P4 Main flow | 30 Dec | Built, waiting for Gaurav's test |
-| P5 Wider app | 31 Dec | Not started |
+| P4 Main flow | 30 Dec | Done (30 Dec) |
+| P5 Wider app | 31 Dec | Built (30 Dec), waiting for Gaurav's test |
 | P6 Proof test | 31 Dec | Not started |
 | P7 Irys link and extras | 31 Dec | Not started |
 | P8 Real users | 31 Dec | Not started |
@@ -105,6 +106,11 @@ Update this file at the end of every phase and whenever a decision changes.
 | 30 Dec | P3 is accepted with no changes. Gaurav said the layout, WhatsApp and the stickers work on his phone, and that a friend was amazed that it can check a reply against the original text. This is not user feedback for P8. |
 | 30 Dec | People no longer wait for Gemini. Time until the facts show, on three texts: 2.0 to 4.1 seconds on the live site before, 0.2 to 0.3 seconds on this computer after. The score still waits for the AI's answer about the request. |
 | 30 Dec | The usage counter (F11) and the firm message (F14) stay in P5, as in `PRD.md`. |
+| 30 Dec | Gaurav said "P4 is fine". He did not say if one person used it without help, so that is still worth watching in P8. |
+| 30 Dec | A text over 3,000 characters used to be cut without a word. A fact checker must not do that, so the page now asks the user to shorten it. |
+| 30 Dec | The browser saves two small choices: the intro was seen, and AI is off. It never saves a text. A test checks this. |
+| 30 Dec | Safety check: our routes accept only JSON, so other websites cannot use up our AI limit; the page may talk only to our own site; no known problems in our packages (`npm audit`); 208 texts made to be slow took at most about 0.04 seconds each. |
+| 30 Dec | The counter ignores samples and our own computer. It does count tests by us on the live site, so P8 must use only events after the link is shared. |
 
 ## Facts we have checked
 

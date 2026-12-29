@@ -21,7 +21,7 @@ beforeEach(() => {
   vi.stubGlobal("fetch", async (url: string, init: RequestInit) => {
     const body = String(init.body);
     sent.push({ url, body });
-    const request = () => new Request("http://localhost" + url, { method: "POST", body, headers: { "x-forwarded-for": `visitor-${visitor}` } });
+    const request = () => new Request("http://localhost" + url, { method: "POST", body, headers: { "Content-Type": "application/json", "x-forwarded-for": `visitor-${visitor}` } });
     if (url === "/api/facts") return handleFacts(request());
     if (url === "/api/request-check") return handleRequestCheck(request());
     const answer = gemini(body);
@@ -139,7 +139,7 @@ test("all visitors together never send Gemini more than 15 requests a minute", a
   vi.useFakeTimers({ toFake: ["Date"], now: 1_000_000 });
   gemini = nothing;
   const everyone = () => Promise.all(Array.from({ length: 40 }, () => {
-    const request = new Request("http://localhost/api/facts", { method: "POST", body: JSON.stringify({ kind: "complaint", maskedText: TEXT }), headers: { "x-forwarded-for": `crowd-${visitor++}` } });
+    const request = new Request("http://localhost/api/facts", { method: "POST", body: JSON.stringify({ kind: "complaint", maskedText: TEXT }), headers: { "Content-Type": "application/json", "x-forwarded-for": `crowd-${visitor++}` } });
     return handleFacts(request).then((r) => r.json());
   }));
   const answers = await everyone();
@@ -238,9 +238,13 @@ test("a used-up limit does not stop a check: the rules answer", async () => {
 
 test("bad requests are refused and nothing is ever logged", async () => {
   const logs = (["log", "info", "warn", "error", "debug"] as const).map((name) => vi.spyOn(console, name).mockImplementation(() => {}));
-  const post = (body: string) => handleFacts(new Request("http://localhost/api/facts", { method: "POST", body }));
+  const post = (body: string, headers: Record<string, string> = { "Content-Type": "application/json" }) => handleFacts(new Request("http://localhost/api/facts", { method: "POST", body, headers }));
   for (const body of ["", "{", '{"kind":"legal","maskedText":"x"}', JSON.stringify({ kind: "note", maskedText: "a".repeat(3001) })])
     expect((await post(body)).status).toBe(400);
+  // Another website can send only plain text without asking the browser first, so plain text is refused. So is a huge body.
+  const good = JSON.stringify({ kind: "note", maskedText: "Rs 500" });
+  expect((await post(good, { "Content-Type": "text/plain" })).status).toBe(400);
+  expect((await post(good, { "Content-Type": "application/json", "Content-Length": "60000" })).status).toBe(400);
   gemini = () => "broken";
   await findFacts("complaint", TEXT);
   for (const log of logs) expect(log).not.toHaveBeenCalled();
