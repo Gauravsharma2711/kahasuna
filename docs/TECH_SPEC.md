@@ -136,6 +136,7 @@ A kind changes only the labels, the sample and the message templates. The engine
 - Store as whole paise, so ₹4,999 becomes `499900`.
 - Also read a plain number as an amount when it has commas (`5,499`), when it is beside a money word (`I paid 850`, `fee 500`, `2499 kat gaya`), when the AI picks it, or when the user types it into the amount card. In a complaint or note with no other amount, offer the largest plain number.
 - Read `$`, `€`, `£` and AED too. The currency is part of the value, so $120 is not ₹120.
+- Also read `4999₹`, `INR4999`, numbers in words (`five thousand rupees`, `paanch hazaar rupaye`, `1 lakh 25 hazaar`, `dhai lakh`) and ranges (`₹500-700` is two amounts). `₹1.2L` is 1.2 lakh, but `1.5L` without a currency can be litres, so it is not read.
 - Ignore other plain numbers. If the rewrite has exactly the same number without a money word, the status is `not_sure`.
 
 | In the rewrite | Status |
@@ -153,6 +154,7 @@ If the only amount in the rewrite is one of the other amounts in the original, t
 These rules are for every fixed date.
 
 - Read: `12 Dec`, `12 December 2026`, `Dec 12`, `12/12`, `12-12-26`. Numeric dates are day first.
+- `12-15 December` and `12, 14 and 16 January` give one date for each day. `1/2 kg`, `rated 4/5` and `10/10` are not dates.
 - If the year is missing, choose the year that puts the date closest to today. If only one of the two texts gives the year, the same day and month is the same date.
 - Store as `YYYY-MM-DD`.
 - Relative words such as `kal`, `parso`, `tomorrow`, `soon` or `in 5 days` have no fixed date.
@@ -173,6 +175,7 @@ These rules are for every fixed date.
 Added on 29 December, after Gaurav's first test.
 
 - Read: `5:30 pm`, `6:45 AM`, `17:00`, `6 baje`, `sham 6 baje`, `9:20 in the night`. Store as `HH:MM`.
+- Also read `5-7 pm` (two times), `sade 5 baje` (5:30), `sava`, `paune`, `dhai baje`, `noon`, `midnight` and `half past five`.
 - `6 baje` does not say morning or evening, so it matches both 6 am and 6 pm.
 - Use the same table as for dates.
 
@@ -180,6 +183,8 @@ Added on 29 December, after Gaurav's first test.
 
 - A reference has at least 5 characters and contains a digit. After words such as "receipt no", 4 digits are enough. It follows a word such as order, ticket, complaint, booking, PNR, policy or ref, or it mixes letters and digits.
 - After "ID", "no" or "number", a short one such as `AB12` also counts. The parts may be joined by `-`, `_`, `/`, `.` or `#`, as in `DLD_12509`.
+- A list such as "orders 48213, 48214" gives each number. Vehicle numbers such as `MH 12 AB 1234` count too.
+- After loose words such as bill, claim or loan, a number counts only with "ID", "no" or "number", because "loan 50000" is money.
 - A UPI ID, such as `name@bank`, is listed as a reference, but it is never the main one.
 - Compare in capitals without spaces, `-`, `_`, `/`, `.` or `#`.
 
@@ -198,6 +203,7 @@ Similarity is 1 minus the edit distance divided by the longer length.
 - The AI answers with a status and an exact quote from the rewrite.
 - "Noted" or "we are looking into it" is `not_found`, because it does not repeat the request.
 - A different action, such as wallet credit instead of a bank refund, is `changed`.
+- If the AI says `not_found`, but one sentence has every action the person asked for (two or more), return `not_sure`. The AI sometimes misses these.
 - In basic mode, return `kept` only if the same action word is in the rewrite, and that sentence does not refuse it or offer a wallet credit, coupon or voucher. Otherwise return `not_sure`.
 
 ### Which fact when there are several
@@ -244,7 +250,11 @@ Request: `{ "event": "check_finished" | "correction_copied" | "whatsapp_opened" 
 
 - Give Gemini 8 seconds. On a timeout, error, bad JSON, missing key or used-up free limit, answer `{ "mode": "basic" }` with status 200. The browser then uses the rules.
 - If Gemini says it is busy (503), try once more inside the same 8 seconds.
-- Limit each visitor to about 10 AI requests a minute. On Vercel this is best effort, so the fallback must always work.
+- Gemini's free limit is 15 requests a minute for the whole app, not for each visitor. The server counts every request it sends, also a second try, and never sends more than 15 in a minute. Each visitor gets at most 10 of them, so one person cannot use up everything.
+- After that there is a cooldown. The route answers `{ "mode": "basic", "waitSeconds": number }`. The page shows a countdown, the rules do the check at once, and the browser sends no AI request until the time is over.
+- If Google itself says the limit is used up (429), rest for as long as it asks: a minute if it gives no time, an hour if the day's limit is used up.
+- Each Vercel server copy counts on its own, so the 429 rule is the safety net. The fallback must always work.
+- The browser keeps the last 20 AI answers in memory, so asking the same thing again costs nothing. They are gone when the page is closed.
 - Validate every request and every AI answer with Zod.
 - Never log request bodies.
 

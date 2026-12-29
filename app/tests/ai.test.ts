@@ -1,6 +1,8 @@
 // The Gemini step with a pretend Gemini. No test here uses the network or a real key.
 import { afterEach, beforeEach, expect, test, vi } from "vitest";
-import { checkRewrite, findFacts } from "../src/ai/client";
+import { aiReadyAt, checkRewrite, findFacts, forgetAi } from "../src/ai/client";
+import { restTime } from "../src/ai/gemini";
+import { GEMINI_LIMIT, VISITOR_LIMIT, countGemini, geminiWait, resetLimits, restGemini } from "../src/ai/limit";
 import { handleFacts, handleRequestCheck } from "../src/ai/routes";
 import { PRIVATE_PARTS, PRIVATE_TEXT } from "./private-text";
 
@@ -12,6 +14,8 @@ let visitor = 0;
 beforeEach(() => {
   sent = [];
   visitor++;
+  forgetAi();
+  resetLimits();
   vi.stubEnv("GEMINI_API_KEY", "test-key");
   // Our own routes run for real; only Gemini is pretend.
   vi.stubGlobal("fetch", async (url: string, init: RequestInit) => {
@@ -25,6 +29,7 @@ beforeEach(() => {
   });
 });
 afterEach(() => {
+  vi.useRealTimers();
   vi.unstubAllGlobals();
   vi.unstubAllEnvs();
   vi.restoreAllMocks();
@@ -113,11 +118,98 @@ test("instructions inside the text stay ordinary text", async () => {
   expect(quotes((await findFacts("complaint", attack)).facts)).toEqual(["₹4,999", "refund ₹4,999"]);
 });
 
-test("each visitor gets about 10 AI requests a minute", async () => {
-  gemini = () => ({ main_amount: null, promised_date: null, request: null });
+const nothing = () => ({ main_amount: null, promised_date: null, request: null });
+const toGemini = () => sent.filter((s) => s.url.startsWith("https://")).length;
+const ask = async (n: number) => (await findFacts("complaint", `${TEXT} Mail ${n}.`)).mode;
+
+test("each visitor gets 10 AI requests a minute, then a cooldown", async () => {
+  vi.useFakeTimers({ toFake: ["Date"], now: 1_000_000 });
+  gemini = nothing;
   const modes = [];
-  for (let i = 0; i < 11; i++) modes.push((await findFacts("complaint", TEXT)).mode);
-  expect(modes).toEqual([...Array(10).fill("ai"), "basic"]);
+  for (let i = 0; i <= VISITOR_LIMIT; i++) modes.push(await ask(i));
+  expect(modes).toEqual([...Array(VISITOR_LIMIT).fill("ai"), "basic"]);
+  expect(aiReadyAt()).toBe(1_000_000 + 61_000);
+  const calls = sent.length;
+  expect([await ask(50), sent.length]).toEqual(["basic", calls]); // during the cooldown nothing is sent
+  vi.setSystemTime(aiReadyAt());
+  expect(await ask(50)).toBe("ai");
+});
+
+test("all visitors together never send Gemini more than 15 requests a minute", async () => {
+  vi.useFakeTimers({ toFake: ["Date"], now: 1_000_000 });
+  gemini = nothing;
+  const everyone = () => Promise.all(Array.from({ length: 40 }, () => {
+    const request = new Request("http://localhost/api/facts", { method: "POST", body: JSON.stringify({ kind: "complaint", maskedText: TEXT }), headers: { "x-forwarded-for": `crowd-${visitor++}` } });
+    return handleFacts(request).then((r) => r.json());
+  }));
+  const answers = await everyone();
+  expect([toGemini(), answers.filter((a) => a.mode === "ai").length]).toEqual([GEMINI_LIMIT, GEMINI_LIMIT]);
+  expect(answers.filter((a) => a.mode === "basic").every((a) => a.waitSeconds === 61)).toBe(true);
+  vi.setSystemTime(1_000_000 + 60_000);
+  await everyone();
+  expect(toGemini()).toBe(GEMINI_LIMIT);
+  vi.setSystemTime(1_000_000 + 61_000);
+  await everyone();
+  expect(toGemini()).toBe(2 * GEMINI_LIMIT);
+});
+
+test("in any 60 seconds there are at most 15 requests, however they are spread", () => {
+  const times: number[] = [];
+  for (let now = 0; now < 600_000; now += 700) if (!geminiWait(now)) { countGemini(now); times.push(now); }
+  for (const t of times) expect(times.filter((x) => x >= t && x < t + 60_000).length).toBeLessThanOrEqual(GEMINI_LIMIT);
+  expect(times.length).toBeGreaterThan(9 * GEMINI_LIMIT); // and the limit is really used
+});
+
+test("a second try after a busy answer also counts, and is not made when the limit is full", async () => {
+  for (let i = 0; i < GEMINI_LIMIT - 1; i++) countGemini();
+  gemini = () => new Response("busy", { status: 503 });
+  expect([await ask(1), toGemini()]).toEqual(["basic", 1]);
+});
+
+test("when Google says the limit is used up, we rest as long as it asks", async () => {
+  vi.useFakeTimers({ toFake: ["Date"], now: 1_000_000 });
+  gemini = () => Response.json({ error: { code: 429, details: [{ "@type": "type.googleapis.com/google.rpc.RetryInfo", retryDelay: "23.4s" }] } }, { status: 429 });
+  expect([await ask(1), aiReadyAt()]).toEqual(["basic", 1_000_000 + 24_000]);
+  forgetAi(); // another visitor, who does not know yet
+  gemini = nothing;
+  expect([await ask(2), toGemini()]).toEqual(["basic", 1]);
+  vi.setSystemTime(1_000_000 + 24_000);
+  expect(await ask(3)).toBe("ai");
+});
+
+test("the resting time is read from Google's answer", () => {
+  const day = { error: { details: [{ violations: [{ quotaId: "GenerateRequestsPerDayPerProjectPerModel-FreeTier" }] }, { retryDelay: "5s" }] } };
+  expect([restTime(day), restTime({ error: { details: [{ retryDelay: "5s" }] } }), restTime(null), restTime({ error: { details: [{ retryDelay: "soon" }] } })]).toEqual([3_600_000, 5000, 60_000, 60_000]);
+  restGemini(10 ** 12, 0);
+  expect(geminiWait(0)).toBe(3_600_000);
+});
+
+test("an AI answer of not there is doubted when every action is there", async () => {
+  gemini = () => ({ status: "not_found", quote: null });
+  const check = async (asked: string, rewrite: string) => {
+    const fact = { id: "r", type: "request" as const, quote: asked, normalized: asked, included: true, editedByUser: false };
+    return (await checkRewrite("note", asked, rewrite, [fact])).results[0].status;
+  };
+  const both = "Mera plan cancel karke poora paisa wapas kar dijiye";
+  expect(await check(both, "Customer is asking to cancel the plan and get a full refund.")).toBe("not_sure");
+  expect(await check(both, "We cannot cancel the plan or refund it.")).toBe("not_found");
+  expect(await check(both, "Refund pending since 18 December.")).toBe("not_found");
+  expect(await check("refund to my UPI account", "Refund pending since 18 December.")).toBe("not_found");
+});
+
+test("the same question is not asked twice, and a failed one is", async () => {
+  gemini = () => "broken";
+  expect(await ask(1)).toBe("basic");
+  gemini = nothing;
+  expect([await ask(1), await ask(1), await ask(1), toGemini()]).toEqual(["ai", "ai", "ai", 2]);
+});
+
+test("a used-up limit does not stop a check: the rules answer", async () => {
+  restGemini(30_000);
+  const { mode, facts } = await findFacts("complaint", TEXT);
+  const result = await checkRewrite("complaint", TEXT, "We will refund ₹4,999 to your bank.", facts);
+  expect([mode, result.mode, toGemini()]).toEqual(["basic", "basic", 0]);
+  expect(result.results.map((r) => r.status)).toEqual(["kept", "not_found", "not_found", "kept"]);
 });
 
 test("bad requests are refused and nothing is ever logged", async () => {

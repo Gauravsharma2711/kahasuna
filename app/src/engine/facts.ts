@@ -1,6 +1,6 @@
 // Chooses which facts to show. AI may suggest quotes, but every value here is read by code.
 import {
-  LONG_NUMBER, amountSize, cleanReference, findAmounts, findDates, findOpenDays, findPlainNumbers, findReferences, findTimes, mainReference, plainDigits, unique, type Found,
+  LONG_NUMBER, amountSize, cleanReference, findAmounts, findDates, findOpenDays, findPlainNumbers, findReferences, findTimes, mainReference, tidy, unique, type Found,
 } from "./read";
 import { findRequest } from "./request";
 import type { Fact, FactType, Kind } from "./types";
@@ -51,7 +51,7 @@ export function chooseFacts(kind: Kind, original: string, suggested: Suggestion[
   }
   // No amount at all in a complaint or note: offer the largest plain number. The user confirms it.
   if (!amounts.length && usesMustKeep(kind)) {
-    const long = [...plainDigits(original).matchAll(LONG_NUMBER)].map((m) => [m.index, m.index + m[0].length]);
+    const long = [...tidy(original).matchAll(LONG_NUMBER)].map((m) => [m.index, m.index + m[0].length]);
     const isPhone = (f: Found) => long.some(([start, end]) => f.start < end && start < f.end);
     const numbers = findPlainNumbers(original, today).filter((f) => Number(f.value) >= 10_000 && !isPhone(f) && !/^(?:19|20)\d\d$/.test(f.quote));
     amounts.push(...[mainAmount(numbers)].filter((f) => f !== undefined));

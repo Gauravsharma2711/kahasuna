@@ -69,7 +69,7 @@ function compareValue(fact: Fact, same: Fact[], found: Found[], known: Set<strin
   const missing = same.filter((f) => !found.some((r) => r.value === f.normalized));
   if (!fresh.length) return answer("not_found", `This ${noun} is not there.`);
   if (missing.length === 1 && fresh.length === 1) return answer("changed", `The ${noun} is different.`, fresh[0].quote);
-  return answer("not_sure", `More than one ${noun} could belong to this fact.`);
+  return answer("not_sure", `The ${noun} is not there, but there ${fresh.length === 1 ? "is a new one" : "are new ones"}: ${fresh.slice(0, 3).map((f) => f.quote).join(", ")}. Please check if it was changed.`);
 }
 
 const isOpenDay = (fact: Fact) => /^(?:week|word|day):/.test(fact.normalized);

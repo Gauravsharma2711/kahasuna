@@ -27,7 +27,7 @@ const actionsIn = (text: string) => Object.keys(ACTIONS).filter((name) => ACTION
 /** Sentences with their place kept, so each one is still an exact part of the text. */
 export function sentences(text: string): string[] {
   return text
-    .split(/(?<=[!?।\n]|(?<!\b(?:rs|no|mr|mrs|ms|dr))\.)(?=\s|$)/iu)
+    .split(/(?<=[!?।\n]|(?<!\b(?:rs|nos?|mr|mrs|ms|dr|smt|i\.e|e\.g|vs|approx|pvt|ltd))\.)(?=\s|$)/iu)
     .map((s) => s.trim())
     .filter(Boolean);
 }
@@ -59,4 +59,10 @@ export function compareRequestByRules(request: string, rewrite: string): Request
     if (same && !otherWay && !refused) return { status: "kept", quote: sentence };
   }
   return { status: "not_sure", quote: null };
+}
+
+/** The person asked for two or more things, and one sentence of the rewrite has them all. Then an AI answer of "not there" is doubtful. */
+export function hasEveryAction(request: string, rewrite: string): boolean {
+  const wanted = actionsIn(request);
+  return wanted.length > 1 && sentences(rewrite).some((s) => (!NEGATIVE.test(s) || NEGATIVE.test(request)) && wanted.every((action) => ACTIONS[action].test(s)));
 }

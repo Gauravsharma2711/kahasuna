@@ -46,7 +46,7 @@ const ALL: [Kind, string, string[]][] = [
   ["complaint", "Hotel booking HTL-99821 cost $120. They said they would pay on Monday.", ["$120", "Monday", "HTL-99821"]],
   ["complaint", "Bhai order id OD43091234 ka 2499 kat gaya, 26 tarikh ko delivery thi sham 6 baje tak. paisa wapas karo", ["2499", "OD43091234", "26 tarikh", "sham 6 baje", "paisa wapas karo"]],
   ["other", "Meeting on Friday at 4:30 pm, booking ref MTG-20931. Entry fee 500 per person.", ["500", "Friday", "4:30 pm", "MTG-20931"]],
-  ["notice", "Train 12951 leaves at 17:00 on 30-12-2026. Reach by 4:15 pm. Ticket no 8821993. Fare 1450.", ["1450", "30-12-2026", "17:00", "4:15 pm", "8821993"]],
+  ["notice", "Train 12951 leaves at 17:00 on 30-12-2026. Reach by 4:15 pm. Ticket no 8821993. Fare 1450.", ["1450", "30-12-2026", "17:00", "4:15 pm", "12951", "8821993"]],
 ];
 test.each(ALL)("everything is found in a %s: %s", (kind, text, expected) =>
   expect(chooseFacts(kind, text, null, TODAY).filter((f) => f.included).map((f) => f.quote)).toEqual(expected));

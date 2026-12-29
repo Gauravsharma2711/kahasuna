@@ -2,11 +2,14 @@
 import type { z } from "zod";
 import { realQuotes, type Suggestion } from "../engine/facts";
 import { askGemini } from "./gemini";
-import { tooMany } from "./limit";
+import { geminiWait, visitorWait } from "./limit";
 import { factsPrompt, requestPrompt } from "./prompts";
 import { factsRequest, mustKeepAnswer, requestAnswer, otherAnswer, requestCheckRequest } from "./schemas";
 
-const basic = () => Response.json({ mode: "basic" });
+/** The browser uses the rules. If the free limit is used up, it also learns when the AI is back. */
+const basic = (wait = geminiWait()) => Response.json(wait ? { mode: "basic", waitSeconds: Math.ceil(wait / 1000) } : { mode: "basic" });
+/** The shared limit comes first, so a request that cannot run is not counted for the visitor. */
+const waiting = (request: Request) => geminiWait() || visitorWait(request);
 
 async function read<T>(request: Request, schema: z.ZodType<T>): Promise<T | null> {
   const body = await request.json().catch(() => null);
@@ -19,7 +22,8 @@ const marker = () => crypto.randomUUID().slice(0, 8);
 export async function handleFacts(request: Request): Promise<Response> {
   const input = await read(request, factsRequest);
   if (!input) return badRequest();
-  if (tooMany(request)) return basic();
+  const wait = waiting(request);
+  if (wait) return basic(wait);
   const { kind, maskedText } = input;
   const prompt = factsPrompt(kind, maskedText, marker());
 
@@ -45,7 +49,8 @@ export async function handleFacts(request: Request): Promise<Response> {
 export async function handleRequestCheck(request: Request): Promise<Response> {
   const input = await read(request, requestCheckRequest);
   if (!input) return badRequest();
-  if (tooMany(request)) return basic();
+  const wait = waiting(request);
+  if (wait) return basic(wait);
   const answer = await askGemini(requestPrompt(input.request, input.maskedRewrite, marker()), requestAnswer);
   if (!answer) return basic();
   const quote = answer.quote?.trim() || null;

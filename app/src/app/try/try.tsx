@@ -1,7 +1,7 @@
 "use client";
 
-import { useState } from "react";
-import { checkRewrite, findFacts } from "@/ai/client";
+import { useEffect, useState } from "react";
+import { aiReadyAt, checkRewrite, findFacts } from "@/ai/client";
 import { MAX_TEXT } from "@/ai/schemas";
 import { headline } from "@/engine/compare";
 import { mask } from "@/engine/mask";
@@ -15,6 +15,23 @@ const STATUS_NAMES = { kept: "✓ Kept", changed: "≠ Changed", not_found: "✗
 const box = "mt-1 w-full rounded border border-gray-500 p-2";
 const button = "mt-3 rounded bg-black px-4 py-2 text-white disabled:opacity-60";
 
+/** Counts down while the AI rests. The rules keep working, so nothing is blocked. */
+function Resting({ until }: { until: number }) {
+  const [now, setNow] = useState(() => Date.now());
+  useEffect(() => {
+    const timer = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(timer);
+  }, []);
+  const left = Math.ceil((until - now) / 1000);
+  return (
+    <p className="mt-4 rounded border border-gray-500 p-3">
+      {left > 0
+        ? <>The free AI limit is used up for the moment, so our own rules did this check. The AI is back in <b>{left < 120 ? `${left} seconds` : `about ${Math.ceil(left / 60)} minutes`}</b>.</>
+        : <>The AI is ready again. Press the button again to use it.</>}
+    </p>
+  );
+}
+
 export function Try() {
   const [kind, setKind] = useState<Kind>("complaint");
   const [useAi, setUseAi] = useState(true);
@@ -23,6 +40,7 @@ export function Try() {
   const [found, setFound] = useState<{ mode: Mode; facts: Fact[] } | null>(null);
   const [result, setResult] = useState<CheckResult | null>(null);
   const [busy, setBusy] = useState(false);
+  const [restUntil, setRestUntil] = useState(0);
 
   const clear = () => {
     setFound(null);
@@ -31,6 +49,7 @@ export function Try() {
   const run = async (work: () => Promise<void>) => {
     setBusy(true);
     await work();
+    setRestUntil(useAi && aiReadyAt() > Date.now() ? aiReadyAt() : 0);
     setBusy(false);
   };
   const tick = (id: string) => {
@@ -59,6 +78,8 @@ export function Try() {
       <button className={button} disabled={busy || !original.trim()} onClick={() => run(async () => { setResult(null); setFound(await findFacts(kind, original, useAi)); })}>
         {busy ? "Please wait" : "Find facts"}
       </button>
+
+      {restUntil > 0 && !busy && useAi && <Resting key={restUntil} until={restUntil} />}
 
       {found && (
         <section className="mt-6">

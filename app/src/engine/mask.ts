@@ -1,5 +1,5 @@
 // Hides private numbers before any text goes to the AI (F9). Runs in the browser.
-import { EMAIL, LONG_NUMBER, blank, findAmounts, findDates, findReferences, findTimes, plainDigits } from "./read";
+import { EMAIL, LONG_NUMBER, blank, findAmounts, findDates, findReferences, findTimes, tidy } from "./read";
 
 /** Token to original words. Kept in memory only, never sent or saved. */
 export type Tokens = Map<string, string>;
@@ -11,7 +11,7 @@ const PHONE = /^(?:(?:0|91|0091)?[6-9]\d{9}|0\d{9,10}|1[89]\d{6,10})$/;
 export function mask(text: string, tokens: Tokens = new Map()): string {
   const today = new Date();
   const spans: { start: number; end: number; name: string }[] = [];
-  let rest = plainDigits(text);
+  let rest = tidy(text);
   const hide = (start: number, end: number, name: string) => {
     spans.push({ start, end, name });
     rest = blank(rest, [{ start, end }]);

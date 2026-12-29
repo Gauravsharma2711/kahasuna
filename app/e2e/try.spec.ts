@@ -27,3 +27,24 @@ test("long text and Hindi do not break the page, and AI off makes no AI call", a
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
   expect(calls).toEqual([]);
 });
+
+test("when the free AI limit is used up, the rules answer and a countdown shows when the AI is back", async ({ page }) => {
+  let calls = 0;
+  await page.route("**/api/facts", (route) => {
+    calls++;
+    return route.fulfill({ json: calls === 1 ? { mode: "basic", waitSeconds: 3 } : { mode: "ai", facts: [{ type: "amount", quote: "₹4,999" }] } });
+  });
+  await page.goto("/try");
+  await page.getByLabel("1. The original message").fill("I paid ₹4,999. Please refund it.");
+  const find = page.getByRole("button", { name: "Find facts" });
+  await find.click();
+  await expect(page.getByRole("heading", { name: "Facts found (without AI)" })).toBeVisible();
+  await expect(page.getByText(/The AI is back in [123] seconds/)).toBeVisible();
+  await find.click(); // during the cooldown the button works, but no request is sent
+  await expect(page.getByRole("listitem").filter({ hasText: "₹4,999" }).first()).toBeVisible();
+  expect(calls).toBe(1);
+  await expect(page.getByText("The AI is ready again.")).toBeVisible();
+  await find.click();
+  await expect(page.getByRole("heading", { name: "Facts found (with AI)" })).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+});
