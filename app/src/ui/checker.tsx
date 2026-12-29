@@ -6,17 +6,25 @@ import { MAX_TEXT } from "@/ai/schemas";
 import { SAMPLES, checkSample } from "@/data/samples";
 import { compareFacts, headline } from "@/engine/compare";
 import { typedFact } from "@/engine/facts";
-import { correction, whatsAppLink } from "@/engine/messages";
-import type { CheckResult, Fact, FactType, Kind, Mode, Status } from "@/engine/types";
+import { confirmation, correction } from "@/engine/messages";
+import type { CheckResult, Fact, FactResult, FactType, Kind, Mode, Status } from "@/engine/types";
 import { Parrot } from "./art";
+import { main } from "./buttons";
 import { ArrowIcon, StatusIcon } from "./icons";
 import { KIND_WORDS, OPEN_KIND, STATUS_WORDS, TYPE_WORDS } from "./kinds";
+import { Send } from "./send";
 
 const PAPER: Record<FactType, string> = { amount: "bg-marigold", promised_date: "bg-lotus", date: "bg-lotus", time: "bg-lotus", reference: "bg-sky", request: "bg-[#c4e6c9]" };
 const STATUS_PAPER: Record<Status, string> = { kept: "bg-[#d5efda] text-leaf", changed: "bg-marigold text-ink", not_found: "bg-beak text-white", not_sure: "bg-sky text-ink" };
 const box = "w-full resize-y rounded-xl border border-ink/25 bg-paper/60 px-3.5 py-3 leading-relaxed placeholder:text-soft";
-const main = "group inline-flex min-h-12 items-center justify-center gap-3 rounded-xl bg-beak py-1.5 pl-5 pr-1.5 font-medium text-white transition-colors hover:bg-[#b52f13] disabled:bg-[#6f7269] disabled:hover:bg-[#6f7269]";
-const second = "inline-flex min-h-12 items-center justify-center rounded-xl border border-ink/30 bg-white px-5 font-medium transition-colors hover:bg-paper";
+
+/**
+ * Our rules answer at once. The AI then reads the same text: it is still reading, it agreed, it changed the list,
+ * it has a different list but the user already edited ours, or it could not help.
+ */
+type AiStep = "off" | "reading" | "agreed" | "changed" | "offer" | "failed";
+const clock = () => Date.now();
+const sameFacts = (a: Fact[], b: Fact[]) => a.length === b.length && a.every((f, i) => f.type === b[i].type && f.quote === b[i].quote && f.included === b[i].included);
 
 export function Checker() {
   const [kind, setKind] = useState<Kind>("complaint");
@@ -24,10 +32,15 @@ export function Checker() {
   const [original, setOriginal] = useState(SAMPLES.complaint.original);
   const [rewrite, setRewrite] = useState(SAMPLES.complaint.rewrite);
   const [facts, setFacts] = useState<Fact[]>([]);
-  const [mode, setMode] = useState<Mode>("sample");
+  const [ai, setAi] = useState<AiStep>("off");
   const [result, setResult] = useState<CheckResult | null>(null);
-  const [busy, setBusy] = useState(false);
+  const [shown, setShown] = useState(0); // counts the checks, so each result starts its own animation
+  const [late, setLate] = useState(0); // how many seconds after the first result the AI answered about the request; Infinity while it reads
+  const [offer, setOffer] = useState<Fact[]>([]); // the AI's list, when the user has already edited ours
   const [restUntil, setRestUntil] = useState(0);
+  const turn = useRef(0); // goes up when the user moves on, so a late AI answer is dropped
+  const edited = useRef(false); // the user changed the list, so the AI must not replace it without asking
+  const began = useRef(0);
   const top = useRef<HTMLDivElement>(null);
   const id = useId();
   const words = KIND_WORDS[kind];
@@ -45,6 +58,7 @@ export function Checker() {
     });
   };
   const load = (next: Kind) => {
+    turn.current++;
     setKind(next);
     setOriginal(SAMPLES[next].original);
     setRewrite(SAMPLES[next].rewrite);
@@ -58,30 +72,67 @@ export function Checker() {
     return () => window.removeEventListener(OPEN_KIND, open);
   }, []);
 
-  const run = async (work: () => Promise<void>) => {
-    setBusy(true);
-    await work();
-    setRestUntil(aiReadyAt() > Date.now() ? aiReadyAt() : 0);
-    setBusy(false);
-  };
-  const find = () => run(async () => {
-    const found = isSample ? { mode: "sample" as const, facts: checkSample(kind).facts } : await findFacts(kind, original);
-    setFacts(found.facts);
-    setMode(found.mode);
+  const resting = () => setRestUntil(aiReadyAt() > Date.now() ? aiReadyAt() : 0);
+  const find = async () => {
+    const mine = ++turn.current;
+    edited.current = false;
     if (!isSample && rewrite === sample.rewrite) setRewrite("");
+    if (isSample) {
+      setFacts(checkSample(kind).facts);
+      setAi("off");
+      return go(2);
+    }
+    const quick = await findFacts(kind, original, false);
+    setFacts(quick.facts);
+    setAi("reading");
+    setRestUntil(0);
     go(2);
-  });
-  const check = () => run(async () => {
+    const better = await findFacts(kind, original);
+    if (mine !== turn.current) return;
+    if (better.mode !== "ai") setAi("failed");
+    else if (sameFacts(quick.facts, better.facts)) setAi("agreed");
+    else if (edited.current) {
+      setOffer(better.facts);
+      setAi("offer");
+    } else {
+      setFacts(better.facts);
+      setAi("changed");
+    }
+    resting();
+  };
+  const check = async () => {
+    const mine = ++turn.current;
+    setAi((now) => (now === "reading" ? "off" : now));
+    setShown(mine);
+    began.current = clock();
+    const request = facts.find((f) => f.type === "request" && f.included);
     // The sample needs no AI: its answer about the request is saved.
-    const saved = isSample && rewrite === sample.rewrite && facts.find((f) => f.type === "request")?.quote === (sample.request ?? undefined);
-    const checked = saved
-      ? compareFacts({ kind, mode: "sample", facts, original, rewrite, request: sample.requestAnswer, today: new Date() })
-      : await checkRewrite(kind, original, rewrite, facts);
-    setResult(checked);
-    setMode(checked.mode);
+    if (isSample && rewrite === sample.rewrite && request?.quote === (sample.request ?? undefined)) {
+      setResult(compareFacts({ kind, mode: "sample", facts, original, rewrite, request: sample.requestAnswer, today: new Date() }));
+      setLate(0);
+      return go(3);
+    }
+    // Code has compared everything except the request already. Only that one answer waits for the AI.
+    setResult(await checkRewrite(kind, original, rewrite, facts, false));
+    setLate(request ? Infinity : 0);
     go(3);
-  });
-  const change = (fact: Fact) => setFacts((all) => all.map((f) => (f.id === fact.id ? fact : f)));
+    if (!request) return resting();
+    const full = await checkRewrite(kind, original, rewrite, facts);
+    if (mine !== turn.current) return;
+    setResult(full);
+    answered();
+    resting();
+  };
+  const answered = () => setLate((clock() - began.current) / 1000);
+  const change = (fact: Fact) => {
+    edited.current = true;
+    setFacts((all) => all.map((f) => (f.id === fact.id ? fact : f)));
+  };
+  const back = (to: 1 | 2 | 3) => {
+    turn.current++;
+    setAi((now) => (now === "reading" ? "off" : now));
+    setStep(to);
+  };
   const ticked = facts.some((f) => f.included);
 
   return (
@@ -89,10 +140,9 @@ export function Checker() {
       <ol className="flex gap-1 rounded-t-[1.3rem] bg-paper p-2 text-[0.95rem]">
         {[words.original, "Your facts", "What survived"].map((name, i) => {
           const n = (i + 1) as 1 | 2 | 3;
-          const open = n < step || (n === step) ;
           return (
             <li key={i} className="flex-1">
-              <button type="button" disabled={!open || busy} aria-current={n === step ? "step" : undefined} onClick={() => setStep(n)}
+              <button type="button" disabled={n > step} aria-current={n === step ? "step" : undefined} onClick={() => n !== step && back(n)}
                 className={`h-full w-full rounded-lg px-2 py-2 leading-tight ${n === step ? "bg-white font-semibold shadow-sm" : n < step ? "text-ink hover:bg-white/70" : "text-soft"}`}>
                 <span className="mid"><span aria-hidden="true">{n}. </span>{name}</span>
               </button>
@@ -102,7 +152,7 @@ export function Checker() {
       </ol>
 
       <div className="p-4 sm:p-6">
-        {busy ? <Reading /> : step === 1 ? (
+        {step === 1 ? (
           <div className="appear">
             <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
               <label htmlFor={`${id}-original`} className="text-lg font-semibold">{words.original}</label>
@@ -119,29 +169,39 @@ export function Checker() {
           </div>
         ) : step === 2 ? (
           <div className="appear">
-            <h2 className="text-3xl">{facts.length ? "Is this what matters?" : "We found no facts here"}</h2>
+            <h2 className="text-3xl">{facts.length ? "Is this what matters?" : ai === "reading" ? "Still looking" : "We found no facts here"}</h2>
             <p className="mt-2 text-soft">{facts.length ? "Untick what you don't need. Fix a fact if we read it wrong." : "We look for amounts, dates, times, reference numbers and one request. Go back and paste the full message."}</p>
-            <ModeLine mode={mode} restUntil={restUntil} />
-            <ul className="mt-4 grid gap-2">{facts.map((f) => <FactCard key={f.id} fact={f} onChange={change} />)}</ul>
+            <AiLine ai={ai} restUntil={restUntil} onUse={() => { setFacts(offer); setAi("changed"); }} />
+            <ul className="mt-4 grid gap-2">{facts.map((f) => <FactCard key={f.id} fact={f} onChange={change} onEdit={() => { edited.current = true; }} />)}</ul>
             {facts.length > 0 && <>
               <label htmlFor={`${id}-rewrite`} className="mt-6 block text-lg font-semibold">{words.rewrite}</label>
               {isSample && rewrite === sample.rewrite && <p className="mt-1.5"><span className="flag bg-sky">Sample, made up</span></p>}
               <textarea id={`${id}-rewrite`} className={`${box} mt-2 min-h-32`} maxLength={MAX_TEXT} value={rewrite} onChange={(e) => setRewrite(e.target.value)} placeholder="Paste it here" />
               <div className="mt-4 flex justify-end"><button type="button" className={main} disabled={!ticked || !rewrite.trim()} onClick={check}><span className="mid">{words.check}</span> <ArrowIcon /></button></div>
+              {kind === "complaint" && ticked && (
+                <details className="mt-5 border-t border-ink/15 pt-4">
+                  <summary className="font-medium underline underline-offset-4">No reply yet? Ask them to confirm these facts</summary>
+                  <Send key={confirmation(facts)} kind={kind} title="Send this first" text={confirmation(facts)!} quiet />
+                </details>
+              )}
             </>}
           </div>
-        ) : result && <Result kind={kind} original={original} rewrite={rewrite} result={result} restUntil={restUntil} />}
+        ) : result && <Result key={shown} kind={kind} original={original} rewrite={rewrite} result={result} late={late} onSkip={() => { turn.current++; answered(); }} restUntil={restUntil} />}
+        <p className="mt-5 text-[0.95rem] text-soft">We check amounts, dates, times, reference numbers and one request. Please read the rest yourself.{kind !== "complaint" && " We tested this on complaints only. Do not use it for medical or legal documents."}</p>
       </div>
     </div>
   );
 }
 
-function Reading() {
+/** What the AI did with the list of facts. */
+function AiLine({ ai, restUntil, onUse }: { ai: AiStep; restUntil: number; onUse: () => void }) {
+  if (ai === "off") return null;
+  if (ai === "failed") return <ModeLine mode="basic" restUntil={restUntil} />;
   return (
-    <div role="status" className="grid min-h-72 place-items-center content-center gap-4 text-center">
-      <Parrot className="h-24 motion-safe:animate-[float_0.7s_ease-in-out_infinite_alternate]" />
-      <p className="font-display text-2xl">Reading every word&hellip;</p>
-    </div>
+    <p role="status" className="mt-3 flex items-center gap-3 rounded-xl bg-sky/45 px-3.5 py-2.5">
+      {ai === "reading" && <Parrot className="h-9 shrink-0 motion-safe:animate-[float_0.7s_ease-in-out_infinite_alternate]" />}
+      <span>{ai === "offer" ? <>The AI made a different list. We kept yours. <button type="button" className="font-medium underline underline-offset-4" onClick={onUse}>Use the AI&rsquo;s list</button></> : ai === "reading" ? "Our own rules look first. The AI is reading your text too. You can carry on." : ai === "agreed" ? "The AI read it too, and agrees with this list." : "The AI read it too, and changed this list. Please look again."}</span>
+    </p>
   );
 }
 
@@ -157,12 +217,12 @@ function ModeLine({ mode, restUntil }: { mode: Mode; restUntil: number }) {
   const left = Math.ceil((restUntil - now) / 1000);
   return (
     <p className="mt-3 rounded-xl bg-sky/45 px-3.5 py-2.5">
-      {left > 0 ? <>The free AI is resting, so our own rules did this check. It is back in <b>{left < 120 ? `${left} seconds` : `about ${Math.ceil(left / 60)} minutes`}</b>.</> : restUntil ? "Our own rules did this check. The AI is ready again: go back one step to use it." : "The AI did not answer, so our own rules did this check. Please look at the facts with extra care."}
+      {left > 0 ? <>The free AI is resting, so our own rules did this check. It is back in <b>{left < 120 ? `${left} seconds` : `about ${Math.ceil(left / 60)} minutes`}</b>.</> : restUntil ? "Our own rules did this check. The AI is ready again: go back one step to use it." : "The AI did not take part, so our own rules did this check. Please look at the facts with extra care."}
     </p>
   );
 }
 
-function FactCard({ fact, onChange }: { fact: Fact; onChange: (fact: Fact) => void }) {
+function FactCard({ fact, onChange, onEdit }: { fact: Fact; onChange: (fact: Fact) => void; onEdit: () => void }) {
   const [draft, setDraft] = useState<string | null>(null);
   const [problem, setProblem] = useState(false);
   const save = () => {
@@ -181,7 +241,7 @@ function FactCard({ fact, onChange }: { fact: Fact; onChange: (fact: Fact) => vo
             <input type="checkbox" className="mt-1.5 size-5 shrink-0 accent-leaf" checked={fact.included} onChange={() => onChange({ ...fact, included: !fact.included })} />
             <span className="min-w-0"><span className="block text-[0.9rem] leading-tight">{name}</span><span className="font-semibold">{fact.quote}</span></span>
           </label>
-          <button type="button" className="px-1 py-2 text-[0.95rem] font-medium underline underline-offset-4" onClick={() => setDraft(fact.quote)} aria-label={`Fix ${name}: ${fact.quote}`}>Fix</button>
+          <button type="button" className="px-1 py-2 text-[0.95rem] font-medium underline underline-offset-4" onClick={() => { onEdit(); setDraft(fact.quote); }} aria-label={`Fix ${name}: ${fact.quote}`}>Fix</button>
         </div>
       ) : (
         <form onSubmit={(e) => { e.preventDefault(); save(); }}>
@@ -196,7 +256,7 @@ function FactCard({ fact, onChange }: { fact: Fact; onChange: (fact: Fact) => vo
   );
 }
 
-interface Mark { quote: string; status: Status; order: number }
+interface Mark { quote: string; status: Status | "reading"; delay: number }
 
 /** The text with its facts marked. A fact that is not kept fades out, one by one, and leaves a pale crossed-out gap. */
 function Marked({ text, marks, fade }: { text: string; marks: Mark[]; fade: boolean }) {
@@ -206,10 +266,10 @@ function Marked({ text, marks, fade }: { text: string; marks: Mark[]; fade: bool
   for (const m of placed) {
     if (m.start < at) continue; // two facts share the same words
     parts.push(text.slice(at, m.start));
-    const lost = fade && m.status !== "kept" && m.status !== "not_sure";
+    const lost = fade && (m.status === "changed" || m.status === "not_found");
     parts.push(
-      <mark key={m.start} style={lost ? { animation: `fade-fact 1.1s ${0.5 + m.order * 0.7}s both` } : undefined}
-        className={`rounded-md box-decoration-clone px-1 py-0.5 text-inherit ${lost ? "border border-dashed border-beak bg-transparent text-[#6a6255] line-through decoration-beak" : m.status === "changed" ? "bg-marigold" : m.status === "not_sure" ? "bg-sky" : "bg-[#d5efda]"}`}>{m.quote}</mark>,
+      <mark key={m.start} style={lost ? { animation: `fade-fact 1.1s ${m.delay}s both` } : undefined}
+        className={`rounded-md box-decoration-clone px-1 py-0.5 text-inherit ${lost ? "border border-dashed border-beak bg-transparent text-[#6a6255] line-through decoration-beak" : m.status === "changed" ? "bg-marigold" : m.status === "not_sure" ? "bg-sky" : m.status === "reading" ? "bg-sky motion-safe:animate-pulse" : "bg-[#d5efda]"}`}>{m.quote}</mark>,
     );
     at = m.start + m.quote.length;
   }
@@ -217,65 +277,55 @@ function Marked({ text, marks, fade }: { text: string; marks: Mark[]; fade: bool
   return <p className="whitespace-pre-wrap leading-[1.75]">{parts}</p>;
 }
 
-function Result({ kind, original, rewrite, result, restUntil }: { kind: Kind; original: string; rewrite: string; result: CheckResult; restUntil: number }) {
+interface ResultProps { kind: Kind; original: string; rewrite: string; result: CheckResult; late: number; onSkip: () => void; restUntil: number }
+
+function Result({ kind, original, rewrite, result, late, onSkip, restUntil }: ResultProps) {
   const words = KIND_WORDS[kind];
-  const quote = (factId: string) => result.facts.find((f) => f.id === factId)!;
-  const lost = result.results.filter((r) => r.status === "not_found" || r.status === "changed");
-  const wait = lost.length ? 0.9 + lost.length * 0.7 : 0.2; // the score comes after the last fact has faded
+  const [marked, setMarked] = useState<ReadonlySet<string>>(new Set());
+  const waiting = late === Infinity; // the AI is still reading the reply for the request
+  const fact = new Map(result.facts.map((f) => [f.id, f]));
+  const isRequest = (r: FactResult) => fact.get(r.factId)!.type === "request";
+  const isLost = (r: FactResult) => r.status === "not_found" || r.status === "changed";
+  // The facts fade one by one while the AI is still reading. The request goes last, and then the score appears.
+  const lost = result.results.filter((r) => isLost(r) && !isRequest(r));
+  const requestAt = Math.max(0.2, 0.5 + lost.length * 0.7 - late);
+  const requestLost = result.results.some((r) => isLost(r) && isRequest(r));
+  const wait = requestLost ? requestAt + 1.1 : lost.length ? Math.max(0.2, 0.9 + lost.length * 0.7 - late) : 0.2;
   const later = { animationDelay: `${wait}s` };
-  const marks = result.results.map((r) => ({ quote: quote(r.factId).quote, status: r.status, order: Math.max(0, lost.indexOf(r)) }));
-  const replyMarks = result.results.filter((r) => r.rewriteQuote).map((r) => ({ quote: r.rewriteQuote!, status: r.status, order: 0 }));
-  const message = correction(kind, result);
+  const marks = result.results.map((r) => ({ quote: fact.get(r.factId)!.quote, status: waiting && isRequest(r) ? ("reading" as const) : r.status, delay: isRequest(r) ? requestAt : 0.5 + lost.indexOf(r) * 0.7 }));
+  const replyMarks = result.results.filter((r) => r.rewriteQuote).map((r) => ({ quote: r.rewriteQuote!, status: r.status, delay: 0 }));
+  const message = correction(kind, result, marked);
   const counts = (["kept", "changed", "not_found", "not_sure"] as const).map((s) => [s, result.results.filter((r) => r.status === s).length] as const).filter(([, n]) => n);
+  const mark = (id: string) => setMarked((old) => { const next = new Set(old); if (!next.delete(id)) next.add(id); return next; });
   return (
     <div>
       <div className="appear rounded-xl bg-paper p-4"><p className="mb-1.5 font-semibold">{words.original}</p><Marked text={original} marks={marks} fade /></div>
-      <div role="status" className="appear mt-5" style={later}>
+      {waiting && (
+        <div role="status" className="appear mt-5 flex items-center gap-4">
+          <Parrot className="h-16 shrink-0 motion-safe:animate-[float_0.7s_ease-in-out_infinite_alternate]" />
+          <p>The AI is looking for your request in {words.rewrite.toLowerCase()}. <button type="button" className="font-medium text-beak underline underline-offset-4" onClick={onSkip}>Show the result now</button></p>
+        </div>
+      )}
+      {!waiting && <div role="status" className="appear mt-5" style={later}>
         <h2 className="text-[2.35rem] sm:text-5xl">{headline(kind, result.keptCount, result.totalCount)}</h2>
         <p className="mt-2 text-soft">{counts.map(([s, n]) => `${n} ${STATUS_WORDS[s].toLowerCase()}`).join(", ")}</p>
-      </div>
-      <div className="appear" style={later}>
+      </div>}
+      {!waiting && <div className="appear" style={later}>
         <ModeLine mode={result.mode} restUntil={restUntil} />
         <ul className="mt-4 grid gap-2">
           {result.results.map((r) => (
             <li key={r.factId} className="flex flex-col items-start gap-1.5 sm:flex-row sm:gap-3 rounded-xl border border-ink/15 p-3">
               <span className={`mt-0.5 inline-flex h-7 shrink-0 items-center gap-1.5 rounded-md px-2 text-[0.9rem] font-semibold ${STATUS_PAPER[r.status]}`}><StatusIcon status={r.status} /><span className="mid">{STATUS_WORDS[r.status]}</span></span>
-              <span className="min-w-0"><b className="font-semibold">{quote(r.factId).quote}</b><span className="block text-[0.98rem] text-soft">{r.reason}{r.rewriteQuote && r.status === "changed" && <> It says: &ldquo;{r.rewriteQuote}&rdquo;</>}</span></span>
+              <span className="min-w-0"><b className="font-semibold">{fact.get(r.factId)!.quote}</b><span className="block text-[0.98rem] text-soft">{r.reason}{r.rewriteQuote && r.status === "changed" && <> It says: &ldquo;{r.rewriteQuote}&rdquo;</>}</span>
+                {r.status === "not_sure" && <label className="mt-1 flex cursor-pointer items-start gap-2.5 py-1"><input type="checkbox" className="mt-1 size-5 shrink-0 accent-leaf" checked={marked.has(r.factId)} onChange={() => mark(r.factId)} />{r.rewriteQuote ? "It is different. Add it to my message." : "It is not there. Add it to my message."}</label>}
+              </span>
             </li>
           ))}
         </ul>
         {result.added.map((a) => <p key={a.type + a.quote} className="mt-3"><b>Not in the original:</b> {a.quote}{a.sumOf && <>. It equals {a.sumOf.join(" + ")}. They may have been added together.</>}</p>)}
         <details className="mt-4"><summary className="font-medium underline underline-offset-4">See {words.rewrite.toLowerCase()}</summary><div className="mt-2 rounded-xl bg-paper p-4"><Marked text={rewrite} marks={replyMarks} fade={false} /></div></details>
-        {message ? <Message kind={kind} text={message} /> : <p className="mt-5 rounded-xl bg-[#d5efda] p-4 font-semibold">{result.keptCount === result.totalCount ? "All your facts are there. Nothing to correct." : "Nothing is clearly missing. Please read the unsure ones yourself."}</p>}
-        <p className="mt-5 text-[0.95rem] text-soft">We check amounts, dates, times, reference numbers and one request. Please read the rest yourself.{kind !== "complaint" && " We tested this on complaints only. Do not use it for medical or legal documents."}</p>
-      </div>
+        {message ? <Send key={message} kind={kind} title={kind === "complaint" ? "Your correction is ready" : kind === "note" ? "Before you save this, add:" : "Put the facts back"} text={message} original={original} /> : <p className="mt-5 rounded-xl bg-[#d5efda] p-4 font-semibold">{result.keptCount === result.totalCount ? "All your facts are there. Nothing to correct." : "Nothing is clearly missing. Please read the unsure ones yourself."}</p>}
+      </div>}
     </div>
-  );
-}
-
-function Message({ kind, text }: { kind: Kind; text: string }) {
-  const [copied, setCopied] = useState<"copy" | "whatsapp" | "failed" | null>(null);
-  const copy = async (then: "copy" | "whatsapp") => {
-    try {
-      await navigator.clipboard.writeText(text);
-      setCopied(then);
-    } catch {
-      setCopied("failed");
-    }
-  };
-  return (
-    <section className="mt-6 rounded-xl bg-leaf p-4 text-white on-dark sm:p-5">
-      <h3 className="text-2xl">{kind === "complaint" ? "Your correction is ready" : kind === "note" ? "Before you save this, add:" : "Put the facts back"}</h3>
-      <p className="mt-3 select-all whitespace-pre-wrap rounded-lg bg-white p-3.5 text-ink">{text}</p>
-      <div className="mt-4 flex flex-wrap gap-3">
-        <a className={`${main} on-dark`} href={whatsAppLink(text)} target="_blank" rel="noopener noreferrer" onClick={() => void copy("whatsapp")}><span className="mid">Send to WhatsApp</span> <ArrowIcon /></a>
-        <button type="button" className={`${second} text-ink`} onClick={() => copy("copy")}><span className="mid">{copied === "copy" ? "Copied" : "Copy"}</span></button>
-      </div>
-      <p role="status" className="mt-3 text-[0.95rem]">
-        {copied === "whatsapp" ? `Copied. Now choose ${kind === "complaint" ? "the chat where you complained" : "who to send it to"}, check the message and press send. If the message box is empty, paste it there.`
-          : copied === "failed" ? "Your browser did not let us copy. Press and hold the message above to copy it yourself."
-          : "WhatsApp opens with your message in it. You choose the chat and press send. We do not keep a copy."}
-      </p>
-    </section>
   );
 }

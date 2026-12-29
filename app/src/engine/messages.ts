@@ -1,8 +1,23 @@
 // The messages people send. Fixed templates with confirmed facts only; no AI writes them. Rules: docs/TECH_SPEC.md, section 9.
-import type { CheckResult, Kind } from "./types";
+import type { CheckResult, Fact, FactType, Kind } from "./types";
 
-/** The correction for a complaint, or the block of missing facts for every other kind. Null when there is nothing to correct. */
-export function correction(kind: Kind, { facts, results }: Pick<CheckResult, "facts" | "results">): string | null {
+const LABEL: Record<FactType, string> = { amount: "Amount", promised_date: "Promised date", date: "Date", time: "Time", reference: "Reference", request: "What I need" };
+const ORDER: FactType[] = ["amount", "promised_date", "date", "time", "reference", "request"];
+
+/** Asks the company to confirm the ticked facts, before or without a reply. Null when nothing is ticked. */
+export function confirmation(facts: Fact[]): string | null {
+  const ticked = ORDER.flatMap((type) => facts.filter((f) => f.included && f.type === type));
+  if (!ticked.length) return null;
+  return ["Please confirm these points so nothing is missed:", ...ticked.map((f, i) => `${i + 1}. ${LABEL[f.type]}: ${f.quote}`)].join("\n");
+}
+
+/**
+ * The correction for a complaint, or the block of missing facts for every other kind. Null when there is nothing to correct.
+ * An unsure fact goes in only when its id is in `marked`, which means the user looked and said it is wrong.
+ */
+export function correction(kind: Kind, check: Pick<CheckResult, "facts" | "results">, marked: ReadonlySet<string> = new Set()): string | null {
+  const { facts } = check;
+  const results = check.results.map((r) => (r.status === "not_sure" && marked.has(r.factId) ? { ...r, status: r.rewriteQuote ? "changed" : "not_found" } : r));
   const said = new Map(facts.map((f) => [f.id, f.quote]));
   const missing = results.filter((r) => r.status === "not_found").map((r) => said.get(r.factId)!);
   const changed = results.filter((r) => r.status === "changed").map((r) => ({ said: said.get(r.factId)!, now: r.rewriteQuote! }));
@@ -16,4 +31,14 @@ export function correction(kind: Kind, { facts, results }: Pick<CheckResult, "fa
   ].join("\n");
 }
 
-export const whatsAppLink = (text: string) => `https://wa.me/?text=${encodeURIComponent(text)}`;
+/** With no number, WhatsApp asks which chat to use. */
+export const whatsAppLink = (text: string, number = "") => `https://wa.me/${number}?text=${encodeURIComponent(text)}`;
+
+/** The digits WhatsApp needs, or null when this is not a phone number. A 10-digit number with no country code is taken as Indian. */
+export function phoneDigits(typed: string): string | null {
+  const bare = typed.replace(/[\s().-]/g, "");
+  const [, code, rest] = /^(\+|00|0)?(\d+)$/.exec(bare) ?? [];
+  if (!rest) return null;
+  const digits = rest.length === 10 && code !== "+" && code !== "00" ? `91${rest}` : rest;
+  return digits.length >= 8 && digits.length <= 15 ? digits : null;
+}

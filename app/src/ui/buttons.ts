@@ -1,0 +1,2 @@
+export const main = "group inline-flex min-h-12 items-center justify-center gap-3 rounded-xl bg-beak py-1.5 pl-5 pr-1.5 font-medium text-white transition-colors hover:bg-[#b52f13] disabled:bg-[#6f7269] disabled:hover:bg-[#6f7269]";
+export const second = "inline-flex min-h-12 items-center justify-center rounded-xl border border-ink/30 bg-white px-5 font-medium text-ink transition-colors hover:bg-paper";

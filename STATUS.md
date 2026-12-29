@@ -4,19 +4,20 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** P3 UI design. The new page is built and waits for Gaurav's look. P2 is done (29 December).
+- **Current phase:** P4 Main flow. It is built and live, and waits for Gaurav's test on mobile data. P3 is done (30 December): Gaurav said the page is fine on his phone.
 - **Live link:** https://kahasuna.vercel.app/ (every push to `main` updates it).
 - **R10 Publish and submit** is still open. It is done only when Gaurav sends the LinkedIn post link and a screenshot of the submitted form.
 - **What P1 made:** the app is in `app/` with a plain start page. It builds and runs with all four settings missing. One Vitest test and one browser test (at 360 px and 1366 px) pass.
 - **What P2 made:** `app/src/engine/` hides private numbers, finds the facts and compares them. `app/src/ai/` asks Gemini and checks its quotes. The five samples are in `app/src/data/samples.ts`. If the AI fails, basic rules take over.
-- **What P3 made so far:** the intro, the first screen with the checker, How it works, Our research, Other uses and the sticker footer. The design is in `docs/DESIGN.md`. The polite correction, WhatsApp and Copy already work.
-- **Next action:** Gaurav looks at the page and gives at most two rounds of changes. Then a friend who has never seen the app says what it does within 5 seconds.
+- **What P4 made:** the rules show the facts at once and the AI improves them after, a "please confirm" message for people with no reply yet, a tick box to add an unsure fact to the message, sending to a number, sending the original text, and "Share another way". The test page `/try` is gone.
+- **What P3 made:** the intro, the first screen with the checker, How it works, Our research, Other uses and the sticker footer. The design is in `docs/DESIGN.md`. The polite correction, WhatsApp and Copy already work.
+- **Next action:** Gaurav does the flow on his phone on mobile data, and watches one person use it without help. Then P5 starts.
 - **Run the app:** in `app/`, `npm install`, then `npm run dev`. Tests: `npm test`, and `npm run build` followed by `npm run test:e2e` (uses Microsoft Edge).
 - **Still open in R10:** Gaurav's LinkedIn post link and form screenshot. `research/report/Kahasuna-carousel.pdf` still opens with the old headline; the new version has three sample slides (1, 5 and 8) waiting for his OK.
 - **Drafts:** posts, first comment, replies, form answers, thank-you message and checklist are in `private/r10/` (not on GitHub).
 - **For Gaurav on GitHub:** add the topics, and upload `assets/social-preview.png` as the social preview. The About text is live.
 - **Story GIF:** `assets/story.gif` is at the top of the README. It tells the real result of complaint F06, run 2, and is not an app demo. Source: `assets/story/story.html`. Run `assets/story/build.py` to build the GIF, the still picture and the social preview again.
-- **Blocked by:** P3 waits for Gaurav's look and the 5-second test. R10 waits for the post link and the form screenshot.
+- **Blocked by:** P4 waits for Gaurav's phone test and for one person using it without help. R10 waits for the post link and the form screenshot.
 - **Paper and carousel:** `research/report/`. Edit the text in `research/report/templates/`, then run `research/src/report.py`. It fills in the numbers from the result files and stops if a quote is not word for word. Figures: `research/src/figures.py` makes them with Excalidraw.
 - **Results:** `research/output/results.json`, made by `research/src/findings.py`. Follow-up test: `research/output/followup.json`, made by `research/src/followup.py`. The 12 discussed notes use the decision in `settled.csv`. Do not run `score.py pages` again.
 
@@ -36,8 +37,8 @@ Update this file at the end of every phase and whenever a decision changes.
 | R10 Publish and submit | 29 Dec | In progress |
 | P1 App setup | 30 Dec | Done (29 Dec) |
 | P2 Fact engine | 30 Dec | Done (29 Dec) |
-| P3 UI design | 30 Dec | Built, waiting for Gaurav's look |
-| P4 Main flow | 30 Dec | Not started |
+| P3 UI design | 30 Dec | Done (30 Dec) |
+| P4 Main flow | 30 Dec | Built, waiting for Gaurav's test |
 | P5 Wider app | 31 Dec | Not started |
 | P6 Proof test | 31 Dec | Not started |
 | P7 Irys link and extras | 31 Dec | Not started |
@@ -101,6 +102,9 @@ Update this file at the end of every phase and whenever a decision changes.
 | 29 Dec | Gaurav sent two videos (Neue Academy for the intro, Pangram for the page) instead of photos and answered questions instead of choosing from three directions. His choices: the intro story "a fact falls out", about 5 seconds with Skip, once per visit; Indian paper-cut pictures drawn by us; a parrot; headline "You said it. Did they hear it?"; a filled-in sample; and four sections below. Nothing is copied from either site. |
 | 29 Dec | The other uses are cards below the first screen, not small links. This was Gaurav's choice, so `PRD.md`, `TECH_SPEC.md` and `PHASE_GUIDE.md` were changed. |
 | 29 Dec | People who turned off animations on their phone go straight to the website, with no intro and no moving stickers. This is how Claude read Gaurav's typed answer. |
+| 30 Dec | P3 is accepted with no changes. Gaurav said the layout, WhatsApp and the stickers work on his phone, and that a friend was amazed that it can check a reply against the original text. This is not user feedback for P8. |
+| 30 Dec | People no longer wait for Gemini. Time until the facts show, on three texts: 2.0 to 4.1 seconds on the live site before, 0.2 to 0.3 seconds on this computer after. The score still waits for the AI's answer about the request. |
+| 30 Dec | The usage counter (F11) and the firm message (F14) stay in P5, as in `PRD.md`. |
 
 ## Facts we have checked
 

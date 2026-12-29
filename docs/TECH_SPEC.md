@@ -37,7 +37,7 @@ kahasuna/
 
 `src/engine/` must not import from React, Next.js or `src/ai/`. It must run in the browser and in tests.
 
-`src/app/try/` is a plain page for testing the engine by hand in P2. Nothing links to it. P4 removes it.
+The page is `src/app/page.tsx`. Its parts are in `src/ui/`. The checker is `src/ui/checker.tsx`, and the message box is `src/ui/send.tsx`.
 
 The app may read files in `research/` to build or test something. It never changes them.
 
@@ -248,6 +248,8 @@ Request: `{ "event": "check_finished" | "correction_copied" | "whatsapp_opened" 
 
 ### Failures
 
+- Nobody waits for Gemini to see something. The rules find the facts at once, and the AI reads the same text after. If the user has not edited the list, the AI's list replaces it and the page says so. If they have, the page keeps theirs and offers the AI's list. An answer that comes after the user moved on is dropped.
+- In the result, code compares everything except the request at once. Only the score waits for the AI's answer about the request, and the user can press "Show the result now".
 - Give Gemini 8 seconds. On a timeout, error, bad JSON, missing key or used-up free limit, answer `{ "mode": "basic" }` with status 200. The browser then uses the rules.
 - If Gemini says it is busy (503), try once more inside the same 8 seconds.
 - Gemini's free limit is 15 requests a minute for the whole app, not for each visitor. The server counts every request it sends, also a second try. Vercel runs several copies of the server, so they count together in Supabase with `take_ai_place` (`app/scripts/counter.sql`), which keeps only the time of each call. Each visitor gets about 10 of them; that part is counted by each copy on its own.
@@ -524,7 +526,7 @@ For the other kinds, the first line is "Copied. Now choose who to send it to, ch
 
 - Make it a real link that opens in a new tab with `rel="noopener noreferrer"`, and copy in its click handler. A pop-up blocker is then less likely to stop it.
 - If copying fails, still open WhatsApp, and show the text in a box the user can select. Never say "Copied" when it failed.
-- The user may type a number instead. Clean it to digits only: remove spaces, dashes, a leading `+`, `00` or `0`, and add `91` to a 10-digit number. Then open `https://wa.me/<number>?text=`. Reject anything that is not 8 to 15 digits. Do not save the number.
+- The user may type a number instead. Clean it to digits only: remove spaces, dashes, a leading `+`, `00` or `0`, and add `91` to a 10-digit number typed without `+` or `00`. Then open `https://wa.me/<number>?text=`. Reject anything that is not 8 to 15 digits. Do not save the number.
 - Never suggest or look up a company's number. Say: "Use the number on your bill or in the company's own app. Search results can show fake ones."
 - The app cannot see the user's contacts and cannot send the message. The page must not suggest that it can.
 - The text goes to WhatsApp inside the link, with the real reference number and not the masked token. Say so beside the button: "This opens WhatsApp with your message. We do not keep a copy."
