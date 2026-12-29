@@ -4,7 +4,7 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** P5 Wider app and safety check. It is built and live, and waits for Gaurav's test. P4 is done (30 December): Gaurav said it is fine.
+- **Current phase:** P6 Proof test. The plan is `app/proof/PLAN.md`, in commit `561e604`, before the first answer. P5 is done (30 December): Gaurav said it is fine.
 - **Live link:** https://kahasuna.vercel.app/ (every push to `main` updates it).
 - **R10 Publish and submit** is still open. It is done only when Gaurav sends the LinkedIn post link and a screenshot of the submitted form.
 - **What P1 made:** the app is in `app/` with a plain start page. It builds and runs with all four settings missing. One Vitest test and one browser test (at 360 px and 1366 px) pass.
@@ -12,13 +12,13 @@ Update this file at the end of every phase and whenever a decision changes.
 - **What P5 made:** a list to pick what you are checking, "Add a fact we missed", the "Not in the original" box, polite, firm and facts-only messages, the AI off switch, the usage counter, and a safety check.
 - **What P4 made:** the rules show the facts at once and the AI improves them after, a "please confirm" message for people with no reply yet, a tick box to add an unsure fact to the message, sending to a number, sending the original text, and "Share another way". The test page `/try` is gone.
 - **What P3 made:** the intro, the first screen with the checker, How it works, Our research, Other uses and the sticker footer. The design is in `docs/DESIGN.md`. The polite correction, WhatsApp and Copy already work.
-- **Next action:** Gaurav tries one real message of each kind, and pastes rubbish, a very long message and an empty reply. Then P6 starts.
+- **Next action:** P6 waits for Gemini's free daily limit, which resets at about 1:30 PM on 30 December. Then `npm run proof` in `app/` goes on by itself from the saved answers (8 of 40 notes are complete).
 - **Run the app:** in `app/`, `npm install`, then `npm run dev`. Tests: `npm test`, and `npm run build` followed by `npm run test:e2e` (uses Microsoft Edge).
 - **Still open in R10:** Gaurav's LinkedIn post link and form screenshot. `research/report/Kahasuna-carousel.pdf` still opens with the old headline; the new version has three sample slides (1, 5 and 8) waiting for his OK.
 - **Drafts:** posts, first comment, replies, form answers, thank-you message and checklist are in `private/r10/` (not on GitHub).
 - **For Gaurav on GitHub:** add the topics, and upload `assets/social-preview.png` as the social preview. The About text is live.
 - **Story GIF:** `assets/story.gif` is at the top of the README. It tells the real result of complaint F06, run 2, and is not an app demo. Source: `assets/story/story.html`. Run `assets/story/build.py` to build the GIF, the still picture and the social preview again.
-- **Blocked by:** P5 waits for Gaurav's test. R10 waits for the post link and the form screenshot.
+- **Blocked by:** P6 waits for the daily Gemini limit (see above). R10 waits for the post link and the form screenshot.
 - **Paper and carousel:** `research/report/`. Edit the text in `research/report/templates/`, then run `research/src/report.py`. It fills in the numbers from the result files and stops if a quote is not word for word. Figures: `research/src/figures.py` makes them with Excalidraw.
 - **Results:** `research/output/results.json`, made by `research/src/findings.py`. Follow-up test: `research/output/followup.json`, made by `research/src/followup.py`. The 12 discussed notes use the decision in `settled.csv`. Do not run `score.py pages` again.
 
@@ -40,8 +40,8 @@ Update this file at the end of every phase and whenever a decision changes.
 | P2 Fact engine | 30 Dec | Done (29 Dec) |
 | P3 UI design | 30 Dec | Done (30 Dec) |
 | P4 Main flow | 30 Dec | Done (30 Dec) |
-| P5 Wider app | 31 Dec | Built (30 Dec), waiting for Gaurav's test |
-| P6 Proof test | 31 Dec | Not started |
+| P5 Wider app | 31 Dec | Done (30 Dec) |
+| P6 Proof test | 31 Dec | In progress |
 | P7 Irys link and extras | 31 Dec | Not started |
 | P8 Real users | 31 Dec | Not started |
 | P9 README and video | 1 Jan | Not started |
@@ -111,6 +111,10 @@ Update this file at the end of every phase and whenever a decision changes.
 | 30 Dec | The browser saves two small choices: the intro was seen, and AI is off. It never saves a text. A test checks this. |
 | 30 Dec | Safety check: our routes accept only JSON, so other websites cannot use up our AI limit; the page may talk only to our own site; no known problems in our packages (`npm audit`); 208 texts made to be slow took at most about 0.04 seconds each. |
 | 30 Dec | The counter ignores samples and our own computer. It does count tests by us on the live site, so P8 must use only events after the link is shared. |
+| 30 Dec | P6 files are in `app/proof/`, not in `research/`, so the published research stays as it was. |
+| 30 Dec | P6 compares the app with two Gemini questions: a plain one and a better one that names the four facts. The better one was added so that the test is not too easy for us. |
+| 30 Dec | The first P6 run stopped at the ninth note because Gemini's 500 free requests for the day were used up. 3 app answers saved after that are asked again, decided before reading or scoring them. They are kept in `app/proof/set-aside.json`. |
+| 30 Dec | In P6 the app has a head start on amounts, dates and references, because the answer key was made by code with the same rules. The result must say so. |
 
 ## Facts we have checked
 

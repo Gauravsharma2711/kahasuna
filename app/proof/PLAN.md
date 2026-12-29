@@ -63,3 +63,12 @@ From `docs/PRD.md`: the app catches at least 90% of the lost amounts, dates and 
 - Gaurav reads every fact where someone disagrees with the answer key. If the key looks wrong, we say so beside the result. We do not change the numbers.
 
 The script was tried first on 10 notes from the odd-numbered complaints, to see that it works. After reading those answers we changed two scoring rules, both in favour of Gemini: how a line is matched to the request, and the rule about lines with several facts. Those answers are not part of the result and are not in the repo.
+
+## Added during the run (30 December, before any scoring)
+
+Gemini's free limit of 500 requests a day ran out while the ninth note was being answered, because our own tests had used most of it. Nothing above this section was changed.
+
+- The answers of the first 8 notes stay as they are.
+- The app had saved 3 answers (`gemini_list-C04-r1-h3`, `gemini_list-C04-r1-h1`, `gemini-C04-r1-h1`) in which its basic rules checked the request, because Gemini refused every request by then. We count this as a technical error, so the app is asked again. We decided this from the kind of error, without reading or scoring the answers. The old answers are in `set-aside.json`, so anyone can see if they were different.
+- The app's facts for complaint `C04` are kept, in `facts.json`.
+- The script now stops when the daily limit is used up, and goes on the next day. The questions, the 40 notes and the scoring did not change.

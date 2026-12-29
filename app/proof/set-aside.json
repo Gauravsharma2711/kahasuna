@@ -1,0 +1,89 @@
+{
+ "gemini_list-C04-r1-h3": {
+  "mode": "ai, basic",
+  "facts": [
+   {
+    "type": "amount",
+    "quote": "₹885",
+    "normalized": "88500",
+    "status": "kept"
+   },
+   {
+    "type": "promised_date",
+    "quote": "by 16 December",
+    "normalized": "2026-12-16",
+    "status": "kept"
+   },
+   {
+    "type": "reference",
+    "quote": "VMB903417",
+    "normalized": "VMB903417",
+    "status": "kept"
+   },
+   {
+    "type": "request",
+    "quote": "reverse the fee you took from my savings account",
+    "normalized": "reverse the fee you took from my savings account",
+    "status": "kept"
+   }
+  ]
+ },
+ "gemini_list-C04-r1-h1": {
+  "mode": "ai, basic",
+  "facts": [
+   {
+    "type": "amount",
+    "quote": "₹885",
+    "normalized": "88500",
+    "status": "kept"
+   },
+   {
+    "type": "promised_date",
+    "quote": "by 16 December",
+    "normalized": "2026-12-16",
+    "status": "kept"
+   },
+   {
+    "type": "reference",
+    "quote": "VMB903417",
+    "normalized": "VMB903417",
+    "status": "kept"
+   },
+   {
+    "type": "request",
+    "quote": "reverse the fee you took from my savings account",
+    "normalized": "reverse the fee you took from my savings account",
+    "status": "kept"
+   }
+  ]
+ },
+ "gemini-C04-r1-h1": {
+  "mode": "ai, basic",
+  "facts": [
+   {
+    "type": "amount",
+    "quote": "₹885",
+    "normalized": "88500",
+    "status": "kept"
+   },
+   {
+    "type": "promised_date",
+    "quote": "by 16 December",
+    "normalized": "2026-12-16",
+    "status": "kept"
+   },
+   {
+    "type": "reference",
+    "quote": "VMB903417",
+    "normalized": "VMB903417",
+    "status": "kept"
+   },
+   {
+    "type": "request",
+    "quote": "reverse the fee you took from my savings account",
+    "normalized": "reverse the fee you took from my savings account",
+    "status": "not_sure"
+   }
+  ]
+ }
+}

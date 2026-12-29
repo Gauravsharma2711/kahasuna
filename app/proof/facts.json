@@ -1,0 +1,39 @@
+{
+ "C04": {
+  "mode": "ai",
+  "facts": [
+   {
+    "id": "f1",
+    "type": "amount",
+    "quote": "₹885",
+    "normalized": "88500",
+    "included": true,
+    "editedByUser": false
+   },
+   {
+    "id": "f2",
+    "type": "promised_date",
+    "quote": "by 16 December",
+    "normalized": "2026-12-16",
+    "included": true,
+    "editedByUser": false
+   },
+   {
+    "id": "f3",
+    "type": "reference",
+    "quote": "VMB903417",
+    "normalized": "VMB903417",
+    "included": true,
+    "editedByUser": false
+   },
+   {
+    "id": "f4",
+    "type": "request",
+    "quote": "reverse the fee you took from my savings account",
+    "normalized": "reverse the fee you took from my savings account",
+    "included": true,
+    "editedByUser": false
+   }
+  ]
+ }
+}

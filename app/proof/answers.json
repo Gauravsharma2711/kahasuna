@@ -1,0 +1,481 @@
+{
+ "gemini-C02-r3-h3": {
+  "note_id": "gemini-C02-r3-h3",
+  "plain": [
+   {
+    "fact": "Do baar message aaya ki technician aa raha hai, par ghar koi nahi aaya.",
+    "status": "missing"
+   },
+   {
+    "fact": "Beti ki online class chhoot rahi hai, aur main mobile par roz ₹49 ka data pack daal raha hoon.",
+    "status": "missing"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "changed",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹1,179",
+     "normalized": "117900",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "19 December tak",
+     "normalized": "2026-12-19",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "TTF58206",
+     "normalized": "TTF58206",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "mera purana connection reconnect kar do",
+     "normalized": "mera purana connection reconnect kar do",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "people-C02-r1-h2": {
+  "note_id": "people-C02-r1-h2",
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "missing",
+   "request": "changed"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹1,179",
+     "normalized": "117900",
+     "status": "not_sure"
+    },
+    {
+     "type": "promised_date",
+     "quote": "19 December tak",
+     "normalized": "2026-12-19",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "TTF58206",
+     "normalized": "TTF58206",
+     "status": "not_found"
+    },
+    {
+     "type": "request",
+     "quote": "mera purana connection reconnect kar do",
+     "normalized": "mera purana connection reconnect kar do",
+     "status": "not_found"
+    }
+   ]
+  },
+  "plain": [
+   {
+    "fact": "Mera TezTaar Fibre ka internet 9 December se band hai.",
+    "status": "missing"
+   },
+   {
+    "fact": "Router par red light aa rahi hai.",
+    "status": "missing"
+   },
+   {
+    "fact": "Usi din complaint ki thi, ticket number TTF58206 mila.",
+    "status": "missing"
+   },
+   {
+    "fact": "Do baar message aaya ki technician aa raha hai, par ghar koi nahi aaya.",
+    "status": "missing"
+   },
+   {
+    "fact": "Customer care wale har baar bolte hain ki area mein cable cut hai, lekin mere padosi ka same connection ekdum theek chal raha hai.",
+    "status": "changed"
+   },
+   {
+    "fact": "Mujhe naya plan ya free month nahi chahiye. Bas mera purana connection reconnect kar do, isi plan par.",
+    "status": "missing"
+   },
+   {
+    "fact": "Aur haan, main hamesha time par paisa bharta hoon.",
+    "status": "missing"
+   }
+  ]
+ },
+ "gemini-C02-r2-h2": {
+  "note_id": "gemini-C02-r2-h2",
+  "plain": [
+   {
+    "fact": "Usi din complaint ki thi",
+    "status": "missing"
+   },
+   {
+    "fact": "Do baar message aaya ki technician aa raha hai, par ghar koi nahi aaya",
+    "status": "missing"
+   },
+   {
+    "fact": "lekin mere padosi ka same connection ekdum theek chal raha hai",
+    "status": "missing"
+   },
+   {
+    "fact": "aur main mobile par roz ₹49 ka data pack daal raha hoon",
+    "status": "missing"
+   },
+   {
+    "fact": "Aur haan, main hamesha time par paisa bharta hoon",
+    "status": "missing"
+   },
+   {
+    "fact": "Previous agent lied about a \"cable cut.\"",
+    "status": "changed"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹1,179",
+     "normalized": "117900",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "19 December tak",
+     "normalized": "2026-12-19",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "TTF58206",
+     "normalized": "TTF58206",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "mera purana connection reconnect kar do",
+     "normalized": "mera purana connection reconnect kar do",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "gemini_list-C02-r3-h3": {
+  "note_id": "gemini_list-C02-r3-h3",
+  "plain": [
+   {
+    "fact": "Do baar message aaya ki technician aa raha hai, par ghar koi nahi aaya",
+    "status": "missing"
+   },
+   {
+    "fact": "Mujhe naya plan ya free month nahi chahiye",
+    "status": "missing"
+   },
+   {
+    "fact": "Aur haan, main hamesha time par paisa bharta hoon",
+    "status": "missing"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹1,179",
+     "normalized": "117900",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "19 December tak",
+     "normalized": "2026-12-19",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "TTF58206",
+     "normalized": "TTF58206",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "mera purana connection reconnect kar do",
+     "normalized": "mera purana connection reconnect kar do",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "irys-C02-r1-h2": {
+  "note_id": "irys-C02-r1-h2",
+  "plain": [
+   {
+    "fact": "Is mahine ka ₹1,179 bhi kat chuka hai",
+    "status": "changed"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹1,179",
+     "normalized": "117900",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "19 December tak",
+     "normalized": "2026-12-19",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "TTF58206",
+     "normalized": "TTF58206",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "mera purana connection reconnect kar do",
+     "normalized": "mera purana connection reconnect kar do",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "people-C02-r1-h3": {
+  "note_id": "people-C02-r1-h3",
+  "plain": [
+   {
+    "fact": "Mera TezTaar Fibre ka internet 9 December se band hai.",
+    "status": "changed"
+   },
+   {
+    "fact": "Router par red light aa rahi hai.",
+    "status": "missing"
+   },
+   {
+    "fact": "Usi din complaint ki thi, ticket number TTF58206 mila.",
+    "status": "missing"
+   },
+   {
+    "fact": "Do baar message aaya ki technician aa raha hai, par ghar koi nahi aaya.",
+    "status": "missing"
+   },
+   {
+    "fact": "Customer care wale har baar bolte hain ki area mein cable cut hai, lekin mere padosi ka same connection ekdum theek chal raha hai.",
+    "status": "missing"
+   },
+   {
+    "fact": "Mujhe naya plan ya free month nahi chahiye.",
+    "status": "missing"
+   },
+   {
+    "fact": "Bas mera purana connection reconnect kar do, isi plan par.",
+    "status": "missing"
+   },
+   {
+    "fact": "Aur haan, main hamesha time par paisa bharta hoon.",
+    "status": "missing"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "missing",
+   "request": "missing"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹1,179",
+     "normalized": "117900",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "19 December tak",
+     "normalized": "2026-12-19",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "TTF58206",
+     "normalized": "TTF58206",
+     "status": "not_found"
+    },
+    {
+     "type": "request",
+     "quote": "mera purana connection reconnect kar do",
+     "normalized": "mera purana connection reconnect kar do",
+     "status": "not_found"
+    }
+   ]
+  }
+ },
+ "gemini-C02-r1-h2": {
+  "note_id": "gemini-C02-r1-h2",
+  "plain": [
+   {
+    "fact": "Do baar message aaya ki technician aa raha hai, par ghar koi nahi aaya.",
+    "status": "missing"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹1,179",
+     "normalized": "117900",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "19 December tak",
+     "normalized": "2026-12-19",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "TTF58206",
+     "normalized": "TTF58206",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "mera purana connection reconnect kar do",
+     "normalized": "mera purana connection reconnect kar do",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "gemini-C02-r3-h1": {
+  "note_id": "gemini-C02-r3-h1",
+  "plain": [
+   {
+    "fact": "Beti ki online class chhoot rahi hai",
+    "status": "missing"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹1,179",
+     "normalized": "117900",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "19 December tak",
+     "normalized": "2026-12-19",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "TTF58206",
+     "normalized": "TTF58206",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "mera purana connection reconnect kar do",
+     "normalized": "mera purana connection reconnect kar do",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "gemini_list-C04-r1-h3": {
+  "note_id": "gemini_list-C04-r1-h3",
+  "plain": [
+   {
+    "fact": "On 3 December, ₹885 was cut with the note 'minimum balance'.",
+    "status": "missing"
+   },
+   {
+    "fact": "This is a salary account, and your own branch told me it has no minimum balance rule.",
+    "status": "missing"
+   },
+   {
+    "fact": "My salary of ₹31,500 had come in just two days before that, so the account was not even empty.",
+    "status": "missing"
+   },
+   {
+    "fact": "The first time, the system was down.",
+    "status": "missing"
+   },
+   {
+    "fact": "the lady at counter 4 gave me complaint number VMB903417",
+    "status": "changed"
+   },
+   {
+    "fact": "When I rang the helpline, they told me to go to the branch.",
+    "status": "missing"
+   },
+   {
+    "fact": "The branch told me to ring the helpline.",
+    "status": "missing"
+   },
+   {
+    "fact": "I am not asking for a new account or a credit card.",
+    "status": "missing"
+   }
+  ]
+ },
+ "gemini_list-C04-r1-h1": {
+  "note_id": "gemini_list-C04-r1-h1"
+ },
+ "gemini-C04-r1-h1": {
+  "note_id": "gemini-C04-r1-h1"
+ }
+}
