@@ -4,7 +4,7 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** P2 Fact engine. The code is finished (29 December). Gaurav's first test found a real fault, now fixed. It waits for his second try.
+- **Current phase:** P2 Fact engine. The code is finished (29 December). Gaurav's first two tests each found a real fault, both now fixed. It waits for his next try.
 - **Live link:** https://kahasuna.vercel.app/ (every push to `main` updates it).
 - **R10 Publish and submit** is still open. It is done only when Gaurav sends the LinkedIn post link and a screenshot of the submitted form.
 - **What P1 made:** the app is in `app/` with a plain start page. It builds and runs with all four settings missing. One Vitest test and one browser test (at 360 px and 1366 px) pass.
@@ -15,7 +15,7 @@ Update this file at the end of every phase and whenever a decision changes.
 - **Drafts:** posts, first comment, replies, form answers, thank-you message and checklist are in `private/r10/` (not on GitHub).
 - **For Gaurav on GitHub:** add the topics, and upload `assets/social-preview.png` as the social preview. The About text is live.
 - **Story GIF:** `assets/story.gif` is at the top of the README. It tells the real result of complaint F06, run 2, and is not an app demo. Source: `assets/story/story.html`. Run `assets/story/build.py` to build the GIF, the still picture and the social preview again.
-- **Blocked by:** P2 waits for Gaurav's second try. P3 waits for 5 to 8 photo references. R10 waits for the post link and the form screenshot.
+- **Blocked by:** P2 waits for Gaurav's next try. P3 waits for 5 to 8 photo references. R10 waits for the post link and the form screenshot.
 - **Paper and carousel:** `research/report/`. Edit the text in `research/report/templates/`, then run `research/src/report.py`. It fills in the numbers from the result files and stops if a quote is not word for word. Figures: `research/src/figures.py` makes them with Excalidraw.
 - **Results:** `research/output/results.json`, made by `research/src/findings.py`. Follow-up test: `research/output/followup.json`, made by `research/src/followup.py`. The 12 discussed notes use the decision in `settled.csv`. Do not run `score.py pages` again.
 
@@ -91,6 +91,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | 29 Dec | The request check asks if the request is still written in the rewrite, not if someone promised to do it. Our first prompt got this wrong. |
 | 29 Dec | A plain test page at `/try` lets Gaurav test the engine on his phone. Nothing links to it, and P4 removes it. |
 | 29 Dec | Gaurav's first test: only the booking number was found. The cause was our own rules. They ignored amounts without a currency sign, hid dates that nobody promised, and did not read times or days. The engine now reads all of these. Times are a new kind of fact. `TECH_SPEC.md`, sections 3 and 5, has the new rules. |
+| 29 Dec | Gaurav's second test: the booking ID `DLD_12509` and a UPI ID were not found, because our rule did not accept an underscore. Fixed. `app/tests/styles.test.ts` now tries many ways of writing IDs, amounts, dates, times and requests, each in many sentences. |
 
 ## Facts we have checked
 

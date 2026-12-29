@@ -16,7 +16,7 @@ const ACTIONS: Record<string, RegExp> = {
   release: /releas/i,
   confirm: /\bconfirm|\breply\b|\bshare\b/i,
 };
-const ASK = /\b(?:please|pls|plz|kindly|request you|want you to|i want|i need|we need|need|give (?:it|me)|wants?|chahiye|dijiye|dijiyega|kijiye|kar ?do|de ?do|karo|karao|karwao|karwa ?do|bhejo|kripya|lagaiye)\b|कृपया|दीजिए|चाहिए|करें/i;
+const ASK = /\b(?:please|pls|plz|kindly|make sure|ensure|(?:can|could|will|would) you|you (?:should|must|have to|need to|refund|replace|repair|return|cancel)|i(?:'d| would) like|i am asking|i'm asking|arrange|request you|want you to|i want|i need|we need|need|give (?:it|me)|wants?|chahiye|dijiye|dijiyega|kijiye|kar ?do|de ?do|karo|karao|karwao|karwa ?do|bhejo|kripya|lagaiye)\b|कृपया|दीजिए|चाहिए|करें/i;
 const IMPERATIVE = /^(?:refund|return|replace|repair|fix|cancel|correct|reverse|restore|send|deliver|submit|confirm|share|call|close|bring|pay)\b/i;
 const REFUSE = /\b(?:not looking for|do not want|don'?t want|not asking for|nahi chahiye|nahin chahiye|mat)\b/i;
 const NEGATIVE = /\b(?:not|cannot|can'?t|unable|won'?t|declin\w*|reject\w*|nahi|nahin|refus\w*)\b|नहीं/i;
@@ -54,7 +54,7 @@ export function compareRequestByRules(request: string, rewrite: string): Request
   const wanted = actionsIn(request);
   for (const sentence of sentences(rewrite)) {
     const same = actionsIn(sentence).some((action) => wanted.includes(action));
-    const otherWay = WALLET.test(sentence) && !/\bnot\b/i.test(sentence); // a wallet credit is not a bank refund
+    const otherWay = WALLET.test(sentence) && !WALLET.test(request) && !/\bnot\b/i.test(sentence); // a wallet credit is not a bank refund
     const refused = NEGATIVE.test(sentence) && !NEGATIVE.test(request);
     if (same && !otherWay && !refused) return { status: "kept", quote: sentence };
   }

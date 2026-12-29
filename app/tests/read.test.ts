@@ -30,7 +30,7 @@ test.each(["24/7", "decision by 3 people", "5 declined", "Jane 5", "31 Nov", "ma
 test.each([
   ["Policy #NHC-2071946", ["NHC2071946"]], ["Policy No: NHC-2071946.", ["NHC2071946"]], ["(SR: SHV81527)", ["SHV81527"]], ["ticket number 903417", ["903417"]],
   ["order number is 48213", ["48213"]], ["Order 403-7781234-5678901", ["40377812345678901"]], ["invoice no. KH/2026/0412", ["KH20260412"]],
-  ["PNR X7K9LM", ["X7K9LM"]], ["receipt no 3341", ["3341"]], ["Admission no 2024/118.", ["2024118"]], ["order 3341", []], ["बुकिंग नंबर 4829103", ["4829103"]], ["order Hello2 all", ["HELLO2"]], ["order placed on time", []],
+  ["PNR X7K9LM", ["X7K9LM"]], ["receipt no 3341", ["3341"]], ["Admission no 2024/118.", ["2024118"]], ["order 3341", []], ["बुकिंग नंबर 4829103", ["4829103"]], ["order Hello2 all", []], ["a 5-star booking", []], ["order 24/7", []], ["order placed on time", []],
   ["नंबर DKV-441826 का", ["DKV441826"]], ["a 14-month-old fridge, 5-year warranty, 3000rs, 256GB, 1200W", []], ["order was late", []],
 ])("reads the reference in %s", (text, expected) => expect(values(findReferences(text, TODAY))).toEqual(expected));
 

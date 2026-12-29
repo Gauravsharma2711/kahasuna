@@ -179,7 +179,9 @@ Added on 29 December, after Gaurav's first test.
 ### Reference number
 
 - A reference has at least 5 characters and contains a digit. After words such as "receipt no", 4 digits are enough. It follows a word such as order, ticket, complaint, booking, PNR, policy or ref, or it mixes letters and digits.
-- Compare in capitals without spaces or hyphens.
+- After "ID", "no" or "number", a short one such as `AB12` also counts. The parts may be joined by `-`, `_`, `/`, `.` or `#`, as in `DLD_12509`.
+- A UPI ID, such as `name@bank`, is listed as a reference, but it is never the main one.
+- Compare in capitals without spaces, `-`, `_`, `/`, `.` or `#`.
 
 | In the rewrite | Status |
 | --- | --- |

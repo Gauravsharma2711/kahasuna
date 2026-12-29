@@ -1,10 +1,9 @@
 // Hides private numbers before any text goes to the AI (F9). Runs in the browser.
-import { LONG_NUMBER, blank, findAmounts, findDates, findReferences, findTimes, plainDigits } from "./read";
+import { EMAIL, LONG_NUMBER, blank, findAmounts, findDates, findReferences, findTimes, plainDigits } from "./read";
 
 /** Token to original words. Kept in memory only, never sent or saved. */
 export type Tokens = Map<string, string>;
 
-const EMAIL = /[\p{L}\p{M}\p{N}_.+%-]+@[\p{L}\p{M}\p{N}_-]+(?:\.[\p{L}\p{M}\p{N}_-]+)*/gu; // also UPI IDs, such as name@bank
 const ACCOUNT = /(?:\ba\/c|\bacct?|\baccount|\bcard|\bkhata|खाता)(?![\p{L}\p{M}])[^\d\n]{0,25}(?<n>\d{4,})/giu;
 const REST = /\d{5,}/g;
 const PHONE = /^(?:(?:0|91|0091)?[6-9]\d{9}|0\d{9,10}|1[89]\d{6,10})$/;

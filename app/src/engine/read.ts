@@ -18,7 +18,7 @@ const SIZES: Record<string, number> = {
 const SIZE = Object.keys(SIZES).sort((a, b) => b.length - a.length).join("|");
 const SIGN = "(?:₹|\\brs\\.?|\\binr\\b|\\brupees?\\b|\\brupaye\\b|\\brupaiye\\b|रु\\.|रुपये|रुपए|रुपया)";
 const AMOUNT = new RegExp(
-  `${SIGN}\\s*(?<a>${NUMBER})(?:\\s?(?<as>${SIZE})(?!${W}))?` +
+  `${SIGN}\\s*(?<a>${NUMBER})(?:(?:\\s?(?<as>${SIZE})|(?<al>l))(?!${W}))?` +
     `|(?<![\\p{L}\\p{M}\\p{N}_.,-])(?<b>${NUMBER})\\s?(?<bs>${SIZE})(?!${W})` +
     `|(?<![\\p{L}\\p{M}\\p{N}_.,-])(?<c>${NUMBER})\\s?(?:(?:rs|inr|rupees?|rupaye|rupaiye)(?!${W})|रु\\.|रुपये|रुपए|रुपया|/-)`,
   "giu",
@@ -31,10 +31,10 @@ const FOREIGN = new RegExp(
 );
 // A money word, then at most three small words, then the number: "charged me 3200", "bill of 3,200", "fare: 1450"
 const MONEY_BEFORE =
-  /\b(?:paid|pay|paying|costs?|charged?|charges|fees?|fare|price|priced|bill|amount|total|refund(?:ed)?|worth|deducted|debited|credited|spent|advance|deposit|balance|emi|rent|salary|budget|fine|penalty|paise|paisa|kharcha|keemat|kimat|instead of|up from|down from)\b(?:[\s:=-]+(?:me|us|you|them|him|her|is|was|of|a|an|the|about|around|only|just|extra|total|full|already|nearly|almost|approx|approximately|back|hai|tha|thi|ka|ke|ki|ko)\b){0,3}[\s:=-]+$/i;
+  /\b(?:(?:bought|got|purchased|sold)(?: (?:it|this|that|them|one))? for|billed|mrp|paid|pay|paying|costs?|charged?|charges|fees?|fare|price|priced|bill|amount|total|refund(?:ed)?|worth|deducted|debited|credited|spent|advance|deposit|balance|emi|rent|salary|budget|fine|penalty|paise|paisa|kharcha|keemat|kimat|instead of|up from|down from)\b(?:[\s:=-]+(?:me|us|you|them|him|her|is|was|of|at|a|an|the|about|around|only|just|extra|total|full|already|nearly|almost|approx|approximately|back|hai|tha|thi|ka|ke|ki|ko)\b){0,3}[\s:=-]+$/i;
 // Or the number first: "2499 kat gaya", "500 per person", "850 will be refunded"
 const MONEY_AFTER =
-  /^\s*(?:(?:only|extra|total)\s+)?(?:ka|ke|ki|kat|kate|kaat|diye|diya|de diye|bhare|bhara|lage|lag|liye|pay|paid|jama|wapas|refund|deducted|debited|charged|credited|advance|per (?:person|head|month|day|night|ticket)|each|in cash|(?:will|has|have|was|were|is) (?:be |been )?(?:refund|return|credit|debit|deduct|charg|paid|pay))/i;
+  /^\s*(?:(?:only|extra|total)\s+)?(?:ka|ke|ki|kat|kate|kaat|diye|diya|de diye|bhare|bhara|lage|lag|liye|pay|paid|jama|wapas|refund|deducted|debited|charged|credited|advance|from (?:me|us|my)|(?:by|via|through|on|in) (?:upi|gpay|google pay|phonepe|paytm|cash|card|neft|imps)|per (?:person|head|month|day|night|ticket)|each|in cash|(?:will|has|have|was|were|is) (?:be |been )?(?:refund|return|credit|debit|deduct|charg|paid|pay))/i;
 const NOT_MONEY =
   /^\s*(?:%|percent|days?|weeks?|months?|years?|hours?|hrs?|min(?:ute)?s?|times?|people|persons|rooms?|tickets?|items?|nights?|seats?|copies|km|kms|kg|kgs|gm|ml|gb|mb|points?|marks|pages?|steps|users|followers|views|words|units|sq|din|mahine|saal|baar|log|baje|bje|tarikh|tareekh|tak)\b/i;
 
@@ -44,7 +44,8 @@ const HINDI_MONTHS: Record<string, number> = {
   "अक्टूबर": 10, "नवंबर": 11, "नवम्बर": 11, "दिसंबर": 12, "दिसम्बर": 12,
 };
 const WORD = "[A-Za-z\\u0900-\\u097f]+";
-const year = (name: string) => `(?:,?\\s*(?<${name}>20\\d\\d)(?!\\d))?`;
+// "27 December 2026", "27-Dec-2026", "27 Dec '26"
+const year = (name: string) => `(?:(?:,?\\s*|-)(?<${name}>20\\d\\d)(?!\\d)|[\\s-]+['’]?(?<${name}s>2[4-9])(?![\\p{L}\\p{N}_:]|[.,]\\d|\\s?(?:am|pm|baje|people|rooms?|tickets?|days?)\\b))?`;
 const DATE = new RegExp(
   `(?<![\\p{L}\\p{M}\\p{N}_/.-])(?<y0>20\\d\\d)-(?<m0>\\d\\d)-(?<d0>\\d\\d)(?![\\p{L}\\p{M}\\p{N}_-])` +
     `|(?<![\\p{L}\\p{M}\\p{N}_/.-])(?<d1>\\d{1,2})/(?<m1>\\d{1,2})(?:/(?<y1>\\d{4}|\\d\\d))?(?![\\p{L}\\p{M}\\p{N}_/])` +
@@ -67,19 +68,32 @@ const RELATIVE = new RegExp(
 );
 const DAY_ONLY = /\b(?:by|on|before|till|until)\s+(?:the\s+)?\d{1,2}(?:st|nd|rd|th)\b|\b\d{1,2}(?:st|nd|rd|th)?\s+(?:tak|tarikh|tareekh)\b/i;
 
-const MIXED = new RegExp(
-  `(?<![\\p{L}\\p{M}\\p{N}_-])(?=[A-Za-z0-9_-]*[A-Za-z])(?=[A-Za-z0-9_-]*\\d{3})[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*(?![\\p{L}\\p{M}\\p{N}_-])`,
-  "gu",
-);
+const MIXED = /(?<![\p{L}\p{M}\p{N}-])(?=[A-Za-z0-9_–-]*[A-Za-z])(?=[A-Za-z0-9_–-]*\d{3})[A-Za-z0-9]+(?:[-_–][A-Za-z0-9]+)*(?![\p{L}\p{M}\p{N}-])/gu;
 const MEASURE = /^\d+(?:ml|l|ltr|gb|mb|tb|km|kms|kg|kgs|gm|gms|g|mg|w|kw|v|mah|hz|mhz|cm|mm|ft|sqft|inch|px|hrs?|mins?|days?|am|pm)$/i;
+// A word such as "order" or "booking ID", a few small words, then the number: "booking ID was DLD_12509", "PNR number - X7K9LM"
 const AFTER_WORD = new RegExp(
-  "(?:\\b(?:(?:order|ticket|complaint|booking|pnr|policy|ref|reference|tracking|agreement|application|registration|service request|sr|docket|awb|trip|token|admission|employee|enrol+ment)\\b" +
-    "(?:\\s+(?:id|no|number|num))?|(?:bill|receipt|case|claim|request|invoice|form|job|consumer|membership|roll)\\s+(?:id|no|number|num))\\b" +
-    "|(?:ऑर्डर|बुकिंग|टिकट|शिकायत|पॉलिसी|पीएनआर)(?:\\s+(?:नंबर|नम्बर|संख्या|आईडी))?)" +
-    "(?:\\s+(?:is|was|hai|tha))?[\\s.:#*]*" +
-    `(?<ref>(?<=(?:id|no|number|num|नंबर)[\\s.:#*]*)\\d{4,}(?![\\d/-])|(?:[A-Za-z]{1,5}[\\s-])?\\d{5,}|(?=[A-Za-z]*\\d)(?=\\d*[A-Za-z])[A-Za-z0-9]{5,}|(?=[A-Za-z0-9/-]*\\d)[A-Za-z0-9]+(?:[/-][A-Za-z0-9]+)+)(?!${W}|,\\d)`,
+  "(?:\\b(?:(?:order|ticket|complaint|booking|policy|ref|reference|tracking|transaction|txn|agreement|application|registration|service request|sr|docket|awb|trip|token|admission|employee|enrol+ment|confirmation|payment|consignment|receipt|invoice)\\b" +
+    "(?:\\s+(?<said1>id|no|number|num|code))?|(?:bill|case|claim|request|form|job|consumer|customer|membership|roll|seat)\\s+(?<said2>id|no|number|num|code)|(?<said3>pnr|order id|orderid)(?:\\s+(?:no|number|num))?)\\b" +
+    "|(?:ऑर्डर|बुकिंग|टिकट|शिकायत|पॉलिसी|पीएनआर)(?:\\s+(?<said4>नंबर|नम्बर|संख्या|आईडी))?)" +
+    "(?:\\s+(?:is|was|hai|tha|for|this|that|the|my|which|yeh|ye)\\b){0,4}[\\s.:#*=–-]*" +
+    `(?<ref>(?!(?:for|on|of|and|to|at|by|from|in)\\s)[A-Za-z]{1,5}\\s\\d{4,}|(?=[A-Za-z0-9_./#–-]*\\d)[A-Za-z0-9]+(?:[-_./#–][A-Za-z0-9]+)*)(?![\\p{L}\\p{M}\\p{N}]|,\\d)`,
   "giu",
 );
+const UPI = /(?<![\p{L}\p{N}_.-])[\p{L}\p{N}_.-]+@[\p{L}\p{N}_-]+(?!\.?[\p{L}\p{N}_-])/gu; // name@bank, but not name@example.com
+export const EMAIL = /[\p{L}\p{M}\p{N}_.+%-]+@[\p{L}\p{M}\p{N}_-]+(?:\.[\p{L}\p{M}\p{N}_-]+)*/gu; // also matches UPI IDs
+
+/** The numbers that follow a word such as "booking ID". Short ones count only after "ID", "no" or "number". */
+function namedReferences(plain: string) {
+  return [...plain.matchAll(AFTER_WORD)].flatMap((m) => {
+    const g = m.groups!;
+    const said = g.said1 ?? g.said2 ?? g.said3 ?? g.said4;
+    const value = cleanReference(g.ref);
+    const digits = value.replace(/\D/g, "").length;
+    const enough = digits === value.length ? digits >= (said ? 4 : 5) : said ? value.length >= 3 : value.length >= 5 && digits >= 3;
+    const end = m.index + m[0].length;
+    return enough ? [{ start: end - g.ref.length, end }] : [];
+  });
+}
 
 /** Hindi digits become 0 to 9. The length stays the same, so places in the text still match. */
 export const plainDigits = (text: string) => text.replace(/[०-९]/g, (d) => String(d.charCodeAt(0) - 0x966));
@@ -137,13 +151,14 @@ export function findDates(text: string, today: Date): Found[] {
     if (!match) return found;
     const g = match.groups!;
     const kind = ["0", "1", "2", "3", "4"].find((k) => g[`d${k}`])!;
+    const yearText = g[`y${kind}`] ?? g[`y${kind}s`];
     const monthText = g[`m${kind}`];
     const month = /^\d+$/.test(monthText) ? Number(monthText) : monthNumber(monthText);
-    const value = month && month <= 12 ? makeDate(Number(g[`d${kind}`]), month, g[`y${kind}`], today) : null;
+    const value = month && month <= 12 ? makeDate(Number(g[`d${kind}`]), month, yearText, today) : null;
     const start = match.index;
     const end = start + withoutStop(match[0]).length;
     if (value && match[0] !== "24/7") {
-      found.push({ value, start, end, quote: text.slice(start, end), yearGiven: Boolean(g[`y${kind}`]) });
+      found.push({ value, start, end, quote: text.slice(start, end), yearGiven: Boolean(yearText) });
       at = end;
     } else {
       at = start + 1;
@@ -155,7 +170,7 @@ export function findDates(text: string, today: Date): Found[] {
 /** Every amount: with a currency sign, with a size word such as "5k", with commas such as "5,499", or beside a money word, as in "I paid 850". In paise. */
 export function findAmounts(text: string): Found[] {
   const signed = [...findSigned(text), ...findForeign(text)];
-  const plain = blank(plainDigits(text), [...signed, ...findTimes(text), ...[...plainDigits(text).matchAll(AFTER_WORD)].map((m) => ({ start: m.index, end: m.index + m[0].length }))]);
+  const plain = blank(plainDigits(text), [...signed, ...findTimes(text), ...namedReferences(plainDigits(text))]);
   const money = [...plain.matchAll(PLAIN)]
     .map((m) => ({ value: paise(m[0]), start: m.index, end: m.index + m[0].length, quote: text.slice(m.index, m.index + m[0].length) }))
     .filter((f) => {
@@ -186,7 +201,7 @@ export const amountSize = (value: string) => Number(value.replace(/^\w+:/, ""));
 function findSigned(text: string): Found[] {
   return [...plainDigits(text).matchAll(AMOUNT)].map((match) => {
     const g = match.groups!;
-    const size = SIZES[(g.as ?? g.bs ?? "").toLowerCase()] ?? 1;
+    const size = g.al ? 1e5 : (SIZES[(g.as ?? g.bs ?? "").toLowerCase()] ?? 1); // ₹1.2L is 1.2 lakh
     const start = match.index;
     const end = start + withoutStop(match[0]).length;
     return { value: paise(g.a ?? g.b ?? g.c, size), start, end, quote: text.slice(start, end) };
@@ -197,7 +212,7 @@ const withoutStop = (words: string) => words.replace(/[.,]+$/, ""); // the full 
 
 const paise = (number: string, size = 1) => String(Math.round(Number(number.replace(/,/g, "")) * size * 100));
 
-export const cleanReference = (reference: string) => plainDigits(reference).replace(/[\s/-]/g, "").toUpperCase();
+export const cleanReference = (reference: string) => plainDigits(reference).replace(/[\s/_.#–-]/g, "").toUpperCase();
 
 const TIME = new RegExp(
   `(?<![\\p{L}\\p{M}\\p{N}_:.,/-])(?:(?<part>subah|savere|dopahar|dopaher|shaam|sham|raat|सुबह|दोपहर|शाम|रात)(?: ke| ko| को| के)?\\s+)?` +
@@ -263,25 +278,24 @@ export function findOpenDays(text: string, today: Date): Found[] {
 
 /** Every reference number, in capitals without spaces or hyphens. Pass a date so that dates are not read as references. */
 export function findReferences(text: string, today: Date): Found[] {
-  let rest = blank(plainDigits(text), [...findAmounts(text), ...findDates(text, today), ...findTimes(text)]);
-  const make = (start: number, words: string): Found => {
-    const end = start + words.length;
-    return { value: cleanReference(words), start, end, quote: text.slice(start, end) };
-  };
-  const after = (from: string) =>
-    [...from.matchAll(AFTER_WORD)]
-      .map((m) => make(m.index + m[0].length - m.groups!.ref.length, m.groups!.ref))
-      .filter((f) => f.value.length >= 4);
-  const slashed = after(rest).filter((f) => f.quote.includes("/"));
-  rest = blank(rest, slashed);
-  const mixed = [...rest.matchAll(MIXED)].filter((m) => !MEASURE.test(m[0])).map((m) => make(m.index, m[0])).filter((f) => f.value.length >= 5);
-  return [...slashed, ...mixed, ...after(blank(rest, mixed))].sort((a, b) => a.start - b.start);
+  const plain = plainDigits(text);
+  const make = ({ start, end }: { start: number; end: number }): Found => ({ value: cleanReference(text.slice(start, end)), start, end, quote: text.slice(start, end) });
+  const place = (m: RegExpMatchArray) => ({ start: m.index!, end: m.index! + m[0].length });
+
+  const emails = [...plain.matchAll(EMAIL)].map(place);
+  const upi = [...plain.matchAll(UPI)].map(place);
+  let rest = blank(plain, [...emails, ...findAmounts(text), ...findDates(text, today), ...findTimes(text)]);
+  const named = namedReferences(rest);
+  rest = blank(rest, named);
+  const mixed = [...rest.matchAll(MIXED)].filter((m) => !MEASURE.test(m[0]) && cleanReference(m[0]).length >= 5).map(place);
+  return [...upi, ...named, ...mixed].map(make).sort((a, b) => a.start - b.start);
 }
 
 /** The reference that follows a word such as "order" or "PNR", or else the first one. */
 export function mainReference(text: string, references: Found[]): Found | undefined {
-  const named = /\b(?:order|ticket|complaint|booking|pnr|policy|ref|reference|number|no|id)\b(?:\s+(?:id|no|number|is|hai))*[\s.:#*]*$/i;
-  return references.find((r) => named.test(text.slice(0, r.start))) ?? references[0];
+  const named = /\b(?:order|ticket|complaint|booking|pnr|policy|ref|reference|number|no|id)\b(?:\s+(?:id|no|number|is|was|hai|tha))*[\s.:#*=–-]*$/i;
+  const ids = references.filter((r) => !r.quote.includes("@")); // a UPI ID is listed, but it is not the main one
+  return ids.find((r) => named.test(text.slice(0, r.start))) ?? ids[0];
 }
 
 /** Runs of 8 or more digits, such as phone and account numbers, also when they are split by spaces. */
@@ -304,7 +318,7 @@ export const hasOpenDate = (text: string, today: Date) =>
 
 /** Finds one known reference even when it is written with other spaces or hyphens. */
 export function findThisReference(text: string, value: string): string | null {
-  const spaced = [...value].map((c) => c.replace(/[^\p{L}\p{N}]/gu, "\\$&")).join("[\\s/-]*");
+  const spaced = [...value].map((c) => c.replace(/[^\p{L}\p{N}]/gu, "\\$&")).join("[\\s/_.#–-]*");
   const match = new RegExp(`(?<![A-Za-z0-9])${spaced}(?![A-Za-z0-9])`, "iu").exec(plainDigits(text));
   return match ? text.slice(match.index, match.index + match[0].length) : null;
 }
