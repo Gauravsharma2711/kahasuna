@@ -6,12 +6,14 @@ Update this file at the end of every phase and whenever a decision changes.
 
 - **Current phase:** P1 App setup, started 29 December in a new chat.
 - **R10 Publish and submit** is still open. It is done only when Gaurav sends the LinkedIn post link and a screenshot of the submitted form.
-- **Next action:** create the Next.js app in `app/`, then give Gaurav exact steps for Vercel, the Gemini key and Supabase. Steps: `docs/PHASE_GUIDE.md`, P1.
+- **P1 so far (29 Dec):** the app is in `app/` with a plain start page. It builds and runs with all four settings missing. One Vitest test and one browser test (at 360 px and 1366 px) pass.
+- **Next action:** Gaurav connects Vercel, types the Gemini key there, makes the Supabase project, and opens the public link on his phone on mobile data. P1 is done only when he confirms that. Then P2, when he says go.
+- **Run the app:** in `app/`, `npm install`, then `npm run dev`. Tests: `npm test`, and `npm run build` followed by `npm run test:e2e` (uses Microsoft Edge).
 - **Still open in R10:** Gaurav's LinkedIn post link and form screenshot. `research/report/Kahasuna-carousel.pdf` still opens with the old headline; the new version has three sample slides (1, 5 and 8) waiting for his OK.
 - **Drafts:** posts, first comment, replies, form answers, thank-you message and checklist are in `private/r10/` (not on GitHub).
 - **For Gaurav on GitHub:** add the topics, and upload `assets/social-preview.png` as the social preview. The About text is live.
 - **Story GIF:** `assets/story.gif` is at the top of the README. It tells the real result of complaint F06, run 2, and is not an app demo. Source: `assets/story/story.html`. Run `assets/story/build.py` to build the GIF, the still picture and the social preview again.
-- **Blocked by:** nothing for P1. R10 waits for the post link and the form screenshot.
+- **Blocked by:** P1 waits for Gaurav's Vercel login. P3 waits for 5 to 8 photo references. R10 waits for the post link and the form screenshot.
 - **Paper and carousel:** `research/report/`. Edit the text in `research/report/templates/`, then run `research/src/report.py`. It fills in the numbers from the result files and stops if a quote is not word for word. Figures: `research/src/figures.py` makes them with Excalidraw.
 - **Results:** `research/output/results.json`, made by `research/src/findings.py`. Follow-up test: `research/output/followup.json`, made by `research/src/followup.py`. The 12 discussed notes use the decision in `settled.csv`. Do not run `score.py pages` again.
 
@@ -79,6 +81,9 @@ Update this file at the end of every phase and whenever a decision changes.
 | 29 Dec | Gaurav chose a wider app: check any original against any rewritten version. The first screen still opens with the complaint. One line: "AI rewrote it. Did your facts survive?" We tested complaints only, so we claim nothing about other uses. No medical or legal documents. |
 | 29 Dec | The app plan (F1 to F25) and phases P1 to P10 were rewritten as one plan for the wider app, and the old app text was removed. Order: main flow with Send to WhatsApp (P4), wider app (P5), proof test (P6), Irys link and extras (P7). Research files did not change. |
 | 29 Dec | P6 compares our app with asking Gemini directly, by script, instead of Gaurav pasting 40 notes into ChatGPT. He asked for less repeated work. The result must say it is not a test of ChatGPT. |
+| 29 Dec | The app reads the same `.env` in the repo root as the research scripts, so the key is in one place on this computer. The mentions of `.env.local` in the docs were corrected. |
+| 29 Dec | The app uses Node 22, the version on this computer. Vercel supports it and reads it from `app/package.json`. |
+| 29 Dec | The counter's table is in `app/scripts/counter.sql`. It keeps an event name and a time. It is not tested until the Supabase project exists. |
 
 ## Facts we have checked
 
@@ -112,6 +117,8 @@ Update this file at the end of every phase and whenever a decision changes.
 - LinkedIn's help pages (29 Dec): a document post can be a PDF of up to 100 MB and 300 pages, and the file cannot be swapped after posting. GIFs work in posts, up to 500 frames or 36,152,320 pixels.
 - LinkedIn pages, linked from their own websites (29 Dec): "Hack2skill" (linkedin.com/company/hack2skill) and "Irys, Legal AI" (linkedin.com/company/irys-legal-ai).
 - The event page and the form both show 1 January 2027 (29 Dec).
+- Vercel help pages (29 Dec): the main address of a project is public by default; preview addresses may ask for a login. New settings apply only from the next deployment.
+- Supabase help pages (29 Dec): a free project pauses after 7 days of low activity and can be resumed from the dashboard.
 - The GitHub repo is public: https://github.com/Gauravsharma2711/kahasuna (checked 27 Dec).
 
 ## Still to confirm

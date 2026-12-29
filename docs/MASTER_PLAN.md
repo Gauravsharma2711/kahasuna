@@ -38,7 +38,7 @@ AI writes every line of code. You do the things that need a real person, a login
 
 - One phase at a time. Move on only when its “done when” line is true.
 - Save to GitHub at the end of every phase, so there is always a working version.
-- Keep the Gemini key in `.env.local`. Never paste it into a chat.
+- Keep the Gemini key in `.env`. Never paste it into a chat.
 - Read every number before posting it. If we didn’t measure it, it doesn’t go in.
 
 ## How we use what Irys gives us

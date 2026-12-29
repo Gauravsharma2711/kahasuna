@@ -40,7 +40,7 @@ If two files disagree, the order of authority is: Gaurav's latest message, `STAT
 5. **A quote must exist in the text.** Reject any AI quote that is not an exact part of the input.
 6. **The sample flow must work with no AI, no database and no login.**
 7. **Never store or log complaint text.** Hide phone, email, account and reference numbers before text goes to the AI.
-8. **Secrets stay in `.env.local` and in Vercel settings.** Never print, commit or ask Gaurav to paste a key in chat.
+8. **Secrets stay in the Git-ignored `.env` in the repo root and in Vercel settings.** Never print, commit or ask Gaurav to paste a key in chat.
 9. **Do not read `research/data/held_out/` during phases P2 to P5.** Those complaints are the fair test in P6.
 10. **Do not change the research rules after the first test run.** If something is wrong, record it as a deviation in `STATUS.md`.
 11. **Free tools only.** Ask before adding anything that could cost money or need a card.

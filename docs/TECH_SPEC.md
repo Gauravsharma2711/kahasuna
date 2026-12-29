@@ -28,8 +28,9 @@ kahasuna/
     src/ai/          Gemini calls and prompts
     src/messages/    message templates and the WhatsApp link
     src/irys/        blackboard export
+    src/settings.ts  reads the four settings on the server
     src/data/        the built-in samples and the game rounds
-    scripts/         makes the game rounds and runs the P6 test
+    scripts/         makes the game rounds, runs the P6 test, and the counter's table
     tests/           engine and API tests
     e2e/             the judge's path, run in a browser
 ```
@@ -48,6 +49,10 @@ The app may read files in `research/` to build or test something. It never chang
 | `SUPABASE_SERVICE_KEY` | Server only | Usage counter, optional |
 
 Never use the `NEXT_PUBLIC_` prefix for any of these. The app must start and work with all four missing.
+
+On your own computer they live in one Git-ignored file, `.env` in the repo root. `app/next.config.ts` loads it if it exists. A setting that is already present, even an empty one, is not replaced, so tests can switch the AI off.
+
+`SUPABASE_SERVICE_KEY` holds Supabase's **secret key** (it starts with `sb_secret_`). Supabase is replacing the older `service_role` key in early 2027.
 
 ## 3. Data types
 

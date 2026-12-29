@@ -224,7 +224,7 @@ The order protects one thing: the main flow works on the live link before anythi
 **Gaurav does**
 
 - Connect the GitHub repo to Vercel, with `app` as the root folder.
-- Type the Gemini key in Vercel’s settings and in `.env.local`. Never in the chat.
+- Type the Gemini key in Vercel’s settings. Never in the chat. The copy in `.env` on your computer is already there.
 - Create a free Supabase project for the counter.
 
 **Done when:** the public link opens on your phone, on mobile data.

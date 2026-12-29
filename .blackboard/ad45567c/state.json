@@ -231,6 +231,56 @@
       "contradicts_entries": [],
       "supersedes_entries": [],
       "addresses_signals": []
+    },
+    {
+      "id": "e12",
+      "type": "strategy",
+      "label": "App setup choices in P1",
+      "content": "The app in app/ uses Next.js 16, TypeScript, Tailwind, Vitest and Playwright on Node 22. It builds with all four settings missing. Local keys come from the one Git-ignored .env in the repo root.",
+      "source": {
+        "document": "STATUS.md",
+        "section": "",
+        "evidence": "It builds and runs with all four settings missing."
+      },
+      "confidence": 1,
+      "status": "active",
+      "tags": [
+        "p1",
+        "app"
+      ],
+      "created_by": "claude-code",
+      "iteration": 0,
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e13",
+      "type": "gap",
+      "label": "Public link not confirmed",
+      "content": "The app is not on Vercel yet, and the counter table in app/scripts/counter.sql has not been run on a real Supabase project.",
+      "source": {
+        "document": "STATUS.md",
+        "section": "",
+        "evidence": "P1 is done only when he confirms that."
+      },
+      "confidence": 1,
+      "status": "active",
+      "tags": [
+        "p1",
+        "app"
+      ],
+      "created_by": "claude-code",
+      "iteration": 0,
+      "opens_questions": [
+        "Does the public Vercel link open on Gaurav's phone on mobile data?"
+      ],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
     }
   ],
   "signals": [
@@ -263,6 +313,16 @@
       "status": "open",
       "addressed_by": null,
       "iteration_created": 0
+    },
+    {
+      "id": "s4",
+      "type": "question",
+      "content": "Does the public Vercel link open on Gaurav's phone on mobile data?",
+      "origin_entry": "e13",
+      "priority": "medium",
+      "status": "open",
+      "addressed_by": null,
+      "iteration_created": 0
     }
   ],
   "documents": [],
@@ -270,5 +330,5 @@
     "name": "kahasuna"
   },
   "created_at": "2026-12-27T10:16:42.397Z",
-  "updated_at": "2026-12-28T19:41:25.473Z"
+  "updated_at": "2026-12-29T10:49:57.136Z"
 }
