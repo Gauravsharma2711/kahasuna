@@ -21,14 +21,14 @@ export const usesMustKeep = (kind: Kind) => kind === "complaint" || kind === "no
 
 /**
  * The facts to show. `suggested` is null when the AI was not used or failed; then the basic rules choose.
- * If it is an array, a missing date or request means the AI found none. A missing amount is chosen by the rules.
+ * If it is an array, a missing promised date means the AI found none. A missing amount or request is chosen by the rules.
  */
 export function chooseFacts(kind: Kind, original: string, suggested: Suggestion[] | null, today: Date): Fact[] {
   const real = suggested && realQuotes(suggested, original);
   const amounts = unique(findAmounts(original));
   const dates = unique(findDates(original, today));
   const references = unique(findReferences(original, today));
-  const request = (real ? real.find((s) => s.type === "request")?.quote : findRequest(original)) ?? null;
+  const request = real?.find((s) => s.type === "request")?.quote ?? findRequest(original);
 
   const times = unique(findTimes(original));
   const days = [...dates, ...unique(findOpenDays(original, today))].sort((a, b) => a.start - b.start);

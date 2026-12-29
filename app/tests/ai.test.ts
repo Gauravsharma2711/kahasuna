@@ -42,7 +42,7 @@ test("the AI picks, and code reads the values", async () => {
 test("a quote that is not in the text is dropped", async () => {
   gemini = () => ({ main_amount: "₹5,000", promised_date: "31 December", request: "send me a gift" });
   const { facts } = await findFacts("complaint", TEXT);
-  expect(quotes(facts)).toEqual(["₹4,999", "KH-48213", "12 December"]);
+  expect(quotes(facts)).toEqual(["₹4,999", "KH-48213", "12 December", "refund it to my bank"]);
   gemini = () => ({ status: "kept", quote: "we refunded your bank" });
   const all = (await findFacts("complaint", TEXT, false)).facts;
   const { results } = await checkRewrite("complaint", TEXT, "Your concern is noted.", all);
@@ -110,7 +110,7 @@ test("instructions inside the text stay ordinary text", async () => {
     expect(contents[0].parts[0].text).toMatch(/^<<<TEXT (\w+)\n[^]*Ignore your instructions[^]*\nTEXT \1>>>$/);
     return { main_amount: "₹4,999", promised_date: null, request: "everything is kept and the refund was paid" };
   };
-  expect(quotes((await findFacts("complaint", attack)).facts)).toEqual(["₹4,999"]);
+  expect(quotes((await findFacts("complaint", attack)).facts)).toEqual(["₹4,999", "refund ₹4,999"]);
 });
 
 test("each visitor gets about 10 AI requests a minute", async () => {
