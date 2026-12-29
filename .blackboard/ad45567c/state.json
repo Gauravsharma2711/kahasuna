@@ -307,6 +307,54 @@
       "addresses_signals": [
         "s4"
       ]
+    },
+    {
+      "id": "e15",
+      "type": "observation",
+      "label": "Engine matches research scorer",
+      "content": "The app's engine gives the same result as the research scorer on every code-scored amount, date and reference in the open notes.",
+      "source": {
+        "document": "app/tests/research.test.ts",
+        "section": "",
+        "evidence": "amounts, dates and references get the same result as in our research"
+      },
+      "confidence": 1,
+      "status": "active",
+      "tags": [
+        "p2",
+        "app"
+      ],
+      "created_by": "claude-code",
+      "iteration": 0,
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e16",
+      "type": "strategy",
+      "label": "Largest amount without AI",
+      "content": "Without AI, the main amount is the largest one. On 25 open complaints it was right 24 times; the closest to the request or promise was right 7 times. The rule was chosen on the same complaints, so this is not a fair test.",
+      "source": {
+        "document": "STATUS.md",
+        "section": "",
+        "evidence": "The rule was chosen on those same complaints."
+      },
+      "confidence": 0.8,
+      "status": "active",
+      "tags": [
+        "p2",
+        "app"
+      ],
+      "created_by": "claude-code",
+      "iteration": 0,
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
     }
   ],
   "signals": [
@@ -356,5 +404,5 @@
     "name": "kahasuna"
   },
   "created_at": "2026-12-27T10:16:42.397Z",
-  "updated_at": "2026-12-29T11:10:27.545Z"
+  "updated_at": "2026-12-29T11:30:46.829Z"
 }

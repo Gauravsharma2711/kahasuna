@@ -37,6 +37,8 @@ kahasuna/
 
 `src/engine/` must not import from React, Next.js or `src/ai/`. It must run in the browser and in tests.
 
+`src/app/try/` is a plain page for testing the engine by hand in P2. Nothing links to it. P4 removes it.
+
 The app may read files in `research/` to build or test something. It never changes them.
 
 ## 2. Settings
@@ -131,13 +133,14 @@ A kind changes only the labels, the sample and the message templates. The engine
 
 - Read: `₹4,999`, `Rs 4999`, `Rs. 4,999.00`, `INR 4999`, `4999 rupees`, `5k`, `1.5 lakh`, `2 hazaar`.
 - Store as whole paise, so ₹4,999 becomes `499900`.
-- Ignore plain numbers with no currency word or sign, except when the user types one into the amount card.
+- Ignore plain numbers with no currency word or sign, except when the user types one into the amount card, or when the rewrite has exactly the same number (then the status is `not_sure`).
 
 | In the rewrite | Status |
 | --- | --- |
 | The same amount | kept |
 | Exactly one amount, and it is different | changed |
 | Two or more amounts, none the same | not_sure |
+| The same number, but with no currency word or sign | not_sure |
 | No amount | not_found |
 
 If the only amount in the rewrite is one of the other amounts in the original, the status is `not_found`, not `changed`. The research protocol uses the same rule.
@@ -147,7 +150,7 @@ If the only amount in the rewrite is one of the other amounts in the original, t
 These rules are for every fixed date.
 
 - Read: `12 Dec`, `12 December 2026`, `Dec 12`, `12/12`, `12-12-26`. Numeric dates are day first.
-- If the year is missing, choose the year that puts the date closest to today.
+- If the year is missing, choose the year that puts the date closest to today. If only one of the two texts gives the year, the same day and month is the same date.
 - Store as `YYYY-MM-DD`.
 - Relative words such as `kal`, `parso`, `tomorrow`, `soon` or `in 5 days` have no fixed date.
 
@@ -181,15 +184,15 @@ Similarity is 1 minus the edit distance divided by the longer length.
 - The AI answers with a status and an exact quote from the rewrite.
 - "Noted" or "we are looking into it" is `not_found`, because it does not repeat the request.
 - A different action, such as wallet credit instead of a bank refund, is `changed`.
-- In basic mode, return `kept` only if the same action word is in the rewrite. Otherwise return `not_sure`.
+- In basic mode, return `kept` only if the same action word is in the rewrite, and that sentence does not refuse it or offer a wallet credit, coupon or voucher. Otherwise return `not_sure`.
 
 ### Which fact when there are several
 
 For `complaint` and `note`:
 
-- Amount: prefer the one closest to the request or the promise.
-- Date: prefer one that follows words such as "by", "before", "promised" or "tak".
-- In basic mode, use the same distance rule and ask the user to confirm.
+- Amount: the AI picks the one the problem is about. In basic mode, take the largest one. On our 25 open complaints the largest was right 24 times and the one closest to the request or promise 7 times. We chose the rule on those same complaints, so 24 of 25 is not a fair test.
+- Date: prefer one that follows words such as "by", "before", "promised" or "tak". If the AI says there is no promised date, show none.
+- Always ask the user to confirm.
 
 ### Several facts of one type
 
@@ -226,6 +229,7 @@ Request: `{ "event": "check_finished" | "correction_copied" | "whatsapp_opened" 
 ### Failures
 
 - Give Gemini 8 seconds. On a timeout, error, bad JSON, missing key or used-up free limit, answer `{ "mode": "basic" }` with status 200. The browser then uses the rules.
+- If Gemini says it is busy (503), try once more inside the same 8 seconds.
 - Limit each visitor to about 10 AI requests a minute. On Vercel this is best effort, so the fallback must always work.
 - Validate every request and every AI answer with Zod.
 - Never log request bodies.

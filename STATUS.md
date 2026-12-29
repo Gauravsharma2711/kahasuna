@@ -4,17 +4,18 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** P1 App setup is done (29 December). P2 Fact engine starts when Gaurav says go.
+- **Current phase:** P2 Fact engine. The code is finished (29 December). It waits for Gaurav's 5 messages.
 - **Live link:** https://kahasuna.vercel.app/ (every push to `main` updates it).
 - **R10 Publish and submit** is still open. It is done only when Gaurav sends the LinkedIn post link and a screenshot of the submitted form.
 - **What P1 made:** the app is in `app/` with a plain start page. It builds and runs with all four settings missing. One Vitest test and one browser test (at 360 px and 1366 px) pass.
-- **Next action:** P2, the fact engine, when Gaurav says go. Steps: `docs/PHASE_GUIDE.md`, P2.
+- **What P2 made:** `app/src/engine/` hides private numbers, finds the facts and compares them. `app/src/ai/` asks Gemini and checks its quotes. The five samples are in `app/src/data/samples.ts`. If the AI fails, basic rules take over.
+- **Next action:** Gaurav tries 5 messages at https://kahasuna.vercel.app/try and sends every wrong answer. Fix those, then P2 is done. Then P3, when he says go.
 - **Run the app:** in `app/`, `npm install`, then `npm run dev`. Tests: `npm test`, and `npm run build` followed by `npm run test:e2e` (uses Microsoft Edge).
 - **Still open in R10:** Gaurav's LinkedIn post link and form screenshot. `research/report/Kahasuna-carousel.pdf` still opens with the old headline; the new version has three sample slides (1, 5 and 8) waiting for his OK.
 - **Drafts:** posts, first comment, replies, form answers, thank-you message and checklist are in `private/r10/` (not on GitHub).
 - **For Gaurav on GitHub:** add the topics, and upload `assets/social-preview.png` as the social preview. The About text is live.
 - **Story GIF:** `assets/story.gif` is at the top of the README. It tells the real result of complaint F06, run 2, and is not an app demo. Source: `assets/story/story.html`. Run `assets/story/build.py` to build the GIF, the still picture and the social preview again.
-- **Blocked by:** nothing for P2. P3 waits for 5 to 8 photo references. R10 waits for the post link and the form screenshot.
+- **Blocked by:** P2 waits for Gaurav's 5 messages. P3 waits for 5 to 8 photo references. R10 waits for the post link and the form screenshot.
 - **Paper and carousel:** `research/report/`. Edit the text in `research/report/templates/`, then run `research/src/report.py`. It fills in the numbers from the result files and stops if a quote is not word for word. Figures: `research/src/figures.py` makes them with Excalidraw.
 - **Results:** `research/output/results.json`, made by `research/src/findings.py`. Follow-up test: `research/output/followup.json`, made by `research/src/followup.py`. The 12 discussed notes use the decision in `settled.csv`. Do not run `score.py pages` again.
 
@@ -33,7 +34,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | R9 Report and carousel | 29 Dec | Done (29 Dec) |
 | R10 Publish and submit | 29 Dec | In progress |
 | P1 App setup | 30 Dec | Done (29 Dec) |
-| P2 Fact engine | 30 Dec | Not started |
+| P2 Fact engine | 30 Dec | In progress |
 | P3 UI design | 30 Dec | Waiting for photo references |
 | P4 Main flow | 30 Dec | Not started |
 | P5 Wider app | 31 Dec | Not started |
@@ -85,6 +86,10 @@ Update this file at the end of every phase and whenever a decision changes.
 | 29 Dec | The app reads the same `.env` in the repo root as the research scripts, so the key is in one place on this computer. The mentions of `.env.local` in the docs were corrected. |
 | 29 Dec | The app uses Node 22, the version on this computer. Vercel supports it and reads it from `app/package.json`. |
 | 29 Dec | The counter's table is in `app/scripts/counter.sql`. It keeps an event name and a time. It is not tested until the Supabase project exists. |
+| 29 Dec | Without AI, the main amount is the largest one, not the one closest to the request or promise. On our 25 open complaints the largest was right 24 times and the closest 7 times. The rule was chosen on those same complaints. The user still confirms it. |
+| 29 Dec | If the rewrite has the same number without a currency sign, the app says "not sure", not "not found". |
+| 29 Dec | The request check asks if the request is still written in the rewrite, not if someone promised to do it. Our first prompt got this wrong. |
+| 29 Dec | A plain test page at `/try` lets Gaurav test the engine on his phone. Nothing links to it, and P4 removes it. |
 
 ## Facts we have checked
 
@@ -122,6 +127,8 @@ Update this file at the end of every phase and whenever a decision changes.
 - Supabase help pages (29 Dec): a free project pauses after 7 days of low activity and can be resumed from the dashboard.
 - The live link opened on Gaurav's phone (from Gaurav, 29 Dec). It also opens without a login (checked by Claude the same day).
 - Vercel has the settings `GEMINI_API_KEY`, `SUPABASE_URL` and `SUPABASE_SERVICE_KEY` (from Gaurav's screenshot, 29 Dec). It also has `SUPABASE_PUBLISHABLE_KEY`, which the app does not use. The keys and the counter's table are not tested yet.
+- P2 check with the real Gemini (29 Dec, `npm run test:live` in `app/`): all four facts were right in 25 of 25 open complaints; the basic rules answered 2 of them because Gemini was busy or over the free limit. The request check was right on 14 of 14 clear made-up cases, one of them by the basic rules. We built the rules and the prompt with these same texts, so do not publish these numbers. The fair test is P6.
+- The app gives the same result as the research scorer on every code-scored amount, date and reference in the open notes (`app/tests/research.test.ts`).
 - The GitHub repo is public: https://github.com/Gauravsharma2711/kahasuna (checked 27 Dec).
 
 ## Still to confirm

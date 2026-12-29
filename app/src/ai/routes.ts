@@ -1,0 +1,55 @@
+// What the two AI routes do. Rules: docs/TECH_SPEC.md, section 6. Never log a request body here.
+import type { z } from "zod";
+import { realQuotes, type Suggestion } from "../engine/facts";
+import { askGemini } from "./gemini";
+import { tooMany } from "./limit";
+import { factsPrompt, requestPrompt } from "./prompts";
+import { factsRequest, mustKeepAnswer, requestAnswer, requestCheckRequest, requestOnlyAnswer } from "./schemas";
+
+const basic = () => Response.json({ mode: "basic" });
+
+async function read<T>(request: Request, schema: z.ZodType<T>): Promise<T | null> {
+  const body = await request.json().catch(() => null);
+  return schema.safeParse(body).data ?? null;
+}
+
+const badRequest = () => Response.json({ error: "Please send up to 3,000 characters of text." }, { status: 400 });
+const marker = () => crypto.randomUUID().slice(0, 8);
+
+export async function handleFacts(request: Request): Promise<Response> {
+  const input = await read(request, factsRequest);
+  if (!input) return badRequest();
+  if (tooMany(request)) return basic();
+  const { kind, maskedText } = input;
+  const prompt = factsPrompt(kind, maskedText, marker());
+
+  const found: Suggestion[] = [];
+  const add = (type: Suggestion["type"], quote: string | null) => {
+    if (quote) found.push({ type, quote: quote.trim() });
+  };
+  if (kind === "complaint" || kind === "note") {
+    const answer = await askGemini(prompt, mustKeepAnswer);
+    if (!answer) return basic();
+    add("amount", answer.main_amount);
+    add("promised_date", answer.promised_date);
+    add("request", answer.request);
+  } else {
+    const answer = await askGemini(prompt, requestOnlyAnswer);
+    if (!answer) return basic();
+    add("request", answer.request);
+  }
+  return Response.json({ mode: "ai", facts: realQuotes(found, maskedText) });
+}
+
+export async function handleRequestCheck(request: Request): Promise<Response> {
+  const input = await read(request, requestCheckRequest);
+  if (!input) return badRequest();
+  if (tooMany(request)) return basic();
+  const answer = await askGemini(requestPrompt(input.request, input.maskedRewrite, marker()), requestAnswer);
+  if (!answer) return basic();
+  const quote = answer.quote?.trim() || null;
+  const real = quote !== null && input.maskedRewrite.includes(quote);
+  if (answer.status === "kept" || answer.status === "changed")
+    return Response.json(real ? { status: answer.status, quote } : { status: "not_sure", quote: null });
+  return Response.json({ status: answer.status, quote: null });
+}
