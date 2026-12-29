@@ -4,12 +4,14 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** R10 Publish and submit, in progress. It is done only when Gaurav sends the LinkedIn post link and a screenshot of the submitted form.
-- **Next action:** Gaurav looks at three sample slides (1, 5 and 8) of the new carousel. After his OK: finish all 8 slides, check each one, and replace `research/report/Kahasuna-carousel.pdf`, which still opens with the old headline. Then he posts and submits.
+- **Current phase:** P1 App setup, started 29 December in a new chat.
+- **R10 Publish and submit** is still open. It is done only when Gaurav sends the LinkedIn post link and a screenshot of the submitted form.
+- **Next action:** create the Next.js app in `app/`, then give Gaurav exact steps for Vercel, the Gemini key and Supabase. Steps: `docs/PHASE_GUIDE.md`, P1.
+- **Still open in R10:** Gaurav's LinkedIn post link and form screenshot. `research/report/Kahasuna-carousel.pdf` still opens with the old headline; the new version has three sample slides (1, 5 and 8) waiting for his OK.
 - **Drafts:** posts, first comment, replies, form answers, thank-you message and checklist are in `private/r10/` (not on GitHub).
-- **For Gaurav on GitHub:** add the About text and topics, and upload `assets/social-preview.png` as the social preview.
+- **For Gaurav on GitHub:** add the topics, and upload `assets/social-preview.png` as the social preview. The About text is live.
 - **Story GIF:** `assets/story.gif` is at the top of the README. It tells the real result of complaint F06, run 2, and is not an app demo. Source: `assets/story/story.html`. Run `assets/story/build.py` to build the GIF, the still picture and the social preview again.
-- **Blocked by:** Gaurav's OK on the three sample slides.
+- **Blocked by:** nothing for P1. R10 waits for the post link and the form screenshot.
 - **Paper and carousel:** `research/report/`. Edit the text in `research/report/templates/`, then run `research/src/report.py`. It fills in the numbers from the result files and stops if a quote is not word for word. Figures: `research/src/figures.py` makes them with Excalidraw.
 - **Results:** `research/output/results.json`, made by `research/src/findings.py`. Follow-up test: `research/output/followup.json`, made by `research/src/followup.py`. The 12 discussed notes use the decision in `settled.csv`. Do not run `score.py pages` again.
 
@@ -27,13 +29,13 @@ Update this file at the end of every phase and whenever a decision changes.
 | R8 Findings | 29 Dec | Done (28 Dec) |
 | R9 Report and carousel | 29 Dec | Done (29 Dec) |
 | R10 Publish and submit | 29 Dec | In progress |
-| P1 App setup | 30 Dec | Not started |
+| P1 App setup | 30 Dec | In progress |
 | P2 Fact engine | 30 Dec | Not started |
 | P3 UI design | 30 Dec | Waiting for photo references |
-| P4 Full flow | 30 Dec | Not started |
-| P5 Safety net | 31 Dec | Not started |
+| P4 Main flow | 30 Dec | Not started |
+| P5 Wider app | 31 Dec | Not started |
 | P6 Proof test | 31 Dec | Not started |
-| P7 Irys link | 31 Dec | Not started |
+| P7 Irys link and extras | 31 Dec | Not started |
 | P8 Real users | 31 Dec | Not started |
 | P9 README and video | 1 Jan | Not started |
 | P10 Final check and submit | 1 Jan | Not started |
@@ -72,6 +74,11 @@ Update this file at the end of every phase and whenever a decision changes.
 | 29 Dec | Gaurav confirmed the paper title: "The Clean Note Trap: How AI Handover Notes Lose Key Facts, and the One Sentence That Kept Them". |
 | 29 Dec | The carousel will open with the ₹8,900 and ₹9,300 example instead of the old headline, and use the look of the story GIF. |
 | 29 Dec | LinkedIn gets the carousel PDF, not the GIF. The PDF can hold the test, the limits and the closing question. |
+| 29 Dec | Send to WhatsApp copies the message and opens WhatsApp with it filled in. The user picks the chat and presses send. The app never suggests a company's number, because we cannot check it. |
+| 29 Dec | Business model: free for customers; support teams and software makers pay. It is a plan, not a result. No payments in the hackathon. |
+| 29 Dec | Gaurav chose a wider app: check any original against any rewritten version. The first screen still opens with the complaint. One line: "AI rewrote it. Did your facts survive?" We tested complaints only, so we claim nothing about other uses. No medical or legal documents. |
+| 29 Dec | The app plan (F1 to F25) and phases P1 to P10 were rewritten as one plan for the wider app, and the old app text was removed. Order: main flow with Send to WhatsApp (P4), wider app (P5), proof test (P6), Irys link and extras (P7). Research files did not change. |
+| 29 Dec | P6 compares our app with asking Gemini directly, by script, instead of Gaurav pasting 40 notes into ChatGPT. He asked for less repeated work. The result must say it is not a test of ChatGPT. |
 
 ## Facts we have checked
 
@@ -117,7 +124,7 @@ Update this file at the end of every phase and whenever a decision changes.
 - [x] Related papers read on 28 Dec: `research/RELATED_WORK.md`. Do not claim that nobody has studied this, or that we know why the date is lost.
 - [ ] The "Challenges" list was empty on the Challenge 02 form. Check it on both forms before submitting.
 - [x] Free Gemini limits for Gemini 3.5 Flash Lite, read from the chart in Gaurav's own Google AI Studio on 27 Dec: 15 requests a minute, 250,000 input tokens a minute, 500 requests a day.
-- [ ] The live claude.ai plans do not have the 27 December fixes made here in `PRD.md`, `MASTER_PLAN.md` and `PHASE_GUIDE.md`. Do not copy them over these files without checking.
+- [x] The old plans on claude.ai do not match this repo. Do not copy them here. The files in `docs/` are the only plan.
 - [ ] Whether Irys gives access to its Long-Context API.
 - [ ] Whether the name Kahasuna is free as a domain and on the Play Store.
 

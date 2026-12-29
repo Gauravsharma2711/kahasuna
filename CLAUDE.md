@@ -1,6 +1,6 @@
 # Kahasuna: instructions for the coding agent
 
-Kahasuna (from *kaha*, "said", and *suna*, "heard") checks whether the important facts in a complaint survived when someone else wrote them down. It then writes the correction.
+Kahasuna (from *kaha*, "said", and *suna*, "heard") checks whether the important facts in a text survived when a person or an AI rewrote it. It then helps you put them back. It opens with a complaint, the case our research tested.
 
 It is Gaurav's solo entry for IRYS Prove & Build (Hack2skill):
 

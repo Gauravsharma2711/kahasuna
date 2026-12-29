@@ -1,6 +1,6 @@
 # Kahasuna Master Plan
 
-Copied from Gaurav's planning document on 27 December 2026. This copy has later fixes, so use this one.
+This file holds the dates, the cut list and the submission checklists. The app parts were rewritten on 29 December 2026 for the wider app.
 
 Research is submitted by the evening of Dec 29, 2026. The app is submitted by 6 PM on Jan 1, 2027, well before the portal closes.
 
@@ -11,8 +11,8 @@ Research is submitted by the evening of Dec 29, 2026. The app is submitted by 6 
 | 27 Dec | R1 to R4: set up, write, start chains | |
 | 28 Dec | R5 to R7: run AIs, interviews, scoring | One real chain |
 | 29 Dec | R8 to R10: report, post, submit Challenge 01 | Research |
-| 30 Dec | P1 to P4: engine, UI, full flow | |
-| 31 Dec | P5 to P8: harden, test, real users | App is live |
+| 30 Dec | P1 to P4: setup, engine, design, main flow live | |
+| 31 Dec | P5 to P8: wider app, proof test, Irys, real users | App is live |
 | 1 Jan | P9 to P10: README, video, submit Challenge 02 | User results |
 
 Research comes first because it gives the app three things: real test data, a real headline number and its first audience.
@@ -29,10 +29,10 @@ AI writes every line of code. You do the things that need a real person, a login
 | WhatsApp chains and interviews | Yes | Writes the messages |  |
 | Gemini tests, scoring, charts | Check the results |  | Writes and runs |
 | Scoring the “request” fact | Yes, plus a friend |  |  |
-| UI references and taste | Yes | Turns them into a design prompt | Builds it |
+| UI references and taste | Yes |  | Designs and builds it |
 | App, tests, deployment setup | Press the buttons, try it on your phone |  | Writes |
-| Voice, video recording, posts | Yes | Writes the script and drafts | Makes the GIF |
-| Submitting both forms | Yes | Checks the answers |  |
+| Voice, video recording, posts | Yes |  | Writes the script and drafts, makes the GIF |
+| Submitting both forms | Yes |  | Checks the answers |
 
 ### Working rules
 
@@ -51,7 +51,7 @@ Irys appears in both entries in ways a judge can open and check.
 | Workbench | A second reader that challenges our draft report | What it caught and what we changed |
 | Blackboard MCP | Claude Code’s shared notebook across all phases | The exported reasoning graph |
 | Blackboard format | Each app check saves its facts, gaps and changes | A sample file that opens in their tool |
-| Published example runs | Our checker compares their notes with their final documents | A short findings page, and a code fix if we find a real bug |
+| Published example runs | Our checker (F23) compares their notes with their final documents | A short findings page, and a code fix if we find a real bug |
 
 Start the trial in phase R1 and download every answer the same day. The full tech stack is in the PRD.
 
@@ -75,10 +75,10 @@ Most posts under #ProveItWithIRYS explain a named “gap” with a long text and
 | --- | --- | --- |
 | 28 Dec | One WhatsApp chain, shown as four messages | “I told 3 friends one complaint. Read what the third one heard.” |
 | 29 Dec | Research carousel and report | “We passed 10 complaints through 4 AIs and 30 people. Here is what survived.” |
-| 31 Dec, before 3 PM | The app, as a screen recording | “You said 4 things. How many did they write down?” |
-| 1 Jan | Real user numbers and one user quote | “\[x\] people checked their complaint. Here is what was missing.” |
+| 31 Dec, before 3 PM | The app, as a screen recording | “AI rewrote it. Did your facts survive?” |
+| 1 Jan | Real user numbers and one user quote | “\[x\] checks finished. Here is what people told us.” |
 
-These lines assume the test finishes as planned. Change the numbers to match what really happened.
+The research lines assumed the test finishes as planned. Change the numbers to match what really happened. The counter knows only how many checks were finished, not how many people there were or what was missing, so do not claim more. App posts say that we tested complaints only.
 
 Tag Hack2skill and Irys, use #ProveItWithIRYS, and reply to every comment on the same day.
 
@@ -96,11 +96,19 @@ Each checkpoint has a time and a decision made in advance, so a delay never beco
 | --- | --- | --- |
 | 28 Dec, 8 PM | Fewer than 5 chains are finished | Call the people test a pilot and say so |
 | 29 Dec, 4 PM | The report isn’t ready | Submit a shorter version: question, method, chart, limits |
-| 31 Dec, 12 PM | The flow doesn’t work from start to finish | Stop all extras and fix only the flow |
+| 31 Dec, 12 PM | The main flow (P4) doesn’t work live from start to finish | Stop P5 to P7 and fix only the flow |
+| 31 Dec, 3 PM | P5 to P7 are not finished | Post the app anyway with what works; hide what doesn’t |
 | 1 Jan, 2 PM | Anything | Stop changing code; only record and submit |
 | 1 Jan, 6 PM | Anything | The app entry is submitted |
 
-If time runs short, cut in this order: share card, usage counter, second and third Gemini repeats, Irys findings page. Never cut the sample flow, the fallback, the README first screen or the video.
+If time runs short, cut in this order:
+
+1. The extras: calendar reminder (F22), share card (F12), tested sentence (F21), fact strip (F20), Where did it break? (F17), Spot the trap (F18).
+2. The Irys findings page, then the firm version of the correction (F14).
+3. The proof test (P6) with fewer notes, chosen before it runs.
+4. The wider app: keep the AI summary and drop the other kinds.
+
+Never cut the main flow, Send to WhatsApp, the fallback, the counter, the README first screen, real users (P8) or the video.
 
 ### Backups
 
@@ -126,11 +134,29 @@ The exact fields and limits are in [SUBMISSION_FORMS.md](SUBMISSION_FORMS.md). C
 
 ### Challenge 02: App
 
-- [ ] Live app opens in a private window without login
+What the organisers ask for, and where we do it. Their exact words are in [SUBMISSION_FORMS.md](SUBMISSION_FORMS.md).
+
+| They ask for | How we meet it | Phase | State on 29 December |
+| --- | --- | --- | --- |
+| An open-source application, or a fix or contribution. Your own project is allowed | Kahasuna, our own app, with all code public | P1 to P8 | Not built yet |
+| A public GitHub repository | `Gauravsharma2711/kahasuna` | R1 | Done, opens without a login |
+| A clear README | It explains the research now. P9 adds the app, its GIF, the links and how to run it | P9 | Half done |
+| A licence | MIT, in `LICENSE` | R1 | Done |
+| A walkthrough of up to 3 minutes, with the project working live and a voiceover | Screen recording of the live link in Gaurav's own voice | P9 | Not recorded |
+| The walkthrough posted on YouTube or LinkedIn | Gaurav posts it as public and puts the link in the form | P9 | Not posted |
+| Repository, post and live link open for judges | Each one opened in a private window, and on a phone that is not logged in | P10 | Not checked |
+| Irys use is optional | Blackboard file and findings page | P7 | Not started |
+| Product sense, one third of the marks | One clear problem, one main flow, the same check for other texts, interviews, Send to WhatsApp | P3, P4, P5, P8 | Planned |
+| Engineering quality, one third | Code compares, quotes are checked, tests, works with the AI off, proof test | P2, P4, P5, P6 | Planned |
+| Go-to-market, one third | Launch post, real users, feedback, business model | P8, P9 | Planned |
+
+The three areas count equally, so P8 (real users) must not be dropped to add more features.
+
+- [ ] Live app opens in a private window without login. Use the main Vercel address, not a preview address, which may ask for a login
 - [ ] Public GitHub repo with README and MIT licence
 - [ ] README first screen: who, GIF, links, one number
-- [ ] Demo video under 3 minutes that names each judging area
+- [ ] Demo video under 3 minutes, recorded on the live link, that names each judging area
 - [ ] 60-second backup video saved offline
-- [ ] Public LinkedIn or YouTube post with the full demo video and voiceover
+- [ ] Public LinkedIn or YouTube post with the full demo video and voiceover. It plays in a private window, and its link is in the form and the README
 - [ ] Every link tested on a phone that isn’t logged in
 - [ ] Form submitted and screenshot saved

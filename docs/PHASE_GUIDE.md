@@ -1,10 +1,10 @@
 # Kahasuna Phase Guide
 
-Copied from Gaurav's planning document on 27 December 2026. This copy has later fixes, so use this one.
+The research phases were copied from Gaurav's planning document on 27 December 2026. The app phases were rewritten on 29 December.
 
 The work has 10 research phases (R1 to R10) and 10 app phases (P1 to P10). Do them in order, and move on only when the “done when” line is true.
 
-“Claude” below means the planning chat on claude.ai. “Claude Code” means the tool that writes and runs the code.
+In the research phases, “Claude” means the planning chat on claude.ai. The app phases use only Claude Code, the tool that writes and runs the code.
 
 ## All 20 phases
 
@@ -21,12 +21,12 @@ The work has 10 research phases (R1 to R10) and 10 app phases (P1 to P10). Do th
 | R9 Report | 29 Dec | PDF report and carousel | Edit in your own voice |
 | R10 Publish | 29 Dec | Challenge 01 submitted | Post and submit |
 | P1 App setup | 30 Dec | Blank app live on the internet | Connect accounts |
-| P2 Fact engine | 30 Dec | Working checker with tests | Try 5 examples |
+| P2 Fact engine | 30 Dec | Working checker for any two texts, with tests | Try 5 examples |
 | P3 UI design | 30 Dec | The final look | Give photo references |
-| P4 Full flow | 30 Dec | The whole flow works | Test on your phone |
-| P5 Safety net | 31 Dec | Privacy, AI-down backup | Try to break it |
-| P6 Proof test | 31 Dec | Our app against ChatGPT | Paste 40 notes |
-| P7 Irys link | 31 Dec | Blackboard file, findings page | Check the findings |
+| P4 Main flow | 30 Dec | The complaint flow works live, with Send to WhatsApp | Test on your phone |
+| P5 Wider app | 31 Dec, morning | Notes, summaries, notices and quotes; safety check | Try to break it |
+| P6 Proof test | 31 Dec, morning | Our app against asking an AI directly | Read the disagreements |
+| P7 Irys link and extras | 31 Dec | Blackboard file, findings page, small tools | Check the findings |
 | P8 Real users | 31 Dec, afternoon | Users, feedback, fixes | Share and collect |
 | P9 README and video | 1 Jan | GIF, video, README | Record your voice |
 | P10 Submit | 1 Jan, by 6 PM | Challenge 02 submitted | Submit |
@@ -208,51 +208,58 @@ The work has 10 research phases (R1 to R10) and 10 app phases (P1 to P10). Do th
 
 ## App phases
 
+These phases were rewritten on 29 December 2026 for the wider app. Claude Code does everything in them except the “Gaurav does” lists. IDs such as F13 are explained in [PRD.md](PRD.md), and their rules are in [TECH_SPEC.md](TECH_SPEC.md).
+
+The order protects one thing: the main flow works on the live link before anything else is added.
+
 ### P1. App setup
 
 **Goal:** a blank page is live on the internet, so putting the app online is never a last-day surprise.
 
-**AI does**
+**Claude Code does**
 
-- Claude Code creates the Next.js app, folders, tests and a `CLAUDE.md` file with the PRD rules.
-- Claude Code writes the setup steps for Vercel.
+- Create the Next.js app in `app/`, with the folders from `TECH_SPEC.md`, section 1, and one passing test of each type.
+- Write exact steps for Vercel and Supabase.
 
-**You do**
+**Gaurav does**
 
-- Connect GitHub to Vercel and add the Gemini key in Vercel’s settings.
+- Connect the GitHub repo to Vercel, with `app` as the root folder.
+- Type the Gemini key in Vercel’s settings and in `.env.local`. Never in the chat.
 - Create a free Supabase project for the counter.
 
-**Done when:** the public link opens on your phone.
+**Done when:** the public link opens on your phone, on mobile data.
 
 ### P2. Fact engine
 
 **Goal:** the brain works before we design anything.
 
-**AI does**
+**Claude Code does**
 
-- Claude Code writes the rules that read amounts, dates and reference numbers.
-- Claude Code adds the Gemini step that finds the promise and the request, and rejects any quote that isn’t in the text.
-- Claude Code builds and tests it with 5 of our 10 complaints. The other 5 stay hidden until P6.
+- Hide private numbers before any text goes to the AI (F9). This comes first, so no real text is ever sent without it.
+- Write the rules that read and compare amounts, dates and reference numbers (F5).
+- Add several facts of one type (F23), what was added (F24) and the added-up check (F15).
+- Add the Gemini step that finds the main amount, the main date and the request, and reject any quote that is not in the text (F2, F6).
+- Test with the 5 odd-numbered complaints, the 20 follow-up complaints and the five samples. The even-numbered complaints stay unseen until P6.
 
-**You do**
+**Gaurav does**
 
-- Try 5 messages of your own, including messy Hinglish.
-- Send every wrong answer back to Claude Code.
+- Try 5 messages of your own, including messy Hinglish and one that is not a complaint.
+- Send every wrong answer back.
 
-**Done when:** all tests pass and your 5 messages give sensible results.
+**Done when:** all tests in `TECH_SPEC.md`, section 11, for the engine pass, and your 5 messages give sensible results.
 
 ### P3. UI design
 
 **Goal:** an app that looks designed, not generated. This phase is only about how it looks and feels.
 
-**AI does**
+**Claude Code does**
 
-- Claude studies your references and writes down the shared style: colours, fonts, spacing, shapes and mood.
-- Claude gives you 3 clearly different directions to choose from.
-- Claude Code builds the chosen one for phone first, then laptop.
-- Claude Code checks readable contrast, keyboard use and long Hinglish text.
+- Study the references and write down the shared style: colours, fonts, spacing, shapes and mood.
+- Give 3 clearly different directions to choose from.
+- Build the chosen one for phone first, then laptop, and record it in `docs/DESIGN.md`.
+- Check readable contrast, keyboard use and long Hinglish text.
 
-**You do**
+**Gaurav does**
 
 - Collect 5 to 8 photo references. For each, write one line: “I like this because…”
 - Add 1 or 2 examples of what you don’t want.
@@ -260,19 +267,22 @@ The work has 10 research phases (R1 to R10) and 10 app phases (P1 to P10). Do th
 
 **Screens to design**
 
-1. Start: headline, sample complaint and one main button.
-2. Your facts: four fact cards that can be edited.
-3. The result: “You said 4 things. Their reply has 2.” with the original and reply side by side.
-4. The correction message with one copy button.
-5. Small states: loading, AI down, “Not sure” and nothing found.
+1. Start: headline, sample complaint, one main button, and small links to the other uses.
+2. Your facts: cards that can be edited. Four for a complaint, up to 8 for other texts.
+3. The result: the headline score, with the original and the rewrite side by side, and what was added.
+4. The message: polite or firm, with **Send to WhatsApp** and a copy button, and the note that tells the user to pick the chat.
+5. Small states: loading, AI down, AI switched off, “Not sure”, nothing found and all kept.
+6. The extra tools, each on its own page: Where did it break? and Spot the trap.
 
-**The moment people remember:** facts that didn’t survive fade out of the user’s own message, one by one. The score then appears.
+**The moment people remember:** facts that didn’t survive fade out of the user’s own text, one by one. The score then appears.
 
 **Prompt to paste with your photos**
 
 ```text
 You are the lead designer for "Kahasuna", a web app for ordinary people in India.
-It checks whether the important facts in a complaint survived when a company wrote them down.
+Its one line: "AI rewrote it. Did your facts survive?"
+It checks whether the important facts in a text survived when a person or an AI rewrote it.
+It opens with a complaint and a company's reply. Other uses, such as an AI note, an AI summary, a forwarded notice or a quote, are small links.
 
 I have attached reference photos. My notes on each:
 1. [photo 1]: I like this because ...
@@ -284,100 +294,108 @@ Step 1. Before designing, tell me what these photos share: colours, type, spacin
 
 Step 2. Give me 3 clearly different directions. For each: a name, 5 colour codes, 2 free Google Fonts that support English and Hindi, and a picture of the result screen. Then stop and wait for my choice.
 
-Step 3. Build the chosen direction for these screens: start, your facts, result, correction message, and the small states (loading, AI down, not sure, nothing found).
+Step 3. Build the chosen direction for the six groups of screens in docs/PHASE_GUIDE.md, P3.
 
 Rules:
 - Phone first, 360 px wide. One main button per screen.
-- The sample complaint is already filled in. No login, no menu, no feature grid.
-- Signature moment: facts that did not survive fade out of the user's own message one by one, then the score appears. Respect the reduced-motion setting.
+- The sample complaint is already filled in. No login, no menu, no feature grid. Other uses are small links below the main button.
+- On the message screen, Send to WhatsApp is the main button and Copy is the second.
+- Signature moment: facts that did not survive fade out of the user's own text one by one, then the score appears. Respect the reduced-motion setting.
 - Never use colour alone. Kept, Changed, Not found and Not sure each need a word and an icon.
-- Plain, warm words. Never say the company lied.
+- Plain, warm words. Never say the company or the AI lied.
 - Avoid the usual AI look: purple gradients, glass cards, floating blobs, emoji as icons, three equal feature boxes.
 - Do not change the fact engine or its tests.
 ```
 
 **Done when:** someone who has never seen the app can say what it does within 5 seconds.
 
-### P4. Full flow
+### P4. Main flow
 
-**Goal:** the one flow works from start to finish, on the live link.
+**Goal:** the complaint flow works from start to finish on the live link, even with the AI down.
 
-**AI does**
+**Claude Code does**
 
-- Claude Code joins the design to the engine and adds both copy buttons.
-- Claude Code writes an automatic test that presses the same buttons a judge will.
+- Join the design to the engine for the `complaint` kind (F1 to F7).
+- Add **Send to WhatsApp** and the copy buttons (F13).
+- Add the backup rules, the saved sample result, the request limit and clear error messages (F8).
+- Write an automatic test that presses the same buttons a judge will.
 
-**You do**
+**Gaurav does**
 
-- Complete the flow on your phone on mobile data.
+- Complete the flow on your phone on mobile data. Press Send to WhatsApp and send the sample correction to yourself.
 - Watch one person use it without helping them. Note where they stop.
 
-**Done when:** a new visitor gets from opening the page to a copied correction without help.
+**Done when:** a new visitor gets from opening the page to a sent or copied correction without help, and the sample works with no Gemini key.
 
-### P5. Safety net
+### P5. Wider app and safety check
 
-**Goal:** the app never shows a broken page to a judge.
+**Goal:** the same check works on other texts, and nothing a visitor pastes breaks the page.
 
-**AI does**
+**Claude Code does**, in this order
 
-- Claude Code hides private numbers before text goes to the AI, and tests it.
-- Claude Code adds the backup rules, a request limit, clear error messages and a saved result for the sample.
-- Claude Code reviews the app for security problems.
+1. Add the other kinds with their samples: AI note, AI summary, forwarded notice and something else (F16, F23).
+2. Show what was added, with the added-up warning (F24, F15).
+3. Add the block of missing facts (F25), then the firm version of the correction (F14).
+4. Add the AI off switch (F19) and the counter (F11).
+5. Review the app for security problems and fix what it finds.
 
-**You do**
+**Gaurav does**
 
-- Turn off the Gemini key and try the app.
+- Try one real message of each kind. Do not use a medical or legal text.
 - Paste rubbish, a very long message and an empty reply.
 
-**Done when:** the sample works with the AI switched off, and nothing you paste breaks the page.
+**Done when:** all five samples work with the AI off, and nothing you paste breaks the page.
 
 ### P6. Proof test
 
-**Goal:** an honest answer to “why not just use ChatGPT?”
+**Goal:** an honest answer to “why not just ask an AI?”
 
-**AI does**
+**Claude Code does**
 
-- Claude Code picks 40 unseen notes from the 5 hidden complaints and runs our app on them.
-- Claude Code compares both tools: lost facts caught, and false alarms.
+- Before running anything, write down the question, how the 40 notes are picked and how both are scored, and commit it.
+- Pick 40 unseen notes from the 5 even-numbered complaints with a fixed random seed. Run our app on them.
+- Send the same 40 pairs to Gemini 3.5 Flash-Lite with one plain question: which facts changed or are missing?
+- Compare both with our published scores: lost facts caught, and false alarms.
+- Publish the result and its limits. It compares our app with one small model, not with ChatGPT, and it covers complaints only.
 
-**You do**
+**Gaurav does**
 
-- Paste the same 40 notes into ChatGPT with the same question.
-- Read every case where the two disagree.
+- Read the cases where the two disagree. There is nothing to paste or score.
 
-**Done when:** the result is on GitHub, whether we win or lose.
+**Done when:** the result is on GitHub, whether we win or lose. Do not change the engine because of these 40 notes and then report the same test again.
 
-### P7. Irys link
+### P7. Irys link and extras
 
-**Goal:** Irys is truly used, and our work is useful to them.
+**Goal:** Irys is truly used, and our work is useful to them. Extras come after that, only if there is time.
 
-**AI does**
+**Claude Code does**, in this order
 
-- Claude Code saves each check in Irys’s blackboard format: facts, gaps and changes.
-- Claude Code compares the notes and final documents in Irys’s published examples and lists numbers that disappeared.
-- If there is a clear bug, Claude Code prepares a small fix with a test.
+1. Save each check in Irys’s blackboard format: facts, gaps and changes (F10).
+2. Compare the notes and final documents in Irys’s published examples and list numbers that disappeared. If there is a clear bug, prepare a small fix with a test.
+3. Extras, one at a time: Spot the trap (F18), Where did it break? (F17), the fact strip (F20), the tested sentence (F21), the share card (F12) and the calendar reminder (F22).
 
-**You do**
+**Gaurav does**
 
-- Check each finding against the original document. Some numbers are left out on purpose.
+- Check each Irys finding against the original document. Some numbers are left out on purpose.
 - Approve the fix before it is sent to Irys on GitHub.
 
-**Done when:** a sample file opens in Irys’s tool and the findings page is published.
+**Done when:** a sample file opens in Irys’s tool and the findings page is published. Extras are not needed for “done”. If it is close to 3 PM on 31 December, start P8 and come back to the extras later.
 
 ### P8. Real users
 
 **Goal:** real people use it, and we improve it from what they say.
 
-**AI does**
+**Claude Code does**
 
-- Claude writes the launch post and WhatsApp messages.
-- Claude Code fixes the top three problems and turns on the counter.
+- Write the launch post, the WhatsApp messages and the 3 questions for the feedback form.
+- Fix the top three problems people report.
 
-**You do**
+**Gaurav does**
 
 - Post before 3 PM and message everyone from the R4 chains.
-- Collect feedback in one Google Form with 3 questions.
+- Collect feedback in one Google Form with the 3 questions.
 - Ask 3 people if you may quote them.
+- Ask 3 to 5 people who work in support or run a small business: “Would you use this, and who would pay for it?”
 
 **Done when:** the top three problems are fixed. The goal is 50 finished checks and 10 replies.
 
@@ -385,32 +403,35 @@ Rules:
 
 **Goal:** a judge understands everything in one minute without running any code.
 
-**AI does**
+**Claude Code does**
 
-- Claude writes the video script, which names the judging area for each part.
-- Claude Code turns your recording into a GIF and a 60-second version.
-- Claude Code builds the README with the GIF first and setup steps last.
+- Write the video script, which names the judging area for each part, and the text for the video post.
+- Make the app GIF and a 60-second version of the recording. Ask before installing any tool.
+- Rebuild the README with the app GIF first and setup steps last. The steps let a stranger run the app from a fresh copy, with no key. The research story and its links stay.
 
-**You do**
+**Gaurav does**
 
-- Record the screen and your own voice. Two clean takes are enough.
+- Record the screen and your own voice, using the app on its live link. Two clean takes are enough.
+- Post the full video on YouTube or LinkedIn. On YouTube choose **Public**, not Private. Send the link for the README.
 - Save the backup video on your laptop, phone and Google Drive.
 - Ask a friend to read only the first screen of the README and tell you what the app does.
 
-**Done when:** your friend explains it correctly and the video is under 3 minutes.
+**Done when:** your friend explains it correctly, the video is under 3 minutes, and its post plays in a private window.
 
 ### P10. Final check and submit
 
 **Goal:** the app entry is submitted by 6 PM on 1 January.
 
-**AI does**
+**Claude Code does**
 
-- Claude Code tests every link, runs all tests and checks that no key is public.
-- Claude reviews your answers as a strict judge and fits them to the form.
+- Go through the Challenge 02 table in `MASTER_PLAN.md`, line by line.
+- Test every link, run all tests and check that no key is public.
+- Check that no page or post claims the app is proven for anything except complaints.
+- Fit the answers to the form and review them as a strict judge.
 
-**You do**
+**Gaurav does**
 
-- Open every link in a private window and on another phone.
+- Open the GitHub repository, the video post and the live app in a private window and on another phone. None may ask for a login.
 - Post the final user numbers.
 - Submit the form, then save the confirmation screenshot.
 
