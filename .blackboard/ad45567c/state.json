@@ -355,6 +355,87 @@
       "contradicts_entries": [],
       "supersedes_entries": [],
       "addresses_signals": []
+    },
+    {
+      "id": "e17",
+      "type": "observation",
+      "label": "Live burst passed the AI limit",
+      "content": "On 29 December a burst on the live site gave 23 AI answers within a minute, although each server copy stopped at 15. Vercel runs several copies and each one counted alone. The local test had passed because it used one copy. Source: STATUS.md, decisions, 29 Dec.",
+      "source": null,
+      "confidence": 0.95,
+      "status": "active",
+      "tags": [
+        "app",
+        "P2"
+      ],
+      "created_by": "agent",
+      "iteration": 0,
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e18",
+      "type": "strategy",
+      "label": "Shared AI count in Supabase",
+      "content": "All server copies now take a place from one count in Supabase (app/scripts/counter.sql, take_ai_place). It keeps only the time of each AI call. Checked live: 36 quick requests took exactly 15 places and the others got a countdown. If Supabase is down, each copy counts alone and the rules still answer.",
+      "source": null,
+      "confidence": 0.95,
+      "status": "active",
+      "tags": [
+        "app",
+        "P2",
+        "decision"
+      ],
+      "created_by": "agent",
+      "iteration": 0,
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e19",
+      "type": "observation",
+      "label": "P2 fact engine is done",
+      "content": "Gaurav tried his own messages and said P2 is fine. The engine also reads numbers in words, ranges and lists. On 535 open research texts it reads the same values as before the change. Source: STATUS.md; app/tests/edge.test.ts.",
+      "source": null,
+      "confidence": 0.9,
+      "status": "active",
+      "tags": [
+        "app",
+        "P2"
+      ],
+      "created_by": "agent",
+      "iteration": 0,
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e20",
+      "type": "gap",
+      "label": "Slow AI makes people wait",
+      "content": "When Gemini takes more than 8 seconds, the app gives up and uses its own rules, so the person waits about 9 seconds. Idea for P4: show the rule-based facts at once and let the AI improve them. Not decided yet.",
+      "source": null,
+      "confidence": 0.8,
+      "status": "active",
+      "tags": [
+        "app",
+        "P4"
+      ],
+      "created_by": "agent",
+      "iteration": 0,
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
     }
   ],
   "signals": [
@@ -404,5 +485,5 @@
     "name": "kahasuna"
   },
   "created_at": "2026-12-27T10:16:42.397Z",
-  "updated_at": "2026-12-29T11:30:46.829Z"
+  "updated_at": "2026-12-29T18:14:43.747Z"
 }

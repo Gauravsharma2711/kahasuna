@@ -4,18 +4,18 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** P2 Fact engine. The code is finished (29 December). Gaurav's first two tests each found a real fault, both now fixed. It waits for his next try.
+- **Current phase:** P3 UI design, not started. P2 Fact engine is done (29 December): Gaurav tried his own messages and said it is fine.
 - **Live link:** https://kahasuna.vercel.app/ (every push to `main` updates it).
 - **R10 Publish and submit** is still open. It is done only when Gaurav sends the LinkedIn post link and a screenshot of the submitted form.
 - **What P1 made:** the app is in `app/` with a plain start page. It builds and runs with all four settings missing. One Vitest test and one browser test (at 360 px and 1366 px) pass.
 - **What P2 made:** `app/src/engine/` hides private numbers, finds the facts and compares them. `app/src/ai/` asks Gemini and checks its quotes. The five samples are in `app/src/data/samples.ts`. If the AI fails, basic rules take over.
-- **Next action:** Gaurav tries his messages again at https://kahasuna.vercel.app/try and sends every wrong answer. Fix those, then P2 is done. Then P3, when he says go.
+- **Next action:** Gaurav sends 5 to 8 design photos, one line for each on why he likes it, and 1 or 2 examples of what he does not want. Then P3 starts.
 - **Run the app:** in `app/`, `npm install`, then `npm run dev`. Tests: `npm test`, and `npm run build` followed by `npm run test:e2e` (uses Microsoft Edge).
 - **Still open in R10:** Gaurav's LinkedIn post link and form screenshot. `research/report/Kahasuna-carousel.pdf` still opens with the old headline; the new version has three sample slides (1, 5 and 8) waiting for his OK.
 - **Drafts:** posts, first comment, replies, form answers, thank-you message and checklist are in `private/r10/` (not on GitHub).
 - **For Gaurav on GitHub:** add the topics, and upload `assets/social-preview.png` as the social preview. The About text is live.
 - **Story GIF:** `assets/story.gif` is at the top of the README. It tells the real result of complaint F06, run 2, and is not an app demo. Source: `assets/story/story.html`. Run `assets/story/build.py` to build the GIF, the still picture and the social preview again.
-- **Blocked by:** P2 waits for Gaurav's next try. P3 waits for 5 to 8 photo references. R10 waits for the post link and the form screenshot.
+- **Blocked by:** P3 waits for the photo references. R10 waits for the post link and the form screenshot.
 - **Paper and carousel:** `research/report/`. Edit the text in `research/report/templates/`, then run `research/src/report.py`. It fills in the numbers from the result files and stops if a quote is not word for word. Figures: `research/src/figures.py` makes them with Excalidraw.
 - **Results:** `research/output/results.json`, made by `research/src/findings.py`. Follow-up test: `research/output/followup.json`, made by `research/src/followup.py`. The 12 discussed notes use the decision in `settled.csv`. Do not run `score.py pages` again.
 
@@ -34,7 +34,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | R9 Report and carousel | 29 Dec | Done (29 Dec) |
 | R10 Publish and submit | 29 Dec | In progress |
 | P1 App setup | 30 Dec | Done (29 Dec) |
-| P2 Fact engine | 30 Dec | In progress |
+| P2 Fact engine | 30 Dec | Done (29 Dec) |
 | P3 UI design | 30 Dec | Waiting for photo references |
 | P4 Main flow | 30 Dec | Not started |
 | P5 Wider app | 31 Dec | Not started |
