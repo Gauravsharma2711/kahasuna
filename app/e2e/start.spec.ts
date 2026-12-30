@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { expect, test, type Page } from "@playwright/test";
 import { SAMPLES } from "../src/data/samples";
 import { KINDS } from "../src/engine/types";
@@ -326,6 +327,87 @@ test.describe("with less motion", () => {
       await expect(page.getByText("Do not use it for medical or legal documents.")).toBeVisible();
       expect(await fits(page)).toBe(true);
     }
+  });
+
+  test("save or share: the line, the reminder, the card and the file for Irys, all without a request", async ({ page }) => {
+    const calls: string[] = [];
+    const next = new Date();
+    next.setDate(next.getDate() + 20);
+    const day = next.toLocaleDateString("en-IN", { day: "numeric", month: "long" });
+    await own(page, `Order KH-48213. Your agent promised ₹4,999 back by ${day} ${next.getFullYear()}. Please refund it. Call me on 98765 43210.`);
+    await reply(page, "Order KH-48213 noted.");
+    page.on("request", (r) => { if (r.url().includes("/api/")) calls.push(r.url()); });
+    await page.getByText("Save or share this check").click();
+    await expect(page.getByText(new RegExp(`^₹4,999 \\| by ${day} ${next.getFullYear()} \\| KH-48213 \\| `))).toBeVisible();
+    const saved = async (name: string | RegExp) => {
+      const [file] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name }).click()]);
+      return { name: file.suggestedFilename(), data: readFileSync(await file.path()) };
+    };
+    const reminder = await saved(`Remind me on ${day}`);
+    expect(reminder.name).toBe("kahasuna-reminder.ics");
+    expect(reminder.data.toString()).toContain("SUMMARY:Check: was my complaint resolved?");
+    expect(reminder.data.toString()).not.toContain("4,999");
+    const card = await saved("Picture with the score");
+    expect([card.name, card.data.subarray(1, 4).toString(), card.data.readUInt32BE(16)]).toEqual(["kahasuna-card.png", "PNG", 1080]);
+    const irys = await saved("File for Irys");
+    expect(irys.name).toMatch(/^kahasuna-[0-9a-f]{8}\.json$/);
+    const board = JSON.parse(irys.data.toString());
+    expect([board.entries.length, board.documents.length]).toEqual([8, 2]);
+    expect(irys.data.toString()).not.toMatch(/48213|98765/);
+    await expect(page.getByText("The Irys file is in your downloads.")).toBeVisible();
+    expect(await fits(page)).toBe(true);
+    expect(calls).toEqual([]);
+  });
+
+  test("the game: five rounds, the right answers, and only one word is counted", async ({ page }) => {
+    const sent: string[] = [];
+    page.on("request", (r) => { if (r.url().includes("/api/")) sent.push(r.postData() ?? ""); });
+    await page.goto("/");
+    const game = page.locator("#game");
+    const answers = ["The amount", "Nothing is lost", "The promised date", "The amount", "The promised date"]; // the first one is wrong on purpose
+    for (const [i, name] of answers.entries()) {
+      await expect(game.getByText(`Round ${i + 1} of 5`)).toBeVisible();
+      await expect(game.getByText("Made-up complaint. Real AI note from our test.")).toBeVisible();
+      await game.getByRole("button", { name }).click();
+      await expect(game.getByText(i ? "Right." : "Not this time. The answer: the reference number.")).toBeVisible();
+      if (i === 3) await expect(game.getByText("The AI added the ₹400 locker card.")).toBeVisible();
+      expect(await fits(page)).toBe(true);
+      await game.getByRole("button", { name: i < 4 ? "Next round" : "See my score" }).click();
+    }
+    await expect(game.getByText("You got 4 of 5.")).toBeVisible();
+    expect(sent).toEqual(["game_wrong", "game_right", "game_right", "game_right", "game_right"].map((event) => JSON.stringify({ event })));
+    await game.getByRole("button", { name: "Play again" }).click();
+    await expect(game.getByText("Round 1 of 5")).toBeVisible();
+  });
+
+  test("where did it break: the sample, your own messages, and nothing is sent", async ({ page }) => {
+    const calls: string[] = [];
+    page.on("request", (r) => { if (r.url().includes("/api/")) calls.push(r.url()); });
+    await page.goto("/");
+    const part = page.locator("#trail");
+    await part.getByRole("button", { name: "Find where it broke" }).click();
+    await expect(part.getByText("Changed in message 4: “₹9,300”.")).toBeVisible();
+    await part.getByRole("button", { name: "Use my own messages" }).click();
+    await expect(part.getByRole("button", { name: "Find where it broke" })).toBeDisabled();
+    await part.getByLabel("1. The first message").fill("Pay ₹500 by 5 January. Ref AB-77120.");
+    await part.getByLabel("2. Message 2").fill("Pay ₹500 soon.");
+    await part.getByRole("button", { name: "Add a message" }).click();
+    await part.getByLabel("3. Message 3").fill("Pay ₹700. Ref AB-77120.");
+    await part.getByRole("button", { name: "Find where it broke" }).click();
+    await expect(part.getByText("Changed in message 3: “₹700”.")).toBeVisible();
+    await expect(part.getByText("Not found in message 2. It is back in message 3.")).toBeVisible();
+    await part.getByRole("button", { name: "Remove message 3" }).click();
+    await expect(part.getByRole("textbox")).toHaveCount(2);
+    expect(await fits(page)).toBe(true);
+    expect(calls).toEqual([]);
+  });
+
+  test("the tested sentence can be copied", async ({ page, context }) => {
+    await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+    await page.goto("/");
+    await page.getByRole("button", { name: "Copy the sentence" }).click();
+    await expect(page.locator("#research").getByRole("button", { name: "Copied" })).toBeVisible();
+    expect(await page.evaluate(() => navigator.clipboard.readText())).toBe("Keep every amount, date, reference number and request.");
   });
 
   test("the whole sample works with only the keyboard", async ({ page }) => {

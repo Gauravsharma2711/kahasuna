@@ -4,8 +4,10 @@ import { ArrowIcon } from "@/ui/icons";
 import { Intro } from "@/ui/intro";
 import { HowItWorks, Research, Uses } from "@/ui/sections";
 import { Stickers } from "@/ui/stickers";
+import { WhereItBroke } from "@/ui/trail";
+import { SpotTheTrap } from "@/ui/trap";
 
-const LINKS = [["How it works", "#how"], ["Our research", "#research"], ["Other uses", "#uses"]];
+const LINKS = [["How it works", "#how"], ["Our research", "#research"], ["Spot the lost fact", "#game"], ["Other uses", "#uses"]];
 const REPO = "https://github.com/Gauravsharma2711/kahasuna";
 
 const Logo = () => <span className="flex items-center gap-2 font-display text-[1.7rem] leading-none tracking-tight"><Parrot className="h-9" />Kahasuna</span>;
@@ -36,7 +38,9 @@ export default function Home() {
         </section>
         <HowItWorks />
         <Research />
+        <SpotTheTrap />
         <Uses />
+        <WhereItBroke />
       </main>
 
       <footer className="on-dark overflow-hidden bg-plum text-white">

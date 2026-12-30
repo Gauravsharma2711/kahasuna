@@ -37,9 +37,13 @@ Both are free (SIL Open Font License) and are served from our own site.
 1. **Opening:** 5 seconds, with a Skip button. It plays once per visit. Escape also skips it.
 2. **First screen:** the headline and the checker, with a made-up complaint already inside.
 3. **How it works:** three steps.
-4. **Our research:** 21 of 40 against 0 of 40, drawn as 40 small notes each. The numbers are tested against `research/output/followup.json`.
-5. **Other uses:** four cards. Each opens the checker with its own sample.
-6. **Footer:** stickers that fall in and can be thrown.
+4. **Our research:** 21 of 40 against 0 of 40, drawn as 40 small notes each. The numbers are tested against `research/output/followup.json`. The sentence we tested can be copied here.
+5. **Can you spot the lost fact?** A game with five rounds: a made-up complaint beside a real AI note from our test.
+6. **Other uses:** four cards. Each opens the checker with its own sample.
+7. **Where did it break?** Two to six messages in order, and the first one where each fact was lost.
+8. **Footer:** stickers that fall in and can be thrown.
+
+Under each result, a closed line called "Save or share this check" holds the small extras: the facts in one line, a reminder, a picture with the score and a file for Irys.
 
 ## The moment people remember
 

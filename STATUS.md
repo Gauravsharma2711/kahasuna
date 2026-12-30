@@ -4,17 +4,18 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** P6 Proof test. The result is published in `app/proof/RESULT.md` (31 December). Gaurav reads `app/proof/disagreements.md`. Then P7 starts when he says go.
+- **Current phase:** P7 Irys link and extras is built (31 December). Gaurav checks the Datadog facts in `irys/FINDINGS.md` and decides if the fix goes to Irys. Then P8 starts when he says go.
 - **Live link:** https://kahasuna.vercel.app/ (every push to `main` updates it).
 - **R10 Publish and submit** is still open. It is done only when Gaurav sends the LinkedIn post link and a screenshot of the submitted form.
 - **What P1 made:** the app is in `app/` with a plain start page. It builds and runs with all four settings missing. One Vitest test and one browser test (at 360 px and 1366 px) pass.
 - **What P2 made:** `app/src/engine/` hides private numbers, finds the facts and compares them. `app/src/ai/` asks Gemini and checks its quotes. The five samples are in `app/src/data/samples.ts`. If the AI fails, basic rules take over.
+- **What P7 made:** a file for Irys's Blackboard tool from every check (sample: `irys/sample/`), a page about numbers in Irys's published examples (`irys/FINDINGS.md`), a small fix for Irys that is not sent (`irys/fix/`), and all six extras: the game, "Where did it break?", the facts in one line, the tested sentence with a copy button, the score picture and the reminder.
 - **What P6 made:** `npm run proof`, which compares the app with two questions to Gemini on 40 unseen notes, and the result with its limits in `app/proof/`.
 - **What P5 made:** a list to pick what you are checking, "Add a fact we missed", the "Not in the original" box, polite, firm and facts-only messages, the AI off switch, the usage counter, and a safety check.
 - **What P4 made:** the rules show the facts at once and the AI improves them after, a "please confirm" message for people with no reply yet, a tick box to add an unsure fact to the message, sending to a number, sending the original text, and "Share another way". The test page `/try` is gone.
 - **What P3 made:** the intro, the first screen with the checker, How it works, Our research, Other uses and the sticker footer. The design is in `docs/DESIGN.md`. The polite correction, WhatsApp and Copy already work.
-- **Next action:** Gaurav reads the 32 disagreements. If a published score looks wrong to him, we say so in `RESULT.md` and do not change the numbers. Then P7 Irys link and extras.
-- **Run the app:** in `app/`, `npm install`, then `npm run dev`. Tests: `npm test`, and `npm run build` followed by `npm run test:e2e` (uses Microsoft Edge).
+- **Next action:** Gaurav checks the seven Datadog facts and says yes or no to sending the fix. Then P8 Real users: his post goes out before 3 PM on 31 December.
+- **Run the app:** in `app/`, `npm install`, then `npm run dev`. Tests: `npm test`, and `npm run build` followed by `npm run test:e2e` (uses Microsoft Edge). `npm run irys` opens our sample file in Irys's real tool.
 - **Still open in R10:** Gaurav's LinkedIn post link and form screenshot. `research/report/Kahasuna-carousel.pdf` still opens with the old headline; the new version has three sample slides (1, 5 and 8) waiting for his OK.
 - **Drafts:** posts, first comment, replies, form answers, thank-you message and checklist are in `private/r10/` (not on GitHub).
 - **For Gaurav on GitHub:** add the topics, and upload `assets/social-preview.png` as the social preview. The About text is live.
@@ -42,8 +43,8 @@ Update this file at the end of every phase and whenever a decision changes.
 | P3 UI design | 30 Dec | Done (30 Dec) |
 | P4 Main flow | 30 Dec | Done (30 Dec) |
 | P5 Wider app | 31 Dec | Done (30 Dec) |
-| P6 Proof test | 31 Dec | Done (31 Dec), Gaurav still reads the disagreements |
-| P7 Irys link and extras | 31 Dec | Not started |
+| P6 Proof test | 31 Dec | Done (31 Dec) |
+| P7 Irys link and extras | 31 Dec | Done (31 Dec). Gaurav's check of the findings and his answer on the fix are open |
 | P8 Real users | 31 Dec | Not started |
 | P9 README and video | 1 Jan | Not started |
 | P10 Final check and submit | 1 Jan | Not started |
@@ -118,6 +119,11 @@ Update this file at the end of every phase and whenever a decision changes.
 | 30 Dec | In P6 the app has a head start on amounts, dates and references, because the answer key was made by code with the same rules. The result must say so. |
 | 31 Dec | P6 result: say that the app gives far fewer wrong alarms than a plain question to Gemini. Do not say that it finds more lost facts than an AI: it caught 17 of 22 and the plain question 18 of 22. Always say "one small model, 40 notes, made-up complaints". |
 | 31 Dec | P6 shows that the app is weak on the request (3 of 7 lost requests caught). The engine is not changed because of these 40 notes. A later change needs new notes to test it. |
+| 31 Dec | Gaurav said "P6 is fine". No published score was changed. |
+| 31 Dec | Irys's Blackboard package is not part of our app, because it needs an old package with a known security problem. We write the same file ourselves, and `npm run irys` checks it with their real tool. |
+| 31 Dec | About Irys's examples, say only what we checked: in the Datadog report, 7 facts have a different amount than the company's filing in one place. In the other examples we say "not found in the notebook", because their source files are not public. |
+| 31 Dec | Nothing is sent to Irys on GitHub until Gaurav says yes. |
+| 31 Dec | The game asks about the amount, the promised date and the reference number only. "Where did it break?" uses our rules without AI. Both use our open research files, never `held_out/`. |
 
 ## Facts we have checked
 
@@ -193,6 +199,7 @@ Add a number only when it exists in a file. Include the file path.
 | 60 of 60 (100%) each, kappa 1.0 | Agreement on amount, promised date and reference, before discussion | `research/output/agreement.json` |
 | 17 of 22 and 1 of 138; 18 of 22 and 21 of 138; 15 of 22 and 2 of 138 | P6, 40 notes: lost facts caught and false alarms, for our app, a plain question to Gemini, and a better question. One small model. Read the limits first | `app/proof/results.json`, `app/proof/RESULT.md` |
 | 14 of 15, and 3 of 7 | P6: lost amounts, dates and references caught by our app (it has a head start there), and lost requests caught | `app/proof/results.json` |
+| 7 facts, and 6 of them right in the notebook | Datadog report by Irys's swarm system: facts with a different amount than the filing. One example, version `df49048` | `irys/findings.json`, `irys/FINDINGS.md` |
 
 ## Deviations from the research protocol
 

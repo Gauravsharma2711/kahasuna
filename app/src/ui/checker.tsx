@@ -13,6 +13,7 @@ import { aiIsOn, switchAi, useAi } from "./ai-switch";
 import { Parrot } from "./art";
 import { main } from "./buttons";
 import { ArrowIcon, StatusIcon } from "./icons";
+import { Keep } from "./keep";
 import { KIND_WORDS, OPEN_KIND, STATUS_WORDS, TYPE_WORDS } from "./kinds";
 import { Send } from "./send";
 
@@ -416,6 +417,7 @@ function Result({ kind, original, rewrite, result, counted, late, onSkip, restUn
         )}
         <details className="mt-4"><summary className="font-medium underline underline-offset-4">See {theirs}</summary><div className="mt-2 rounded-xl bg-paper p-4"><Marked text={rewrite} marks={replyMarks} fade={false} /></div></details>
         {messages.length ? <Send kind={kind} title={kind === "complaint" ? "Your correction is ready" : kind === "note" ? "Before you save this, add:" : "Put the facts back"} texts={messages} original={original} counted={counted} /> : <p className="mt-5 rounded-xl bg-[#d5efda] p-4 font-semibold">{result.keptCount === result.totalCount ? "All your facts are there. Nothing to correct." : "Nothing is clearly missing. Please read the unsure ones yourself."}</p>}
+        <Keep result={result} original={original} rewrite={rewrite} sample={!counted} />
       </div>}
     </div>
   );

@@ -45,3 +45,6 @@ export function phoneDigits(typed: string): string | null {
   const digits = rest.length === 10 && code !== "+" && code !== "00" ? `91${rest}` : rest;
   return digits.length >= 8 && digits.length <= 15 ? digits : null;
 }
+
+/** The ticked facts in one short line (F20). Null when nothing is ticked. */
+export const factStrip = (facts: Fact[]): string | null => ORDER.flatMap((type) => facts.filter((f) => f.included && f.type === type)).map((f) => f.quote).join(" | ") || null;

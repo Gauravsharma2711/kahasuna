@@ -6,8 +6,11 @@ import { STUDY } from "@/data/study";
 import type { Kind } from "@/engine/types";
 import { DatePage, Letter, OrderTag, Parrot, Receipt } from "./art";
 import { ArrowIcon } from "./icons";
+import { CopyButton } from "./keep";
 import { openKind } from "./kinds";
 
+/** The exact sentence we tested (F21). */
+export const SENTENCE = "Keep every amount, date, reference number and request.";
 const PDF = "https://github.com/Gauravsharma2711/kahasuna/blob/main/research/report/Kahasuna-The-Clean-Note-Trap.pdf";
 
 const HOW = [
@@ -76,7 +79,10 @@ export function Research() {
             <Notes wrong={STUDY.wrongWith} label={`${STUDY.wrongWith} of ${STUDY.notes} notes had a wrong or missing fact`} />
           </div>
         </div>
-        <blockquote className="mt-5 rounded-3xl bg-marigold p-6 font-display text-3xl leading-tight tracking-tight text-ink sm:p-8 sm:text-4xl">&ldquo;Keep every amount, date, reference number and request.&rdquo;</blockquote>
+        <div className="mt-5 rounded-3xl bg-marigold p-6 text-ink sm:p-8">
+          <blockquote className="font-display text-3xl leading-tight tracking-tight sm:text-4xl">&ldquo;{SENTENCE}&rdquo;</blockquote>
+          <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3"><CopyButton text={SENTENCE} label="Copy the sentence" /><p className="max-w-2xl flex-1 basis-72">Add it when you ask an AI to shorten something. In our test of Gemini 3.5 Flash-Lite, {STUDY.wrongWithout} of {STUDY.notes} final notes had a wrong or missing fact without it and {STUDY.wrongWith} of {STUDY.notes} with it. 20 made-up complaints, two runs each. We tested it on one AI model.</p></div>
+        </div>
         <p className="mt-6 max-w-3xl text-[#d7e6da]">This is one small AI model and complaints we made up, so it is not a rule for every AI. We chose this count after seeing the results. <a className="font-medium text-white underline underline-offset-4" href={PDF} target="_blank" rel="noopener noreferrer">Read the paper</a></p>
       </div>
     </section>

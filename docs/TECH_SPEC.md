@@ -429,7 +429,7 @@ This is F10. Create a file the user can download. Use the format from `@iqidis/b
 
 - Set `created_by` to `kahasuna`.
 - Use masked text in the export.
-- Build entries with the package's own functions if they run in our setup. If not, write the same shape and test it by opening the file with their tool.
+- We write the same shape ourselves, in `app/src/irys/board.ts`. Their package is not in our app, because it needs an old version of Zod with a known security problem. `npm run irys` opens our file with their real tool and checks that their code makes the same entries.
 - `confidence` is a fixed value per rule, not a probability. Say so in the README.
 
 ## 11. Tests that must exist
@@ -548,12 +548,13 @@ For the other kinds, the first line is "Copied. Now choose who to send it to, ch
 - Compare each later message with the **original**, not with the one before it. Our research used the same rule.
 - For each fact, show its status at each step and name the first step where it was not `kept`. If it is `not_sure` there, say "not sure from step 3".
 - If a fact comes back later, show that too.
-- Without AI, the request follows the basic rule in section 5.
+- It uses only our rules, never the AI, so nothing leaves the browser. The request follows the basic rule in section 5.
 
 ### F18. Spot the trap
 
 - Five rounds. Each shows a made-up complaint and a real AI note about it, then asks: "Which fact changed or is not found?" Then it shows the answer with both quotes.
 - One round has a note that kept all four facts, so "nothing" is sometimes right.
+- The game asks only about the amount, the promised date and the reference number, because code can check them. It does not ask about the request.
 - Save the rounds in `src/data/trap.ts`, made by a script from `research/data/` and `research/data/followup/`. **Never read `held_out/`.** A test checks that each text and answer matches the source files.
 - Under each note, name the AI model and say "Made-up complaint. Real AI note from our test."
 - Do not score or compare AI companies.
@@ -575,7 +576,7 @@ With the switch off, `/api/facts` and `/api/request-check` are not called, and t
 
 ### F22. Calendar reminder
 
-Make an `.ics` file in the browser: a whole-day event on the promised date, titled "Check: was my complaint resolved?". Show the button only for `complaint`, and only when the date is certain. Put none of the user's text in the file.
+Make an `.ics` file in the browser: a whole-day event on the promised date, titled "Check: was my complaint resolved?". Show the button only for `complaint`, and only when the date is certain and not in the past. Put none of the user's text in the file.
 
 ### F24. What was added
 

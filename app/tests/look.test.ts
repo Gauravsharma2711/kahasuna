@@ -13,6 +13,11 @@ test("the research numbers on the page come from the results file", () => {
   expect(reminder.notes).toBe(plain.notes);
 });
 
+test("the sentence people can copy is exactly the one we tested", () => {
+  expect(readFileSync("src/ui/sections.tsx", "utf8")).toContain('SENTENCE = "Keep every amount, date, reference number and request."');
+  expect(readFileSync("../research/src/followup.py", "utf8")).toContain("Keep every amount, date, reference number and request.");
+});
+
 test("the pictures and the small demo use the sample's own facts", () => {
   for (const said of ["₹4,999", "by 12 December", "KH-48213"]) expect(SAMPLES.complaint.original).toContain(said);
 });

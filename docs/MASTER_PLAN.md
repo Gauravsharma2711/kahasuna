@@ -145,7 +145,7 @@ What the organisers ask for, and where we do it. Their exact words are in [SUBMI
 | A walkthrough of up to 3 minutes, with the project working live and a voiceover | Screen recording of the live link in Gaurav's own voice | P9 | Not recorded |
 | The walkthrough posted on YouTube or LinkedIn | Gaurav posts it as public and puts the link in the form | P9 | Not posted |
 | Repository, post and live link open for judges | Each one opened in a private window, and on a phone that is not logged in | P10 | Not checked |
-| Irys use is optional | Blackboard file and findings page | P7 | Not started |
+| Irys use is optional | Blackboard file (`irys/sample/`) and findings page (`irys/FINDINGS.md`) | P7 | Done |
 | Product sense, one third of the marks | One clear problem, one main flow, the same check for other texts, interviews, Send to WhatsApp | P3, P4, P5, P8 | Planned |
 | Engineering quality, one third | Code compares, quotes are checked, tests, works with the AI off, proof test | P2, P4, P5, P6 | Planned |
 | Go-to-market, one third | Launch post, real users, feedback, business model | P8, P9 | Planned |
