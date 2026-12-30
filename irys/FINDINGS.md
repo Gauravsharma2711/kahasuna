@@ -51,7 +51,7 @@ The source files of these examples are not in the repo, so we could not check th
 
 ## 4. A bug in the code, and a small fix
 
-When the points for a section do not name an entry of the notebook, the code gives the writing AI an empty list of evidence. It still asks for exact amounts and names. A small fix and a test are in [fix/](fix/PULL_REQUEST.md). **We cannot show that this bug caused the differences above**, because the inputs of each section are not published.
+When the points for a section do not name an entry of the notebook, the code gives the writing AI an empty list of evidence. It still asks for exact amounts and names. We sent Irys a small fix with a test: [pull request 70](https://github.com/dl1683/irys-stateful-swarms/pull/70). Our copy is in [fix/](fix/PULL_REQUEST.md). **We cannot show that this bug caused the differences above**, because the inputs of each section are not published.
 
 The code also cuts a note at 400 characters, and the cut can fall inside a number. This would happen to 3 notes in the final notebooks. In one of them, a company's tax number loses its last digit.
 

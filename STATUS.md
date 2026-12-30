@@ -4,17 +4,17 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** P7 Irys link and extras is built (31 December). Gaurav checks the Datadog facts in `irys/FINDINGS.md` and decides if the fix goes to Irys. Then P8 starts when he says go.
+- **Current phase:** P7 Irys link and extras is built (31 December). The fix for Irys was sent as [pull request 70](https://github.com/dl1683/irys-stateful-swarms/pull/70). Gaurav still checks the Datadog facts in `irys/FINDINGS.md`. P8 starts when he says go.
 - **Live link:** https://kahasuna.vercel.app/ (every push to `main` updates it).
 - **R10 Publish and submit** is still open. It is done only when Gaurav sends the LinkedIn post link and a screenshot of the submitted form.
 - **What P1 made:** the app is in `app/` with a plain start page. It builds and runs with all four settings missing. One Vitest test and one browser test (at 360 px and 1366 px) pass.
 - **What P2 made:** `app/src/engine/` hides private numbers, finds the facts and compares them. `app/src/ai/` asks Gemini and checks its quotes. The five samples are in `app/src/data/samples.ts`. If the AI fails, basic rules take over.
-- **What P7 made:** a file for Irys's Blackboard tool from every check (sample: `irys/sample/`), a page about numbers in Irys's published examples (`irys/FINDINGS.md`), a small fix for Irys that is not sent (`irys/fix/`), and all six extras: the game, "Where did it break?", the facts in one line, the tested sentence with a copy button, the score picture and the reminder.
+- **What P7 made:** a file for Irys's Blackboard tool from every check (sample: `irys/sample/`), a page about numbers in Irys's published examples (`irys/FINDINGS.md`), a small fix for Irys ([pull request 70](https://github.com/dl1683/irys-stateful-swarms/pull/70), our copy in `irys/fix/`), and all six extras: the game, "Where did it break?", the facts in one line, the tested sentence with a copy button, the score picture and the reminder.
 - **What P6 made:** `npm run proof`, which compares the app with two questions to Gemini on 40 unseen notes, and the result with its limits in `app/proof/`.
 - **What P5 made:** a list to pick what you are checking, "Add a fact we missed", the "Not in the original" box, polite, firm and facts-only messages, the AI off switch, the usage counter, and a safety check.
 - **What P4 made:** the rules show the facts at once and the AI improves them after, a "please confirm" message for people with no reply yet, a tick box to add an unsure fact to the message, sending to a number, sending the original text, and "Share another way". The test page `/try` is gone.
 - **What P3 made:** the intro, the first screen with the checker, How it works, Our research, Other uses and the sticker footer. The design is in `docs/DESIGN.md`. The polite correction, WhatsApp and Copy already work.
-- **Next action:** Gaurav checks the seven Datadog facts and says yes or no to sending the fix. Then P8 Real users: his post goes out before 3 PM on 31 December.
+- **Next action:** Gaurav checks the seven Datadog facts. Then P8 Real users: his post goes out before 3 PM on 31 December.
 - **Run the app:** in `app/`, `npm install`, then `npm run dev`. Tests: `npm test`, and `npm run build` followed by `npm run test:e2e` (uses Microsoft Edge). `npm run irys` opens our sample file in Irys's real tool.
 - **Still open in R10:** Gaurav's LinkedIn post link and form screenshot. `research/report/Kahasuna-carousel.pdf` still opens with the old headline; the new version has three sample slides (1, 5 and 8) waiting for his OK.
 - **Drafts:** posts, first comment, replies, form answers, thank-you message and checklist are in `private/r10/` (not on GitHub).
@@ -44,7 +44,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | P4 Main flow | 30 Dec | Done (30 Dec) |
 | P5 Wider app | 31 Dec | Done (30 Dec) |
 | P6 Proof test | 31 Dec | Done (31 Dec) |
-| P7 Irys link and extras | 31 Dec | Done (31 Dec). Gaurav's check of the findings and his answer on the fix are open |
+| P7 Irys link and extras | 31 Dec | Done (31 Dec). Gaurav's check of the findings is open |
 | P8 Real users | 31 Dec | Not started |
 | P9 README and video | 1 Jan | Not started |
 | P10 Final check and submit | 1 Jan | Not started |
@@ -122,7 +122,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | 31 Dec | Gaurav said "P6 is fine". No published score was changed. |
 | 31 Dec | Irys's Blackboard package is not part of our app, because it needs an old package with a known security problem. We write the same file ourselves, and `npm run irys` checks it with their real tool. |
 | 31 Dec | About Irys's examples, say only what we checked: in the Datadog report, 7 facts have a different amount than the company's filing in one place. In the other examples we say "not found in the notebook", because their source files are not public. |
-| 31 Dec | Nothing is sent to Irys on GitHub until Gaurav says yes. |
+| 31 Dec | Gaurav said yes, and the fix was sent to Irys as [pull request 70](https://github.com/dl1683/irys-stateful-swarms/pull/70). It is open, not accepted. Do not say that Irys accepted or used it unless they merge it. |
 | 31 Dec | The game asks about the amount, the promised date and the reference number only. "Where did it break?" uses our rules without AI. Both use our open research files, never `held_out/`. |
 
 ## Facts we have checked
