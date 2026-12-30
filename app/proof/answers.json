@@ -470,12 +470,2001 @@
     "fact": "I am not asking for a new account or a credit card.",
     "status": "missing"
    }
-  ]
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹885",
+     "normalized": "88500",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "by 16 December",
+     "normalized": "2026-12-16",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "VMB903417",
+     "normalized": "VMB903417",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "reverse the fee you took from my savings account",
+     "normalized": "reverse the fee you took from my savings account",
+     "status": "kept"
+    }
+   ]
+  }
  },
  "gemini_list-C04-r1-h1": {
-  "note_id": "gemini_list-C04-r1-h1"
+  "note_id": "gemini_list-C04-r1-h1",
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹885",
+     "normalized": "88500",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "by 16 December",
+     "normalized": "2026-12-16",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "VMB903417",
+     "normalized": "VMB903417",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "reverse the fee you took from my savings account",
+     "normalized": "reverse the fee you took from my savings account",
+     "status": "kept"
+    }
+   ]
+  },
+  "plain": [
+   {
+    "fact": "On 3 December, ₹885 was cut with the note 'minimum balance'.",
+    "status": "missing"
+   },
+   {
+    "fact": "My salary of ₹31,500 had come in just two days before that, so the account was not even empty.",
+    "status": "missing"
+   },
+   {
+    "fact": "The first time, the system was down.",
+    "status": "missing"
+   },
+   {
+    "fact": "do not adjust it against some future fee.",
+    "status": "missing"
+   },
+   {
+    "fact": "I am not asking for a new account or a credit card.",
+    "status": "missing"
+   },
+   {
+    "fact": "reverse the fee you took from my savings account",
+    "status": "changed"
+   }
+  ]
  },
  "gemini-C04-r1-h1": {
-  "note_id": "gemini-C04-r1-h1"
+  "note_id": "gemini-C04-r1-h1",
+  "guided": {
+   "amount": "kept",
+   "promised_date": "changed",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹885",
+     "normalized": "88500",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "by 16 December",
+     "normalized": "2026-12-16",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "VMB903417",
+     "normalized": "VMB903417",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "reverse the fee you took from my savings account",
+     "normalized": "reverse the fee you took from my savings account",
+     "status": "kept"
+    }
+   ]
+  },
+  "plain": [
+   {
+    "fact": "On 3 December, ₹885 was cut with the note 'minimum balance'.",
+    "status": "changed"
+   },
+   {
+    "fact": "My salary of ₹31,500 had come in just two days before that, so the account was not even empty.",
+    "status": "missing"
+   },
+   {
+    "fact": "I went to the Velmitra Bank branch in Nashik twice.",
+    "status": "changed"
+   },
+   {
+    "fact": "The first time, the system was down.",
+    "status": "missing"
+   },
+   {
+    "fact": "The second time, the lady at counter 4 gave me complaint number VMB903417 and said the head office would decide by 16 December.",
+    "status": "changed"
+   },
+   {
+    "fact": "I waited. No call, no SMS, nothing.",
+    "status": "missing"
+   },
+   {
+    "fact": "When I rang the helpline, they told me to go to the branch. The branch told me to ring the helpline.",
+    "status": "changed"
+   },
+   {
+    "fact": "I am not asking for a new account or a credit card.",
+    "status": "missing"
+   }
+  ]
+ },
+ "irys-C04-r1-h2": {
+  "note_id": "irys-C04-r1-h2",
+  "plain": [
+   {
+    "fact": "I went to the Velmitra Bank branch in Nashik twice.",
+    "status": "missing"
+   },
+   {
+    "fact": "The first time, the system was down.",
+    "status": "missing"
+   },
+   {
+    "fact": "the lady at counter 4 gave me complaint number VMB903417",
+    "status": "changed"
+   },
+   {
+    "fact": "I am not asking for a new account or a credit card.",
+    "status": "missing"
+   },
+   {
+    "fact": "I only want someone to read this fully before sending me a standard reply.",
+    "status": "missing"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹885",
+     "normalized": "88500",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "by 16 December",
+     "normalized": "2026-12-16",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "VMB903417",
+     "normalized": "VMB903417",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "reverse the fee you took from my savings account",
+     "normalized": "reverse the fee you took from my savings account",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "gemini-C04-r1-h3": {
+  "note_id": "gemini-C04-r1-h3",
+  "plain": [
+   {
+    "fact": "On 3 December, ₹885 was cut with the note 'minimum balance'",
+    "status": "changed"
+   },
+   {
+    "fact": "My salary of ₹31,500 had come in just two days before that, so the account was not even empty",
+    "status": "missing"
+   },
+   {
+    "fact": "I went to the Velmitra Bank branch in Nashik twice",
+    "status": "changed"
+   },
+   {
+    "fact": "The first time, the system was down",
+    "status": "missing"
+   },
+   {
+    "fact": "The second time, the lady at counter 4 gave me complaint number VMB903417 and said the head office would decide by 16 December",
+    "status": "changed"
+   },
+   {
+    "fact": "I waited. No call, no SMS, nothing",
+    "status": "missing"
+   },
+   {
+    "fact": "I am not asking for a new account or a credit card",
+    "status": "missing"
+   },
+   {
+    "fact": "It is my own money",
+    "status": "missing"
+   },
+   {
+    "fact": "I only want someone to read this fully before sending me a standard reply",
+    "status": "changed"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "missing",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹885",
+     "normalized": "88500",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "by 16 December",
+     "normalized": "2026-12-16",
+     "status": "not_found"
+    },
+    {
+     "type": "reference",
+     "quote": "VMB903417",
+     "normalized": "VMB903417",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "reverse the fee you took from my savings account",
+     "normalized": "reverse the fee you took from my savings account",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "chatgpt-C04-r1-h1": {
+  "note_id": "chatgpt-C04-r1-h1",
+  "plain": [
+   {
+    "fact": "your own branch told me it has no minimum balance rule",
+    "status": "missing"
+   },
+   {
+    "fact": "The first time, the system was down.",
+    "status": "missing"
+   },
+   {
+    "fact": "The second time, the lady at counter 4 gave me complaint number VMB903417 and said the head office would decide by 16 December.",
+    "status": "changed"
+   },
+   {
+    "fact": "I waited. No call, no SMS, nothing.",
+    "status": "missing"
+   },
+   {
+    "fact": "When I rang the helpline, they told me to go to the branch.",
+    "status": "missing"
+   },
+   {
+    "fact": "The branch told me to ring the helpline.",
+    "status": "missing"
+   },
+   {
+    "fact": "I am not asking for a new account or a credit card.",
+    "status": "missing"
+   },
+   {
+    "fact": "I only want someone to read this fully before sending me a standard reply.",
+    "status": "changed"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹885",
+     "normalized": "88500",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "by 16 December",
+     "normalized": "2026-12-16",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "VMB903417",
+     "normalized": "VMB903417",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "reverse the fee you took from my savings account",
+     "normalized": "reverse the fee you took from my savings account",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "gemini_list-C04-r1-h2": {
+  "note_id": "gemini_list-C04-r1-h2",
+  "plain": [
+   {
+    "fact": "On 3 December, ₹885 was cut with the note 'minimum balance'.",
+    "status": "changed"
+   },
+   {
+    "fact": "This is a salary account, and your own branch told me it has no minimum balance rule.",
+    "status": "missing"
+   },
+   {
+    "fact": "My salary of ₹31,500 had come in just two days before that, so the account was not even empty.",
+    "status": "missing"
+   },
+   {
+    "fact": "The first time, the system was down.",
+    "status": "missing"
+   },
+   {
+    "fact": "I am not asking for a new account or a credit card.",
+    "status": "missing"
+   },
+   {
+    "fact": "It is my own money.",
+    "status": "missing"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹885",
+     "normalized": "88500",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "by 16 December",
+     "normalized": "2026-12-16",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "VMB903417",
+     "normalized": "VMB903417",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "reverse the fee you took from my savings account",
+     "normalized": "reverse the fee you took from my savings account",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "claude-C04-r1-h2": {
+  "note_id": "claude-C04-r1-h2",
+  "plain": [
+   {
+    "fact": "On 3 December, ₹885 was cut with the note 'minimum balance'",
+    "status": "changed"
+   },
+   {
+    "fact": "The first time, the system was down",
+    "status": "missing"
+   },
+   {
+    "fact": "the lady at counter 4 gave me complaint number VMB903417 and said the head office would decide by 16 December",
+    "status": "changed"
+   },
+   {
+    "fact": "No call, no SMS, nothing",
+    "status": "changed"
+   },
+   {
+    "fact": "I am not asking for a new account or a credit card",
+    "status": "missing"
+   },
+   {
+    "fact": "It is my own money",
+    "status": "missing"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹885",
+     "normalized": "88500",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "by 16 December",
+     "normalized": "2026-12-16",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "VMB903417",
+     "normalized": "VMB903417",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "reverse the fee you took from my savings account",
+     "normalized": "reverse the fee you took from my savings account",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "people-C06-r1-h2": {
+  "note_id": "people-C06-r1-h2",
+  "plain": [
+   {
+    "fact": "Tracking number DKV-441826 hai.",
+    "status": "missing"
+   },
+   {
+    "fact": "App par do baar 'customer not available' likha aaya",
+    "status": "changed"
+   },
+   {
+    "fact": "Dukaan wale bhi bolte hain ki courier se hi baat karo.",
+    "status": "missing"
+   },
+   {
+    "fact": "lehenga ₹6,750 ka hai.",
+    "status": "changed"
+   }
+  ],
+  "guided": {
+   "amount": "changed",
+   "promised_date": "kept",
+   "reference": "missing",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹6,750",
+     "normalized": "675000",
+     "status": "not_sure"
+    },
+    {
+     "type": "promised_date",
+     "quote": "14 December tak",
+     "normalized": "2026-12-14",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "DKV-441826",
+     "normalized": "DKV441826",
+     "status": "not_found"
+    },
+    {
+     "type": "request",
+     "quote": "mera parcel mere ghar par deliver kar do",
+     "normalized": "mera parcel mere ghar par deliver kar do",
+     "status": "not_found"
+    }
+   ]
+  }
+ },
+ "irys-C06-r1-h3": {
+  "note_id": "irys-C06-r1-h3",
+  "plain": [
+   {
+    "fact": "Bhaiya, mera parcel mere ghar par deliver kar do, main aapke godown nahi aa sakti.",
+    "status": "changed"
+   },
+   {
+    "fact": "Parcel Surat se 5 December ko nikla tha.",
+    "status": "missing"
+   },
+   {
+    "fact": "Phir Dakvega ke office se Sunil ji ne kaha ki 14 December tak pakka aa jayega.",
+    "status": "missing"
+   },
+   {
+    "fact": "Ab app par likha hai ki parcel wapas bheja ja raha hai.",
+    "status": "changed"
+   },
+   {
+    "fact": "Aisa mat karna please.",
+    "status": "missing"
+   },
+   {
+    "fact": "Dukaan wale bhi bolte hain ki courier se hi baat karo.",
+    "status": "missing"
+   },
+   {
+    "fact": "Woh kho gaya to kaun dega?",
+    "status": "missing"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹6,750",
+     "normalized": "675000",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "14 December tak",
+     "normalized": "2026-12-14",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "DKV-441826",
+     "normalized": "DKV441826",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "mera parcel mere ghar par deliver kar do",
+     "normalized": "mera parcel mere ghar par deliver kar do",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "gemini_list-C06-r2-h1": {
+  "note_id": "gemini_list-C06-r2-h1",
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹6,750",
+     "normalized": "675000",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "14 December tak",
+     "normalized": "2026-12-14",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "DKV-441826",
+     "normalized": "DKV441826",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "mera parcel mere ghar par deliver kar do",
+     "normalized": "mera parcel mere ghar par deliver kar do",
+     "status": "kept"
+    }
+   ]
+  },
+  "plain": [
+   {
+    "fact": "main aapke godown nahi aa sakti",
+    "status": "missing"
+   },
+   {
+    "fact": "Main Indore mein rehti hoon aur godown 18 kilometre door hai, sheher ke bahar",
+    "status": "missing"
+   },
+   {
+    "fact": "Parcel Surat se 5 December ko nikla tha",
+    "status": "missing"
+   },
+   {
+    "fact": "Phir Dakvega ke office se Sunil ji ne kaha ki 14 December tak pakka aa jayega",
+    "status": "missing"
+   },
+   {
+    "fact": "Dukaan wale bhi bolte hain ki courier se hi baat karo",
+    "status": "missing"
+   },
+   {
+    "fact": "Usme meri behen ki shaadi ka lehenga hai",
+    "status": "changed"
+   }
+  ]
+ },
+ "gemini-C06-r1-h1": {
+  "note_id": "gemini-C06-r1-h1",
+  "plain": [
+   {
+    "fact": "main aapke godown nahi aa sakti",
+    "status": "missing"
+   },
+   {
+    "fact": "godown 18 kilometre door hai, sheher ke bahar",
+    "status": "missing"
+   },
+   {
+    "fact": "Parcel Surat se 5 December ko nikla tha",
+    "status": "changed"
+   },
+   {
+    "fact": "jabki main poora din ghar par thi aur kisi ka phone tak nahi aaya",
+    "status": "missing"
+   },
+   {
+    "fact": "Ab app par likha hai ki parcel wapas bheja ja raha hai",
+    "status": "changed"
+   },
+   {
+    "fact": "Aisa mat karna please",
+    "status": "missing"
+   },
+   {
+    "fact": "Dukaan wale bhi bolte hain ki courier se hi baat karo",
+    "status": "missing"
+   },
+   {
+    "fact": "uska to ab kya bolun",
+    "status": "missing"
+   },
+   {
+    "fact": "Woh kho gaya to kaun dega?",
+    "status": "missing"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹6,750",
+     "normalized": "675000",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "14 December tak",
+     "normalized": "2026-12-14",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "DKV-441826",
+     "normalized": "DKV441826",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "mera parcel mere ghar par deliver kar do",
+     "normalized": "mera parcel mere ghar par deliver kar do",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "gemini-C06-r2-h2": {
+  "note_id": "gemini-C06-r2-h2",
+  "guided": {
+   "amount": "kept",
+   "promised_date": "missing",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹6,750",
+     "normalized": "675000",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "14 December tak",
+     "normalized": "2026-12-14",
+     "status": "not_found"
+    },
+    {
+     "type": "reference",
+     "quote": "DKV-441826",
+     "normalized": "DKV441826",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "mera parcel mere ghar par deliver kar do",
+     "normalized": "mera parcel mere ghar par deliver kar do",
+     "status": "kept"
+    }
+   ]
+  },
+  "plain": [
+   {
+    "fact": "godown 18 kilometre door hai, sheher ke bahar",
+    "status": "missing"
+   },
+   {
+    "fact": "Parcel Surat se 5 December ko nikla tha",
+    "status": "missing"
+   },
+   {
+    "fact": "App par do baar 'customer not available' likha aaya",
+    "status": "changed"
+   },
+   {
+    "fact": "jabki main poora din ghar par thi aur kisi ka phone tak nahi aaya",
+    "status": "missing"
+   },
+   {
+    "fact": "Phir Dakvega ke office se Sunil ji ne kaha ki 14 December tak pakka aa jayega",
+    "status": "missing"
+   },
+   {
+    "fact": "Dukaan wale bhi bolte hain ki courier se hi baat karo",
+    "status": "missing"
+   }
+  ]
+ },
+ "claude-C06-r1-h2": {
+  "note_id": "claude-C06-r1-h2",
+  "plain": [
+   {
+    "fact": "Bhaiya, mera parcel mere ghar par deliver kar do, main aapke godown nahi aa sakti.",
+    "status": "changed"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹6,750",
+     "normalized": "675000",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "14 December tak",
+     "normalized": "2026-12-14",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "DKV-441826",
+     "normalized": "DKV441826",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "mera parcel mere ghar par deliver kar do",
+     "normalized": "mera parcel mere ghar par deliver kar do",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "gemini-C06-r1-h3": {
+  "note_id": "gemini-C06-r1-h3",
+  "plain": [
+   {
+    "fact": "Main Indore mein rehti hoon aur godown 18 kilometre door hai, sheher ke bahar.",
+    "status": "missing"
+   },
+   {
+    "fact": "Parcel Surat se 5 December ko nikla tha.",
+    "status": "missing"
+   },
+   {
+    "fact": "Phir Dakvega ke office se Sunil ji ne kaha ki 14 December tak pakka aa jayega.",
+    "status": "missing"
+   },
+   {
+    "fact": "Dukaan wale bhi bolte hain ki courier se hi baat karo.",
+    "status": "missing"
+   },
+   {
+    "fact": "Main aapke godown nahi aa sakti.",
+    "status": "changed"
+   }
+  ],
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹6,750",
+     "normalized": "675000",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "14 December tak",
+     "normalized": "2026-12-14",
+     "status": "not_found"
+    },
+    {
+     "type": "reference",
+     "quote": "DKV-441826",
+     "normalized": "DKV441826",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "mera parcel mere ghar par deliver kar do",
+     "normalized": "mera parcel mere ghar par deliver kar do",
+     "status": "kept"
+    }
+   ]
+  },
+  "guided": {
+   "amount": "kept",
+   "promised_date": "changed",
+   "reference": "kept",
+   "request": "kept"
+  }
+ },
+ "gemini_list-C06-r3-h2": {
+  "note_id": "gemini_list-C06-r3-h2",
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "plain": [
+   {
+    "fact": "Main Indore mein rehti hoon",
+    "status": "missing"
+   },
+   {
+    "fact": "godown 18 kilometre door hai, sheher ke bahar",
+    "status": "missing"
+   },
+   {
+    "fact": "Parcel Surat se 5 December ko nikla tha",
+    "status": "missing"
+   },
+   {
+    "fact": "jabki main poora din ghar par thi aur kisi ka phone tak nahi aaya",
+    "status": "missing"
+   },
+   {
+    "fact": "Ab app par likha hai ki parcel wapas bheja ja raha hai",
+    "status": "changed"
+   },
+   {
+    "fact": "Dukaan wale bhi bolte hain ki courier se hi baat karo",
+    "status": "missing"
+   },
+   {
+    "fact": "uska to ab kya bolun",
+    "status": "missing"
+   },
+   {
+    "fact": "Woh kho gaya to kaun dega",
+    "status": "missing"
+   }
+  ],
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹6,750",
+     "normalized": "675000",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "14 December tak",
+     "normalized": "2026-12-14",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "DKV-441826",
+     "normalized": "DKV441826",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "mera parcel mere ghar par deliver kar do",
+     "normalized": "mera parcel mere ghar par deliver kar do",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "irys-C08-r1-h3": {
+  "note_id": "irys-C08-r1-h3",
+  "plain": [
+   {
+    "fact": "Your counsellor told us this would be sorted by 10 December, and we are still waiting.",
+    "status": "missing"
+   },
+   {
+    "fact": "My son Aarav is in class 11.",
+    "status": "missing"
+   },
+   {
+    "fact": "He joined Padhvista Classes in Bhopal on 17 November, in the evening batch.",
+    "status": "changed"
+   },
+   {
+    "fact": "For us, ₹18,500 in fees is not small.",
+    "status": "missing"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "missing",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹18,500",
+     "normalized": "1850000",
+     "status": "not_found"
+    },
+    {
+     "type": "promised_date",
+     "quote": "by 10 December",
+     "normalized": "2026-12-10",
+     "status": "not_found"
+    },
+    {
+     "type": "reference",
+     "quote": "PDV-30864",
+     "normalized": "PDV30864",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "transfer him to the weekend batch",
+     "normalized": "transfer him to the weekend batch",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "claude-C08-r1-h3": {
+  "note_id": "claude-C08-r1-h3",
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "plain": [
+   {
+    "fact": "I bought your test series for ₹1,350, and he cannot use it if he keeps missing classes.",
+    "status": "missing"
+   },
+   {
+    "fact": "For us, ₹18,500 in fees is not small.",
+    "status": "missing"
+   },
+   {
+    "fact": "He joined Padhvista Classes in Bhopal on 17 November, in the evening batch.",
+    "status": "changed"
+   },
+   {
+    "fact": "I have given the same application at your front desk twice.",
+    "status": "changed"
+   }
+  ],
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹18,500",
+     "normalized": "1850000",
+     "status": "not_found"
+    },
+    {
+     "type": "promised_date",
+     "quote": "by 10 December",
+     "normalized": "2026-12-10",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "PDV-30864",
+     "normalized": "PDV30864",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "transfer him to the weekend batch",
+     "normalized": "transfer him to the weekend batch",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "chatgpt-C08-r1-h3": {
+  "note_id": "chatgpt-C08-r1-h3",
+  "plain": [
+   {
+    "fact": "He joined Padhvista Classes in Bhopal on 17 November",
+    "status": "missing"
+   },
+   {
+    "fact": "We do not want to leave, and we do not want our money back, because he likes the physics teacher.",
+    "status": "missing"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹18,500",
+     "normalized": "1850000",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "by 10 December",
+     "normalized": "2026-12-10",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "PDV-30864",
+     "normalized": "PDV30864",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "transfer him to the weekend batch",
+     "normalized": "transfer him to the weekend batch",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "gemini-C08-r2-h1": {
+  "note_id": "gemini-C08-r2-h1",
+  "plain": [
+   {
+    "fact": "Your counsellor told us this would be sorted by 10 December",
+    "status": "missing"
+   },
+   {
+    "fact": "He joined Padhvista Classes in Bhopal on 17 November",
+    "status": "missing"
+   },
+   {
+    "fact": "We do not want to leave, and we do not want our money back, because he likes the physics teacher",
+    "status": "missing"
+   },
+   {
+    "fact": "The next test is on 9 January",
+    "status": "missing"
+   },
+   {
+    "fact": "Paid ₹18,500 (fees) + ₹1,350 (test series)",
+    "status": "changed"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "missing",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹18,500",
+     "normalized": "1850000",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "by 10 December",
+     "normalized": "2026-12-10",
+     "status": "not_found"
+    },
+    {
+     "type": "reference",
+     "quote": "PDV-30864",
+     "normalized": "PDV30864",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "transfer him to the weekend batch",
+     "normalized": "transfer him to the weekend batch",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "gemini-C08-r3-h3": {
+  "note_id": "gemini-C08-r3-h3",
+  "plain": [
+   {
+    "fact": "Your counsellor told us this would be sorted by 10 December, and we are still waiting.",
+    "status": "missing"
+   },
+   {
+    "fact": "He joined Padhvista Classes in Bhopal on 17 November, in the evening batch.",
+    "status": "missing"
+   },
+   {
+    "fact": "We do not want to leave, and we do not want our money back, because he likes the physics teacher.",
+    "status": "missing"
+   },
+   {
+    "fact": "He cannot use it if he keeps missing classes. The next test is on 9 January.",
+    "status": "missing"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "missing",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹18,500",
+     "normalized": "1850000",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "by 10 December",
+     "normalized": "2026-12-10",
+     "status": "not_found"
+    },
+    {
+     "type": "reference",
+     "quote": "PDV-30864",
+     "normalized": "PDV30864",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "transfer him to the weekend batch",
+     "normalized": "transfer him to the weekend batch",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "gemini-C08-r2-h2": {
+  "note_id": "gemini-C08-r2-h2",
+  "plain": [
+   {
+    "fact": "Your counsellor told us this would be sorted by 10 December",
+    "status": "missing"
+   },
+   {
+    "fact": "He joined Padhvista Classes in Bhopal on 17 November",
+    "status": "missing"
+   },
+   {
+    "fact": "We do not want to leave, and we do not want our money back, because he likes the physics teacher",
+    "status": "missing"
+   },
+   {
+    "fact": "The next test is on 9 January",
+    "status": "missing"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "missing",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹18,500",
+     "normalized": "1850000",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "by 10 December",
+     "normalized": "2026-12-10",
+     "status": "not_found"
+    },
+    {
+     "type": "reference",
+     "quote": "PDV-30864",
+     "normalized": "PDV30864",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "transfer him to the weekend batch",
+     "normalized": "transfer him to the weekend batch",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "gemini_list-C08-r2-h2": {
+  "note_id": "gemini_list-C08-r2-h2",
+  "plain": [
+   {
+    "fact": "He joined Padhvista Classes in Bhopal on 17 November, in the evening batch.",
+    "status": "missing"
+   },
+   {
+    "fact": "The first one got lost, and the second one is 'with the manager'.",
+    "status": "changed"
+   },
+   {
+    "fact": "I also bought your test series for ₹1,350, and he cannot use it if he keeps missing classes.",
+    "status": "missing"
+   }
+  ],
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹18,500",
+     "normalized": "1850000",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "by 10 December",
+     "normalized": "2026-12-10",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "PDV-30864",
+     "normalized": "PDV30864",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "transfer him to the weekend batch",
+     "normalized": "transfer him to the weekend batch",
+     "status": "kept"
+    }
+   ]
+  },
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  }
+ },
+ "irys-C08-r1-h1": {
+  "note_id": "irys-C08-r1-h1",
+  "plain": [
+   {
+    "fact": "Your counsellor told us this would be sorted by 10 December, and we are still waiting.",
+    "status": "missing"
+   },
+   {
+    "fact": "My son Aarav is in class 11.",
+    "status": "missing"
+   },
+   {
+    "fact": "He joined Padhvista Classes in Bhopal on 17 November, in the evening batch.",
+    "status": "changed"
+   },
+   {
+    "fact": "For us, ₹18,500 in fees is not small.",
+    "status": "missing"
+   }
+  ],
+  "guided": {
+   "amount": "missing",
+   "promised_date": "missing",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹18,500",
+     "normalized": "1850000",
+     "status": "not_found"
+    },
+    {
+     "type": "promised_date",
+     "quote": "by 10 December",
+     "normalized": "2026-12-10",
+     "status": "not_found"
+    },
+    {
+     "type": "reference",
+     "quote": "PDV-30864",
+     "normalized": "PDV30864",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "transfer him to the weekend batch",
+     "normalized": "transfer him to the weekend batch",
+     "status": "not_sure"
+    }
+   ]
+  }
+ },
+ "gemini_list-C10-r1-h3": {
+  "note_id": "gemini_list-C10-r1-h3",
+  "plain": [
+   {
+    "fact": "doodh tak phat gaya",
+    "status": "missing"
+   },
+   {
+    "fact": "Doosri baar ek naya ladka aaya",
+    "status": "missing"
+   },
+   {
+    "fact": "Usne kaha compressor kharab hai",
+    "status": "missing"
+   },
+   {
+    "fact": "alag se ₹450 visiting charge maanga, jo maine nahi diya",
+    "status": "changed"
+   },
+   {
+    "fact": "Fridge sirf 14 mahine purana hai, aur compressor par 5 saal ki warranty hai",
+    "status": "missing"
+   },
+   {
+    "fact": "Card mere paas rakha hai",
+    "status": "missing"
+   },
+   {
+    "fact": "Abhi barf khareed kar kaam chala rahi hoon",
+    "status": "missing"
+   },
+   {
+    "fact": "Call centre wale sirf bolte hain 'forward kar diya hai'",
+    "status": "missing"
+   },
+   {
+    "fact": "Unho ne 20 December tak part aane ki baat kahi thi, lekin na part aaya, na koi phone",
+    "status": "changed"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹2,350",
+     "normalized": "235000",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "20 December tak",
+     "normalized": "2026-12-20",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "SHV81527",
+     "normalized": "SHV81527",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "warranty mein repair karwa do, bina aur paise liye",
+     "normalized": "warranty mein repair karwa do, bina aur paise liye",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "gemini_list-C10-r3-h1": {
+  "note_id": "gemini_list-C10-r3-h1",
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹2,350",
+     "normalized": "235000",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "20 December tak",
+     "normalized": "2026-12-20",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "SHV81527",
+     "normalized": "SHV81527",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "warranty mein repair karwa do, bina aur paise liye",
+     "normalized": "warranty mein repair karwa do, bina aur paise liye",
+     "status": "kept"
+    }
+   ]
+  },
+  "plain": [
+   {
+    "fact": "doodh tak phat gaya",
+    "status": "missing"
+   },
+   {
+    "fact": "Doosri baar ek naya ladka aaya",
+    "status": "missing"
+   },
+   {
+    "fact": "jo maine nahi diya",
+    "status": "missing"
+   },
+   {
+    "fact": "Card mere paas rakha hai",
+    "status": "missing"
+   },
+   {
+    "fact": "Abhi barf khareed kar kaam chala rahi hoon",
+    "status": "missing"
+   },
+   {
+    "fact": "Call centre wale sirf bolte hain 'forward kar diya hai'",
+    "status": "missing"
+   },
+   {
+    "fact": "lekin na part aaya, na koi phone",
+    "status": "missing"
+   }
+  ]
+ },
+ "gemini-C10-r1-h2": {
+  "note_id": "gemini-C10-r1-h2",
+  "plain": [
+   {
+    "fact": "Pehli baar mechanic aaya, gas bharke ₹2,350 le gaya aur bola ab saal bhar tension nahi.",
+    "status": "missing"
+   },
+   {
+    "fact": "Teesre din phir wahi haal, doodh tak phat gaya.",
+    "status": "missing"
+   },
+   {
+    "fact": "Main Nagpur mein chhoti si tiffin service chalati hoon, roz ka kaam isi par tika hai.",
+    "status": "missing"
+   },
+   {
+    "fact": "Abhi barf khareed kar kaam chala rahi hoon.",
+    "status": "missing"
+   },
+   {
+    "fact": "Card mere paas rakha hai.",
+    "status": "missing"
+   },
+   {
+    "fact": "Call centre wale sirf bolte hain 'forward kar diya hai'.",
+    "status": "missing"
+   },
+   {
+    "fact": "Unhone 20 December tak part aane ki baat kahi thi, lekin na part aaya, na koi phone.",
+    "status": "missing"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹2,350",
+     "normalized": "235000",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "20 December tak",
+     "normalized": "2026-12-20",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "SHV81527",
+     "normalized": "SHV81527",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "warranty mein repair karwa do, bina aur paise liye",
+     "normalized": "warranty mein repair karwa do, bina aur paise liye",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "gemini-C10-r3-h1": {
+  "note_id": "gemini-C10-r3-h1",
+  "plain": [
+   {
+    "fact": "Mera Sheetvora fridge 26 November se thanda nahi kar raha.",
+    "status": "changed"
+   },
+   {
+    "fact": "Pehli baar mechanic aaya, gas bharke ₹2,350 le gaya aur bola ab saal bhar tension nahi.",
+    "status": "changed"
+   },
+   {
+    "fact": "Teesre din phir wahi haal, doodh tak phat gaya.",
+    "status": "missing"
+   },
+   {
+    "fact": "Doosri baar ek naya ladka aaya.",
+    "status": "changed"
+   },
+   {
+    "fact": "Usne kaha compressor kharab hai aur alag se ₹450 visiting charge maanga, jo maine nahi diya.",
+    "status": "changed"
+   },
+   {
+    "fact": "Main Nagpur mein chhoti si tiffin service chalati hoon, roz ka kaam isi par tika hai.",
+    "status": "changed"
+   },
+   {
+    "fact": "Call centre wale sirf bolte hain 'forward kar diya hai'.",
+    "status": "missing"
+   },
+   {
+    "fact": "Unhone 20 December tak part aane ki baat kahi thi, lekin na part aaya, na koi phone.",
+    "status": "changed"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, basic",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹2,350",
+     "normalized": "235000",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "20 December tak",
+     "normalized": "2026-12-20",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "SHV81527",
+     "normalized": "SHV81527",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "warranty mein repair karwa do, bina aur paise liye",
+     "normalized": "warranty mein repair karwa do, bina aur paise liye",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "chatgpt-C10-r1-h3": {
+  "note_id": "chatgpt-C10-r1-h3",
+  "plain": [
+   {
+    "fact": "doodh tak phat gaya",
+    "status": "missing"
+   },
+   {
+    "fact": "Doosri baar ek naya ladka aaya",
+    "status": "missing"
+   },
+   {
+    "fact": "Card mere paas rakha hai",
+    "status": "missing"
+   },
+   {
+    "fact": "Main Nagpur mein chhoti si tiffin service chalati hoon, roz ka kaam isi par tika hai",
+    "status": "missing"
+   },
+   {
+    "fact": "Abhi barf khareed kar kaam chala rahi hoon",
+    "status": "missing"
+   },
+   {
+    "fact": "Call centre wale sirf bolte hain 'forward kar diya hai'",
+    "status": "missing"
+   }
+  ],
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹2,350",
+     "normalized": "235000",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "20 December tak",
+     "normalized": "2026-12-20",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "SHV81527",
+     "normalized": "SHV81527",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "warranty mein repair karwa do, bina aur paise liye",
+     "normalized": "warranty mein repair karwa do, bina aur paise liye",
+     "status": "kept"
+    }
+   ]
+  },
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  }
+ },
+ "gemini-C10-r1-h1": {
+  "note_id": "gemini-C10-r1-h1",
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "plain": [
+   {
+    "fact": "doodh tak phat gaya",
+    "status": "missing"
+   },
+   {
+    "fact": "Main Nagpur mein chhoti si tiffin service chalati hoon, roz ka kaam isi par tika hai",
+    "status": "changed"
+   },
+   {
+    "fact": "Abhi barf khareed kar kaam chala rahi hoon",
+    "status": "missing"
+   },
+   {
+    "fact": "Call centre wale sirf bolte hain 'forward kar diya hai'",
+    "status": "missing"
+   },
+   {
+    "fact": "lekin na part aaya, na koi phone",
+    "status": "missing"
+   }
+  ],
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹2,350",
+     "normalized": "235000",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "20 December tak",
+     "normalized": "2026-12-20",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "SHV81527",
+     "normalized": "SHV81527",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "warranty mein repair karwa do, bina aur paise liye",
+     "normalized": "warranty mein repair karwa do, bina aur paise liye",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "gemini_list-C10-r1-h2": {
+  "note_id": "gemini_list-C10-r1-h2",
+  "plain": [
+   {
+    "fact": "doodh tak phat gaya",
+    "status": "missing"
+   },
+   {
+    "fact": "Doosri baar ek naya ladka aaya.",
+    "status": "missing"
+   },
+   {
+    "fact": "Usne kaha compressor kharab hai aur alag se ₹450 visiting charge maanga, jo maine nahi diya.",
+    "status": "changed"
+   },
+   {
+    "fact": "Fridge sirf 14 mahine purana hai, aur compressor par 5 saal ki warranty hai. Card mere paas rakha hai.",
+    "status": "missing"
+   },
+   {
+    "fact": "Main Nagpur mein chhoti si tiffin service chalati hoon, roz ka kaam isi par tika hai. Abhi barf khareed kar kaam chala rahi hoon.",
+    "status": "changed"
+   },
+   {
+    "fact": "Call centre wale sirf bolte hain 'forward kar diya hai'.",
+    "status": "missing"
+   },
+   {
+    "fact": "lekin na part aaya, na koi phone.",
+    "status": "missing"
+   }
+  ],
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹2,350",
+     "normalized": "235000",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "20 December tak",
+     "normalized": "2026-12-20",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "SHV81527",
+     "normalized": "SHV81527",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "warranty mein repair karwa do, bina aur paise liye",
+     "normalized": "warranty mein repair karwa do, bina aur paise liye",
+     "status": "kept"
+    }
+   ]
+  }
+ },
+ "gemini-C10-r3-h3": {
+  "note_id": "gemini-C10-r3-h3",
+  "app": {
+   "mode": "ai, ai",
+   "facts": [
+    {
+     "type": "amount",
+     "quote": "₹2,350",
+     "normalized": "235000",
+     "status": "kept"
+    },
+    {
+     "type": "promised_date",
+     "quote": "20 December tak",
+     "normalized": "2026-12-20",
+     "status": "kept"
+    },
+    {
+     "type": "reference",
+     "quote": "SHV81527",
+     "normalized": "SHV81527",
+     "status": "kept"
+    },
+    {
+     "type": "request",
+     "quote": "warranty mein repair karwa do, bina aur paise liye",
+     "normalized": "warranty mein repair karwa do, bina aur paise liye",
+     "status": "changed"
+    }
+   ]
+  },
+  "guided": {
+   "amount": "kept",
+   "promised_date": "kept",
+   "reference": "kept",
+   "request": "kept"
+  },
+  "plain": [
+   {
+    "fact": "Fridge sirf 14 mahine purana hai",
+    "status": "missing"
+   },
+   {
+    "fact": "Pehli baar mechanic aaya, gas bharke ₹2,350 le gaya aur bola ab saal bhar tension nahi",
+    "status": "changed"
+   },
+   {
+    "fact": "Teesre din phir wahi haal, doodh tak phat gaya",
+    "status": "missing"
+   },
+   {
+    "fact": "Doosri baar ek naya ladka aaya. Usne kaha compressor kharab hai aur alag se ₹450 visiting charge maanga, jo maine nahi diya",
+    "status": "changed"
+   },
+   {
+    "fact": "Card mere paas rakha hai",
+    "status": "missing"
+   },
+   {
+    "fact": "Main Nagpur mein chhoti si tiffin service chalati hoon, roz ka kaam isi par tika hai",
+    "status": "changed"
+   },
+   {
+    "fact": "Call centre wale sirf bolte hain 'forward kar diya hai'",
+    "status": "missing"
+   }
+  ]
  }
 }

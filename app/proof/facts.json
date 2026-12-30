@@ -35,5 +35,180 @@
     "editedByUser": false
    }
   ]
+ },
+ "C06": {
+  "mode": "ai",
+  "facts": [
+   {
+    "id": "amount-1",
+    "type": "amount",
+    "quote": "₹6,750",
+    "normalized": "675000",
+    "included": true,
+    "editedByUser": false
+   },
+   {
+    "id": "promised_date-2",
+    "type": "promised_date",
+    "quote": "14 December tak",
+    "normalized": "2026-12-14",
+    "included": true,
+    "editedByUser": false
+   },
+   {
+    "id": "reference-3",
+    "type": "reference",
+    "quote": "DKV-441826",
+    "normalized": "DKV441826",
+    "included": true,
+    "editedByUser": false
+   },
+   {
+    "id": "request-4",
+    "type": "request",
+    "quote": "mera parcel mere ghar par deliver kar do",
+    "normalized": "mera parcel mere ghar par deliver kar do",
+    "included": true,
+    "editedByUser": false
+   },
+   {
+    "id": "amount-5",
+    "type": "amount",
+    "quote": "₹180",
+    "normalized": "18000",
+    "included": false,
+    "editedByUser": false
+   },
+   {
+    "id": "date-6",
+    "type": "date",
+    "quote": "5 December",
+    "normalized": "2026-12-05",
+    "included": false,
+    "editedByUser": false
+   },
+   {
+    "id": "date-7",
+    "type": "date",
+    "quote": "12 January",
+    "normalized": "2027-01-12",
+    "included": false,
+    "editedByUser": false
+   }
+  ]
+ },
+ "C08": {
+  "mode": "ai",
+  "facts": [
+   {
+    "id": "amount-1",
+    "type": "amount",
+    "quote": "₹18,500",
+    "normalized": "1850000",
+    "included": true,
+    "editedByUser": false
+   },
+   {
+    "id": "promised_date-2",
+    "type": "promised_date",
+    "quote": "by 10 December",
+    "normalized": "2026-12-10",
+    "included": true,
+    "editedByUser": false
+   },
+   {
+    "id": "reference-3",
+    "type": "reference",
+    "quote": "PDV-30864",
+    "normalized": "PDV30864",
+    "included": true,
+    "editedByUser": false
+   },
+   {
+    "id": "request-4",
+    "type": "request",
+    "quote": "transfer him to the weekend batch",
+    "normalized": "transfer him to the weekend batch",
+    "included": true,
+    "editedByUser": false
+   },
+   {
+    "id": "amount-5",
+    "type": "amount",
+    "quote": "₹1,350",
+    "normalized": "135000",
+    "included": false,
+    "editedByUser": false
+   },
+   {
+    "id": "date-6",
+    "type": "date",
+    "quote": "17 November",
+    "normalized": "2026-11-17",
+    "included": false,
+    "editedByUser": false
+   },
+   {
+    "id": "date-7",
+    "type": "date",
+    "quote": "9 January",
+    "normalized": "2027-01-09",
+    "included": false,
+    "editedByUser": false
+   }
+  ]
+ },
+ "C10": {
+  "mode": "ai",
+  "facts": [
+   {
+    "id": "amount-1",
+    "type": "amount",
+    "quote": "₹2,350",
+    "normalized": "235000",
+    "included": true,
+    "editedByUser": false
+   },
+   {
+    "id": "promised_date-2",
+    "type": "promised_date",
+    "quote": "20 December tak",
+    "normalized": "2026-12-20",
+    "included": true,
+    "editedByUser": false
+   },
+   {
+    "id": "reference-3",
+    "type": "reference",
+    "quote": "SHV81527",
+    "normalized": "SHV81527",
+    "included": true,
+    "editedByUser": false
+   },
+   {
+    "id": "request-4",
+    "type": "request",
+    "quote": "warranty mein repair karwa do, bina aur paise liye",
+    "normalized": "warranty mein repair karwa do, bina aur paise liye",
+    "included": true,
+    "editedByUser": false
+   },
+   {
+    "id": "amount-5",
+    "type": "amount",
+    "quote": "₹450",
+    "normalized": "45000",
+    "included": false,
+    "editedByUser": false
+   },
+   {
+    "id": "date-6",
+    "type": "date",
+    "quote": "26 November",
+    "normalized": "2026-11-26",
+    "included": false,
+    "editedByUser": false
+   }
+  ]
  }
 }

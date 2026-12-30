@@ -1,0 +1,213 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "seed": 2026,
+ "app_modes": {
+  "ai, ai": 39,
+  "ai, basic": 1
+ },
+ "notes": 40,
+ "facts": 160,
+ "all": {
+  "app": {
+   "lost": 22,
+   "caught": 17,
+   "lost_unsure": 2,
+   "lost_unchecked": 0,
+   "kept": 138,
+   "false_alarms": 1,
+   "kept_unsure": 1,
+   "kept_unchecked": 0
+  },
+  "plain": {
+   "lost": 22,
+   "caught": 18,
+   "lost_unsure": 0,
+   "lost_unchecked": 0,
+   "kept": 138,
+   "false_alarms": 21,
+   "kept_unsure": 0,
+   "kept_unchecked": 0
+  },
+  "guided": {
+   "lost": 22,
+   "caught": 15,
+   "lost_unsure": 0,
+   "lost_unchecked": 0,
+   "kept": 138,
+   "false_alarms": 2,
+   "kept_unsure": 0,
+   "kept_unchecked": 0
+  }
+ },
+ "amounts_dates_references": {
+  "app": {
+   "lost": 15,
+   "caught": 14,
+   "lost_unsure": 1,
+   "lost_unchecked": 0,
+   "kept": 105,
+   "false_alarms": 0,
+   "kept_unsure": 1,
+   "kept_unchecked": 0
+  },
+  "plain": {
+   "lost": 15,
+   "caught": 15,
+   "lost_unsure": 0,
+   "lost_unchecked": 0,
+   "kept": 105,
+   "false_alarms": 19,
+   "kept_unsure": 0,
+   "kept_unchecked": 0
+  },
+  "guided": {
+   "lost": 15,
+   "caught": 13,
+   "lost_unsure": 0,
+   "lost_unchecked": 0,
+   "kept": 105,
+   "false_alarms": 2,
+   "kept_unsure": 0,
+   "kept_unchecked": 0
+  }
+ },
+ "by_type": {
+  "amount": {
+   "app": {
+    "lost": 4,
+    "caught": 3,
+    "lost_unsure": 1,
+    "lost_unchecked": 0,
+    "kept": 36,
+    "false_alarms": 0,
+    "kept_unsure": 1,
+    "kept_unchecked": 0
+   },
+   "plain": {
+    "lost": 4,
+    "caught": 4,
+    "lost_unsure": 0,
+    "lost_unchecked": 0,
+    "kept": 36,
+    "false_alarms": 6,
+    "kept_unsure": 0,
+    "kept_unchecked": 0
+   },
+   "guided": {
+    "lost": 4,
+    "caught": 2,
+    "lost_unsure": 0,
+    "lost_unchecked": 0,
+    "kept": 36,
+    "false_alarms": 0,
+    "kept_unsure": 0,
+    "kept_unchecked": 0
+   }
+  },
+  "promised_date": {
+   "app": {
+    "lost": 8,
+    "caught": 8,
+    "lost_unsure": 0,
+    "lost_unchecked": 0,
+    "kept": 32,
+    "false_alarms": 0,
+    "kept_unsure": 0,
+    "kept_unchecked": 0
+   },
+   "plain": {
+    "lost": 8,
+    "caught": 8,
+    "lost_unsure": 0,
+    "lost_unchecked": 0,
+    "kept": 32,
+    "false_alarms": 8,
+    "kept_unsure": 0,
+    "kept_unchecked": 0
+   },
+   "guided": {
+    "lost": 8,
+    "caught": 8,
+    "lost_unsure": 0,
+    "lost_unchecked": 0,
+    "kept": 32,
+    "false_alarms": 2,
+    "kept_unsure": 0,
+    "kept_unchecked": 0
+   }
+  },
+  "reference": {
+   "app": {
+    "lost": 3,
+    "caught": 3,
+    "lost_unsure": 0,
+    "lost_unchecked": 0,
+    "kept": 37,
+    "false_alarms": 0,
+    "kept_unsure": 0,
+    "kept_unchecked": 0
+   },
+   "plain": {
+    "lost": 3,
+    "caught": 3,
+    "lost_unsure": 0,
+    "lost_unchecked": 0,
+    "kept": 37,
+    "false_alarms": 5,
+    "kept_unsure": 0,
+    "kept_unchecked": 0
+   },
+   "guided": {
+    "lost": 3,
+    "caught": 3,
+    "lost_unsure": 0,
+    "lost_unchecked": 0,
+    "kept": 37,
+    "false_alarms": 0,
+    "kept_unsure": 0,
+    "kept_unchecked": 0
+   }
+  },
+  "request": {
+   "app": {
+    "lost": 7,
+    "caught": 3,
+    "lost_unsure": 1,
+    "lost_unchecked": 0,
+    "kept": 33,
+    "false_alarms": 1,
+    "kept_unsure": 0,
+    "kept_unchecked": 0
+   },
+   "plain": {
+    "lost": 7,
+    "caught": 3,
+    "lost_unsure": 0,
+    "lost_unchecked": 0,
+    "kept": 33,
+    "false_alarms": 2,
+    "kept_unsure": 0,
+    "kept_unchecked": 0
+   },
+   "guided": {
+    "lost": 7,
+    "caught": 2,
+    "lost_unsure": 0,
+    "lost_unchecked": 0,
+    "kept": 33,
+    "false_alarms": 0,
+    "kept_unsure": 0,
+    "kept_unchecked": 0
+   }
+  }
+ },
+ "notes_with_all_four_right": {
+  "app": 34,
+  "plain": 24,
+  "guided": 31
+ },
+ "app_right_plain_wrong": 22,
+ "plain_right_app_wrong": 4,
+ "app_right_guided_wrong": 5,
+ "guided_right_app_wrong": 3
+}

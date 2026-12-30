@@ -69,4 +69,12 @@ test.runIf(existsSync("proof/results.json"))("the published result is what the s
   const { model, seed, app_modes, ...counted } = read("results.json");
   expect([model, seed, Object.values(app_modes as Record<string, number>).reduce((a, b) => a + b, 0)]).toEqual(["gemini-3.5-flash-lite", 2026, 40]);
   expect(summary(read("rows.json"))).toEqual(counted);
+  // Every table row in the write-up has these counts.
+  const page = readFileSync("proof/RESULT.md", "utf8");
+  for (const [name, s] of [["App", "app"], ["Gemini, plain question", "plain"], ["Gemini, better question", "guided"]]) {
+    const row = (t: { caught: number; lost: number; false_alarms: number; kept: number }) => `| ${name} | ${t.caught} of ${t.lost} | ${t.false_alarms} of ${t.kept} |`;
+    expect(page).toContain(`${row(counted.all[s])} ${counted.notes_with_all_four_right[s]} of 40 |`);
+    expect(page).toContain(row(counted.amounts_dates_references[s]));
+    expect(page).toContain(row(counted.by_type.request[s]));
+  }
 });

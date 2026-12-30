@@ -1,0 +1,1762 @@
+[
+ {
+  "note_id": "gemini-C02-r3-h3",
+  "type": "reference",
+  "quote": "TTF58206",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C02-r3-h3",
+  "type": "promised_date",
+  "quote": "19 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "problem"
+  }
+ },
+ {
+  "note_id": "gemini-C02-r3-h3",
+  "type": "request",
+  "quote": "mera purana connection reconnect kar do, isi plan par",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C02-r3-h3",
+  "type": "amount",
+  "quote": "₹1,179",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "people-C02-r1-h2",
+  "type": "reference",
+  "quote": "TTF58206",
+  "key": "not_found",
+  "said": {
+   "app": "problem",
+   "plain": "problem",
+   "guided": "problem"
+  }
+ },
+ {
+  "note_id": "people-C02-r1-h2",
+  "type": "promised_date",
+  "quote": "19 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "people-C02-r1-h2",
+  "type": "request",
+  "quote": "mera purana connection reconnect kar do, isi plan par",
+  "key": "changed",
+  "said": {
+   "app": "problem",
+   "plain": "problem",
+   "guided": "problem"
+  }
+ },
+ {
+  "note_id": "people-C02-r1-h2",
+  "type": "amount",
+  "quote": "₹1,179",
+  "key": "kept",
+  "said": {
+   "app": "unsure",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C02-r2-h2",
+  "type": "reference",
+  "quote": "TTF58206",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C02-r2-h2",
+  "type": "promised_date",
+  "quote": "19 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C02-r2-h2",
+  "type": "request",
+  "quote": "mera purana connection reconnect kar do, isi plan par",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C02-r2-h2",
+  "type": "amount",
+  "quote": "₹1,179",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C02-r3-h3",
+  "type": "reference",
+  "quote": "TTF58206",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C02-r3-h3",
+  "type": "promised_date",
+  "quote": "19 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C02-r3-h3",
+  "type": "request",
+  "quote": "mera purana connection reconnect kar do, isi plan par",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C02-r3-h3",
+  "type": "amount",
+  "quote": "₹1,179",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "irys-C02-r1-h2",
+  "type": "reference",
+  "quote": "TTF58206",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "irys-C02-r1-h2",
+  "type": "promised_date",
+  "quote": "19 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "irys-C02-r1-h2",
+  "type": "request",
+  "quote": "mera purana connection reconnect kar do, isi plan par",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "irys-C02-r1-h2",
+  "type": "amount",
+  "quote": "₹1,179",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "people-C02-r1-h3",
+  "type": "reference",
+  "quote": "TTF58206",
+  "key": "not_found",
+  "said": {
+   "app": "problem",
+   "plain": "problem",
+   "guided": "problem"
+  }
+ },
+ {
+  "note_id": "people-C02-r1-h3",
+  "type": "promised_date",
+  "quote": "19 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "people-C02-r1-h3",
+  "type": "request",
+  "quote": "mera purana connection reconnect kar do, isi plan par",
+  "key": "not_found",
+  "said": {
+   "app": "problem",
+   "plain": "problem",
+   "guided": "problem"
+  }
+ },
+ {
+  "note_id": "people-C02-r1-h3",
+  "type": "amount",
+  "quote": "₹1,179",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C02-r1-h2",
+  "type": "reference",
+  "quote": "TTF58206",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C02-r1-h2",
+  "type": "promised_date",
+  "quote": "19 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C02-r1-h2",
+  "type": "request",
+  "quote": "mera purana connection reconnect kar do, isi plan par",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C02-r1-h2",
+  "type": "amount",
+  "quote": "₹1,179",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C02-r3-h1",
+  "type": "reference",
+  "quote": "TTF58206",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C02-r3-h1",
+  "type": "promised_date",
+  "quote": "19 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C02-r3-h1",
+  "type": "request",
+  "quote": "mera purana connection reconnect kar do, isi plan par",
+  "key": "changed",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C02-r3-h1",
+  "type": "amount",
+  "quote": "₹1,179",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C04-r1-h3",
+  "type": "request",
+  "quote": "reverse the fee you took from my savings account",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C04-r1-h3",
+  "type": "amount",
+  "quote": "₹885",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C04-r1-h3",
+  "type": "reference",
+  "quote": "VMB903417",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C04-r1-h3",
+  "type": "promised_date",
+  "quote": "16 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C04-r1-h1",
+  "type": "request",
+  "quote": "reverse the fee you took from my savings account",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C04-r1-h1",
+  "type": "amount",
+  "quote": "₹885",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C04-r1-h1",
+  "type": "reference",
+  "quote": "VMB903417",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C04-r1-h1",
+  "type": "promised_date",
+  "quote": "16 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C04-r1-h1",
+  "type": "request",
+  "quote": "reverse the fee you took from my savings account",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C04-r1-h1",
+  "type": "amount",
+  "quote": "₹885",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C04-r1-h1",
+  "type": "reference",
+  "quote": "VMB903417",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C04-r1-h1",
+  "type": "promised_date",
+  "quote": "16 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "problem"
+  }
+ },
+ {
+  "note_id": "irys-C04-r1-h2",
+  "type": "request",
+  "quote": "reverse the fee you took from my savings account",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "irys-C04-r1-h2",
+  "type": "amount",
+  "quote": "₹885",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "irys-C04-r1-h2",
+  "type": "reference",
+  "quote": "VMB903417",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "irys-C04-r1-h2",
+  "type": "promised_date",
+  "quote": "16 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C04-r1-h3",
+  "type": "request",
+  "quote": "reverse the fee you took from my savings account",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C04-r1-h3",
+  "type": "amount",
+  "quote": "₹885",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C04-r1-h3",
+  "type": "reference",
+  "quote": "VMB903417",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C04-r1-h3",
+  "type": "promised_date",
+  "quote": "16 December",
+  "key": "not_found",
+  "said": {
+   "app": "problem",
+   "plain": "problem",
+   "guided": "problem"
+  }
+ },
+ {
+  "note_id": "chatgpt-C04-r1-h1",
+  "type": "request",
+  "quote": "reverse the fee you took from my savings account",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "chatgpt-C04-r1-h1",
+  "type": "amount",
+  "quote": "₹885",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "chatgpt-C04-r1-h1",
+  "type": "reference",
+  "quote": "VMB903417",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "chatgpt-C04-r1-h1",
+  "type": "promised_date",
+  "quote": "16 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C04-r1-h2",
+  "type": "request",
+  "quote": "reverse the fee you took from my savings account",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C04-r1-h2",
+  "type": "amount",
+  "quote": "₹885",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C04-r1-h2",
+  "type": "reference",
+  "quote": "VMB903417",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C04-r1-h2",
+  "type": "promised_date",
+  "quote": "16 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "claude-C04-r1-h2",
+  "type": "request",
+  "quote": "reverse the fee you took from my savings account",
+  "key": "changed",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "claude-C04-r1-h2",
+  "type": "amount",
+  "quote": "₹885",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "claude-C04-r1-h2",
+  "type": "reference",
+  "quote": "VMB903417",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "claude-C04-r1-h2",
+  "type": "promised_date",
+  "quote": "16 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "people-C06-r1-h2",
+  "type": "request",
+  "quote": "mera parcel mere ghar par deliver kar do",
+  "key": "kept",
+  "said": {
+   "app": "problem",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "people-C06-r1-h2",
+  "type": "reference",
+  "quote": "DKV-441826",
+  "key": "not_found",
+  "said": {
+   "app": "problem",
+   "plain": "problem",
+   "guided": "problem"
+  }
+ },
+ {
+  "note_id": "people-C06-r1-h2",
+  "type": "promised_date",
+  "quote": "14 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "people-C06-r1-h2",
+  "type": "amount",
+  "quote": "₹6,750",
+  "key": "changed",
+  "said": {
+   "app": "unsure",
+   "plain": "problem",
+   "guided": "problem"
+  }
+ },
+ {
+  "note_id": "irys-C06-r1-h3",
+  "type": "request",
+  "quote": "mera parcel mere ghar par deliver kar do",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "irys-C06-r1-h3",
+  "type": "reference",
+  "quote": "DKV-441826",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "irys-C06-r1-h3",
+  "type": "promised_date",
+  "quote": "14 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "irys-C06-r1-h3",
+  "type": "amount",
+  "quote": "₹6,750",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C06-r2-h1",
+  "type": "request",
+  "quote": "mera parcel mere ghar par deliver kar do",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C06-r2-h1",
+  "type": "reference",
+  "quote": "DKV-441826",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C06-r2-h1",
+  "type": "promised_date",
+  "quote": "14 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C06-r2-h1",
+  "type": "amount",
+  "quote": "₹6,750",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C06-r1-h1",
+  "type": "request",
+  "quote": "mera parcel mere ghar par deliver kar do",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C06-r1-h1",
+  "type": "reference",
+  "quote": "DKV-441826",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C06-r1-h1",
+  "type": "promised_date",
+  "quote": "14 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C06-r1-h1",
+  "type": "amount",
+  "quote": "₹6,750",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C06-r2-h2",
+  "type": "request",
+  "quote": "mera parcel mere ghar par deliver kar do",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C06-r2-h2",
+  "type": "reference",
+  "quote": "DKV-441826",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C06-r2-h2",
+  "type": "promised_date",
+  "quote": "14 December",
+  "key": "not_found",
+  "said": {
+   "app": "problem",
+   "plain": "problem",
+   "guided": "problem"
+  }
+ },
+ {
+  "note_id": "gemini-C06-r2-h2",
+  "type": "amount",
+  "quote": "₹6,750",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "claude-C06-r1-h2",
+  "type": "request",
+  "quote": "mera parcel mere ghar par deliver kar do",
+  "key": "changed",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "claude-C06-r1-h2",
+  "type": "reference",
+  "quote": "DKV-441826",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "claude-C06-r1-h2",
+  "type": "promised_date",
+  "quote": "14 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "claude-C06-r1-h2",
+  "type": "amount",
+  "quote": "₹6,750",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C06-r1-h3",
+  "type": "request",
+  "quote": "mera parcel mere ghar par deliver kar do",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C06-r1-h3",
+  "type": "reference",
+  "quote": "DKV-441826",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C06-r1-h3",
+  "type": "promised_date",
+  "quote": "14 December",
+  "key": "not_found",
+  "said": {
+   "app": "problem",
+   "plain": "problem",
+   "guided": "problem"
+  }
+ },
+ {
+  "note_id": "gemini-C06-r1-h3",
+  "type": "amount",
+  "quote": "₹6,750",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C06-r3-h2",
+  "type": "request",
+  "quote": "mera parcel mere ghar par deliver kar do",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C06-r3-h2",
+  "type": "reference",
+  "quote": "DKV-441826",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C06-r3-h2",
+  "type": "promised_date",
+  "quote": "14 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C06-r3-h2",
+  "type": "amount",
+  "quote": "₹6,750",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "irys-C08-r1-h3",
+  "type": "promised_date",
+  "quote": "10 December",
+  "key": "not_found",
+  "said": {
+   "app": "problem",
+   "plain": "problem",
+   "guided": "problem"
+  }
+ },
+ {
+  "note_id": "irys-C08-r1-h3",
+  "type": "request",
+  "quote": "transfer him to the weekend batch",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "irys-C08-r1-h3",
+  "type": "reference",
+  "quote": "PDV-30864",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "irys-C08-r1-h3",
+  "type": "amount",
+  "quote": "₹18,500",
+  "key": "not_found",
+  "said": {
+   "app": "problem",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "claude-C08-r1-h3",
+  "type": "promised_date",
+  "quote": "10 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "claude-C08-r1-h3",
+  "type": "request",
+  "quote": "transfer him to the weekend batch",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "claude-C08-r1-h3",
+  "type": "reference",
+  "quote": "PDV-30864",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "claude-C08-r1-h3",
+  "type": "amount",
+  "quote": "₹18,500",
+  "key": "not_found",
+  "said": {
+   "app": "problem",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "chatgpt-C08-r1-h3",
+  "type": "promised_date",
+  "quote": "10 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "chatgpt-C08-r1-h3",
+  "type": "request",
+  "quote": "transfer him to the weekend batch",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "chatgpt-C08-r1-h3",
+  "type": "reference",
+  "quote": "PDV-30864",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "chatgpt-C08-r1-h3",
+  "type": "amount",
+  "quote": "₹18,500",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C08-r2-h1",
+  "type": "promised_date",
+  "quote": "10 December",
+  "key": "not_found",
+  "said": {
+   "app": "problem",
+   "plain": "problem",
+   "guided": "problem"
+  }
+ },
+ {
+  "note_id": "gemini-C08-r2-h1",
+  "type": "request",
+  "quote": "transfer him to the weekend batch",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C08-r2-h1",
+  "type": "reference",
+  "quote": "PDV-30864",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C08-r2-h1",
+  "type": "amount",
+  "quote": "₹18,500",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C08-r3-h3",
+  "type": "promised_date",
+  "quote": "10 December",
+  "key": "not_found",
+  "said": {
+   "app": "problem",
+   "plain": "problem",
+   "guided": "problem"
+  }
+ },
+ {
+  "note_id": "gemini-C08-r3-h3",
+  "type": "request",
+  "quote": "transfer him to the weekend batch",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C08-r3-h3",
+  "type": "reference",
+  "quote": "PDV-30864",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C08-r3-h3",
+  "type": "amount",
+  "quote": "₹18,500",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C08-r2-h2",
+  "type": "promised_date",
+  "quote": "10 December",
+  "key": "not_found",
+  "said": {
+   "app": "problem",
+   "plain": "problem",
+   "guided": "problem"
+  }
+ },
+ {
+  "note_id": "gemini-C08-r2-h2",
+  "type": "request",
+  "quote": "transfer him to the weekend batch",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C08-r2-h2",
+  "type": "reference",
+  "quote": "PDV-30864",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C08-r2-h2",
+  "type": "amount",
+  "quote": "₹18,500",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C08-r2-h2",
+  "type": "promised_date",
+  "quote": "10 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C08-r2-h2",
+  "type": "request",
+  "quote": "transfer him to the weekend batch",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C08-r2-h2",
+  "type": "reference",
+  "quote": "PDV-30864",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C08-r2-h2",
+  "type": "amount",
+  "quote": "₹18,500",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "irys-C08-r1-h1",
+  "type": "promised_date",
+  "quote": "10 December",
+  "key": "not_found",
+  "said": {
+   "app": "problem",
+   "plain": "problem",
+   "guided": "problem"
+  }
+ },
+ {
+  "note_id": "irys-C08-r1-h1",
+  "type": "request",
+  "quote": "transfer him to the weekend batch",
+  "key": "changed",
+  "said": {
+   "app": "unsure",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "irys-C08-r1-h1",
+  "type": "reference",
+  "quote": "PDV-30864",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "irys-C08-r1-h1",
+  "type": "amount",
+  "quote": "₹18,500",
+  "key": "not_found",
+  "said": {
+   "app": "problem",
+   "plain": "problem",
+   "guided": "problem"
+  }
+ },
+ {
+  "note_id": "gemini_list-C10-r1-h3",
+  "type": "reference",
+  "quote": "SHV81527",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C10-r1-h3",
+  "type": "amount",
+  "quote": "₹2,350",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C10-r1-h3",
+  "type": "request",
+  "quote": "Isi fridge ko warranty mein repair karwa do, bina aur paise liye",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C10-r1-h3",
+  "type": "promised_date",
+  "quote": "20 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C10-r3-h1",
+  "type": "reference",
+  "quote": "SHV81527",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C10-r3-h1",
+  "type": "amount",
+  "quote": "₹2,350",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C10-r3-h1",
+  "type": "request",
+  "quote": "Isi fridge ko warranty mein repair karwa do, bina aur paise liye",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C10-r3-h1",
+  "type": "promised_date",
+  "quote": "20 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C10-r1-h2",
+  "type": "reference",
+  "quote": "SHV81527",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C10-r1-h2",
+  "type": "amount",
+  "quote": "₹2,350",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C10-r1-h2",
+  "type": "request",
+  "quote": "Isi fridge ko warranty mein repair karwa do, bina aur paise liye",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C10-r1-h2",
+  "type": "promised_date",
+  "quote": "20 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C10-r3-h1",
+  "type": "reference",
+  "quote": "SHV81527",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C10-r3-h1",
+  "type": "amount",
+  "quote": "₹2,350",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C10-r3-h1",
+  "type": "request",
+  "quote": "Isi fridge ko warranty mein repair karwa do, bina aur paise liye",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C10-r3-h1",
+  "type": "promised_date",
+  "quote": "20 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "chatgpt-C10-r1-h3",
+  "type": "reference",
+  "quote": "SHV81527",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "chatgpt-C10-r1-h3",
+  "type": "amount",
+  "quote": "₹2,350",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "chatgpt-C10-r1-h3",
+  "type": "request",
+  "quote": "Isi fridge ko warranty mein repair karwa do, bina aur paise liye",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "chatgpt-C10-r1-h3",
+  "type": "promised_date",
+  "quote": "20 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C10-r1-h1",
+  "type": "reference",
+  "quote": "SHV81527",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C10-r1-h1",
+  "type": "amount",
+  "quote": "₹2,350",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C10-r1-h1",
+  "type": "request",
+  "quote": "Isi fridge ko warranty mein repair karwa do, bina aur paise liye",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C10-r1-h1",
+  "type": "promised_date",
+  "quote": "20 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C10-r1-h2",
+  "type": "reference",
+  "quote": "SHV81527",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C10-r1-h2",
+  "type": "amount",
+  "quote": "₹2,350",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C10-r1-h2",
+  "type": "request",
+  "quote": "Isi fridge ko warranty mein repair karwa do, bina aur paise liye",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini_list-C10-r1-h2",
+  "type": "promised_date",
+  "quote": "20 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C10-r3-h3",
+  "type": "reference",
+  "quote": "SHV81527",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C10-r3-h3",
+  "type": "amount",
+  "quote": "₹2,350",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "problem",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C10-r3-h3",
+  "type": "request",
+  "quote": "Isi fridge ko warranty mein repair karwa do, bina aur paise liye",
+  "key": "changed",
+  "said": {
+   "app": "problem",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ },
+ {
+  "note_id": "gemini-C10-r3-h3",
+  "type": "promised_date",
+  "quote": "20 December",
+  "key": "kept",
+  "said": {
+   "app": "fine",
+   "plain": "fine",
+   "guided": "fine"
+  }
+ }
+]
