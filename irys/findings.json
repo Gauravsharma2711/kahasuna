@@ -1,0 +1,353 @@
+{
+ "repo": "https://github.com/dl1683/irys-stateful-swarms",
+ "version": "df4904836f9132288ecc110192798d59ab00f943",
+ "examples": [
+  {
+   "example": "compare-credit-agreement-to-commitment-letter",
+   "notebook": "blackboard_iter_12_final.json",
+   "documents": [
+    "deviation-report.xlsx",
+    "executive-summary.docx"
+   ],
+   "entries": 2400,
+   "amounts_in_notebook": 60,
+   "not_in_document": 39,
+   "not_in_document_list": [
+    "$3,500",
+    "$12,500",
+    "$45,200",
+    "$50,000",
+    "$100,000",
+    "$125,000",
+    "$150,000",
+    "$250,000",
+    "$300,000",
+    "$450,000",
+    "$500,000",
+    "$600,000",
+    "$700,000",
+    "$750,000",
+    "$800,000",
+    "$900,000",
+    "$1,000,000",
+    "$1,100,000",
+    "$1,200,000",
+    "$1,500,000",
+    "$2,000,000",
+    "$2,200,000",
+    "$3,500,000",
+    "$3,850,000",
+    "$4,000,000",
+    "$5,875,000",
+    "$7,000,000",
+    "$7,500,000",
+    "$10,500,000",
+    "$20,000,000",
+    "$42,000,000",
+    "$150,000,000",
+    "$330,000,000",
+    "$343,000,000",
+    "$375,000,000",
+    "$485,000,000",
+    "$500,000,000",
+    "$720,000,000",
+    "$780,000,000"
+   ],
+   "amounts_in_document": 27,
+   "not_in_notebook": 3,
+   "not_in_notebook_list": [
+    "$1,875,000",
+    "$48,750,000",
+    "$73,125,000"
+   ],
+   "entries_over_400_characters": 23,
+   "numbers_cut_at_400": [
+    {
+     "entry": "e812",
+     "kept": "reement (dated June 9, 20",
+     "lost": "25) incorp"
+    }
+   ],
+   "names_not_in_notebook": []
+  },
+  {
+   "example": "compare-merger-remedies",
+   "notebook": "blackboard_iter_12_final.json",
+   "documents": [
+    "remedies-deviation-assessment-memo.docx"
+   ],
+   "entries": 582,
+   "amounts_in_notebook": 7,
+   "not_in_document": 0,
+   "not_in_document_list": [],
+   "amounts_in_document": 12,
+   "not_in_notebook": 1,
+   "not_in_notebook_list": [
+    "$210M"
+   ],
+   "entries_over_400_characters": 33,
+   "numbers_cut_at_400": [],
+   "names_not_in_notebook": [
+    "M.10412",
+    "SurgiPath"
+   ]
+  },
+  {
+   "example": "datadog-strategic-analysis",
+   "notebook": "blackboard_iter_12_supervisor_approved_0.json",
+   "documents": [
+    "output.docx"
+   ],
+   "entries": 2115,
+   "amounts_in_notebook": 682,
+   "not_in_document": 568,
+   "not_in_document_list": [],
+   "amounts_in_document": 78,
+   "not_in_notebook": 6,
+   "not_in_notebook_list": [
+    "$135.5 million",
+    "$351.4 million",
+    "$485.2 million",
+    "$783.2 million",
+    "$892.4 million",
+    "$3.12 billion"
+   ],
+   "entries_over_400_characters": 1,
+   "numbers_cut_at_400": [],
+   "names_not_in_notebook": []
+  },
+  {
+   "example": "draft-safe-agreement",
+   "notebook": "blackboard_iter_12_final.json",
+   "documents": [
+    "drafting-issues-memo.docx",
+    "safe-agreement-brightloom-canopy.docx",
+    "side-letter-canopy.docx"
+   ],
+   "entries": 390,
+   "amounts_in_notebook": 13,
+   "not_in_document": 7,
+   "not_in_document_list": [
+    "$7,500",
+    "$18,000",
+    "$20,000",
+    "$65,000",
+    "$350,000",
+    "$1,000,000",
+    "$8.5M"
+   ],
+   "amounts_in_document": 12,
+   "not_in_notebook": 5,
+   "not_in_notebook_list": [
+    "$100,000",
+    "$1,750,000",
+    "$11,133,951",
+    "$12,500,000",
+    "$25,000,000"
+   ],
+   "entries_over_400_characters": 49,
+   "numbers_cut_at_400": [],
+   "names_not_in_notebook": []
+  },
+  {
+   "example": "extract-lien-and-debt-information",
+   "notebook": "blackboard_iter_12_final.json",
+   "documents": [
+    "lien-search-summary-report.docx"
+   ],
+   "entries": 538,
+   "amounts_in_notebook": 19,
+   "not_in_document": 0,
+   "not_in_document_list": [],
+   "amounts_in_document": 26,
+   "not_in_notebook": 7,
+   "not_in_notebook_list": [
+    "$45,210.88",
+    "$65,784.50",
+    "$84,215.50",
+    "$142,500",
+    "$150,000.00",
+    "$157,500.00",
+    "$342,500.00"
+   ],
+   "entries_over_400_characters": 47,
+   "numbers_cut_at_400": [
+    {
+     "entry": "e538",
+     "kept": " Guarantor, EIN 47-883210",
+     "lost": "4). All th"
+    }
+   ],
+   "names_not_in_notebook": [
+    "Acme Holdings LLC",
+    "State of Delaware Division of Revenue",
+    "2023-0512344",
+    "$342,500.00"
+   ]
+  },
+  {
+   "example": "extract-transaction-entity-details",
+   "notebook": "blackboard_iter_12_final.json",
+   "documents": [
+    "entity-extraction-report.docx"
+   ],
+   "entries": 520,
+   "amounts_in_notebook": 12,
+   "not_in_document": 0,
+   "not_in_document_list": [],
+   "amounts_in_document": 15,
+   "not_in_notebook": 2,
+   "not_in_notebook_list": [
+    "$4,000,000.00",
+    "$5,250,000.00"
+   ],
+   "entries_over_400_characters": 36,
+   "numbers_cut_at_400": [
+    {
+     "entry": "e2782",
+     "kept": "value of USD 14,750,000.0",
+     "lost": "0. They do"
+    }
+   ],
+   "names_not_in_notebook": [
+    "Al-Fayed Global Trade Ltd.",
+    "LC-99281-TXF",
+    "CA-2022-089"
+   ]
+  }
+ ],
+ "datadog": [
+  {
+   "what": "Revenue in 2019",
+   "report_says": "Datadog reported revenue of $351.4 million for the fiscal year ended December 31, 2019",
+   "notebook": [
+    {
+     "entry": "e100",
+     "words": "revenue for the fiscal year ended December 31, 2019 was $362.8 million"
+    }
+   ],
+   "filing": "2020-02-25_0001564590-20-006422.pdf",
+   "filing_page": [
+    44
+   ],
+   "filing_says": [
+    "Revenue $ 362,780 $ 198,077 $ 164,703"
+   ],
+   "original_value": "$362.8 million",
+   "report_also_says": "Datadog, Inc. revenue for the fiscal year ended December 31, 2019 was $362.8 million."
+  },
+  {
+   "what": "Revenue in 2025",
+   "report_says": "Datadog reported revenue of $2.66 billion for the fiscal year ended December 31, 2025",
+   "notebook": [
+    {
+     "entry": "e1403",
+     "words": "Revenue for the fiscal year ended December 31, 2025 was $3,427.2 million"
+    }
+   ],
+   "filing": "2026-02-18_0001628280-26-008819.pdf",
+   "filing_page": [
+    89
+   ],
+   "filing_says": [
+    "Revenue $ 3,427,158 $ 2,684,275 $ 742,883"
+   ],
+   "original_value": "$3,427.2 million",
+   "report_also_says": "Revenue for the fiscal year ended December 31, 2025 was $3,427.2 million"
+  },
+  {
+   "what": "Net income in 2025",
+   "report_says": "Datadog reported net income of $485.2 million for the fiscal year ended December 31, 2025",
+   "notebook": [
+    {
+     "entry": "e1406",
+     "words": "Net income for the fiscal year ended December 31, 2025 was $107.7 million"
+    }
+   ],
+   "filing": "2026-02-18_0001628280-26-008819.pdf",
+   "filing_page": [
+    79
+   ],
+   "filing_says": [
+    "net income of $107.7 million, $183.7 million and $48.6 million for the fiscal years ended December 31, 2025, 2024 and"
+   ],
+   "original_value": "$107.7 million",
+   "report_also_says": "Net income for the fiscal year ended December 31, 2025 was $107.7 million"
+  },
+  {
+   "what": "Research and development in 2019",
+   "report_says": "In 2019, research and development (R&D) expenses were $135.5 million",
+   "notebook": [
+    {
+     "entry": "e62",
+     "words": "Research and development expenses for 2019 were $111,425,000"
+    }
+   ],
+   "filing": "2020-02-25_0001564590-20-006422.pdf",
+   "filing_page": [
+    45
+   ],
+   "filing_says": [
+    "Research and development $ 111,425 $ 55,176 $ 56,249"
+   ],
+   "original_value": "$111.4 million",
+   "report_also_says": null
+  },
+  {
+   "what": "Research and development in 2025",
+   "report_says": "research and development expenses grew to $892.4 million",
+   "notebook": [
+    {
+     "entry": "e1459",
+     "words": "Research and development expense for 2025 was $1,548,451,000"
+    }
+   ],
+   "filing": "2026-02-18_0001628280-26-008819.pdf",
+   "filing_page": [
+    89
+   ],
+   "filing_says": [
+    "Research and development $ 1,548,451 $ 1,152,703 $ 395,748"
+   ],
+   "original_value": "$1,548.5 million",
+   "report_also_says": null
+  },
+  {
+   "what": "Cash and marketable securities, end of 2019",
+   "report_says": "Cash, cash equivalents, and marketable securities totaled $783.2 million as of December 31, 2019",
+   "notebook": [],
+   "filing": "2020-02-25_0001564590-20-006422.pdf",
+   "filing_page": [
+    49
+   ],
+   "filing_says": [
+    "As of December 31, 2019, we had cash and cash equivalents of $597.3 million and marketable securities of $176.7 million."
+   ],
+   "original_value": "$774.0 million ($597.3 million + $176.7 million)",
+   "report_also_says": null
+  },
+  {
+   "what": "Cash and marketable securities, end of 2025",
+   "report_says": "cash, cash equivalents, and marketable securities totaled $3.12 billion as of December 31, 2025",
+   "notebook": [
+    {
+     "entry": "e1401",
+     "words": "had $401.3 million in cash and cash equivalents"
+    },
+    {
+     "entry": "e1402",
+     "words": "had $4,073.5 million in marketable securities"
+    }
+   ],
+   "filing": "2026-02-18_0001628280-26-008819.pdf",
+   "filing_page": [
+    91
+   ],
+   "filing_says": [
+    "cash and cash equivalents of $0.4 billion and marketable securities of $4.1 billion as of December 31, 2025"
+   ],
+   "original_value": "$4,474.8 million ($401.3 million + $4,073.5 million)",
+   "report_also_says": "as of December 31, 2025, Datadog, Inc. had $401.3 million in cash and cash equivalents, and Datadog, Inc. had $4,073.5 million in marketable securities"
+  }
+ ]
+}

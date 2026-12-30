@@ -1,0 +1,242 @@
+{
+  "id": "sample",
+  "task": "Kahasuna check: which facts of the original are still in the rewritten version?",
+  "iteration": 0,
+  "entries": [
+    {
+      "id": "e1",
+      "source": {
+        "document": "doc_1",
+        "section": "",
+        "evidence": "₹4,999"
+      },
+      "tags": [
+        "fact",
+        "amount"
+      ],
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "type": "observation",
+      "label": "Amount",
+      "content": "Amount in the original: ₹4,999",
+      "confidence": 1,
+      "status": "active",
+      "created_by": "kahasuna",
+      "iteration": 0,
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e2",
+      "source": {
+        "document": "doc_1",
+        "section": "",
+        "evidence": "by 12 December"
+      },
+      "tags": [
+        "fact",
+        "promised_date"
+      ],
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "type": "observation",
+      "label": "Promised date",
+      "content": "Promised date in the original: by 12 December",
+      "confidence": 1,
+      "status": "active",
+      "created_by": "kahasuna",
+      "iteration": 0,
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e3",
+      "source": {
+        "document": "doc_1",
+        "section": "",
+        "evidence": "[REF_1]"
+      },
+      "tags": [
+        "fact",
+        "reference"
+      ],
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "type": "observation",
+      "label": "Reference number",
+      "content": "Reference number in the original: [REF_1]",
+      "confidence": 1,
+      "status": "active",
+      "created_by": "kahasuna",
+      "iteration": 0,
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e4",
+      "source": {
+        "document": "doc_1",
+        "section": "",
+        "evidence": "refund the money to my bank account, not as wallet credit"
+      },
+      "tags": [
+        "fact",
+        "request"
+      ],
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "type": "observation",
+      "label": "Request",
+      "content": "Request in the original: refund the money to my bank account, not as wallet credit",
+      "confidence": 0.85,
+      "status": "disputed",
+      "created_by": "kahasuna",
+      "iteration": 0,
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e5",
+      "source": {
+        "document": "doc_2",
+        "section": "",
+        "evidence": "₹4,999"
+      },
+      "tags": [
+        "kept",
+        "amount"
+      ],
+      "opens_questions": [],
+      "supports_entries": [
+        "e1"
+      ],
+      "contradicts_entries": [],
+      "label": "Amount kept",
+      "confidence": 1,
+      "type": "observation",
+      "content": "Amount \"₹4,999\" (e1): kept. The same amount is there.",
+      "status": "active",
+      "created_by": "kahasuna",
+      "iteration": 0,
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e6",
+      "source": null,
+      "tags": [
+        "not_found",
+        "promised_date"
+      ],
+      "opens_questions": [
+        "Where is the promised date \"by 12 December\" in the rewritten version?"
+      ],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "label": "Promised date not found",
+      "confidence": 1,
+      "type": "gap",
+      "content": "Promised date \"by 12 December\" (e2): not found. There is no date.",
+      "status": "active",
+      "created_by": "kahasuna",
+      "iteration": 0,
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e7",
+      "source": {
+        "document": "doc_2",
+        "section": "",
+        "evidence": "[REF_1]"
+      },
+      "tags": [
+        "kept",
+        "reference"
+      ],
+      "opens_questions": [],
+      "supports_entries": [
+        "e3"
+      ],
+      "contradicts_entries": [],
+      "label": "Reference number kept",
+      "confidence": 1,
+      "type": "observation",
+      "content": "Reference number \"[REF_1]\" (e3): kept. The same number is there.",
+      "status": "active",
+      "created_by": "kahasuna",
+      "iteration": 0,
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e8",
+      "source": {
+        "document": "doc_2",
+        "section": "",
+        "evidence": "A wallet credit of ₹4,999 will be processed soon"
+      },
+      "tags": [
+        "changed",
+        "request"
+      ],
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [
+        "e4"
+      ],
+      "label": "Request changed",
+      "confidence": 0.7,
+      "type": "observation",
+      "content": "Request \"refund the money to my bank account, not as wallet credit\" (e4): changed. The request is different.",
+      "status": "active",
+      "created_by": "kahasuna",
+      "iteration": 0,
+      "supersedes_entries": [],
+      "addresses_signals": []
+    }
+  ],
+  "signals": [
+    {
+      "id": "s1",
+      "type": "question",
+      "content": "Where is the promised date \"by 12 December\" in the rewritten version?",
+      "origin_entry": "e6",
+      "priority": "medium",
+      "status": "open",
+      "addressed_by": null,
+      "iteration_created": 0
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc_1",
+      "name": "Original",
+      "text": "Hi, I returned the mixer grinder from order [REF_1] on 2 December. Your agent promised that ₹4,999 would be refunded by 12 December. It is now 20 December and nothing has come. Please refund the money to my bank account, not as wallet credit.",
+      "sections": [],
+      "sections_read": [],
+      "read_status": "fully_read"
+    },
+    {
+      "id": "doc_2",
+      "name": "Rewritten version",
+      "text": "Dear customer, we have noted your concern about order [REF_1]. A wallet credit of ₹4,999 will be processed soon. Thank you for your patience.",
+      "sections": [],
+      "sections_read": [],
+      "read_status": "fully_read"
+    }
+  ],
+  "metadata": {
+    "made_by": "kahasuna",
+    "kind": "complaint",
+    "mode": "sample",
+    "kept": 2,
+    "total": 4
+  },
+  "created_at": "2026-12-31T00:00:00.000Z",
+  "updated_at": "2026-12-31T00:00:00.000Z"
+}

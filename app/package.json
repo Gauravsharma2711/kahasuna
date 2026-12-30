@@ -11,7 +11,8 @@
     "test:e2e": "playwright test",
     "typecheck": "next typegen && tsc --noEmit",
     "test:live": "vitest run --config vitest.live.config.mts --silent=false scripts/live.ts",
-    "proof": "vitest run --config vitest.live.config.mts --silent=false scripts/proof.ts"
+    "proof": "vitest run --config vitest.live.config.mts --silent=false scripts/proof.ts",
+    "irys": "vitest run --config vitest.live.config.mts --silent=false scripts/irys.ts"
   },
   "dependencies": {
     "next": "16.5.3",
