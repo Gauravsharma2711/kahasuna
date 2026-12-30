@@ -4,7 +4,7 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** P7 Irys link and extras is built (31 December). The fix for Irys was sent as [pull request 70](https://github.com/dl1683/irys-stateful-swarms/pull/70). Gaurav still checks the Datadog facts in `irys/FINDINGS.md`. P8 starts when he says go.
+- **Current phase:** P8 Real users, started 31 December. The texts are ready. Nothing is posted yet. The fix for Irys is [pull request 70](https://github.com/dl1683/irys-stateful-swarms/pull/70), open.
 - **Live link:** https://kahasuna.vercel.app/ (every push to `main` updates it).
 - **R10 Publish and submit** is still open. It is done only when Gaurav sends the LinkedIn post link and a screenshot of the submitted form.
 - **What P1 made:** the app is in `app/` with a plain start page. It builds and runs with all four settings missing. One Vitest test and one browser test (at 360 px and 1366 px) pass.
@@ -14,7 +14,8 @@ Update this file at the end of every phase and whenever a decision changes.
 - **What P5 made:** a list to pick what you are checking, "Add a fact we missed", the "Not in the original" box, polite, firm and facts-only messages, the AI off switch, the usage counter, and a safety check.
 - **What P4 made:** the rules show the facts at once and the AI improves them after, a "please confirm" message for people with no reply yet, a tick box to add an unsure fact to the message, sending to a number, sending the original text, and "Share another way". The test page `/try` is gone.
 - **What P3 made:** the intro, the first screen with the checker, How it works, Our research, Other uses and the sticker footer. The design is in `docs/DESIGN.md`. The polite correction, WhatsApp and Copy already work.
-- **Next action:** Gaurav checks the seven Datadog facts. Then P8 Real users: his post goes out before 3 PM on 31 December.
+- **Next action:** Gaurav makes the feedback form and sends its link, watches one person use the app, and posts between 1:30 and 2:30 PM on 31 December (3 PM at the latest). The steps are in `private/p8/CHECKLIST.md` and the texts in `private/p8/DRAFTS.md` (not on GitHub). He also still checks the Datadog facts in `irys/FINDINGS.md`.
+- **Count real use:** write down the exact time of the post here. Then, in `app/`: `npm run usage -- "2026-12-31 14:00"` with that time. It saves `app/usage.json`. Post time: not posted yet.
 - **Run the app:** in `app/`, `npm install`, then `npm run dev`. Tests: `npm test`, and `npm run build` followed by `npm run test:e2e` (uses Microsoft Edge). `npm run irys` opens our sample file in Irys's real tool.
 - **Still open in R10:** Gaurav's LinkedIn post link and form screenshot. `research/report/Kahasuna-carousel.pdf` still opens with the old headline; the new version has three sample slides (1, 5 and 8) waiting for his OK.
 - **Drafts:** posts, first comment, replies, form answers, thank-you message and checklist are in `private/r10/` (not on GitHub).
@@ -45,7 +46,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | P5 Wider app | 31 Dec | Done (30 Dec) |
 | P6 Proof test | 31 Dec | Done (31 Dec) |
 | P7 Irys link and extras | 31 Dec | Done (31 Dec). Gaurav's check of the findings is open |
-| P8 Real users | 31 Dec | Not started |
+| P8 Real users | 31 Dec | In progress |
 | P9 README and video | 1 Jan | Not started |
 | P10 Final check and submit | 1 Jan | Not started |
 
@@ -124,6 +125,9 @@ Update this file at the end of every phase and whenever a decision changes.
 | 31 Dec | About Irys's examples, say only what we checked: in the Datadog report, 7 facts have a different amount than the company's filing in one place. In the other examples we say "not found in the notebook", because their source files are not public. |
 | 31 Dec | Gaurav said yes, and the fix was sent to Irys as [pull request 70](https://github.com/dl1683/irys-stateful-swarms/pull/70). It is open, not accepted. Do not say that Irys accepted or used it unless they merge it. |
 | 31 Dec | The game asks about the amount, the promised date and the reference number only. "Where did it break?" uses our rules without AI. Both use our open research files, never `held_out/`. |
+| 31 Dec | A shared link now shows a picture (`app/src/app/opengraph-image.png`). It and the app clip `assets/app.gif` are made from the real app by `assets/app/build.py`. |
+| 31 Dec | The launch post names our weak point (3 of 7 lost requests) and says that a careful question to Gemini came close. It must not show only the comparison that looks best for us. |
+| 31 Dec | The feedback form asks for no name and no email. People answer 3 questions. |
 
 ## Facts we have checked
 

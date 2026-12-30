@@ -244,7 +244,7 @@ Response: `{ "status": Status, "quote": string | null }`
 
 ### `POST /api/event`
 
-Request: `{ "event": "check_finished" | "correction_copied" | "whatsapp_opened" | "game_right" | "game_wrong" }`. It stores the event and the time, nothing else. Only the live site stores events, so tests on our own computer are not counted. One visitor can send 30 a minute. If it fails, the user sees nothing. The samples send no event, so our count shows only real checks.
+Request: `{ "event": "check_finished" | "correction_copied" | "whatsapp_opened" | "game_right" | "game_wrong" }`. It stores the event and the time, nothing else. `npm run usage -- "<time of the post>"` counts them from that time and saves `app/usage.json`. Only the live site stores events, so tests on our own computer are not counted. One visitor can send 30 a minute. If it fails, the user sees nothing. The samples send no event, so our count shows only real checks.
 
 ### Failures
 

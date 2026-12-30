@@ -410,6 +410,17 @@ test.describe("with less motion", () => {
     expect(await page.evaluate(() => navigator.clipboard.readText())).toBe("Keep every amount, date, reference number and request.");
   });
 
+  test("a shared link has a title, a line and a picture", async ({ page, request }) => {
+    await page.goto("/");
+    const of = (name: string) => page.locator(`meta[property="og:${name}"]`).getAttribute("content");
+    expect(await of("title")).toBe("Kahasuna: you said it. Did they hear it?");
+    expect(await of("url")).toBe("https://kahasuna.vercel.app");
+    const picture = new URL((await of("image"))!);
+    expect(picture.origin).toBe("https://kahasuna.vercel.app");
+    const file = await request.get(picture.pathname);
+    expect([file.status(), file.headers()["content-type"], (await file.body()).length < 300_000]).toEqual([200, "image/png", true]);
+  });
+
   test("the whole sample works with only the keyboard", async ({ page }) => {
     await page.goto("/");
     await page.getByRole("button", { name: "Find my facts" }).focus();

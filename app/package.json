@@ -12,6 +12,7 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test:live": "vitest run --config vitest.live.config.mts --silent=false scripts/live.ts",
     "proof": "vitest run --config vitest.live.config.mts --silent=false scripts/proof.ts",
+    "usage": "node --env-file=../.env scripts/usage.mjs",
     "irys": "vitest run --config vitest.live.config.mts --silent=false scripts/irys.ts"
   },
   "dependencies": {
