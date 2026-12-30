@@ -436,6 +436,44 @@
       "contradicts_entries": [],
       "supersedes_entries": [],
       "addresses_signals": []
+    },
+    {
+      "id": "e21",
+      "type": "observation",
+      "label": "P6 proof test result",
+      "content": "On 40 unseen notes (made-up complaints, gemini-3.5-flash-lite), lost facts caught and false alarms: our app 17 of 22 and 1 of 138; a plain question to Gemini 18 of 22 and 21 of 138; a better question 15 of 22 and 2 of 138. The app does not clearly find more lost facts than asking Gemini. Source: app/proof/results.json and app/proof/RESULT.md.",
+      "source": null,
+      "confidence": 0.9,
+      "status": "active",
+      "tags": [
+        "P6"
+      ],
+      "created_by": "agent",
+      "iteration": 0,
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e22",
+      "type": "gap",
+      "label": "Lost requests often missed",
+      "content": "The app caught 3 of 7 lost requests in P6. The engine is not changed because of these 40 notes; a later change needs new notes to test it. Source: app/proof/results.json.",
+      "source": null,
+      "confidence": 0.9,
+      "status": "active",
+      "tags": [
+        "P6"
+      ],
+      "created_by": "agent",
+      "iteration": 0,
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
     }
   ],
   "signals": [
@@ -485,5 +523,5 @@
     "name": "kahasuna"
   },
   "created_at": "2026-12-27T10:16:42.397Z",
-  "updated_at": "2026-12-29T18:14:43.747Z"
+  "updated_at": "2026-12-30T18:34:20.806Z"
 }
