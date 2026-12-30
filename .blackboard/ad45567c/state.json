@@ -474,6 +474,78 @@
       "contradicts_entries": [],
       "supersedes_entries": [],
       "addresses_signals": []
+    },
+    {
+      "id": "e23",
+      "type": "observation",
+      "label": "Checks open in Irys's tool",
+      "content": "Each check in the app can be saved as a Blackboard file. The sample file opens in @iqidis/blackboard-mcp 0.2.4, and their code makes the same entries and signals for all 5 samples (npm run irys, 31 December).",
+      "source": {
+        "document": "app/scripts/irys.ts",
+        "section": "",
+        "evidence": ""
+      },
+      "confidence": 0.95,
+      "status": "active",
+      "tags": [
+        "P7"
+      ],
+      "created_by": "claude-code",
+      "iteration": 0,
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e24",
+      "type": "observation",
+      "label": "Datadog report: 7 different amounts",
+      "content": "In Irys's published Datadog example (version df49048), 7 facts in one part of the report have a different amount than the company's filing. The notebook has the right amount for 6 of them. The report also has the right amount in another place for 4 of them.",
+      "source": {
+        "document": "irys/FINDINGS.md",
+        "section": "1",
+        "evidence": ""
+      },
+      "confidence": 0.9,
+      "status": "active",
+      "tags": [
+        "P7"
+      ],
+      "created_by": "claude-code",
+      "iteration": 0,
+      "opens_questions": [],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
+    },
+    {
+      "id": "e25",
+      "type": "gap",
+      "label": "Findings and fix need Gaurav",
+      "content": "Gaurav has not yet checked the 7 Datadog facts against the filings. The small fix for Irys is written and tested, but not sent. We cannot show that this bug caused the Datadog amounts.",
+      "source": {
+        "document": "irys/fix/PULL_REQUEST.md",
+        "section": "",
+        "evidence": ""
+      },
+      "confidence": 0.9,
+      "status": "active",
+      "tags": [
+        "P7",
+        "needs-human"
+      ],
+      "created_by": "claude-code",
+      "iteration": 0,
+      "opens_questions": [
+        "Does Gaurav approve sending the fix to Irys on GitHub?"
+      ],
+      "supports_entries": [],
+      "contradicts_entries": [],
+      "supersedes_entries": [],
+      "addresses_signals": []
     }
   ],
   "signals": [
@@ -516,6 +588,16 @@
       "status": "addressed",
       "addressed_by": "e14",
       "iteration_created": 0
+    },
+    {
+      "id": "s5",
+      "type": "question",
+      "content": "Does Gaurav approve sending the fix to Irys on GitHub?",
+      "origin_entry": "e25",
+      "priority": "medium",
+      "status": "open",
+      "addressed_by": null,
+      "iteration_created": 0
     }
   ],
   "documents": [],
@@ -523,5 +605,5 @@
     "name": "kahasuna"
   },
   "created_at": "2026-12-27T10:16:42.397Z",
-  "updated_at": "2026-12-30T18:34:20.806Z"
+  "updated_at": "2026-12-30T19:20:31.740Z"
 }
