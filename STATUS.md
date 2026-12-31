@@ -4,11 +4,12 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** P8 Real users, started 31 December. The texts are ready. Nothing is posted yet. Irys merged our fix, [pull request 70](https://github.com/dl1683/irys-stateful-swarms/pull/70), on 31 December.
+- **Current phase:** P9 README and video, with P8 Real users still open. The video and the README are ready. Claude has no post link from Gaurav yet. Irys merged our fix, [pull request 70](https://github.com/dl1683/irys-stateful-swarms/pull/70), on 31 December.
 - **Live link:** https://kahasuna.vercel.app/ (every push to `main` updates it).
 - **R10 Publish and submit** is still open. It is done only when Gaurav sends the LinkedIn post link and a screenshot of the submitted form.
 - **What P1 made:** the app is in `app/` with a plain start page. It builds and runs with all four settings missing. One Vitest test and one browser test (at 360 px and 1366 px) pass.
 - **What P2 made:** `app/src/engine/` hides private numbers, finds the facts and compares them. `app/src/ai/` asks Gemini and checks its quotes. The five samples are in `app/src/data/samples.ts`. If the AI fails, basic rules take over.
+- **What P9 made so far:** the video (`video/`; finished file in `private/video/kahasuna.mp4`, 2 minutes 27 seconds, and a 52-second backup with only the app) and a new README with the app first. When the video is posted, add its link to the README's first links.
 - **What P7 made:** a file for Irys's Blackboard tool from every check (sample: `irys/sample/`), a page about numbers in Irys's published examples (`irys/FINDINGS.md`), a small fix for Irys ([pull request 70](https://github.com/dl1683/irys-stateful-swarms/pull/70), our copy in `irys/fix/`), and all six extras: the game, "Where did it break?", the facts in one line, the tested sentence with a copy button, the score picture and the reminder.
 - **What P6 made:** `npm run proof`, which compares the app with two questions to Gemini on 40 unseen notes, and the result with its limits in `app/proof/`.
 - **What P5 made:** a list to pick what you are checking, "Add a fact we missed", the "Not in the original" box, polite, firm and facts-only messages, the AI off switch, the usage counter, and a safety check.
@@ -20,7 +21,7 @@ Update this file at the end of every phase and whenever a decision changes.
 - **Still open in R10:** Gaurav's LinkedIn post link and form screenshot. `research/report/Kahasuna-carousel.pdf` still opens with the old headline; the new version has three sample slides (1, 5 and 8) waiting for his OK.
 - **Drafts:** posts, first comment, replies, form answers, thank-you message and checklist are in `private/r10/` (not on GitHub).
 - **For Gaurav on GitHub:** add the topics, and upload `assets/social-preview.png` as the social preview. The About text is live.
-- **Story GIF:** `assets/story.gif` is at the top of the README. It tells the real result of complaint F06, run 2, and is not an app demo. Source: `assets/story/story.html`. Run `assets/story/build.py` to build the GIF, the still picture and the social preview again.
+- **Story GIF:** `assets/story.gif` is in the research part of the README. It tells the real result of complaint F06, run 2, and is not an app demo. Source: `assets/story/story.html`. Run `assets/story/build.py` to build the GIF, the still picture and the social preview again.
 - **Blocked by:** Nothing in the app. R10 waits for the post link and the form screenshot.
 - **Paper and carousel:** `research/report/`. Edit the text in `research/report/templates/`, then run `research/src/report.py`. It fills in the numbers from the result files and stops if a quote is not word for word. Figures: `research/src/figures.py` makes them with Excalidraw.
 - **Results:** `research/output/results.json`, made by `research/src/findings.py`. Follow-up test: `research/output/followup.json`, made by `research/src/followup.py`. The 12 discussed notes use the decision in `settled.csv`. Do not run `score.py pages` again.
@@ -47,7 +48,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | P6 Proof test | 31 Dec | Done (31 Dec) |
 | P7 Irys link and extras | 31 Dec | Done (31 Dec). Gaurav's check of the findings is open |
 | P8 Real users | 31 Dec | In progress |
-| P9 README and video | 1 Jan | In progress. The video waits for Gaurav's yes. The README is next |
+| P9 README and video | 1 Jan | In progress. Gaurav said yes to the video, and the README is written. Waits for the video post and a friend who reads the first screen |
 | P10 Final check and submit | 1 Jan | Not started |
 
 ## Decisions
@@ -160,6 +161,8 @@ Update this file at the end of every phase and whenever a decision changes.
 - Irys questioned 29 statements in the draft (29 Dec, from Gaurav). What it caught and what we changed: `research/IRYS_REVIEW.md`.
 - Gaurav checked the report's numbers against `research/FINDINGS.md` on 29 Dec: all match.
 - The README's setup steps were followed in a fresh copy on 29 Dec: all 198 tests passed, and the results files and the paper's text came out the same.
+- The README's app steps were followed in a fresh copy with no key on 31 December: the sample gave "Their reply has 2.", and all 650 unit tests and 58 browser tests passed.
+- The page behind the ServiceNow survey numbers in `docs/PRD.md` did not open for us on 31 December, so those numbers are not in the README or the video.
 - LinkedIn's help pages (29 Dec): a document post can be a PDF of up to 100 MB and 300 pages, and the file cannot be swapped after posting. GIFs work in posts, up to 500 frames or 36,152,320 pixels.
 - LinkedIn pages, linked from their own websites (29 Dec): "Hack2skill" (linkedin.com/company/hack2skill) and "Irys, Legal AI" (linkedin.com/company/irys-legal-ai).
 - The event page and the form both show 1 January 2027 (29 Dec).

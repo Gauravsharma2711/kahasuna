@@ -140,9 +140,9 @@ What the organisers ask for, and where we do it. Their exact words are in [SUBMI
 | --- | --- | --- | --- |
 | An open-source application, or a fix or contribution. Your own project is allowed | Kahasuna, our own app, with all code public | P1 to P8 | Not built yet |
 | A public GitHub repository | `Gauravsharma2711/kahasuna` | R1 | Done, opens without a login |
-| A clear README | It explains the research now. P9 adds the app, its GIF, the links and how to run it | P9 | Half done |
+| A clear README | App first, with its GIF, links, test result and how to run it, then the research. The video link is added after the post | P9 | Written |
 | A licence | MIT, in `LICENSE` | R1 | Done |
-| A walkthrough of up to 3 minutes, with the project working live and a voiceover | Screen recording of the live link in Gaurav's own voice | P9 | Not recorded |
+| A walkthrough of up to 3 minutes, with the project working live and a voiceover | Screen recording of the live link in Gaurav's own voice | P9 | Made, in Gaurav's own voice |
 | The walkthrough posted on YouTube or LinkedIn | Gaurav posts it as public and puts the link in the form | P9 | Not posted |
 | Repository, post and live link open for judges | Each one opened in a private window, and on a phone that is not logged in | P10 | Not checked |
 | Irys use is optional | Blackboard file (`irys/sample/`) and findings page (`irys/FINDINGS.md`) | P7 | Done |
