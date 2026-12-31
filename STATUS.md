@@ -15,7 +15,7 @@ Update this file at the end of every phase and whenever a decision changes.
 - **What P5 made:** a list to pick what you are checking, "Add a fact we missed", the "Not in the original" box, polite, firm and facts-only messages, the AI off switch, the usage counter, and a safety check.
 - **What P4 made:** the rules show the facts at once and the AI improves them after, a "please confirm" message for people with no reply yet, a tick box to add an unsure fact to the message, sending to a number, sending the original text, and "Share another way". The test page `/try` is gone.
 - **What P3 made:** the intro, the first screen with the checker, How it works, Our research, Other uses and the sticker footer. The design is in `docs/DESIGN.md`. The polite correction, WhatsApp and Copy already work.
-- **Next action:** Gaurav submits the Challenge 02 form (answers in `private/p10/FORM.md`) before 6 PM on 1 January and sends the confirmation screenshot, and does the same for Challenge 01 if it is still open. Before that, if possible: one person uses the app while Gaurav watches, and a friend reads the README's first screen. The feedback form link is not here yet. Gaurav also still checks the Datadog facts in `irys/FINDINGS.md`.
+- **Next action:** the Challenge 02 form is submitted (from Gaurav, 31 December). Gaurav keeps a screenshot of the confirmation, and confirms if the Challenge 01 form is submitted too; it closes on 1 January. If possible: one person uses the app while Gaurav watches, and a friend reads the README's first screen. The feedback form link is not here yet. Gaurav also still checks the Datadog facts in `irys/FINDINGS.md`.
 - **Count real use:** write down the exact time of the post here. Then, in `app/`: `npm run usage -- "2026-12-31 14:00"` with that time. It saves `app/usage.json`. Post time: scheduled by Gaurav for 31 December, 8:15 PM IST (`"2026-12-31 20:15"`). The post is public and went out at 8:15:01 PM: https://www.linkedin.com/posts/gauravsharma27_proveitwithirys-activity-7544413309446455296-82-y. Count on 31 December at 11:35 PM: 0 finished checks, 0 corrections copied, 0 WhatsApp presses, 0 game answers. Count again before submitting.
 - **Run the app:** in `app/`, `npm install`, then `npm run dev`. Tests: `npm test`, and `npm run build` followed by `npm run test:e2e` (uses Microsoft Edge). `npm run irys` opens our sample file in Irys's real tool.
 - **Still open in R10:** Gaurav's LinkedIn post link and form screenshot. `research/report/Kahasuna-carousel.pdf` still opens with the old headline; the new version has three sample slides (1, 5 and 8) waiting for his OK.
@@ -49,7 +49,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | P7 Irys link and extras | 31 Dec | Done (31 Dec). Gaurav's check of the findings is open |
 | P8 Real users | 31 Dec | In progress |
 | P9 README and video | 1 Jan | Done (31 Dec), except that a friend still has to read the README's first screen |
-| P10 Final check and submit | 1 Jan | In progress. Gaurav submits both forms |
+| P10 Final check and submit | 1 Jan | Submitted on 31 December (from Gaurav, 11:42 PM). The confirmation screenshot has not been seen by Claude |
 
 ## Decisions
 
