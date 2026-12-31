@@ -1,0 +1,65 @@
+A customer asked for ₹8,900 back.
+The AI's note asked for ₹9,300,
+and the note looked perfectly fine.
+Hi, I am Gaurav, and this is Kahasuna.
+The complaint is made up,
+but the AI note is real.
+The AI rewrote its own note twice
+and added in a ₹400 locker card.
+And what?
+The real amount was gone.
+I call this a Clean Note Trap.
+The note looks finished,
+but the key fact is missing or changed.
+So I tested one small AI model
+on 20 made-up complaints, twice each.
+21 of 40 final notes had lost or changed
+the amount, the promised date
+or the reference number.
+Then I added one sentence:
+“Keep every amount, date,
+reference number and request.”
+Now it was 0 of 40.
+But you can't control
+what other people's AI writes.
+So I built an app: Kahasuna.
+Kaha means said, and Suna means heard.
+Here it is, live, with a made-up complaint.
+I press Find my facts.
+It shows the amount, the promised date
+and the order number, with the request.
+Now their reply. It sounds polite.
+I press Check their reply.
+The promised date is not found.
+And I asked for a bank refund,
+and what? They offered a wallet credit.
+I asked for four things,
+and they replied with two.
+The correction is already written,
+so I pressed it and sent it on WhatsApp,
+choosing which chat.
+In the background, the browser hides
+phone first, account and reference number.
+Then AI helps to find the facts,
+but it must quote your exact words.
+A false quote is thrown away.
+Then plain code, not AI,
+compares the amounts, dates and numbers.
+And with AI switched off, it works,
+and the text stays in your browser.
+Does it work?
+On 40 notes, it got 17 of 22 lost facts,
+with one false alarm.
+It is weak at requests,
+and I published that too.
+I also checked Irys's own examples.
+In one report, seven amounts
+did not match the company's filing.
+I also found a small bug. I fixed it,
+and Irys merged it on GitHub.
+So, Kahasuna is free for everyone.
+Later, support teams and the makers
+of AI note tools could pay for it.
+You said it. Did they hear it?
+Check, before you trust a clean note.
+Thank you.

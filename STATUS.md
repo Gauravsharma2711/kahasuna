@@ -47,7 +47,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | P6 Proof test | 31 Dec | Done (31 Dec) |
 | P7 Irys link and extras | 31 Dec | Done (31 Dec). Gaurav's check of the findings is open |
 | P8 Real users | 31 Dec | In progress |
-| P9 README and video | 1 Jan | Not started |
+| P9 README and video | 1 Jan | In progress. The video waits for Gaurav's yes. The README is next |
 | P10 Final check and submit | 1 Jan | Not started |
 
 ## Decisions
@@ -124,7 +124,8 @@ Update this file at the end of every phase and whenever a decision changes.
 | 31 Dec | Irys's Blackboard package is not part of our app, because it needs an old package with a known security problem. We write the same file ourselves, and `npm run irys` checks it with their real tool. |
 | 31 Dec | About Irys's examples, say only what we checked: in the Datadog report, 7 facts have a different amount than the company's filing in one place. In the other examples we say "not found in the notebook", because their source files are not public. |
 | 31 Dec | Gaurav said yes, and the fix was sent to Irys as [pull request 70](https://github.com/dl1683/irys-stateful-swarms/pull/70). Irys merged it the same day at 6:42 AM. About 2 hours 40 minutes later they rewrote that part of their code (commit `d7336e7`), and our lines are not in their newest version. So we may say "Irys merged our fix". We may not say that they use it. |
-| 31 Dec | The video: Gaurav records his face and his screen, and Claude puts it together with drawings in Remotion (free for one person). The script is in `private/video/SCRIPT.md` and must stay under 3 minutes. Style questions come after he sends the recording. |
+| 31 Dec | The video: Gaurav sent a voice note of 2 minutes 26 seconds instead of a face recording. Claude made the rest in Remotion (free for one person): `video/`. His choices: our paper-cut street, the parrot as the guide, subtitles that light up word by word, and paper sounds only. The app part is filmed on the live site with the made-up sample. |
+| 31 Dec | The subtitles say what Gaurav says, with small grammar repairs (for example "promise date" became "promised date"). The voice was cleaned, but no word was added or cut. `video/tools/check.py` checks the subtitle times against the voice, and every number against our files. |
 | 31 Dec | The game asks about the amount, the promised date and the reference number only. "Where did it break?" uses our rules without AI. Both use our open research files, never `held_out/`. |
 | 31 Dec | A shared link now shows a picture (`app/src/app/opengraph-image.png`). It and the app clip `assets/app.gif` are made from the real app by `assets/app/build.py`. |
 | 31 Dec | The launch post names our weak point (3 of 7 lost requests) and says that a careful question to Gemini came close. It must not show only the comparison that looks best for us. |

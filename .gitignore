@@ -22,3 +22,8 @@ research/report/build/
 
 # Working frames for the README story
 assets/story/frames/
+
+# The video: the finished file, the voice note and the big screen films stay on this computer
+video/out/
+video/public/voice.wav
+video/public/screen-*.mp4
