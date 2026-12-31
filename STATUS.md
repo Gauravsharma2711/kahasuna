@@ -20,7 +20,7 @@ Update this file at the end of every phase and whenever a decision changes.
 - **Run the app:** in `app/`, `npm install`, then `npm run dev`. Tests: `npm test`, and `npm run build` followed by `npm run test:e2e` (uses Microsoft Edge). `npm run irys` opens our sample file in Irys's real tool.
 - **Still open in R10:** Gaurav's LinkedIn post link and form screenshot. `research/report/Kahasuna-carousel.pdf` still opens with the old headline; the new version has three sample slides (1, 5 and 8) waiting for his OK.
 - **Drafts:** posts, first comment, replies, form answers, thank-you message and checklist are in `private/r10/` (not on GitHub).
-- **For Gaurav on GitHub:** add the topics, and upload `assets/social-preview.png` as the social preview. The About text is live.
+- **GitHub page:** the About text and six topics were updated on 31 December. For Gaurav: upload `assets/social-preview.png` as the social preview.
 - **Story GIF:** `assets/story.gif` is in the research part of the README. It tells the real result of complaint F06, run 2, and is not an app demo. Source: `assets/story/story.html`. Run `assets/story/build.py` to build the GIF, the still picture and the social preview again.
 - **Blocked by:** Nothing in the app. R10 waits for the post link and the form screenshot.
 - **Paper and carousel:** `research/report/`. Edit the text in `research/report/templates/`, then run `research/src/report.py`. It fills in the numbers from the result files and stops if a quote is not word for word. Figures: `research/src/figures.py` makes them with Excalidraw.
