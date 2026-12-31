@@ -2,7 +2,7 @@
 
 **You said it. Did they hear it?** Kahasuna is for anyone whose complaint, message or note gets rewritten by a company, a colleague or an AI. It shows which important facts survived, and writes the correction for you to send.
 
-**[Open the app](https://kahasuna.vercel.app)** (free, no sign-up) · **[Read the paper](research/report/Kahasuna-The-Clean-Note-Trap.pdf)** · **[How we tested the app](app/proof/RESULT.md)**
+**[Open the app](https://kahasuna.vercel.app)** (free, no sign-up) · **[Watch the video](https://www.linkedin.com/posts/gauravsharma27_proveitwithirys-activity-7544413309446455296-82-y)** (2 min 27 s) · **[Read the paper](research/report/Kahasuna-The-Clean-Note-Trap.pdf)** · **[How we tested the app](app/proof/RESULT.md)**
 
 **21 of 40 → 0 of 40.** After three AI handoffs, 21 of 40 final notes had lost or changed the amount, the promised date or the reference number. With one added sentence, "Keep every amount, date, reference number and request.", 0 of 40 had. (Gemini 3.5 Flash-Lite, 20 made-up complaints, two runs each.) You can't add that sentence to other people's AI, so we built an app that checks what came back.
 
@@ -137,7 +137,8 @@ Our first headline was "The AI remembered the money. It forgot the promise." **I
 | Every complaint, note and score, and what each file is | [`research/`](research/) |
 | All results, including what we tried to disprove | [`research/FINDINGS.md`](research/FINDINGS.md) |
 | What Irys caught in our draft | [`research/IRYS_REVIEW.md`](research/IRYS_REVIEW.md) |
-| How the walkthrough video is made | [`video/`](video/) |
+| The walkthrough, 2 minutes 27 seconds | [Video on LinkedIn](https://www.linkedin.com/posts/gauravsharma27_proveitwithirys-activity-7544413309446455296-82-y) |
+| How that video is made | [`video/`](video/) |
 | Progress, decisions and changes to the plan | [`STATUS.md`](STATUS.md) |
 
 ## Run the app

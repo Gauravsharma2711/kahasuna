@@ -4,19 +4,19 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** P9 README and video, with P8 Real users still open. The video and the README are ready. Claude has no post link from Gaurav yet. Irys merged our fix, [pull request 70](https://github.com/dl1683/irys-stateful-swarms/pull/70), on 31 December.
+- **Current phase:** P10 Final check and submit. The app, the README and the video post are live. P8 is open: no real use has been counted yet. The form answers are in `private/p10/FORM.md` (not on GitHub). Irys merged our fix, [pull request 70](https://github.com/dl1683/irys-stateful-swarms/pull/70), on 31 December.
 - **Live link:** https://kahasuna.vercel.app/ (every push to `main` updates it).
 - **R10 Publish and submit** is still open. It is done only when Gaurav sends the LinkedIn post link and a screenshot of the submitted form.
 - **What P1 made:** the app is in `app/` with a plain start page. It builds and runs with all four settings missing. One Vitest test and one browser test (at 360 px and 1366 px) pass.
 - **What P2 made:** `app/src/engine/` hides private numbers, finds the facts and compares them. `app/src/ai/` asks Gemini and checks its quotes. The five samples are in `app/src/data/samples.ts`. If the AI fails, basic rules take over.
-- **What P9 made so far:** the video (`video/`; finished file in `private/video/kahasuna.mp4`, 2 minutes 27 seconds, and a 52-second backup with only the app) and a new README with the app first. When the video is posted, add its link to the README's first links.
+- **What P9 made so far:** the video (`video/`; finished file in `private/video/kahasuna.mp4`, 2 minutes 27 seconds, and a 52-second backup with only the app) and a new README with the app first. The video's link is in the README's first line of links.
 - **What P7 made:** a file for Irys's Blackboard tool from every check (sample: `irys/sample/`), a page about numbers in Irys's published examples (`irys/FINDINGS.md`), a small fix for Irys ([pull request 70](https://github.com/dl1683/irys-stateful-swarms/pull/70), our copy in `irys/fix/`), and all six extras: the game, "Where did it break?", the facts in one line, the tested sentence with a copy button, the score picture and the reminder.
 - **What P6 made:** `npm run proof`, which compares the app with two questions to Gemini on 40 unseen notes, and the result with its limits in `app/proof/`.
 - **What P5 made:** a list to pick what you are checking, "Add a fact we missed", the "Not in the original" box, polite, firm and facts-only messages, the AI off switch, the usage counter, and a safety check.
 - **What P4 made:** the rules show the facts at once and the AI improves them after, a "please confirm" message for people with no reply yet, a tick box to add an unsure fact to the message, sending to a number, sending the original text, and "Share another way". The test page `/try` is gone.
 - **What P3 made:** the intro, the first screen with the checker, How it works, Our research, Other uses and the sticker footer. The design is in `docs/DESIGN.md`. The polite correction, WhatsApp and Copy already work.
-- **Next action:** Gaurav makes the feedback form and sends its link, watches one person use the app, and posts between 1:30 and 2:30 PM on 31 December (3 PM at the latest). The steps are in `private/p8/CHECKLIST.md` and the texts in `private/p8/DRAFTS.md` (not on GitHub). He also still checks the Datadog facts in `irys/FINDINGS.md`.
-- **Count real use:** write down the exact time of the post here. Then, in `app/`: `npm run usage -- "2026-12-31 14:00"` with that time. It saves `app/usage.json`. Post time: scheduled by Gaurav for 31 December, 8:15 PM IST (`"2026-12-31 20:15"`). Link not received yet.
+- **Next action:** Gaurav submits the Challenge 02 form (answers in `private/p10/FORM.md`) before 6 PM on 1 January and sends the confirmation screenshot, and does the same for Challenge 01 if it is still open. Before that, if possible: one person uses the app while Gaurav watches, and a friend reads the README's first screen. The feedback form link is not here yet. Gaurav also still checks the Datadog facts in `irys/FINDINGS.md`.
+- **Count real use:** write down the exact time of the post here. Then, in `app/`: `npm run usage -- "2026-12-31 14:00"` with that time. It saves `app/usage.json`. Post time: scheduled by Gaurav for 31 December, 8:15 PM IST (`"2026-12-31 20:15"`). The post is public and went out at 8:15:01 PM: https://www.linkedin.com/posts/gauravsharma27_proveitwithirys-activity-7544413309446455296-82-y. Count on 31 December at 11:35 PM: 0 finished checks, 0 corrections copied, 0 WhatsApp presses, 0 game answers. Count again before submitting.
 - **Run the app:** in `app/`, `npm install`, then `npm run dev`. Tests: `npm test`, and `npm run build` followed by `npm run test:e2e` (uses Microsoft Edge). `npm run irys` opens our sample file in Irys's real tool.
 - **Still open in R10:** Gaurav's LinkedIn post link and form screenshot. `research/report/Kahasuna-carousel.pdf` still opens with the old headline; the new version has three sample slides (1, 5 and 8) waiting for his OK.
 - **Drafts:** posts, first comment, replies, form answers, thank-you message and checklist are in `private/r10/` (not on GitHub).
@@ -48,8 +48,8 @@ Update this file at the end of every phase and whenever a decision changes.
 | P6 Proof test | 31 Dec | Done (31 Dec) |
 | P7 Irys link and extras | 31 Dec | Done (31 Dec). Gaurav's check of the findings is open |
 | P8 Real users | 31 Dec | In progress |
-| P9 README and video | 1 Jan | In progress. Gaurav said yes to the video, and the README is written. Waits for the video post and a friend who reads the first screen |
-| P10 Final check and submit | 1 Jan | Not started |
+| P9 README and video | 1 Jan | Done (31 Dec), except that a friend still has to read the README's first screen |
+| P10 Final check and submit | 1 Jan | In progress. Gaurav submits both forms |
 
 ## Decisions
 

@@ -138,25 +138,25 @@ What the organisers ask for, and where we do it. Their exact words are in [SUBMI
 
 | They ask for | How we meet it | Phase | State on 29 December |
 | --- | --- | --- | --- |
-| An open-source application, or a fix or contribution. Your own project is allowed | Kahasuna, our own app, with all code public | P1 to P8 | Not built yet |
+| An open-source application, or a fix or contribution. Your own project is allowed | Kahasuna, our own app, with all code public | P1 to P8 | Done, live at https://kahasuna.vercel.app |
 | A public GitHub repository | `Gauravsharma2711/kahasuna` | R1 | Done, opens without a login |
-| A clear README | App first, with its GIF, links, test result and how to run it, then the research. The video link is added after the post | P9 | Written |
+| A clear README | App first, with its GIF, links, test result and how to run it, then the research. The video link is there | P9 | Done |
 | A licence | MIT, in `LICENSE` | R1 | Done |
 | A walkthrough of up to 3 minutes, with the project working live and a voiceover | Screen recording of the live link in Gaurav's own voice | P9 | Made, in Gaurav's own voice |
-| The walkthrough posted on YouTube or LinkedIn | Gaurav posts it as public and puts the link in the form | P9 | Not posted |
-| Repository, post and live link open for judges | Each one opened in a private window, and on a phone that is not logged in | P10 | Not checked |
+| The walkthrough posted on YouTube or LinkedIn | Gaurav posts it as public and puts the link in the form | P9 | [Posted](https://www.linkedin.com/posts/gauravsharma27_proveitwithirys-activity-7544413309446455296-82-y) on 31 December, 8:15 PM |
+| Repository, post and live link open for judges | Each one opened in a private window, and on a phone that is not logged in | P10 | All open without a login (checked by Claude, 31 December). The phone check by Gaurav is open |
 | Irys use is optional | Blackboard file (`irys/sample/`) and findings page (`irys/FINDINGS.md`) | P7 | Done |
-| Product sense, one third of the marks | One clear problem, one main flow, the same check for other texts, interviews, Send to WhatsApp | P3, P4, P5, P8 | Planned |
-| Engineering quality, one third | Code compares, quotes are checked, tests, works with the AI off, proof test | P2, P4, P5, P6 | Planned |
-| Go-to-market, one third | Launch post, real users, feedback, business model | P8, P9 | Planned |
+| Product sense, one third of the marks | One clear problem, one main flow, the same check for other texts, interviews, Send to WhatsApp | P3, P4, P5, P8 | Done, except feedback from users |
+| Engineering quality, one third | Code compares, quotes are checked, tests, works with the AI off, proof test | P2, P4, P5, P6 | Done |
+| Go-to-market, one third | Launch post, real users, feedback, business model | P8, P9 | Post is live. No finished checks and no feedback yet |
 
 The three areas count equally, so P8 (real users) must not be dropped to add more features.
 
-- [ ] Live app opens in a private window without login. Use the main Vercel address, not a preview address, which may ask for a login
-- [ ] Public GitHub repo with README and MIT licence
-- [ ] README first screen: who, GIF, links, one number
-- [ ] Demo video under 3 minutes, recorded on the live link, that names each judging area
-- [ ] 60-second backup video saved offline
-- [ ] Public LinkedIn or YouTube post with the full demo video and voiceover. It plays in a private window, and its link is in the form and the README
+- [x] Live app opens in a private window without login. Use the main Vercel address, not a preview address, which may ask for a login
+- [x] Public GitHub repo with README and MIT licence
+- [x] README first screen: who, GIF, links, one number
+- [x] Demo video under 3 minutes, recorded on the live link, that names each judging area
+- [x] 60-second backup video saved offline
+- [x] Public LinkedIn or YouTube post with the full demo video and voiceover. It plays in a private window, and its link is in the form and the README
 - [ ] Every link tested on a phone that isn’t logged in
 - [ ] Form submitted and screenshot saved
