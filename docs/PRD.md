@@ -230,7 +230,7 @@ Every judging point has a visible answer in the product, the README and the demo
 **Until the app is live,** the first screen shows the research, as it does now. P9 changes it to these items, in this order:
 
 1. One line: who has the problem and what the app does.
-2. A GIF of the main flow, from complaint to correction.
+2. The story GIF: one real complaint from our test loses a fact. The GIF of the app comes next, under "What you do" (Gaurav's choice, 31 December).
 3. Two links: the live app and the full walkthrough video.
 4. One sentence with our strongest real research number, and the model and test size beside it.
 

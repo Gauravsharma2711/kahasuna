@@ -6,12 +6,19 @@
 
 **21 of 40 → 0 of 40.** After three AI handoffs, 21 of 40 final notes had lost or changed the amount, the promised date or the reference number. With one added sentence, "Keep every amount, date, reference number and request.", 0 of 40 had. (Gemini 3.5 Flash-Lite, 20 made-up complaints, two runs each.) You can't add that sentence to other people's AI, so we built an app that checks what came back.
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/story-still.png">
+  <img src="assets/story.gif" width="100%" alt="A short story from our test. A made-up complaint asks for a ₹8,900 yearly fee back and also mentions a ₹400 locker card. An AI rewrites it three times. Notes 1 and 2 still say ₹8,900 and ₹400. Note 3 asks for a full refund of ₹9,300, which nobody asked for. Then one sentence is added to the prompt: Keep every amount, date, reference number and request. Final notes that lost or changed a key fact went from 21 of 40 to 0 of 40, with Gemini 3.5 Flash-Lite, 20 made-up complaints and two runs each. It ends: Kahasuna. You said it. Did they write it down?">
+</picture>
+
+<sub>A real test result, not the app. [Still picture](assets/story-still.png)</sub>
+
+## What you do
+
 <p align="center">
   <img src="assets/app.gif" width="400" alt="The app checks a made-up complaint. It finds four facts: ₹4,999, by 12 December, order KH-48213 and the request for a bank refund. Then it reads the company's reply. The amount and the order number are kept. The promised date is not found. The request is changed to a wallet credit. The page says: You said 4 things. Their reply has 2. Then it shows a ready correction with a Send to WhatsApp button.">
   <br><sub>The real app with its made-up sample.</sub>
 </p>
-
-## What you do
 
 1. **Paste your message.** The app finds the amounts, dates, reference numbers and your request. You untick or fix what it got wrong.
 2. **Paste their reply.** Each fact gets one answer: kept, changed, not found or not sure, with their words beside yours.
@@ -77,12 +84,7 @@ This is a plan, not a result. Nobody has paid, and we have not tested a price.
 
 # The research behind it
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/story-still.png">
-  <img src="assets/story.gif" width="100%" alt="A short story from our test. A made-up complaint asks for a ₹8,900 yearly fee back and also mentions a ₹400 locker card. An AI rewrites it three times. Notes 1 and 2 still say ₹8,900 and ₹400. Note 3 asks for a full refund of ₹9,300, which nobody asked for. Then one sentence is added to the prompt: Keep every amount, date, reference number and request. Final notes that lost or changed a key fact went from 21 of 40 to 0 of 40, with Gemini 3.5 Flash-Lite, 20 made-up complaints and two runs each. It ends: Kahasuna. You said it. Did they write it down?">
-</picture>
-
-<sub>A real result from our test. [See it as a still picture](assets/story-still.png)</sub>
+The story at the top of this page is one real result from this test.
 
 ## The sentence you can copy
 
