@@ -2,6 +2,8 @@
 
 Sent on 31 December 2026 with Gaurav's yes: https://github.com/dl1683/irys-stateful-swarms/pull/70
 
+Irys merged it the same day. Later that day they rewrote this part of their code, so the lines are not in their newest version.
+
 It went to: https://github.com/dl1683/irys-stateful-swarms, as a pull request with `send-the-notebook.patch`. Made for version `df49048`.
 
 **Title:** fix(synthesis): do not send an empty evidence block when a section's items name no entry

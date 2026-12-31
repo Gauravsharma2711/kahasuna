@@ -4,7 +4,7 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** P8 Real users, started 31 December. The texts are ready. Nothing is posted yet. The fix for Irys is [pull request 70](https://github.com/dl1683/irys-stateful-swarms/pull/70), open.
+- **Current phase:** P8 Real users, started 31 December. The texts are ready. Nothing is posted yet. Irys merged our fix, [pull request 70](https://github.com/dl1683/irys-stateful-swarms/pull/70), on 31 December.
 - **Live link:** https://kahasuna.vercel.app/ (every push to `main` updates it).
 - **R10 Publish and submit** is still open. It is done only when Gaurav sends the LinkedIn post link and a screenshot of the submitted form.
 - **What P1 made:** the app is in `app/` with a plain start page. It builds and runs with all four settings missing. One Vitest test and one browser test (at 360 px and 1366 px) pass.
@@ -123,7 +123,8 @@ Update this file at the end of every phase and whenever a decision changes.
 | 31 Dec | Gaurav said "P6 is fine". No published score was changed. |
 | 31 Dec | Irys's Blackboard package is not part of our app, because it needs an old package with a known security problem. We write the same file ourselves, and `npm run irys` checks it with their real tool. |
 | 31 Dec | About Irys's examples, say only what we checked: in the Datadog report, 7 facts have a different amount than the company's filing in one place. In the other examples we say "not found in the notebook", because their source files are not public. |
-| 31 Dec | Gaurav said yes, and the fix was sent to Irys as [pull request 70](https://github.com/dl1683/irys-stateful-swarms/pull/70). It is open, not accepted. Do not say that Irys accepted or used it unless they merge it. |
+| 31 Dec | Gaurav said yes, and the fix was sent to Irys as [pull request 70](https://github.com/dl1683/irys-stateful-swarms/pull/70). Irys merged it the same day at 6:42 AM. About 2 hours 40 minutes later they rewrote that part of their code (commit `d7336e7`), and our lines are not in their newest version. So we may say "Irys merged our fix". We may not say that they use it. |
+| 31 Dec | The video: Gaurav records his face and his screen, and Claude puts it together with drawings in Remotion (free for one person). The script is in `private/video/SCRIPT.md` and must stay under 3 minutes. Style questions come after he sends the recording. |
 | 31 Dec | The game asks about the amount, the promised date and the reference number only. "Where did it break?" uses our rules without AI. Both use our open research files, never `held_out/`. |
 | 31 Dec | A shared link now shows a picture (`app/src/app/opengraph-image.png`). It and the app clip `assets/app.gif` are made from the real app by `assets/app/build.py`. |
 | 31 Dec | The launch post names our weak point (3 of 7 lost requests) and says that a careful question to Gemini came close. It must not show only the comparison that looks best for us. |
