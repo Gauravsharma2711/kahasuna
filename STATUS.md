@@ -4,9 +4,9 @@ Update this file at the end of every phase and whenever a decision changes.
 
 ## Now
 
-- **Current phase:** P10 Final check and submit. The app, the README and the video post are live. P8 is open: no real use has been counted yet. The form answers are in `private/p10/FORM.md` (not on GitHub). Irys merged our fix, [pull request 70](https://github.com/dl1683/irys-stateful-swarms/pull/70), on 31 December.
+- **Current phase:** all phases are finished, and both entries are submitted. The app, the README and the video post are live. P8 is open: no real use has been counted yet. The form answers are in `private/p10/FORM.md` (not on GitHub). Irys merged our fix, [pull request 70](https://github.com/dl1683/irys-stateful-swarms/pull/70), on 31 December.
 - **Live link:** https://kahasuna.vercel.app/ (every push to `main` updates it).
-- **R10 Publish and submit** is still open. It is done only when Gaurav sends the LinkedIn post link and a screenshot of the submitted form.
+- **Both entries are submitted** (from Gaurav, 31 December). Claude has not seen the confirmation screenshots.
 - **What P1 made:** the app is in `app/` with a plain start page. It builds and runs with all four settings missing. One Vitest test and one browser test (at 360 px and 1366 px) pass.
 - **What P2 made:** `app/src/engine/` hides private numbers, finds the facts and compares them. `app/src/ai/` asks Gemini and checks its quotes. The five samples are in `app/src/data/samples.ts`. If the AI fails, basic rules take over.
 - **What P9 made so far:** the video (`video/`; finished file in `private/video/kahasuna.mp4`, 2 minutes 27 seconds, and a 52-second backup with only the app) and a new README with the app first. The video's link is in the README's first line of links.
@@ -15,14 +15,14 @@ Update this file at the end of every phase and whenever a decision changes.
 - **What P5 made:** a list to pick what you are checking, "Add a fact we missed", the "Not in the original" box, polite, firm and facts-only messages, the AI off switch, the usage counter, and a safety check.
 - **What P4 made:** the rules show the facts at once and the AI improves them after, a "please confirm" message for people with no reply yet, a tick box to add an unsure fact to the message, sending to a number, sending the original text, and "Share another way". The test page `/try` is gone.
 - **What P3 made:** the intro, the first screen with the checker, How it works, Our research, Other uses and the sticker footer. The design is in `docs/DESIGN.md`. The polite correction, WhatsApp and Copy already work.
-- **Next action:** the Challenge 02 form is submitted (from Gaurav, 31 December). Gaurav keeps a screenshot of the confirmation, and confirms if the Challenge 01 form is submitted too; it closes on 1 January. If possible: one person uses the app while Gaurav watches, and a friend reads the README's first screen. The feedback form link is not here yet. Gaurav also still checks the Datadog facts in `irys/FINDINGS.md`.
+- **Next action:** none before the results. Keep the post, the GitHub page and the live app open. Still open, but not needed for the entries: feedback from real users, and Gaurav's check of the Datadog facts in `irys/FINDINGS.md`.
 - **Count real use:** write down the exact time of the post here. Then, in `app/`: `npm run usage -- "2026-12-31 14:00"` with that time. It saves `app/usage.json`. Post time: scheduled by Gaurav for 31 December, 8:15 PM IST (`"2026-12-31 20:15"`). The post is public and went out at 8:15:01 PM: https://www.linkedin.com/posts/gauravsharma27_proveitwithirys-activity-7544413309446455296-82-y. Count on 31 December at 11:35 PM: 0 finished checks, 0 corrections copied, 0 WhatsApp presses, 0 game answers. Count again before submitting.
 - **Run the app:** in `app/`, `npm install`, then `npm run dev`. Tests: `npm test`, and `npm run build` followed by `npm run test:e2e` (uses Microsoft Edge). `npm run irys` opens our sample file in Irys's real tool.
 - **Still open in R10:** Gaurav's LinkedIn post link and form screenshot. `research/report/Kahasuna-carousel.pdf` still opens with the old headline; the new version has three sample slides (1, 5 and 8) waiting for his OK.
 - **Drafts:** posts, first comment, replies, form answers, thank-you message and checklist are in `private/r10/` (not on GitHub).
 - **GitHub page:** the About text and six topics were updated on 31 December. For Gaurav: upload `assets/social-preview.png` as the social preview.
 - **Story GIF:** `assets/story.gif` is at the top of the README. The app clip `assets/app.gif` comes second, under "What you do" (Gaurav's choice, 31 December). It tells the real result of complaint F06, run 2, and is not an app demo. Source: `assets/story/story.html`. Run `assets/story/build.py` to build the GIF, the still picture and the social preview again.
-- **Blocked by:** Nothing in the app. R10 waits for the post link and the form screenshot.
+- **Blocked by:** nothing.
 - **Paper and carousel:** `research/report/`. Edit the text in `research/report/templates/`, then run `research/src/report.py`. It fills in the numbers from the result files and stops if a quote is not word for word. Figures: `research/src/figures.py` makes them with Excalidraw.
 - **Results:** `research/output/results.json`, made by `research/src/findings.py`. Follow-up test: `research/output/followup.json`, made by `research/src/followup.py`. The 12 discussed notes use the decision in `settled.csv`. Do not run `score.py pages` again.
 
@@ -39,7 +39,7 @@ Update this file at the end of every phase and whenever a decision changes.
 | R7 Scoring | 28 Dec | Done |
 | R8 Findings | 29 Dec | Done (28 Dec) |
 | R9 Report and carousel | 29 Dec | Done (29 Dec) |
-| R10 Publish and submit | 29 Dec | In progress |
+| R10 Publish and submit | 29 Dec | Submitted (from Gaurav, 31 Dec) |
 | P1 App setup | 30 Dec | Done (29 Dec) |
 | P2 Fact engine | 30 Dec | Done (29 Dec) |
 | P3 UI design | 30 Dec | Done (30 Dec) |
